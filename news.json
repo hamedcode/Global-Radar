@@ -1,5 +1,27 @@
 [
   {
+    "id": "358762cbe8",
+    "title_fa": "‏حمله سایبری به College Board اطلاعات کاربران را فاش کرد",
+    "title_en": "Cyberattack on SAT administrator College Board exposed user data, organization...",
+    "summary": [
+      "‏هکرها به سامانه‌های ایجاد حساب و درخواست کمک مالی College Board نفوذ کردند و اطلاعات پایه‌ای کاربران را به دست آوردند.",
+      "‏این نفوذ باعث تعلیق موقت ثبت‌حساب‌های جدید شد و نگرانی‌ها درباره امنیت داده‌های مالی دانشجویان را افزایش داد.",
+      "‏بررسی اولیه نشان می‌دهد تنها بخش کوچکی از میلیون‌ها حساب تحت تأثیر بوده و اطلاعاتی مانند نام و ایمیل فاش شده‌اند."
+    ],
+    "body_fa": "‏College Board که آزمون SAT و برنامه‌های مالی کمک تحصیلی را مدیریت می‌کند، اعلام کرد که هکرها به سامانه‌های ایجاد حساب جدید و ارسال درخواست‌های مالی دسترسی پیدا کرده‌اند. این نفوذ اطلاعات پایه‌ای کاربران مانند نام و آدرس ایمیل را در اختیار مهاجمان گذاشت و امکان بازنشانی رمز عبور را برای برخی حساب‌ها فراهم کرد. در واکنش به حمله، سازمان موقتاً امکان ایجاد حساب جدید را متوقف کرد و گفت شواهدی از دسترسی غیرمجاز به پایگاه داده نمرات آزمون یا محتوا وجود ندارد. بررسی‌های اولیه نشان می‌دهد تنها بخش کوچکی از میلیون‌ها حساب تحت تأثیر بوده و داده‌های حساس مالی همچون درآمد خانواده و مالیات ممکن است در معرض خطر باشد. این حمله در میان موجی از حملات سایبری به سازمان‌های بزرگ جهانی رخ داد و مقامات امنیتی هشدار دادند که ابزارهای هوش مصنوعی مانند ARTEX برای ارتقای توان حمله استفاده می‌شوند. این رویداد نگرانی‌ها درباره امنیت داده‌های دانشجویان و اثرات احتمالی بر فرآیندهای پذیرش و کمک مالی دانشگاهی را در ایالات متحده تشدید کرده است.",
+    "category": "تکنولوژی",
+    "subcategory": "حملات سایبری",
+    "tag": "حمله‌سایبری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/cyberattack-sat-administrator-college-board-223259361.html",
+    "clean_url": "https://www.yahoo.com/news/us/articles/cyberattack-sat-administrator-college-board-223259361.html",
+    "image": "https://media.zenfs.com/en/reuters.com/e5c3f15747821adc12906a4c17c24c64.jpg_up.jpg",
+    "timestamp": 1795905202.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ac944fedfc",
     "title_fa": "‏سهام Qualcomm و Nvidia در یک هفته 20 ٪ رشد کردند",
     "title_en": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
@@ -41,6 +63,28 @@
     "clean_url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28",
     "image": "https://s.yimg.com/bo/921c35aa-8f85-594c-8624-851b5a505284_1795887224033.jpg",
     "timestamp": 1795886482.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "bbd947c75b",
+    "title_fa": "‏ریال ایران به رکورد تاریخی نزدیک ۳ میلیون دلار رسید",
+    "title_en": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+    "summary": [
+      "‏ریال به حدود ۲٫۹ میلیون تومان در مقابل هر دلار رسید",
+      "‏این سقوط به دلیل تورم شدید و تحریم‌های بین‌المللی است",
+      "‏قیمت‌گذاری جدید می‌تواند فشار بر هزینه‌های واردات و زندگی مردم را افزایش دهد"
+    ],
+    "body_fa": "‏در روز شنبه، نرخ ارز ریال به حدود ۲٫۹ میلیون تومان در مقابل هر دلار رسید که نزدیک به آستانه روانی ۳ میلیون است. این سقوط شدید پس از افزایش تورم به بالای ۵۰٪ در ماه‌های اخیر و تحریم‌های جدید آمریکا و اتحادیه اروپا رخ داد. بانک مرکزی تلاش کرد با فروش ارز ذخیره‌ای و اعمال محدودیت‌های جدید بر خرید ارز، اما نتوانست فشار بازار را کاهش دهد. قیمت کالاهای وارداتی به طور چشمگیری افزایش یافت و هزینه‌های زندگی برای ایرانیان به شدت بالا رفت. کارشناسان هشدار دادند که ادامه این روند می‌تواند به نوسان شدید در بازارهای مالی داخلی و کاهش توان خرید مردم منجر شود.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ ارز",
+    "tag": "ریال",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+    "clean_url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28",
+    "image": "https://s.yimg.com/bo/cf33e3f2-603d-532d-9606-82d3aa4474c7_1794838788755.jpg",
+    "timestamp": 1795885043.0,
     "sent_to_telegram": true
   },
   {
@@ -107,6 +151,28 @@
     "clean_url": "https://www.yahoo.com/news/world/articles/timeline-major-2026-cyberattacks-threats-155510378.html",
     "image": "https://media.zenfs.com/en/newsweek_sports_200/d3661e9d3e20ba3161c95c49b9882a15.png.cf.jpg",
     "timestamp": 1795879510.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "eddcb0dcd9",
+    "title_fa": "‏زلنسکی آمریکا را برای فشار بیشتر بر پوتین می‌طلبد",
+    "title_en": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+    "summary": [
+      "‏زلنسکی در مصاحبه‌ای با BBC خواستار فشار بیشتر آمریکا بر پوتین برای پایان جنگ اوکراین شد.",
+      "‏او انتقاد کرد که ترامپ پوتین را «دوست» نامید و این را «غیرممکن» و شبیه تمجید هیتلر توصیف کرد.",
+      "‏این اظهارات تنش‌های دیپلماتیک بین اوکراین و واشنگتن را تشدید کرده و نگرانی‌ها درباره حمایت مالی اروپا را برانگیخته کرد."
+    ],
+    "body_fa": "‏ولودیمیر زلنسکی در مصاحبه‌ای با BBC روز جمعه اعلام کرد که آمریکا باید فشار بیشتری بر ولادیمیر پوتین اعمال کند تا به‌سرعت به پایان رساندن حملهٔ روسیه به اوکراین برسد. او اظهار نارضایتی کرد که رئیس‌جمهور پیشین ایالات متحده، دونالد ترامپ، پوتین را «دوست» خوانده و این را «غیرممکن» و مشابه تمجید هیتلر در جنگ جهانی دوم دانست. ترامپ در پاسخ گفت هدفش «یک توافق» برای توقف کشتار است و نمی‌تواند به‌سادگی «دوست» یا «دشمن» را برچسب بزند. سخنان زلنسکی پس از اظهارات جرد کوشنر، نمایندهٔ ویژهٔ ترامپ برای صلح، که پوتین را «استاد بزرگ سیاست» توصیف کرده بود، منتشر شد. این تبادل نظرات نشانگر تنش‌های عمیق بین اوکراین و واشنگتن و نگرانی‌های بین‌المللی دربارهٔ مسیر مذاکرات صلح است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط بین‌الملل",
+    "tag": "Zelenskyy",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+    "clean_url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108397604-1791800490513-gettyimages-2298556273-UK_20261008_ukr152JPG.jpeg?v=1791800515&w=1920&h=1080",
+    "timestamp": 1795876740.0,
     "sent_to_telegram": true
   },
   {
@@ -6530,72 +6596,6 @@
     "clean_url": "https://www.scmp.com/economy/global-economy/article/3375272/sanctions-cloud-china-us-russia-pledge-boost-global-fuel-supplies-analysts",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795129200.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5e40595e04",
-    "title_fa": "‏VanEck Gemini را برای بیت‌کوین، اتریوم و SOL حذف کرد",
-    "title_en": "VanEck drops Gemini as custodian of its bitcoin, ether and SOL ETFs",
-    "summary": [
-      "‏VanEck اعلام کرد رابطه نگهداری با Gemini برای سه ETF بیت‌کوین، اتریوم و سولانا قطع شد.",
-      "‏این تغییر باعث می‌شود Coinbase Custody به‌عنوان تنها نگهدارنده این صندوق‌ها باقی بماند و ممکن است سرمایه‌گذاران را تحت تأثیر قرار دهد.",
-      "‏تصمیم VanEck پس از بررسی هزینه‌ها و خدمات امنیتی Gemini اتخاذ شد."
-    ],
-    "body_fa": "‏VanEck اعلام کرد که قرارداد نگهداری با صرافی Gemini برای سه ETF آمریکایی خود که بیت‌کوین، اتریوم و سولانا را دنبال می‌کنند، پایان یافته است. این صندوق‌ها پیش از این توسط Gemini به‌عنوان نگهدارنده اصلی مدیریت می‌شدند. پس از قطع این رابطه، Coinbase Custody به‌عنوان تنها نگهدارنده این ETF ها باقی می‌ماند. VanEck بیان کرد این تصمیم پس از ارزیابی هزینه‌ها، امنیت و خدمات ارائه‌شده توسط Gemini اتخاذ شده است. این تغییر ممکن است به بازنگری سرمایه‌گذاران در انتخاب پلتفرم‌های نگهداری منجر شود و تأثیر جزئی بر حجم معاملات این ETF ها داشته باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "صندوق‌های ETF",
-    "tag": "VanEck",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
-    "clean_url": "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795120080.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c063243a44",
-    "title_fa": "‏کاهش ۳۰ درصدی حجم استیبل‌کوین USDS پس از خروج سرمایه سنگین",
-    "title_en": "Sky USDS stablecoin shrinks 30% as $1.5 billion exits reserves after...",
-    "summary": [
-      "‏حجم ذخایر استیبل‌کوین USDS متعلق به پروتکل Sky پس از خروج 1.5 میلیارد دلار حدود ۳۰ درصد کاهش یافت.",
-      "‏با وجود این برداشت بزرگ که توسط سرمایه‌گذار مرتبط با Poloniex انجام شد، برابری یک‌دلاری این توکن حفظ شده است.",
-      "‏این خروج سرمایه عظیم نشان‌دهنده ریسک تمرکز نقدینگی در پروتکل‌های دیفای است."
-    ],
-    "body_fa": "‏استیبل‌کوین USDS متعلق به پروتکل غیرمتمرکز Sky پس از خروج 1.5 میلیارد دلار سرمایه از ذخایر آن، با افت ۳۰ درصدی در ارزش بازار مواجه شد. این برداشت گسترده توسط یک کیف‌پول بزرگ مرتبط با صرافی Poloniex صورت گرفت که بخش عمده‌ای از دارایی‌های خود را از این پلتفرم خارج کرد. با وجود فشار فروش و خروج سنگین نقدینگی، توکن USDS توانست پگ یک‌دلاری خود را حفظ کند و دچار نوسان شدید قیمتی نشود. این رویداد بار دیگر چالش‌ها و خطرات وابستگی پروتکل‌های دیفای به نهنگ‌های بزرگ را برای فعالان بازار کریپتو برجسته کرده است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استیبل‌کوین‌ها و دیفای",
-    "tag": "دیفای",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/business/2026/11/19/sky-s-usds-stablecoin-shrinks-35-as-usd1-5-billion-exits-reserves-after-illicit-finance-report",
-    "clean_url": "https://www.coindesk.com/business/2026/11/19/sky-s-usds-stablecoin-shrinks-35-as-usd1-5-billion-exits-reserves-after-illicit-finance-report",
-    "image": "https://s.yimg.com/bo/11bfa352-ad51-5567-ae2c-6f701e90ce3f_1795118635129.jpg",
-    "timestamp": 1795117873.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f3d4091634",
-    "title_fa": "‏تحریم‌های بریتانیا و استرالیا علیه شهرک‌های اسرائیلی حمایت ۱۶ کشور",
-    "title_en": "Israel's settlement expansion backfires as UK, Australia impose sanctions, winning backing from 5 African nations and 11 other countries",
-    "summary": [
-      "‏بریتانیا و استرالیا تحریم‌های جدیدی علیه شرکت‌ها و افراد مرتبط با گسترش شهرک‌های اسرائیلی اعمال کردند.",
-      "‏این تحریم‌ها با حمایت پنج کشور آفریقایی و یازده کشور دیگر تصویب شد و فشار بین‌المللی بر اسرائیل را افزایش می‌دهد.",
-      "‏محدودیت‌ها شامل منجمد کردن دارایی‌ها و ممنوعیت سفر برای افراد هدف است."
-    ],
-    "body_fa": "‏در ۱۹ نوامبر وزرای خارجه ۱۶ کشور، از جمله پنج کشور آفریقایی (الجزایر، مصر، لیبی، نیجر و سومالی) و ۱۱ کشور دیگر، بیانیه‌ای مشترک صادر کردند که تحریم‌های بریتانیا و استرالیا علیه فعالیت‌های شهرک‌سازی اسرائیل را تحسین می‌کرد. بریتانیا هشت شرکت ساختمانی و یک گروه به نام Tzav 9 را که در ساخت شهرک‌های کرانهٔ باختری و ممانعت از کمک‌های بشردوستانه به غزه دخیل بودند، به فریز دارایی و محدودیت‌های مدیریتی مشمول کرد. استرالیا نیز سه نفر و چهار سازمان را هدف قرار داد و برای آن‌ها ممنوعیت سفر و منجمد کردن دارایی‌ها اعمال کرد. این اقدامات پس از اعلام برنامه‌های سخت‌گیرانه‌تر در سپتامبر توسط هر دو کشور برای مقابله با تأمین مالی و تسهیل‌گری شهرک‌ها انجام شد. کشورهای حامی، از جمله امارات، عربستان، قطر و ترکیه، این تحریم‌ها را مطابق با قطعنامه‌های سازمان ملل و حقوق بین‌الملل می‌دانند و خواستار گسترش این فشارها به دیگر دولت‌ها شدند. این تحریم‌ها می‌تواند دسترسی مالی و عملیاتی شرکت‌های مرتبط با شهرک‌سازی را محدود کند و فشار دیپلماتیک بر اسرائیل را افزایش دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های بین‌المللی",
-    "tag": "تحریم",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Business Insider Africa",
-    "url": "https://africa.businessinsider.com/local/markets/israels-settlement-expansion-backfires-as-uk-australia-impose-sanctions-winning/y38zyvb",
-    "clean_url": "https://africa.businessinsider.com/local/markets/israels-settlement-expansion-backfires-as-uk-australia-impose-sanctions-winning/y38zyvb",
-    "image": "https://ocdn.eu/pulscms-transforms/1/h5oktkpTURBXy8yYmNjNTc1NDY1NzhmNzUxOWJjMzliZWJmZWMwMWY0Ni5qcGeSlQMAzEHNCDTNBJ2TBc0EsM0Cdg",
-    "timestamp": 1795100520.0,
     "sent_to_telegram": true
   }
 ]
