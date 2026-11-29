@@ -44,6 +44,116 @@
     "sent_to_telegram": true
   },
   {
+    "id": "1c3bf4abed",
+    "title_fa": "‏Bank of Thailand سقف نرخ وام‌ها را کاهش می‌دهد",
+    "title_en": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+    "summary": [
+      "‏بانک مرکزی تایلند Bank of Thailand قصد دارد سقف نرخ وام‌های بانکی را کاهش دهد.",
+      "‏این اقدام برای کاهش فشار بدهی خانوارها و حمایت از رشد اقتصادی است.",
+      "‏کاهش سقف می‌تواند هزینه وام‌گیری را برای شرکت‌ها و افراد تا 0.5% کاهش دهد."
+    ],
+    "body_fa": "‏بانک مرکزی تایلند Bank of Thailand برنامه دارد سقف نرخ وام‌های بانکی را پایین بیاورد تا فشار بدهی خانوارها و شرکت‌ها کاهش یابد. این سیاست بخشی از تلاش‌های کلی برای تسهیل شرایط مالی و تحریک رشد اقتصادی در کشور است. انتظار می‌رود هزینه وام‌گیری برای بخش‌های مختلف اقتصاد تا حدود 0.5 درصد کاهش یابد. کاهش نرخ وام می‌تواند مصرف داخلی را تقویت کرده و به تثبیت نرخ ارز تایلند کمک کند. این اقدام در چارچوب سیاست‌های پولی انبساطی بانک مرکزی قرار دارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "نرخ‌وام",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795964460.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ba82c56182",
+    "title_fa": "‏شبکه A7 روسیه پس از تحریم‌ها به رمزارزها روی آورد",
+    "title_en": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "summary": [
+      "‏شبکه A7 روسیه پس از تحریم‌های آمریکا به استفاده از رمزارزها ادامه داد",
+      "‏این نشان می‌دهد تحریم‌ها اثر دارند اما شبکه‌های فرار مالی به سرعت تطبیق می‌یابند",
+      "‏پلیس مالی لتونی فشارهای کار گروه وظیفه اتحادیه اروپا را نیز برجسته کرد"
+    ],
+    "body_fa": "‏دستیار رئیس واحد مالیاتی لتونی، Paulis Iļjenkovs ، اعلام کرد که شبکه A7 که به حمایت از فرار مالی روسیه می‌پردازد، پس از تعیین وضعیت توسط ایالات متحده کاهش نیافته است. این موضوع نشان می‌دهد تحریم‌های رمزارزی توانسته‌اند فشار اقتصادی بر روسیه وارد کنند، اما شبکه‌های فرار مالی به سرعت به ابزارهای دیجیتال روی می‌آورند. وی افزود که گروه کاری اتحادیه اروپا برای مقابله با این شبکه‌ها تحت فشارهای قابل توجهی قرار دارد. این تحولات می‌تواند مقررات نظارتی بیشتری برای صرافی‌های رمزارز در اروپا به دنبال داشته باشد و ریسک‌های مربوط به پولشویی را افزایش دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "تحریم‌ها و رمزارز",
+    "tag": "A7",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "clean_url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795963020.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "96d78124a5",
+    "title_fa": "‏بانک ژاپن احتمالاً در دسامبر نرخ بهره را افزایش می‌دهد",
+    "title_en": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+    "summary": [
+      "‏بانک ژاپن احتمالاً در دسامبر نرخ بهره را بالا می‌برد",
+      "‏این اقدام می‌تواند هزینه وام را تا 2.25% در سال آینده برساند",
+      "‏تصمیم به شرط عدم سقوط شدید بازار سهام وابسته است"
+    ],
+    "body_fa": "‏مقامات پیشین بانک ژاپن، به‌ویژه مائدا، گفتند که این بانک احتمالاً در ماه دسامبر نرخ بهره را افزایش خواهد داد، مگر اینکه بازار سهام به‌طور شدید سقوط کند. این افزایش می‌تواند هزینه وام‌ها را تا 2.25% در سال آینده برساند. بانک ژاپن پس از سال‌ها حفظ نرخ‌های نزدیک به صفر، به‌سوی سیاست پولی سختگیرانه‌تر حرکت می‌کند. این تغییر می‌تواند ارزش ین را تقویت کرده و بر بازارهای جهانی اثر بگذارد. سرمایه‌گذاران به واکنش‌های بعدی بانک و داده‌های اقتصادی ژاپن توجه خواهند کرد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "BOJ",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29/",
+    "clean_url": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795961040.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3fb800d25d",
+    "title_fa": "‏دائچی لایف خرید Challenger را به 5.5 میلیارد ارتقا داد",
+    "title_en": "Daiichi Life Raises Bid to Value Challenger at $5.5 Billion",
+    "summary": [
+      "‏دائچی لایف ارزش پیشنهادی خود برای Challenger را به 5.5 میلیارد دلار ارتقا داد.",
+      "‏این افزایش قیمت می‌تواند تراکنش ادغام‑تملک را تسریع کند و بر ارزش بازار بیمه‌گران تأثیر بگذارد.",
+      "‏پیشنهاد قبلی 5.0 میلیارد دلار بود."
+    ],
+    "body_fa": "‏دائچی لایف، شرکت بیمه‌گر ژاپنی، ارزش پیشنهادی خود برای خرید Challenger را از 5.0 میلیارد دلار به 5.5 میلیارد دلار افزایش داد. این ارتقا نشان‌دهنده تمایل شرکت به تکمیل سریع فرآیند ادغام است و می‌تواند فشار خرید را بر سهامداران Challenger افزایش دهد. معامله مورد انتظار است تا ترکیبی از دو شرکت بزرگ بیمه‌ای در بازارهای آسیا و اروپا شکل گیرد. برای نهایی شدن این تراکنش، نیاز به تأیید نهادهای نظارتی دارد و ممکن است تأثیر قابل‌توجهی بر ارزش‌گذاری کلی بخش بیمه داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "ادغام و تملک",
+    "tag": "Daiichi Life",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/daiichi-life-sweetens-offer-for-challenger-to-5-5-billion",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/daiichi-life-sweetens-offer-for-challenger-to-5-5-billion",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795960560.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "285bc8357b",
+    "title_fa": "‏لنزهای هوشمند و باندهای هوشمند به‌زودی به بدن می‌پیوندند",
+    "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "summary": [
+      "‏استارتاپ‌های Xpanceo و Grapheal در هفته آیندهٔ دبی، لنزهای هوشمند و باندهای هوشمند با حسگرهای گرافنی را معرفی کردند.",
+      "‏این فناوری‌ها می‌توانند تصویر نمایش دهند، انرژی بی‌سیم تأمین کنند و سلامت را به‌صورت لحظه‌ای مانیتور کنند.",
+      "‏Xpanceo قصد دارد نمونهٔ یکپارچه را در اوایل 2027 روی صحنه نشان دهد."
+    ],
+    "body_fa": "‏در هفته آیندهٔ دبی، دو استارتاپ Xpanceo و Grapheal دربارهٔ پیشرفت‌های پوشیدنی‌های پزشکی به‌همراه نمایش نمونه‌های عملی سخن گفتند. Xpanceo ، تولیدکنندهٔ لنزهای هوشمند مستقر در دبی، برنامه دارد تا در اوایل 2027 یک لنز یکپارچه با قابلیت نمایش تصویر، تأمین انرژی بی‌سیم، اتصال به شبکه و مانیتورینگ سلامت ارائه کند. بنیان‌گذار و CTO شرکت، Valentyn Volkov ، اعلام کرد که این لنزها برای اولین بار به‌صورت زنده روی صحنه توسط خود مؤسسان پوشیده خواهد شد. Grapheal ، استارتاپ فرانسوی که از دانشگاه گرونوبل شکل گرفته، باندهای هوشمند با حسگرهای گرافنی برای اندازه‌گیری بیوشیمی پوست و زخم‌ها توسعه می‌دهد. این باندها می‌توانند زخم‌های دیابتی و پس از جراحی را به‌صورت زمان واقعی پایش کنند و از تعویض بی‌مورد باندها جلوگیری کنند. هر دو فناوری هدف دارند تا تجربهٔ دیجیتال را از دستگاه‌های جداگانه به یک رابط مستقیم بر روی بدن منتقل کنند و پیچیدگی‌های فعلی را کاهش دهند.",
+    "category": "تکنولوژی",
+    "subcategory": "پوشیدنی‌های پزشکی",
+    "tag": "لنزهای هوشمند",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "clean_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+    "timestamp": 1795960380.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "bf4d54d50a",
     "title_fa": "‏اتحادیه عربستان به حمله حوثی‌ها واکنش نظامی داد",
     "title_en": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit...",
@@ -63,6 +173,28 @@
     "clean_url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
     "image": "https://s.yimg.com/bo/889c067b-f473-5def-9aae-088b125d1aa1_1795960481530.jpg",
     "timestamp": 1795959383.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c264ba9b34",
+    "title_fa": "‏دوره ۱۱ روزه Colette Kress به عنوان مدیرعامل موقت Nvidia",
+    "title_en": "What 11 Days as Interim CEO Mean for Nvidia CFO Colette Kress",
+    "summary": [
+      "‏Colette Kress ، مدیر مالی Nvidia ، به‌عنوان مدیرعامل موقت به مدت ۱۱ روز منصوب شد.",
+      "‏این تغییر کوتاه‌مدت نشان‌دهنده عدم قطعیت رهبری شرکت پیش از یافتن جانشین دائمی است.",
+      "‏تصمیم ممکن است بر انتظارات سرمایه‌گذاران و قیمت سهام تاثیر بگذارد."
+    ],
+    "body_fa": "‏شرکت Nvidia اعلام کرد که Colette Kress ، مدیر مالی فعلی، به‌عنوان مدیرعامل موقت به مدت ۱۱ روز به‌کار گرفته می‌شود تا در فاصله‌ای که هیئت مدیره به دنبال یافتن جایگزین دائمی است، رهبری شرکت را بر عهده گیرد. این اقدام نشانگر عدم قطعیت در رهبری بالایی Nvidia است و ممکن است نگرانی‌های کوتاه‌مدت سرمایه‌گذاران را برانگیزد. بازارهای فناوری به‌دقت واکنش‌های این تغییر را دنبال می‌کنند، زیرا هر گونه نوسان در رهبری Nvidia می‌تواند بر قیمت سهام و انتظارات درباره استراتژی‌های آینده شرکت تأثیر بگذارد. در عین حال، Kress به‌عنوان یک مدیر مالی با تجربه، می‌تواند ثبات موقت را حفظ کند تا جستجوی یک مدیرعامل دائمی بدون اختلال پیش برود.",
+    "category": "تکنولوژی",
+    "subcategory": "مدیریت شرکت",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-11-29/what-11-days-as-interim-ceo-mean-for-nvidia-cfo-colette-kress-nvda",
+    "clean_url": "https://www.bloomberg.com/news/newsletters/2026-11-29/what-11-days-as-interim-ceo-mean-for-nvidia-cfo-colette-kress-nvda",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795957200.0,
     "sent_to_telegram": true
   },
   {
@@ -110,6 +242,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "bcfa8d7de3",
+    "title_fa": "‏یونان صدها مهاجر را پس از نجات‌های دریایی می‌پذیرد",
+    "title_en": "Greece shelters hundreds of migrants after boat rescues and arrival surge",
+    "summary": [
+      "‏در ۴۸ ساعت گذشته حدود ۱۰۰۰ مهاجر از قایق‌های نزدیک کریت نجات یافتند.",
+      "‏یونان این افراد را در پناهگاه‌های خود مستقر کرد و فشار بر سیاست‌های مهاجرتی اروپا را افزاش داد.",
+      "‏این موج بزرگ‌ترین افزایش ورود مهاجران سال جاری به یونان است."
+    ],
+    "body_fa": "‏یونان اعلام کرد که در ۴۸ ساعت گذشته حدود ۱۰۰۰ مهاجر از قایق‌های در حال غرق شدن در سواحل کریت نجات یافته‌اند. علاوه بر این، صدها نفر دیگر که به تازگی به سواحل رسیده‌اند، در پناهگاه‌های اضطراری کشور مستقر شدند. این وضعیت، که یونان آن را «سخت‌ترین روزهای سال» توصیف کرد، نشان‌دهنده افزایش قابل توجه فشار بر سیستم‌های پذیرش پناهندگان در اتحادیه اروپا است. مقامات یونانی هشدار دادند که بدون حمایت بین‌المللی، مدیریت این موج مهاجرتی دشوار خواهد بود. این رویداد می‌تواند بحث‌های آینده درباره تقسیم عادلانه مسئولیت‌ها بین کشورهای عضو را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "مهاجرت دریایی",
+    "tag": "مهاجران",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW203129112026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW203129112026RP1",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795954620.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "8a515c53d9",
     "title_fa": "‏گروه جدیدی برای بررسی شکست‌های رمزنگاری تشکیل شد",
     "title_en": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
@@ -129,6 +283,28 @@
     "clean_url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795953180.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e2ff0e4338",
+    "title_fa": "‏منطقه گگاوزیا مولداوی رهبر حامی کمپین اتحادیه اروپا را انتخاب کرد",
+    "title_en": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign",
+    "summary": [
+      "‏در دومین دور انتخابات خودمختار گگاوزیا، فیدور گگاوزیا برنده شد",
+      "‏این پیروزی حمایت رئیس‌جمهور مولداوی از مسیر اروپایی را تقویت می‌کند",
+      "‏رقیب‌اش، الکساندر استویانولو، به‌نظر می‌رسد حمایت روسیه را حفظ کند"
+    ],
+    "body_fa": "‏در روز یکشنبه، ساکنان منطقه خودمختار گگاوزیا در مولداوی برای دومین دور انتخابات رأی دادند. دو نامزد اصلی فیدور گگاوزیا، که به‌نظر می‌رسد از کمپین اتحادیه اروپا رئیس‌جمهور حمایت می‌کند، و الکساندر استویانولو، که موضع‌گیری‌اش به سمت مسیری نزدیک به مسند روسیه است، به‌رقابت پرداختند. فیدور گگاوزیا با کسب اکثریت رأی‌ها پیروزی خود را اعلام کرد. این نتایج نشان می‌دهد که حمایت داخلی از مسیر اروپایی مولداوی در یک منطقهٔ با تمایلات روسی تقویت شده است. در عین حال، استویانولو هنوز توانسته است پایه‌ای از حمایت‌های روسی‌محور را حفظ کند، که می‌تواند تنش‌های داخلی و فشارهای ژئوپلیتیک را ادامه دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "انتخابات منطقه‌ای",
+    "tag": "گگاوزیا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795949280.0,
     "sent_to_telegram": true
   },
   {
@@ -393,6 +569,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795929720.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c15d7e7171",
+    "title_fa": "‏رهبر معظم ایران بازسازی وزارت اطلاعات را دستور داد",
+    "title_en": "Iran's supreme leader orders intelligence ministry overhaul",
+    "summary": [
+      "‏رهبر معظم ایران، Ayatollah Mojtaba Khamenei ، دستور بازسازی کل سیستم اطلاعاتی کشور را داد.",
+      "‏این تصمیم پس از چندین حادثه امنیتی در سال‌های اخیر و با هدف تقویت کارایی نهادهای اطلاعاتی اتخاذ شد.",
+      "‏سخنگوی مجلس Mohammad Baqer Qalibaf این تغییرات را به رسانه‌ها اعلام کرد."
+    ],
+    "body_fa": "‏Ayatollah Mojtaba Khamenei ، رهبر معظم ایران، به‌صورت رسمی دستور بازسازی کامل ساختار وزارت اطلاعات را صادر کرد. این تصمیم توسط سخنگوی مجلس Mohammad Baqer Qalibaf پس از گزارش حوادث امنیتی متعددی که در سال‌های اخیر رخ داده بود، به رسانه‌ها اعلام شد. بر اساس گفته‌های Qalibaf ، بازنگری در سطوح رده‌بالا و میانی سازمان اطلاعاتی به منظور رفع نقص‌های عملکردی و جلوگیری از تکرار حوادث پیشین انجام می‌شود. تحلیل‌گران بر این باورند که این اقدام می‌تواند تأثیراتی بر روابط منطقه‌ای داشته باشد، به‌ویژه در زمینهٔ مقابله با گروه‌های مخالف و تهدیدات خارجی. همچنین انتظار می‌رود که این بازسازی منجر به تغییر در سیاست‌های اطلاعاتی و شاید تقویت نظارت بر فعالیت‌های داخلی و خارجی شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "نظام اطلاعات",
+    "tag": "اطلاعات",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795926120.0,
     "sent_to_telegram": true
   },
   {
@@ -6398,204 +6596,6 @@
     "clean_url": "https://oilprice.com/Energy/Energy-General/US-Oil-Drillers-Pick-Up-the-Pace-Just-as-Oil-Prices-Fall.html",
     "image": "https://s.yimg.com/bo/dd496333-46a1-535b-9c41-f0631902fc27_1783825650736.png.cf.jpg",
     "timestamp": 1795198998.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fed0d40ba0",
-    "title_fa": "‏بانک زیرنویس‌کننده IPO Anthropic موقعیت تثبیت‌کننده را بست",
-    "title_en": "Anthropic's IPO bank closed position meant to stabilize stock, removing source...",
-    "summary": [
-      "‏بانک زیرنویس‌کننده IPO Anthropic موقعیت تثبیت‌کننده سهام را پس از عرضه اولیه بسته.",
-      "‏این اقدام می‌تواند نوسان قیمت را افزایش داده و نگرانی سرمایه‌گذاران را تشدید کند.",
-      "‏شرکت در ۲۲ مه ۲۰۲۴ به‌صورت عمومی لیست شد."
-    ],
-    "body_fa": "‏بانک زیرنویس‌کننده Anthropic پس از عرضه عمومی این شرکت هوش مصنوعی، موقعیت تثبیت‌کننده (greenshoe) خود را بسته. این موقعیت که برای حمایت از قیمت سهام در روزهای اولیه طراحی شده بود، اکنون حذف شده و به‌نظر می‌رسد فشار فروش بر سهام افزایش یابد. Anthropic در عرضه اولیه حدود ۴٫۱ میلیارد دلار جذب کرد و ارزش‌گذاری آن به حدود ۲۴ میلیارد دلار رسید. تحلیل‌گران بازار هشدار دادند که بسته شدن این موقعیت می‌تواند نوسان کوتاه‌مدت را تشدید کند و سرمایه‌گذاران باید به تغییرات قیمت توجه داشته باشند. این رویداد نشان می‌دهد که حتی شرکت‌های بزرگ فناوری نیز تحت فشارهای بازار پس از IPO قرار می‌گیرند.",
-    "category": "تکنولوژی",
-    "subcategory": "عرضه اولیه",
-    "tag": "Anthropic",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20/",
-    "clean_url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
-    "image": "https://s.yimg.com/bo/42b548cc-25de-5e06-8fb3-b140a058daf8_1795195607322.jpg",
-    "timestamp": 1795196031.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9e77f14e18",
-    "title_fa": "‏فروش گاز نروژ در اکتبر نزدیک به ۲۰٪ افزایش یافت",
-    "title_en": "Norway’s Gas Sales Surge Nearly 20% as Europe Braces for Winter | OilPrice.com",
-    "summary": [
-      "‏فروش روزانه گاز نروژ در اکتبر تقریباً ۲۰٪ رشد کرد و به ۱۱ میلیارد متر مکعب رسید.",
-      "‏این افزایش به اروپا کمک می‌کند تا با ذخایر گاز زیر ۷۰٪ در فصل سرد، فشار تأمین را کاهش دهد.",
-      "‏همزمان تولید نفت خام نروژ ۱۴۶٬۰۰۰ بشکه در روز افزایش یافت."
-    ],
-    "body_fa": "‏آمارهای اولیه اداره ساحلی نروژ نشان می‌دهد فروش روزانه گاز این کشور در اکتبر تقریباً ۲۰٪ رشد کرده و به ۳۵۵٫۶ میلیون متر مکعب در روز رسیده است. این مقدار برابر ۱۱ میلیارد متر مکعب کل فروش در ماه است که ۲٫۱ میلیارد متر مکعب بیشتر از سپتامبر می‌باشد. افزایش فروش در حالی رخ داده که ذخایر گاز اتحادیه اروپا در ۱۸ نوامبر تنها ۶۹٫۸٪ پر بوده و نسبت به سال گذشته حدود ۱۲٪ کمتر است. با توجه به کاهش ذخایر و افزایش تقاضای گرمایشی در فصل سرد، این حجم اضافی گاز نروژ می‌تواند فشار بر بازار اروپا را کاهش دهد. در همین دوره، تولید نفت خام نروژ نیز ۱۴۶٬۰۰۰ بشکه در روز افزایش یافت و تولید کل مایعات به ۲٫۰۳ میلیون بشکه در روز رسید. مجموع تولید نفت، گاز و مایعات در ده ماه اول ۲۰۲۶ حدود ۱٫۲۷ میلیارد بشکه معادل نفت (boe) بوده که ۲٫۵٪ بیش از دوره مشابه سال گذشته است. اگر روند فروش گاز در ماه‌های آینده مشابه اکتبر ادامه یابد، اروپا می‌تواند با تأمین پایدارتر از طریق خطوط لوله، نیازهای گرمایشی خود را با ذخایر محدود پوشش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "گاز طبیعی",
-    "tag": "نروژ گاز",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Norways-Gas-Sales-Surge-Nearly-20-as-Europe-Braces-for-Winter.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Norways-Gas-Sales-Surge-Nearly-20-as-Europe-Braces-for-Winter.html",
-    "image": "https://s.yimg.com/bo/f7a7099e-cade-572a-b93b-1f99d03c7d2f_1795193039980.jpg",
-    "timestamp": 1795190411.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7202433b51",
-    "title_fa": "‏ترامپ، شی جین‌پینگ و پوتین در اجلاس تاریخی APEC دیدار کردند",
-    "title_en": "Historic Superpower Summit Delivers Big Promises but Few Breakthroughs |...",
-    "summary": [
-      "‏رئیس‌جمهور آمریکا، چین و روسیه برای اولین بار بدون حضور دیگر رهبران در حاشیه APEC در شنژن دیدار کردند.",
-      "‏اجلاس نتایج کمی داشت اما نشان داد سه قدرت هسته‌ای می‌توانند با هم گفتگو کنند و به چالش‌های بین‌المللی مانند دادگاه ICC اشاره کردند.",
-      "‏پوتین بیشترین بهره‌برداری را داشت؛ حضور او پس از سال‌ها انزوا، نمادی از کاهش تنهایی روسیه است."
-    ],
-    "body_fa": "‏در تاریخ ۱۹ نوامبر، رئیس‌جمهور ایالات متحده دونالد ترامپ، رهبر چین شی جین‌پینگ و رئیس‌جمهور روسیه ولادیمیر پوتین در حاشیه اجلاس APEC در شهر شنژن، چین، برای اولین بار بدون حضور دیگر سران جهان به صورت سه‌جانبه ملاقات کردند. این دیدار تاریخی، اگرچه نتایج ملموسی نداشت، اما نشان داد که سه قدرت هسته‌ای می‌توانند در زمینه‌های امنیتی و ژئوپلیتیک با یکدیگر تعامل داشته باشند. در بیانیه مشترک، آن‌ها بر کاهش خطرات هسته‌ای و تقویت ثبات بین‌المللی تأکید کردند و به چالش‌کردن مشروعیت دادگاه بین‌المللی کیفری (ICC) پرداختند. ترامپ این نهاد را «سازمان جهانی‌گرای خلافکار» توصیف کرد. تحلیل‌گران بر این باورند که پوتین بیشترین سود را از این ملاقات برده و به‌دست آوردن حضور در چنین سطحی از دیپلماسی، پس از سال‌ها انزوا، به‌عنوان یک پیروزی نمادین برای روسیه محسوب می‌شود.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "روابط سه‌گانه",
-    "tag": "همایش",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Geopolitics/Asia/Historic-Superpower-Summit-Delivers-Big-Promises-but-Few-Breakthroughs.html",
-    "clean_url": "https://oilprice.com/Geopolitics/Asia/Historic-Superpower-Summit-Delivers-Big-Promises-but-Few-Breakthroughs.html",
-    "image": "https://s.yimg.com/bo/f79fb9ba-fb7b-5442-869e-3109eebe141c_1795187523815.jpg",
-    "timestamp": 1795186811.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b8945780f0",
-    "title_fa": "‏قیمت طلا تحت فشار سیاست‌های سخت‌گیرانه فدرال رزرو افت کرد",
-    "title_en": "Gold Forecast: A hawkish Fed, potential AI deleveraging weigh heavily on the...",
-    "summary": [
-      "‏قیمت طلا پس از شروع آرام هفته به شدت کاهش یافت و به زیر 1900 دلار رسید",
-      "‏این سقوط به دلیل انتظارات سیاست‌های سخت‌گیرانه فدرال رزرو و احتمال کاهش اهرم‌گذاری در بخش هوش مصنوعی بود",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند تا پایان ماه قیمت طلا تحت فشار باقی بماند"
-    ],
-    "body_fa": "‏در آغاز هفته بازار طلا آرام به نظر می‌رسید، اما پس از انتشار داده‌های جدید دربارهٔ سیاست‌های پولی فدرال رزرو، فشار فروش به شدت افزایش یافت. فدرال رزرو به‌نظر می‌رسد مسیر سخت‌گیرانه‌ای را در پیش دارد که انتظار می‌رود نرخ بهره را بالا ببرد. همزمان، نگرانی‌ها دربارهٔ کاهش اهرم‌گذاری در بخش هوش مصنوعی باعث شد سرمایه‌گذاران به دنبال دارایی‌های امن‌تر باشند. این عوامل ترکیبی باعث شد طلا به زیر 1900 دلار سقوط کند. تحلیل‌گران پیش‌بینی می‌کنند تا پایان ماه، اگر شرایط پولی و تکنولوژی همچنان فشارآور باشد، قیمت طلا ممکن است تحت فشار باقی بماند.",
-    "category": "انرژی و کالا",
-    "subcategory": "طلا",
-    "tag": "gold",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-rhetoric-possible-deleveraging-weigh-heavily-on-precious-metal-202611201430",
-    "clean_url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-rhetoric-possible-deleveraging-weigh-heavily-on-precious-metal-202611201430",
-    "image": "https://s.yimg.com/bo/89d1b570-534a-5b38-900b-359f701a86a9_1793369076212.jpg",
-    "timestamp": 1795186808.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "56401b0b30",
-    "title_fa": "‏دپارتمان کشاورزی آمریکا توسط هکرها مورد حمله قرار گرفت",
-    "title_en": "US Department of Agriculture breached by hackers this week, NBC News reports",
-    "summary": [
-      "‏دپارتمان کشاورزی ایالات متحده این هفته توسط یک حمله سایبری هدف قرار گرفت.",
-      "‏این خبر توسط NBC News با استناد به دو مقام پیشین USDA منتشر شد و نگرانی‌ها درباره امنیت داده‌های کشاورزی را افزایش داد.",
-      "‏هیچ جزئیات بیشتری درباره مقیاس یا هدف حمله منتشر نشده است."
-    ],
-    "body_fa": "‏امروز NBC News اعلام کرد که دپارتمان کشاورزی ایالات متحده (USDA) این هفته مورد یک حمله سایبری قرار گرفته است. این گزارش بر پایه اظهارات دو مقام پیشین این سازمان است که اطلاعاتی درباره نحوه نفوذ یا مقاصد هکرها در اختیار ندارند. هنوز جزئیات فنی یا دامنه خسارت مشخص نشده و مقامات فدرال در حال بررسی حادثه هستند. این رخداد نگرانی‌ها درباره امنیت داده‌های حساس کشاورزی و زیرساخت‌های دولتی را در ایالات متحده تشدید می‌کند. کارشناسان امنیتی هشدار می‌دهند که چنین حملات می‌تواند به افشای اطلاعات حساس یا اختلال در خدمات مرتبط منجر شود.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "حمله‌سایبری",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/us-department-agriculture-breached-by-hackers-this-week-nbc-news-reports-2026-11-20/",
-    "clean_url": "https://www.reuters.com/legal/litigation/us-department-agriculture-breached-by-hackers-this-week-nbc-news-reports-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795185600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4136c1c02d",
-    "title_fa": "‏بازرسین حمل‌ونقل آمریکا نظارت FAA بر بوئینگ را ارزیابی می‌کند",
-    "title_en": "US Transportation Dept watchdog to audit FAA oversight of Boeing",
-    "summary": [
-      "‏دفتر بازرسین وزارت حمل‌ونقل آمریکا اعلام کرد که نظارت FAA بر بوئینگ و سایر سازندگان هواپیماها را بررسی خواهد کرد.",
-      "‏این حسابرسی می‌تواند نواقص نظارتی را نشان دهد و بر ایمنی پروازها و سیاست‌های نظارتی اثرگذار باشد.",
-      "‏نتایج ممکن است منجر به اصلاح قوانین یا اعمال جریمه‌های جدید برای بوئینگ شود."
-    ],
-    "body_fa": "‏دفتر بازرسین (OIG) وزارت حمل‌ونقل ایالات متحده روز جمعه اعلام کرد که یک حسابرسی جامع بر نظارت اداره هوانوردی فدرال (FAA) بر شرکت بوئینگ و سایر تولیدکنندگان هواپیما انجام خواهد داد. این حسابرسی به بررسی نحوه ارزیابی ایمنی، فرآیندهای صدور گواهینامه و پیگیری مشکلات فنی می‌پردازد. هدف اصلی شناسایی هرگونه نقص یا کوتاهی در نظارت است که می‌تواند ریسک‌های ایمنی را افزایش دهد. نتایج این بررسی می‌تواند به اصلاحات نظارتی، اعمال جریمه‌های مالی یا تغییر در سیاست‌های صدور گواهینامه منجر شود. این اقدام پس از حوادث اخیر مرتبط با بوئینگ، به ویژه سقوط هواپیماهای 737 MAX ، انجام می‌شود و نشان‌دهنده فشارهای افزایشی بر نهادهای نظارتی برای بهبود شفافیت و کارایی است.",
-    "category": "تکنولوژی",
-    "subcategory": "نظارت هواپیمایی",
-    "tag": "Boeing",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/aerospace-defense/us-transportation-dept-watchdog-audit-faa-oversight-boeing-2026-11-20/",
-    "clean_url": "https://www.reuters.com/business/aerospace-defense/us-transportation-dept-watchdog-audit-faa-oversight-boeing-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795184640.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "93f92c17ab",
-    "title_fa": "‏سناتورهای آمریکا لایحه DEATH BETS را تصویب کردند",
-    "title_en": "Senate approves DEATH BETS Act to bar war and assassination wagers on prediction...",
-    "summary": [
-      "‏سنای آمریکا لایحه DEATH BETS را برای ممنوع کردن شرط‌بندی‌های جنگ و ترور تصویب کرد",
-      "‏این قانون پیش‌بینی‌های مالی را از بازارهای شرط‌بندی سیاسی دور می‌کند و می‌تواند پلتفرم‌های پیش‌بینی رمزارزها را تحت فشار قرار دهد",
-      "‏لایحه پس از تصویب در مجلس سنا به مجلس نمایندگان برای بررسی ارسال شد"
-    ],
-    "body_fa": "‏لایحه DEATH BETS که توسط سناتور Adam Schiff معرفی شده بود، امروز توسط سنای ایالات متحده تصویب شد. هدف این قانون ممنوع کردن تمام شرط‌بندی‌های مرتبط با جنگ و ترور در بازارهای پیش‌بینی است. این اقدام بخشی از تلاش گسترده‌تر برای محدود کردن استفاده از پلتفرم‌های پیش‌بینی مالی در زمینه‌های سیاسی و نظامی است. پس از تصویب در سنا، لایحه به مجلس نمایندگان ارسال می‌شود تا بررسی نهایی شود. اگر به تصویب برسد، می‌تواند فعالیت‌های پیش‌بینی رمزارزها را که به‌صورت غیرمستقیم به این موضوعات می‌پردازند، تحت فشار قانونی قرار دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قوانین و مقررات",
-    "tag": "DEATH BETS",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/policy/2026/11/20/u-s-senated-passes-bill-to-ban-prediction-market-best-on-war-and-death",
-    "clean_url": "https://www.coindesk.com/policy/2026/11/20/u-s-senated-passes-bill-to-ban-prediction-market-best-on-war-and-death",
-    "image": "https://s.yimg.com/bo/7ae277f0-5078-5157-bcc5-f0d35d69ba5d_1794607204914.jpg",
-    "timestamp": 1795183210.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "edb46d8731",
-    "title_fa": "‏سقوط Nvidia باعث حذف سود 2026 Nasdaq شد",
-    "title_en": "Tech selloff accelerates as Nvidia plunges, Nasdaq erases 2026 gains",
-    "summary": [
-      "‏Nvidia با کاهش بیش از 5 ٪ در یک روز، Nasdaq 100 را به پایین‌ترین سطح هفتگی خود رساند.",
-      "‏این سقوط باعث از دست رفتن تمام سود سال 2026 در بازار سهام فناوری شد و نگرانی‌ها را دربارهٔ چرخه AI تشدید کرد.",
-      "‏فروش به‌سرعت از چیپ‌های AI به نرم‌افزارهای مرتبط گسترش یافت."
-    ],
-    "body_fa": "‏در روز اخیر، سهام Nvidia به‌سرعت سقوط کرد و بیش از 5 ٪ کاهش یافت، که منجر به طولانی‌ترین دوره کاهش هفتگی این شرکت از سال 2008 شد. این افت شدید باعث شد شاخص Nasdaq 100 بیش از 5 ٪ کاهش یابد و تمام سودی که در طول سال 2026 به دست آمده بود، از دست برود. فشار فروش از چیپ‌های هوش مصنوعی و زیرساخت‌های مرتبط به سمت نرم‌افزارهای فناوری گسترش یافت، نشان‌دهندهٔ نگرانی سرمایه‌گذاران از چرخه رشد AI است. تحلیل‌گران پیش‌بینی می‌کنند این ریزش می‌تواند فشار بیشتری بر سایر شرکت‌های فناوری بگذارد و نوسان بازارهای جهانی را تشدید کند. در صورت ادامه این روند، احتمال کاهش سرمایه‌گذاری در بخش فناوری و بازنگری استراتژی‌های سرمایه‌گذاران در سبدهای خود افزایش می‌یابد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام",
-    "tag": "Nvidia",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/video/2026/11/20/tech-selloff-accelerates-as-nvidia-plunges-nasdaq-erases-2026-gains.html",
-    "clean_url": "https://www.cnbc.com/video/2026/11/20/tech-selloff-accelerates-as-nvidia-plunges-nasdaq-erases-2026-gains.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108556847-Software_names_like_IBM_Atlassian_buck_the_tech_selloff_1.jpg?v=1795208271&w=1920&h=1080",
-    "timestamp": 1795180080.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "32585a2928",
-    "title_fa": "‏قیمت نفت با افزایش عرضه و ریسک خاورمیانه افت کرد",
-    "title_en": "Oil Prices Retreat as Traders Assess Supply Outlook, Middle East Risks",
-    "summary": [
-      "‏Brent به 91.36 دلار و WTI به 82.40 دلار کاهش یافت.",
-      "‏کاهش به دلیل بهبود عرضه جهانی و افزایش حمل‌ونقل از خلیج و مسیرهای دیگر است.",
-      "‏حمل‌ونقل از تنگه هرمز در سه ماهه سوم 19 ٪ افزایش یافت."
-    ],
-    "body_fa": "‏قیمت نفت خام در روز جمعه پس از رشد اولیه، با کاهش 0.7 درصدی به 91.36 دلار برای برنت و 1 درصدی به 82.40 دلار برای WTI رسید. تحلیل‌گران این افت را به بهبود شرایط عرضه جهانی نسبت می‌دهند؛ تولید منطقه‌ای خاورمیانه در اکتبر به 23.1 میلیون بشکه در روز رسید که بالاترین سطح از آغاز درگیری‌هاست. داده‌های EIA نشان می‌دهد حمل‌ونقل نفت از طریق تنگه هرمز و کانال سوئز افزایش یافته و مسیر باب‌ال‌مندب کاهش یافته است. این روند باعث انتظار برای متوسط قیمت برنت حدود 86 دلار در سال آینده می‌شود. در عین حال، تنش‌های ژئوپلیتیکی همچنان باقی است؛ اسرائیل خواستار حملات جدید به ایران است و عربستان گزارش کرد که یک حمله حوثی به یک برج مالی در ریاض رخ داده است، اگرچه هیچ‌کس صدمه ندیده.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت نفت",
-    "tag": "نفت",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "The Wall Street Journal · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-retreat-traders-assess-123700195.html",
-    "clean_url": "https://finance.yahoo.com/energy/articles/oil-prices-retreat-traders-assess-123700195.html",
-    "image": "https://media.zenfs.com/en/the_wall_street_journal_hosted_996/164a5c558733f16eb1cb4e81da196865.jpg_up.jpg",
-    "timestamp": 1795179608.0,
     "sent_to_telegram": true
   }
 ]
