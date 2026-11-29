@@ -1,5 +1,27 @@
 [
   {
+    "id": "cda887567f",
+    "title_fa": "‏محدودیت مهاجرت ترامپ مسیر استعدادهای سفیدپوش را مسدود کرد",
+    "title_en": "Trump’s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline",
+    "summary": [
+      "‏ترامپ سیاست‌های سخت‌گیرانه مهاجرتی خود را اعمال کرد که ورود نیروی کار سفیدپوش متخصص را محدود کرد.",
+      "‏این محدودیت باعث کمبود مهندسان، پژوهشگران و دیگر متخصصان در صنایع کلیدی آمریکا شد و رقابت‌پذیری اقتصادی را تهدید می‌کند.",
+      "‏مقاله به مثال‌های نقص ایمنی هواپیماها و نقش هوش مصنوعی در تجارت نیز اشاره می‌کند."
+    ],
+    "body_fa": "‏در مقاله‌ای اخیر از Wall Street Journal ، تأثیر سیاست‌های سخت‌گیرانه مهاجرتی دوران ریاست‌جمهوری ترامپ بر جریان نیروی کار سفیدپوش بررسی شده است. محدودیت‌های اعمال‌شده بر ویزاهای H‑1B و سایر برنامه‌های جذب متخصصان خارجی، ورود مهندسان، پژوهشگران و کارآفرینان را به‌طور قابل‌توجهی کاهش داده است. این کمبود نیروی متخصص باعث ایجاد خلأ در بخش‌های فناوری، انرژی و صنایع پیشرفته شده و توان رقابتی آمریکا را در برابر رقبا کاهش می‌دهد. علاوه بر این، مقاله به کشف نقص ایمنی در مدارس پروازی توسط مکانیک‌ها اشاره می‌کند که نشان‌دهنده خطرات ناشی از کمبود نیروی فنی است. نویسندگان همچنین به نقش هوش مصنوعی در تجارت امروز پرداخته و هشدار می‌دهند که محدودیت‌های مهاجرتی می‌تواند پذیرش فناوری‌های نوین را کندتر کند. در مجموع، این تحلیل نشان می‌دهد که سیاست‌های مهاجرتی می‌توانند به‌صورت مستقیم بر توانمندی‌های اقتصادی و نوآوری یک کشور اثر بگذارند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "مهاجرت و نیروی کار",
+    "tag": "مهاجرت",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729",
+    "clean_url": "https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729",
+    "image": "https://s.yimg.com/bo/30d34bc4-ec95-5b62-b98e-f3b143a2d4e6_1795918661977.jpg",
+    "timestamp": 1795969706.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ca6bf59e02",
     "title_fa": "‏OPEC و متحدان: جنگ توان تثبیت بازارها را تضعیف می‌کند",
     "title_en": "OPEC, Allies Say War Weakens Ability to Stabilize Markets",
@@ -66,6 +88,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "8e64ad8b50",
+    "title_fa": "‏اسرائیل ورود نیروی تثبیت‌گر بین‌المللی به غزه را تصویب کرد",
+    "title_en": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+    "summary": [
+      "‏دولت اسرائیل تصمیم گرفت یک نیروی تثبیت‌گر بین‌المللی را به‌صورت آزمایشی به غزه بپذیرد.",
+      "‏این گام هدف دارد گروه حماس را خنثی کرده و شرایط امنیتی را در نوار ساحلی بهبود بخشد.",
+      "‏تصویب این طرح توسط کابینه در روز یکشنبه انجام شد."
+    ],
+    "body_fa": "‏کابینه اسرائیل روز یکشنبه تصمیم گرفت یک نیروی تثبیت‌گر بین‌المللی را به‌صورت آزمایشی به غزه اجازه ورود بدهد. این نیرو، که تحت نظارت سازمان ملل و کشورهای حامی است، مأموریت خنثی‌سازی تسلیحات حماس و ایجاد ثبات در نوار را دارد. پیشنهاد اولیه این طرح توسط مقامات خارجی اسرائیل مطرح شد و پس از مذاکرات کوتاهی با مقامات بین‌المللی تصویب شد. اگر موفق باشد، می‌تواند زمینه‌ساز کاهش درگیری‌های نظامی و بازگشت به مذاکرات صلحی باشد. اما حماس و برخی گروه‌های فلسطینی نسبت به حضور نیروهای خارجی هشدار داده‌اند و احتمال مقاومت را اعلام کرده‌اند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "استقرار نیرو در غزه",
+    "tag": "غزه",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795955040.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8a515c53d9",
+    "title_fa": "‏گروه جدیدی برای بررسی شکست‌های رمزنگاری تشکیل شد",
+    "title_en": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+    "summary": [
+      "‏گروه Cryptography Incident Review Group با ۲۱ پژوهشگر برجسته از جمله Dan Boneh و Chris Peikert تشکیل شد",
+      "‏هدف گروه بررسی پیشرفت‌های کریپتوگرافی و کمک به جامعه برای مقابله با شکست‌های رمزنگاری است",
+      "‏این گروه می‌تواند به پیشگیری از خطرات امنیتی در بلاک‌چین‌ها کمک کند"
+    ],
+    "body_fa": "‏گروه جدیدی به نام Cryptography Incident Review Group با حضور ۲۱ پژوهشگر برجسته در حوزه رمزنگاری تشکیل شد. اعضای این گروه شامل Dan Boneh از استنفورد و Chris Peikert از Algorand هستند. هدف اصلی آن‌ها بررسی پیشرفت‌های کریپتوگرافی و شناسایی نقاط ضعف جدید در الگوریتم‌های رمزنگاری است. این گروه قصد دارد نتایج تحقیقات خود را به‌صورت شفاف به جامعه علمی و صنعتی ارائه دهد. با توجه به رشد تهدیدات سایبری و اهمیت امنیت در بلاک‌چین‌ها، حضور چنین نهادهایی می‌تواند به پیشگیری از حملات و حفظ اعتماد کاربران کمک کند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت رمزنگاری",
+    "tag": "cryptography",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+    "clean_url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795953180.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "fc55e2409a",
     "title_fa": "‏ترامپ و Nvidia بر سر کنترل‌های صادرات چیپ درگیری می‌کنند",
     "title_en": "GOP, Trump on course to clash over chip export controls",
@@ -85,6 +151,28 @@
     "clean_url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash",
     "image": "https://s.yimg.com/bo/98e9f5d8-9ed0-51a0-b3ca-128aa19c5391_1795950951020.jpg",
     "timestamp": 1795948401.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8a0e186371",
+    "title_fa": "‏جنسن هوانگ در کنگره آمریکا مسیر هوش مصنوعی را می‌سازد",
+    "title_en": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+    "summary": [
+      "‏جنسن هوانگ، مدیرعامل Nvidia ، در هفته آینده به واشنگتن می‌رود و در چندین جلسه کنگره شرکت می‌کند.",
+      "‏حضور او می‌تواند سیاست‌های ایالات متحده درباره هوش مصنوعی و فروش چیپ‌های پیشرفته به چین را تحت تأثیر قرار دهد.",
+      "‏سهام Nvidia پس از سقوط 40 ٪، روز جمعه 0.8 ٪ افزایش یافت."
+    ],
+    "body_fa": "‏جنسن هوانگ، مدیرعامل Nvidia ، این هفته در واشنگتن حضور خواهد یافت و در دو جلسه کنگره شرکت می‌کند: یک مصاحبهٔ بسته با سه کمیتهٔ مجلس که ممکن است متن آن منتشر شود و یک جلسهٔ عمومی با کمیتهٔ بانکداری سنا به ریاست تیم اسکات. این بازدید همزمان با برگزاری کنفرانس توسعه‌دهندگان GTC شرکت است و قانون‌گذاران ممکن است دربارهٔ فروش چیپ‌های Nvidia به چین و روابط هوانگ با همسرش آلیس هوانگ سؤال کنند. تحلیل‌گران می‌گویند کنگره نسبت به چین نسبت به رئیس‌جمهور سختگیرتر است و ممکن است قوانین جدیدی برای کنترل فناوری‌های پیشرفته تصویب شود. سهام Nvidia که پس از سقوط 40 ٪ به‌دست‌آمده، روز جمعه 0.8 ٪ افزایش یافت و تحلیل‌گران بر این باورند که ادامهٔ رشد سود شرکت برای حفظ سرمایه‌گذاران ضروری است. در صورت تصویب لایحهٔ MATCH Act و دیگر قوانین مشابه، بازار هوش مصنوعی و تجارت جهانی می‌تواند تحت فشار جدیدی قرار گیرد.",
+    "category": "تکنولوژی",
+    "subcategory": "سیاست هوش مصنوعی",
+    "tag": "Nvidia",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+    "clean_url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108558512-1795538318621-108558512-17955382272025-12-03t204335z_757741984_rc269iain83y_rtrmadp_0_nvidia-huang-congress.jpg?v=1795538329&w=1920&h=1080",
+    "timestamp": 1795948260.0,
     "sent_to_telegram": true
   },
   {
@@ -176,6 +264,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "42b51a0374",
+    "title_fa": "‏چه رویدادهایی هفته آینده بازار سهام را تحت تأثیر می‌گذارند",
+    "title_en": "4 big things we're watching in the stock market in the week ahead",
+    "summary": [
+      "‏سرمایه‌گذاران منتظر شهادت Jensen Huang از Nvidia و گزارش شغلی آخرین هفته هستند",
+      "‏این رویدادها می‌توانند جهت‌گیری بازار سهام را در دسامبر شکل دهند",
+      "‏همچنین گزارش ISM تولید و سفارشات کارخانه نیز مورد توجه است"
+    ],
+    "body_fa": "‏هفته آینده بازار سهام تحت تأثیر چند رویداد کلیدی قرار خواهد گرفت. نخست، جنسن هوانگ، مدیرعامل Nvidia ، برای اولین بار پس از استعفایش به دلیل اتهامات جاسوسی چین، در دو جلسه مصاحبه با کمیته‌های مجلس آمریکا شرکت می‌کند که می‌تواند قیمت سهام Nvidia و شاخص‌های فناوری را تحت فشار قرار دهد. دوم، گزارش شغلی ماه نوامبر که شامل اضافه شدن حدود 87,500 شغل و نرخ بیکاری 4.1 درصد است، به عنوان آخرین داده‌های کاری سال، برای ارزیابی تقاضای مصرف‌کننده در فصل تعطیلات مهم است. علاوه بر این، نظرسنجی‌های ADP و JOLTS پیش از گزارش رسمی نیز مورد توجه سرمایه‌گذاران قرار می‌گیرند. سوم، داده‌های ISM Manufacturing PMI برای نوامبر و سفارشات کارخانه اکتبر، وضعیت تولید را نشان می‌دهند و می‌توانند انتظارات درباره رشد اقتصادی را تنظیم کنند. در نهایت، این ترکیب از اخبار سیاسی، اقتصادی و صنعتی می‌تواند نوسان‌های قابل توجهی در شاخص‌های اصلی بازار ایجاد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+    "clean_url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108139648-1746134589250-GettyImages-2188101054.jpg?v=1794627082&w=1920&h=1080",
+    "timestamp": 1795938480.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7dd2f028b8",
     "title_fa": "‏بارگیری نفت سعودی در خلیج پس از رکود افزایش یافت",
     "title_en": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
@@ -195,6 +305,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795938060.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1ee3696293",
+    "title_fa": "‏ایالات متحده کنترل‌های صادراتی تراشه‌های پیشرفته را به چین سخت‌تر می‌کند",
+    "title_en": "US to Tighten Controls If Chips Reached China, Hassett Says",
+    "summary": [
+      "‏ایالات متحده اعلام کرد در صورت رسیدن تراشه‌های پیشرفته به چین، کنترل‌های صادراتی را سخت‌تر خواهد کرد.",
+      "‏این اقدام می‌تواند زنجیره تأمین نیمه‌رساناها و روابط تجاری آمریکا‑چین را تحت فشار قرار دهد.",
+      "‏وزیر خزانه‌داری جاستین هاسِت این ایده را در مصاحبه‌ای مطرح کرد."
+    ],
+    "body_fa": "‏وزیر خزانه‌داری آمریکا، جاستین هاسِت، گفت که دولت ایالات متحده آماده است تا در صورت شناسایی عبور تراشه‌های پیشرفته به چین، قوانین صادراتی را به‌طور قابل‌توجهی سخت‌تر کند. این تصمیم در پی نگرانی‌های امنیتی و رقابتی آمریکا نسبت به پیشرفت‌های فناوری چین اتخاذ می‌شود. اعمال محدودیت‌های جدید می‌تواند دسترسی چین به تجهیزات نیمه‌رساناهای پیشرفته را محدود کرده و باعث تغییر در زنجیره تأمین جهانی شود. شرکت‌های آمریکایی تولیدکننده تراشه، به‌ویژه Nvidia و Intel ، ممکن است با محدودیت‌های جدید در فروش به چین مواجه شوند. تحلیل‌گران پیش‌بینی می‌کنند این سیاست می‌تواند فشار بر روابط تجاری دو کشور را افزایش دهد و نوساناتی در بازارهای فناوری ایجاد کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "صادرات فناوری",
+    "tag": "کنترل‌چپ",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795936440.0,
     "sent_to_telegram": true
   },
   {
@@ -261,6 +393,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795929720.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "134624f300",
+    "title_fa": "‏سهام‌های غیر هوش مصنوعی در بازار نوسانی توصیه می‌شوند",
+    "title_en": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
+    "summary": [
+      "‏معامله هوش مصنوعی در بازار سقوط کرد؛ شاخص S&P 500 بیش از ۴٪ در نوامبر کاهش یافت.",
+      "‏تحلیل‌گران برای مقابله با نوسان، سهام‌های غیر هوش مصنوعی مانند Dollar General و General Dynamics را پیشنهاد دادند.",
+      "‏Dollar General ارتقا به وزن بیش از متوسط شد و هدف قیمتش به ۱۷۰ دلار افزایش یافت."
+    ],
+    "body_fa": "‏معامله مرتبط با هوش مصنوعی در بازار سهام دچار افت شد و شاخص‌های اصلی در نوامبر کاهش چشمگیری داشتند؛ S&P 500 بیش از ۴٪، Dow Jones ۲٫۳٪ و Nasdaq ۶٫۵٪ سقوط کردند. به همین دلیل تحلیل‌گران به دنبال سهام‌های کم‌تکیه بر فناوری AI برای کاهش ریسک هستند. در این میان، Dollar General به‌عنوان یک خرده‌فروش تخفیفی با رشد ثابت، توسط Piper Sandler به وزن بیش از متوسط ارتقا یافت و هدف قیمت آن به ۱۷۰ دلار، یعنی ۲۲٪ افزایش نسبت به قیمت فعلی، تنظیم شد. این شرکت در سه ماه گذشته حدود ۱۳٪ رشد داشته و بهبود حاشیه‌ها و افزایش درآمد واقعی و اسمی مصرف‌کنندگان می‌تواند به ادامه این روند کمک کند. همچنین، در بخش دفاعی، شرکت‌هایی چون General Dynamics ، RTX و L3Harris Technologies به‌عنوان گزینه‌های مقاوم در برابر نوسان بازار معرفی شدند. تحلیل‌گران معتقدند پس‌زمینه ژئوپولیتیکی و هزینه‌های دفاعی بلندمدت می‌تواند این سهام‌ها را حتی در صورت عدم بهبود معامله هوش مصنوعی، جذاب نگه دارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "تحلیل سهام",
+    "tag": "دلار جنرال",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+    "clean_url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960&w=1920&h=1080",
+    "timestamp": 1795926120.0,
     "sent_to_telegram": true
   },
   {
@@ -349,6 +503,28 @@
     "clean_url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795920180.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c7c75c5546",
+    "title_fa": "‏حوثی‌ها به بندر جده و تأسیسات گازی حمله کردند",
+    "title_en": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
+    "summary": [
+      "‏حوثی‌های یمن ادعا کردند که به بندر جده و دو تأسیسات گازی در استان شرقی عربستان حمله کردند.",
+      "‏این حمله می‌تواند مسیرهای صادرات نفت و گاز را مختل کرده و نوسان قیمت‌های انرژی را تشدید کند.",
+      "‏سعودی‌ها اعلام کردند که خسارات اولیه را ارزیابی می‌کنند و امنیت بندر را تقویت می‌کنند."
+    ],
+    "body_fa": "‏حوثی‌های یمن روز یکشنبه اعلام کردند که به بندر جده و دو تأسیسات گازی در استان شرقی عربستان سعودی حمله کردند. این حمله در پی تشدید تنش‌های نظامی بین رییس‌جمهور سعودی محمد بن سلمان و گروهی که با ایران همسو است، صورت گرفت. جده به‌عنوان یکی از مهم‌ترین بنادر تجاری خلیج فارس، نقش کلیدی در صادرات نفت و کالاهای دیگر دارد. آسیب به این بندر و تأسیسات گازی می‌تواند مسیرهای حمل و نقل انرژی را مختل کرده و نوسانات قیمت نفت و گاز را تشدید کند. مقامات سعودی گفتند که خسارات اولیه در حال ارزیابی است و امنیت بندر تقویت خواهد شد. این رویداد احتمالاً فشار بیشتری بر بازارهای انرژی جهانی وارد می‌کند و نگرانی‌ها درباره تداوم ترافیک کشتی‌های حامل نفت را افزایش می‌دهد.",
+    "category": "انرژی و کالا",
+    "subcategory": "حملات بنادر",
+    "tag": "جده",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795917180.0,
     "sent_to_telegram": true
   },
   {
@@ -6420,182 +6596,6 @@
     "clean_url": "https://finance.yahoo.com/energy/articles/oil-prices-retreat-traders-assess-123700195.html",
     "image": "https://media.zenfs.com/en/the_wall_street_journal_hosted_996/164a5c558733f16eb1cb4e81da196865.jpg_up.jpg",
     "timestamp": 1795179608.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a87a74a895",
-    "title_fa": "‏GTA 6 با فروش ۳٫۸ میلیارد دلار اول، تاریخی‌ترین رونمایی شد",
-    "title_en": "GTA 6 hits $3.79 billion in its first day on sale, becoming \"the biggest entertainment launch in history\"",
-    "summary": [
-      "‏Rockstar اعلام کرد GTA 6 در روز اول فروش ۳٫۷۹ میلیارد دلار و ۳۲٫۵ میلیون نسخه فروخته شد.",
-      "‏این رقم رکورد جدیدی برای هر نوع سرگرمی است و بزرگ‌ترین رونمایی تاریخ را رقم زد.",
-      "‏درآمد اولیه بیش از هزینه تخمینی ۲ میلیارد دلاری توسعه بازی است."
-    ],
-    "body_fa": "‏Rockstar Games اعلام کرد که Grand Theft Auto VI در روز اول عرضه، ۳٫۷۹ میلیارد دلار فروش خرده‌فروشی و ۳۲٫۵ میلیون نسخه فروخته شده به دست آورد، که رکورد جدیدی برای هر نوع سرگرمی به شمار می‌رود. این درآمد بیش از برآوردهای اولیه که حدود ۲ میلیارد دلار بود، است و نشان‌دهنده قدرت بازار بازی‌های ویدئویی است. شرکت Take‑Two Interactive که صاحب Rockstar است، هنوز هزینه‌های دقیق توسعه را فاش نکرده، اما می‌توان گفت که سود خالص بسیار بالا خواهد بود. تحلیل‌گران پیش‌بینی می‌کردند فروش اولین هفته بیش از ۲ میلیارد دلار باشد، اما این رقم به‌مراتب فراتر از انتظار بود. موفقیت این عنوان می‌تواند روند سرمایه‌گذاری در بازی‌های بزرگ‌مقیاس را تقویت کند و تأثیر قابل‌توجهی بر درآمدهای کل صنعت سرگرمی داشته باشد.",
-    "category": "گیم",
-    "subcategory": "رکورد فروش",
-    "tag": "GTA6",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/gta-6-hits-379-billion-in-its-first-day-on-sale-becoming-the-biggest-entertainment-launch-in-history",
-    "clean_url": "https://www.gamesindustry.biz/gta-6-hits-379-billion-in-its-first-day-on-sale-becoming-the-biggest-entertainment-launch-in-history",
-    "image": "https://assetsio.gnwcdn.com/Raul_Bautista_02_RUnoiiq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1795177440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8d3467156e",
-    "title_fa": "‏ایران حملات به تانکرهای هرمز را تشدید کرد",
-    "title_en": "Iran Steps Up Hormuz Tanker Attacks as Oil Prices Slide | OilPrice.com",
-    "summary": [
-      "‏ایران در هفته‌های اخیر حملات به تانکرهای هرمز را به سطح بالاترین‌از آغاز جنگ در فوریه ارتقا داد.",
-      "‏این حملات خطرات امنیتی را برای حمل‌ونقل نفت افزایش می‌دهد و هزینه‌های بیمه و تأخیرهای ناوگان را بالا می‌برد.",
-      "‏یک کشتی ADNOC در ۱۷ نوامبر در هرمز مورد حمله قرار گرفت."
-    ],
-    "body_fa": "‏در اکتبر تعداد حملات به تانکرهای عبوری از تنگه هرمز به بالاترین سطح از زمان آغاز جنگ در فوریه رسید و در نوامبر به‌صورت تقریباً روزانه ادامه یافت. داده‌های Bloomberg و اطلاعات هوشمندانه Windward نشان می‌دهد که پنج تانکر بین ۱۱ تا ۱۸ نوامبر مورد اصابت قرار گرفته‌اند. یکی از کشتی‌های ADNOC Logistics در ۱۷ نوامبر نیز هدف حمله شد. در همین مدت حجم نفت عبوری از هرمز کاهش یافته است، هرچند مشخص نیست این کاهش صرفاً به دلیل حملات است یا عوامل دیگر. تحلیل‌گران می‌گویند ریسک‌های امنیتی هزینه بیمه‌های جنگی را افزایش داده و دسترسی به کشتی‌های مناسب را محدود می‌کند، که فشار افزایشی بر قیمت نفت دارد. این تحولات می‌تواند نوسانات بازار انرژی را تشدید کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "حمل‌ونقل نفت",
-    "tag": "حملات هورموز",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Steps-Up-Hormuz-Tanker-Attacks-as-Oil-Prices-Slide.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Steps-Up-Hormuz-Tanker-Attacks-as-Oil-Prices-Slide.html",
-    "image": "https://s.yimg.com/bo/8df8b34f-12f9-5064-b928-7f09ca8d07bf_1795178602380.jpg",
-    "timestamp": 1795177329.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5e0c91586d",
-    "title_fa": "‏دولت عراقی کردستان را برای تحویل نفت تحت فشار می‌گذارد",
-    "title_en": "Iraq's Oil Crackdown Sparks New Showdown With Kurdistan | OilPrice.com",
-    "summary": [
-      "‏دولت عراقی با استفاده از پرونده سرقت نفت توسط گروه Kata’ib Hezbollah ، به کردستان دستور تحویل بیشتر نفت و اجازه بازرسی داد.",
-      "‏این اقدام می‌تواند تنش‌های منطقه‌ای را تشدید کند و بر جریان‌های نفتی خاورمیانه و قیمت جهانی اثر بگذارد.",
-      "‏فدراسیون نیروهای بسیج مردمی (PMF) برای جایگزینی Kata’ib Hezbollah در پایانه Jurf al-Sakhar مستقر شد."
-    ],
-    "body_fa": "‏دولت فدرال عراقی با استناد به پرونده سرقت نفت توسط شبه‌نظامی Kata’ib Hezbollah ، به کردستان فشار آورد تا مقادیر بیشتری نفت تحویل دهد و میادین خود را برای بازرسی فدرال باز کند. در استان بابل، فرماندهی نظامی به نیروهای فدرال دستور داد تا خط لوله‌ای در Jurf al-Sakhar را که از سال 2021 توسط این گروه به‌صورت غیرقانونی استخراج می‌شد، به‌دست بگیرند. برآوردهای مقامات عراقی نشان می‌دهد این شبه‌نظامی صدها میلیون دلار نفت به‌دست آورده است. پس از چند روز تنش، بغداد توافقی جزئی اعلام کرد و نیروهای فدرال یک ستاد مشترک شامل لشکر ارتش، پلیس فدرال، پلیس انرژی و دو بریگاد از PMF در Jurf al-Sakhar مستقر کردند. برخی از نیروهای Kata’ib Hezbollah به این واحدهای جدید منتقل می‌شوند، در حالی که گروه اعلام کرد قصد خروج از منطقه را دارد. این درگیری می‌تواند روابط بین بغداد و کردستان را تحت فشار قرار داده و به‌خصوص در بازار نفت خاورمیانه نوساناتی ایجاد کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "نفت عراق",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/Iraqs-Oil-Crackdown-Sparks-New-Showdown-With-Kurdistan.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/Iraqs-Oil-Crackdown-Sparks-New-Showdown-With-Kurdistan.html",
-    "image": "https://s.yimg.com/bo/fc32f638-d10a-5b9c-b237-94c439615162_1795178626053.jpg",
-    "timestamp": 1795177329.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b63d80ef65",
-    "title_fa": "‏گروه رانسوم‌ور The Gentlemen تهدید به افشای داده‌های NVIDIA می‌کند",
-    "title_en": "...Extortion Threat As Hackers Threaten To Leak Stolen Data On November 28,...",
-    "summary": [
-      "‏گروه رانسوم‌ور The Gentlemen اعلام کرد تا ۲۸ نوامبر ۲۰۲۶ داده‌های ادعایی سرقت‌شده از NVIDIA را منتشر خواهد کرد.",
-      "‏NVIDIA می‌گوید هیچ نشانه‌ای از نفوذ به سیستم‌های داخلی خود پیدا نکرده و در حال بررسی حادثه‌ای در یک شریک خارجی است.",
-      "‏این تهدید قبلاً به تأمین‌کنندگان NVIDIA مانند Jentech و FPT Software نیز اشاره کرده بود."
-    ],
-    "body_fa": "‏گروه رانسوم‌ور The Gentlemen در تاریخ ۱۸ نوامبر وب‌سایت تاریک خود را با افزودن نام NVIDIA به فهرست قربانیان به‌روز کرد. این گروه اعلام کرد که تا ۲۸ نوامبر ۲۰۲۶ یک شمارش معکوس را ادامه می‌دهد و در صورت عدم برآورده شدن تقاضاهای خود، اطلاعات ادعایی سرقت‌شده را عمومی خواهد کرد. اما تا کنون هیچ مدرکی از موفقیت در نفوذ به سامانه‌های داخلی NVIDIA ارائه نشده و شرکت در بیانیه‌ای به BleepingComputer گفت که هیچ نشانه‌ای از دسترسی غیرمجاز به شبکه‌های خود پیدا نکرده است. NVIDIA افزود که در حال بررسی یک حادثه امنیتی احتمالی مرتبط با یک شریک خارجی است، بدون اینکه هویت این شریک را فاش کند. پیش از این، همان گروه به تأمین‌کنندگان NVIDIA همچون Jentech Precision Industrial و FPT Software تهدید کرده و ادعا کرد بیش از ۹ ترابایت داده از Jentech به‌دست آورده است. اگرچه این ادعاها هنوز تأیید نشده، اما می‌تواند نگرانی‌های امنیتی در اکوسیستم گسترده NVIDIA و تأثیرات احتمالی بر بازارهای فناوری را افزایش دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "ransomware",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Wccftech",
-    "url": "https://wccftech.com/nvidia-faces-ransomware-extortion-threat-as-hackers-threaten-to-leak-stolen-data-on-november-28-company-investigates-possible-partner-breach/",
-    "clean_url": "https://wccftech.com/nvidia-faces-ransomware-extortion-threat-as-hackers-threaten-to-leak-stolen-data-on-november-28-company-investigates-possible-partner-breach",
-    "image": "https://s.yimg.com/bo/c6ec40b3-21f2-5a3f-9947-44f4cb19db5a_1795175261642.jpg",
-    "timestamp": 1795173727.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "515e0ed3d1",
-    "title_fa": "‏بانک‌ها با IPO های Anthropic و SpaceX میلیارد دلار کارمزد گرفتند",
-    "title_en": "Wall Street banks set for banner year as Anthropic, SpaceX IPOs generate $1 billion in fees",
-    "summary": [
-      "‏بانک‌های وال‌استریت از IPO های Anthropic و SpaceX بیش از ۱ میلیارد دلار کارمزد دریافت کردند.",
-      "‏این نشان‌دهندهٔ تقاضای قوی برای سهام‌گذاری در فناوری‌های نوین و رونق بازار سرمایه است.",
-      "‏کارمزدها به بانک‌های اصلی مانند Goldman Sachs و Morgan Stanley کمک می‌کند تا سود خود را در سال ۲۰۲۴ افزایش دهند."
-    ],
-    "body_fa": "‏بانک‌های بزرگ وال‌استریت در سال جاری به دلیل دو عرضه عمومی بزرگ، Anthropic و SpaceX ، بیش از یک میلیارد دلار کارمزد underwriting جمع‌آوری کرده‌اند. این دو IPO که هر کدام به‌صورت پرسرعت به بازار عرضه شدند، نشان از تقاضای بالا برای سهام شرکت‌های فناوری پیشرفته دارد. بانک‌هایی چون Goldman Sachs ، Morgan Stanley و JPMorgan به‌عنوان مدیران اصلی این معاملات حضور داشتند و از این طریق درآمد قابل‌توجهی کسب کردند. این حجم کارمزدها نه تنها بهبود سودآوری بانک‌ها را تضمین می‌کند، بلکه نشانه‌ای از بازگشت نشاط به بازار سرمایه پس از دورهٔ رکود است. انتظار می‌رود این روند مثبت، سرمایه‌گذاران را به مشارکت در IPO های آینده ترغیب کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سرمایه",
-    "tag": "IPO",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/wall-street-banks-set-banner-year-anthropic-spacex-ipos-generate-1-billion-fees-2026-11-20/",
-    "clean_url": "https://www.reuters.com/legal/government/wall-street-banks-set-banner-year-anthropic-spacex-ipos-generate-1-billion-fees-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795172640.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0820cd8de6",
-    "title_fa": "‏شرکت Home Depot با رشد نسبت به Lowe's برتری یافت",
-    "title_en": "Home Depot vs. Lowe's: Which stock has the edge after earnings and our support?",
-    "summary": [
-      "‏شرکت Home Depot و Lowe's گزارش سه‌ماهه خود را منتشر کردند؛ Home Depot فروش هم‌فروشگاهی ۲٫۲٪ و EPS ۳٫۲٪ رشد یافت",
-      "‏تحلیل‌گران به دلیل تمرکز بیشتر Home Depot بر مشتریان حرفه‌ای، سهام آن را نسبت به Lowe's برتر می‌دانند",
-      "‏در انتهای هفته ریچارد مک‌فیل به عنوان CEO منصوب می‌شود؛ جیم کرامر خرید افت سهام Home Depot را توصیه کرد"
-    ],
-    "body_fa": "‏این هفته Home Depot و Lowe's هر دو نتایج مالی فصلی خود را اعلام کردند. Home Depot فروش هم‌فروشگاهی ۲٫۲٪ و رشد سود هر سهم ۳٫۲٪ را گزارش کرد، در حالی که Lowe's تنها ۱٫۸٪ و ۱٫۳٪ رشد داشت. علاوه بر این، درآمد Home Depot به ۴۳٫۴ میلیارد دلار رسید که تقریباً دو برابر Lowe's (۲۲٫۸ میلیارد دلار) است و حاشیه عملیاتی ۱۲٫۶٪ در مقابل ۱۱٫۳٪ برای Lowe's ثبت شد. تحلیل‌گران به دلیل تمرکز قوی‌تر Home Depot بر مشتریان حرفه‌ای، این شرکت را با جریان درآمدی پایدارتر می‌دانند و جیم کرامر خرید افت سهام آن را توصیه کرد. در همین حال، ریچارد مک‌فیل به زودی به عنوان CEO جدید Home Depot منصوب می‌شود و تغییرات مدیریتی دیگر نیز اعلام شد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "گزارش سود و سهام",
-    "tag": "HomeDepot",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/20/home-depot-vs-lowes-which-stock-has-the-edge-after-earnings-and-our-support.html",
-    "clean_url": "https://www.cnbc.com/2026/11/20/home-depot-vs-lowes-which-stock-has-the-edge-after-earnings-and-our-support.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108349756-1786715492682-gettyimages-2289917116-HOME_DEPOT_EARNS.jpeg?v=1786715537&w=1920&h=1080",
-    "timestamp": 1795170180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8f131a1606",
-    "title_fa": "‏صادرات سلول‌های خورشیدی چین در اکتبر ۲۱٪ افزایش یافت",
-    "title_en": "China’s Solar Exports Surge 21% as U.S. Tariff Deadline Looms",
-    "summary": [
-      "‏صادرات سلول‌های خورشیدی چین در اکتبر ۲۱٪ رشد کرد و به 1.55 میلیارد واحد رسید.",
-      "‏این افزایش ناشی از خرید پیش‌دستی واردکنندگان قبل از اعمال تعرفه جدید آمریکا بر پلی‌سیلیکون است.",
-      "‏آمریکا از ۴ دسامبر ۲۰۲۶ تعرفه ۱۵٪ و حداقل قیمت واردات پلی‌سیلیکون را اعمال می‌کند."
-    ],
-    "body_fa": "‏داده‌های گمرک چین نشان می‌دهد که صادرات سلول‌های خورشیدی در اکتبر ۲۱٪ نسبت به سال گذشته افزایش یافت و به 1.55 میلیارد واحد رسید. این رشد دومین ماه متوالی است که صادرات نسبت به سال قبل افزایش دارد، پس از دوره‌ای از کاهش بین ماه‌های می تا اوت. کاهش قبلی ناشی از حذف تخفیف مالیات بر صادرات خورشیدی بود که از اول آوریل ۲۰۲۶ اجرایی شد و هزینه‌های صادرات را بالا برد. با این حال، اعلام تعرفه‌های جدید آمریکا بر پلی‌سیلیکون خورشیدی، که از ۴ دسامبر ۲۰۲۶ به اجرا می‌رسد، خریداران را وادار به انبار کردن موجودی پیش از اعمال تعرفه کرده است. این تعرفه شامل حداقل قیمت واردات و مالیات ۱۵٪ است و هدف آن جلوگیری از تهدید امنیت ملی آمریکا است. چین همچنین در حال بررسی اعمال محدودیت‌های صادراتی بر فناوری‌های پیشرفته خورشیدی است که می‌تواند فشارهای تجاری بین دو کشور را تشدید کند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "صادرات خورشیدی",
-    "tag": "صادرات خورشیدی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Oilprice.com · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/china-solar-exports-surge-21-101500589.html",
-    "clean_url": "https://finance.yahoo.com/energy/articles/china-solar-exports-surge-21-101500589.html",
-    "image": "https://media.zenfs.com/en/oilprice.com/126c22e5f89824f32a7c803635805ea2.jpg_up.jpg",
-    "timestamp": 1795170126.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "16af4e63ef",
-    "title_fa": "‏مدیرعامل Union Pacific پس از تهدید افزایش نرخ عذرخواهی کرد",
-    "title_en": "Union Pacific CEO apologizes after merger opponents pounce on rate hike threat",
-    "summary": [
-      "‏مدیرعامل Union Pacific پس از اظهارنظر درباره افزایش نرخ حمل‌ونقل، عذرخواهی کرد",
-      "‏این اظهارنظر باعث شد رقبای BNSF و J.B. Hunt فشار بر مقامات نظارتی برای رد ادغام 85 میلیارد دلاری با Norfolk Southern را افزایش دهند",
-      "‏ادغام در صورت تصویب می‌تواند ساختار بازار حمل‌ونقل ریلی آمریکا را تغییر دهد"
-    ],
-    "body_fa": "‏مدیرعامل Union Pacific ، پس از اظهارنظر درباره احتمال افزایش نرخ حمل‌ونقل ریلی، در بیانیه‌ای عمومی عذرخواهی کرد. این اظهار نظر توسط رقبای اصلی شرکت، از جمله BNSF و J.B. Hunt ، به عنوان دلیل برای درخواست رد ادغام 85 میلیارد دلاری Union Pacific با Norfolk Southern به مقامات نظارتی استفاده شد. ادغام پیشنهادی که هدفش ایجاد بزرگ‌ترین شرکت حمل‌ونقل ریلی ایالات متحده است، به دلیل نگرانی‌های مربوط به قیمت‌گذاری و رقابت تحت بررسی قرار گرفته. اگر این ادغام رد شود، می‌تواند برنامه‌های توسعه شبکه و بهبود کارایی شرکت‌ها را به تعویق بیندازد. علاوه بر این، تصمیم نهایی می‌تواند تأثیر قابل‌توجهی بر بازارهای مالی مرتبط با حمل‌ونقل و زنجیره‌های تأمین داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام حمل‌ونقل",
-    "tag": "ادغام",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Axios",
-    "url": "https://www.axios.com/pro/supply-chain-deals/2026/11/20/union-pacific-ceo-rate-hike-threat-apology",
-    "clean_url": "https://www.axios.com/pro/supply-chain-deals/2026/11/20/union-pacific-ceo-rate-hike-threat-apology",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795170060.0,
     "sent_to_telegram": true
   }
 ]
