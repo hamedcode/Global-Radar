@@ -1,5 +1,27 @@
 [
   {
+    "id": "ca6bf59e02",
+    "title_fa": "‏OPEC و متحدان: جنگ توان تثبیت بازارها را تضعیف می‌کند",
+    "title_en": "OPEC, Allies Say War Weakens Ability to Stabilize Markets",
+    "summary": [
+      "‏OPEC+ و کشورهای هم‌پیمان اعلام کردند جنگ جاری توانایی آنها برای تعادل عرضه نفت و تثبیت قیمت‌ها را کاهش داده است.",
+      "‏این ضعف می‌تواند نوسانات شدید در قیمت نفت جهانی ایجاد کند و فشار بر اقتصادهای وابسته به انرژی را افزایش دهد.",
+      "‏برخی اعضای OPEC+ به دلیل اولویت‌های اقتصادی متفاوت، ممکن است تولید خود را افزایش یا کاهش دهند."
+    ],
+    "body_fa": "‏OPEC و کشورهای هم‌پیمانش در بیانیه‌ای اعلام کردند که جنگ جاری، به‌ویژه جنگ روسیه‑اوکراین، توانایی آنها برای هماهنگی در سطح تولید نفت را تحت فشار قرار داده است. به‌دلیل اختلافات اقتصادی میان اعضا، برخی تمایل دارند تولید را افزایش دهند تا از کاهش درآمدهای نفتی جبران کنند، در حالی که دیگران خواستار حفظ یا کاهش تولید برای حمایت از قیمت‌ها هستند. این تنش‌ها باعث می‌شود گروه نتواند بازارهای نفتی را به‌طور مؤثر تثبیت کند و احتمال نوسانات شدید قیمت‌ها را افزایش دهد. چنین وضعیتی می‌تواند تأثیر گسترده‌ای بر اقتصادهای جهانی داشته باشد، به‌ویژه کشورهایی که به درآمدهای نفتی وابسته‌اند. برای ایران، به‌عنوان یکی از اعضای اصلی OPEC ، این عدم ثبات می‌تواند به‌معنای فرصت یا تهدید در درآمدهای نفتی باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و گاز",
+    "tag": "OPEC",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed",
+    "clean_url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed",
+    "image": "https://s.yimg.com/bo/7f0c22f6-77ce-5b0a-961b-92e4b31779fc_1795967501641.jpg",
+    "timestamp": 1795965430.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "bf4d54d50a",
     "title_fa": "‏اتحادیه عربستان به حمله حوثی‌ها واکنش نظامی داد",
     "title_en": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit...",
@@ -63,6 +85,116 @@
     "clean_url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash",
     "image": "https://s.yimg.com/bo/98e9f5d8-9ed0-51a0-b3ca-128aa19c5391_1795950951020.jpg",
     "timestamp": 1795948401.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d58e78c551",
+    "title_fa": "‏هوانگ در تور بازگشت Nvidia به کنگره خصمانه سفر می‌کند",
+    "title_en": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+    "summary": [
+      "‏هوانگ برای معرفی بازگشت Nvidia به کنگره‌ای که نسبت به شرکت خصمانه است، سفر می‌کند.",
+      "‏این دیدار می‌تواند روابط فناوری چین‑آمریکا و سیاست‌های تجاری را تحت تأثیر قرار دهد.",
+      "‏جزئیات برنامه و واکنش‌های قانونگذاران هنوز منتشر نشده است."
+    ],
+    "body_fa": "‏هوانگ، مدیر اجرایی Nvidia چین، در برنامه‌ای به نام \"Comeback Tour\" به واشنگتن می‌رود تا در کنگره‌ای که نسبت به حضور چین و شرکت‌های فناوری چینی نگرانی دارد، استدلال کند. هدف او جلب حمایت برای ادامه همکاری‌های تجاری و جلوگیری از محدودیت‌های احتمالی است. این حرکت در پس‌زمینه تنش‌های تجاری بین ایالات متحده و چین و نگرانی‌های امنیتی درباره چیپ‌های پیشرفته Nvidia انجام می‌شود. اگرچه هنوز جزئیات دقیق برنامه و واکنش‌های قانونگذاران مشخص نیست، این سفر می‌تواند نشانگر تغییر در استراتژی دیپلماسی تجاری شرکت باشد. تحلیل‌گران بر این باورند که موفقیت یا شکست این بازدید می‌تواند بر تصمیمات آینده در زمینه صادرات فناوری پیشرفته به چین تأثیر بگذارد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "دیپلماسی تجاری",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795946400.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d9a25fe9bb",
+    "title_fa": "‏اسرائیل برای فلسطینی متهم به قتل، درخواست اعدام می‌کند",
+    "title_en": "Israel to seek death penalty for Palestinian in first case under amended law",
+    "summary": [
+      "‏دادستانان نظامی اسرائیل برای فلسطینی متهم به قتل یک اسرائیلی، درخواست اعدام می‌کنند",
+      "‏این اولین پرونده تحت قانون اصلاح‌شده است که اعدام را برای جرایم خاص در سرزمین‌های اشغالی مجاز می‌سازد",
+      "‏قضیه می‌تواند تنش‌های اسرائیل‑فلسطین و واکنش‌های بین‌المللی را تشدید کند"
+    ],
+    "body_fa": "‏دادستانان نظامی اسرائیل برای فلسطینی که متهم به قتل یک مرد اسرائیلی در کرانه باختری است، درخواست اعدام کرده‌اند. این درخواست اولین پرونده‌ای است که تحت قانون جدیدی مطرح می‌شود که پس از اصلاح، امکان اعمال اعدام برای برخی جرایم در مناطق اشغالی را فراهم کرده است. متهم در یک حمله مسلحانه در شهر نابلوس کشته شد. قانون اصلاح‌شده در ماه‌های اخیر توسط کنگره اسرائیل تصویب شد تا مجازات‌های سخت‌تری برای حملات علیه شهروندان اسرائیلی اعمال شود. این اقدام می‌تواند واکنش‌های بین‌المللی و انتقادات حقوق بشری را به دنبال داشته باشد و تنش‌های موجود در منطقه را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "قضایای جنایی",
+    "tag": "مجازات‌مرگ",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/israel-seek-death-penalty-palestinian-first-case-under-amended-law-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/middle-east/israel-seek-death-penalty-palestinian-first-case-under-amended-law-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795946340.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6600afc8ff",
+    "title_fa": "‏هیئت مدیره Tata Steel خرید سهام APL Apollo را می‌سنجد",
+    "title_en": "Tata Steel board to weigh feedback on APL Apollo offer",
+    "summary": [
+      "‏هیئت مدیره Tata Steel در ۱ دسامبر بازخورد ذینفعان درباره پیشنهاد خرید سهام APL Apollo را بررسی می‌کند.",
+      "‏این تصمیم می‌تواند مسیر ادغام دو شرکت فولادی هندی را تعیین کند و بر قیمت سهام بازار فولاد تأثیر بگذارد.",
+      "‏اگر پیشنهاد پذیرفته شود، Tata Steel سهمی از بازار لوله‌سازی را به دست می‌آورد."
+    ],
+    "body_fa": "‏Tata Steel روز یکشنبه اعلام کرد که هیئت مدیره این شرکت در تاریخ ۱ دسامبر جلسه‌ای برگزار خواهد کرد تا بازخورد ذینفعان درباره پیشنهاد خرید سهام شرکت APL Apollo Tubes را بررسی کند. این پیشنهاد شامل خرید بخشی از سهام APL Apollo است که به Tata Steel امکان گسترش حضورش در بخش لوله‌سازی فولاد را می‌دهد. در صورت پذیرش، این ادغام می‌تواند ترکیب دو بازیگر مهم صنعت فولاد هندی را به‌وجود آورد و فشار بر قیمت سهام این دو شرکت را افزایش دهد. بازارهای مالی منطقه‌ای نیز به این خبر واکنش نشان داده و سهام Tata Steel کمی نوسان کرده است. تصمیم نهایی هیئت مدیره می‌تواند مسیر استراتژیک Tata Steel در بازارهای داخلی و بین‌المللی را شکل دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "ادغام و تملک",
+    "tag": "Tata Steel",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
+    "clean_url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795942800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "69629b76d4",
+    "title_fa": "‏روسی‌ها کارخانه تنباکو Philip Morris در خارکیف را هدف گرفت",
+    "title_en": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
+    "summary": [
+      "‏روسی‌ها ادعای ضربه به کارخانه تنباکو Philip Morris در خارکیف، شرق اوکراین را کردند",
+      "‏این حمله نشان‌دهنده گسترش هدف‌گیری زیرساخت‌های اقتصادی در جنگ است",
+      "‏شرکت Philip Morris ممکن است خسارات مالی و تولیدی را تجربه کند"
+    ],
+    "body_fa": "‏وزارت دفاع روسیه اعلام کرد که نیروهای روسی به تأسیسات کارخانه تنباکو Philip Morris در شهر خارکیف، در شمال‌شرقی اوکراین ضربه زده‌اند. این کارخانه یکی از واحدهای تولید سیگار این شرکت چندملیتی در اوکراین است و هدف‌گیری آن می‌تواند تولید سیگار را مختل کند. حمله در چارچوب ادامه درگیری‌های نظامی بین روسیه و اوکراین رخ داده و نشان می‌دهد که هدف‌گیری زیرساخت‌های اقتصادی به‌عنوان ابزار فشار افزایشی استفاده می‌شود. هنوز اطلاعاتی درباره تلفات انسانی یا میزان خسارت‌های مادی منتشر نشده است. واکنش‌های بین‌المللی ممکن است به‌سرعت شکل بگیرد، زیرا این اقدام می‌تواند نگرانی‌های سرمایه‌گذاران خارجی را درباره امنیت دارایی‌هایشان در مناطق جنگ‌زده تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "جنگ اوکراین",
+    "tag": "PhilipMorris",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
+    "clean_url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795942140.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7dd2f028b8",
+    "title_fa": "‏بارگیری نفت سعودی در خلیج پس از رکود افزایش یافت",
+    "title_en": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
+    "summary": [
+      "‏ماهواره‌ها نشان دادند بارگیری نفت سعودی در خلیج پس از دوره‌ای کمبود افزایش یافت",
+      "‏این افزایش می‌تواند فشار بر عرضه جهانی نفت و قیمت‌ها را تقویت کند",
+      "‏حجم بارگیری در هفتهٔ اخیر به سطح پیشین بازگشت"
+    ],
+    "body_fa": "‏ماهواره‌های نظارتی بارگیری‌های نفتی را در خلیج فارس رصد می‌کنند. پس از دوره‌ای کاهش بارگیری‌ها، این ماهواره‌ها گزارش دادند که حجم بارگیری‌های کشتی‌های سوخت‌رسانی سعودی در چند روز اخیر افزایش یافته. این بازگشت به سطوح قبلی نشان می‌دهد که تقاضا یا برنامه‌های صادراتی ممکن است دوباره فعال شده باشد. تحلیل‌گران بر این باورند که این روند می‌تواند بر قیمت نفت در بازارهای جهانی تأثیر مثبت داشته باشد، به‌ویژه در شرایطی که عرضه محدود است. همچنین این داده‌ها برای شرکت‌های حمل‌ونقل و پالایشگاه‌های خاورمیانه اهمیت دارد.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت خلیج",
+    "tag": "نفت",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795938060.0,
     "sent_to_telegram": true
   },
   {
@@ -217,6 +349,28 @@
     "clean_url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795920180.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8fa483f22c",
+    "title_fa": "‏نتایج انتخابات تایوان، مانع برنامهٔ ادغام چین شد",
+    "title_en": "Taiwan Vote Deals Setback to Xi’s Unification Ambitions",
+    "summary": [
+      "‏انتخابات اخیر تایوان نتایج مخالف خواست‌های چین برای ادغام جزیره به دست آمد.",
+      "‏این شکست برای Xi Jinping فشار بین‌المللی و امنیت منطقه را افزایش می‌دهد.",
+      "‏تحلیلگران پیش‌بینی می‌کنند تنش‌های نظامی و تحریم‌های احتمالی در آینده نزدیک ممکن است."
+    ],
+    "body_fa": "‏در انتخابات اخیر تایوان، احزاب حامی استقلال پیروزی‌های مهمی کسب کردند و برنامهٔ ادغام جزیره توسط چین را به چالش کشیدند. این نتایج برای Xi Jinping که هدف اصلی‌اش یکپارچه‌سازی چین و تایوان است، ضربه‌ای جدی محسوب می‌شود. کارشناسان بین‌المللی هشدار می‌دهند که این شکست می‌تواند تنش‌های نظامی در خلیج چین جنوبی را تشدید کند و فشارهای دیپلماتیک و اقتصادی را بر چین افزایش دهد. در صورت ادامه این روند، احتمال اعمال تحریم‌های هدفمند یا اقدامات نظامی محدود توسط چین به سمت تایوان افزایش می‌یابد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "انتخابات تایوان",
+    "tag": "تایوان",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/",
+    "clean_url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1795910940.0,
     "sent_to_telegram": true
   },
   {
@@ -6442,160 +6596,6 @@
     "clean_url": "https://www.axios.com/pro/supply-chain-deals/2026/11/20/union-pacific-ceo-rate-hike-threat-apology",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795170060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0d35c45521",
-    "title_fa": "‏هکرها 860 میلیون اتر را از کیف‌پول‌های Binance برداشتند",
-    "title_en": "Binance hack laundering ramps up as $149 million in bitcoin mixed through coinjoins: Elliptic",
-    "summary": [
-      "‏هکرها 860 میلیون دلار ارزش اتر را از کیف‌پول‌های بزرگ برداشتند و بخشی را به بیت‌کوین تبدیل کردند.",
-      "‏سپس 149 میلیون دلار بیت‌کوین را از طریق کوین‌جوین‌ها مخلوط کردند که نشان‌دهنده تشدید پولشویی در حمله به Binance است.",
-      "‏این رویداد می‌تواند فشار بر نظارت‌های بین‌المللی رمزارزها را افزایش دهد."
-    ],
-    "body_fa": "‏تحقیقات شرکت Elliptic نشان داد که هکرها پس از نفوذ به کیف‌پول‌های بزرگ Binance ، حدود 860 میلیون دلار ارزش اتر را به سرعت منتقل کردند. برخی از این اترها به بیت‌کوین تبدیل شد و در عرض چند ساعت 149 میلیون دلار بیت‌کوین از طریق تکنیک کوین‌جوین مخلوط شد. این روش ترکیبی به منظور پنهان‌سازی ردیابی تراکنش‌ها و تسهیل پولشویی به کار رفته است. وقوع چنین حمله‌ای بزرگ نشان می‌دهد که حتی صرافی‌های پیشرو همچون Binance نیز در برابر حملات پیشرفته آسیب‌پذیرند. کارشناسان هشدار دادند که این رویداد می‌تواند اعتماد سرمایه‌گذاران به بازار رمزارزها را تحت فشار قرار دهد و فشار بر نهادهای نظارتی برای تقویت قوانین ضدپولشویی را افزایش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "هک و پولشویی",
-    "tag": "هک",
-    "urgency": 9,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758",
-    "clean_url": "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795169820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a9f3dc4992",
-    "title_fa": "‏تسلا طرح ۳٫۱ میلیارد کارخانه خورشیدی در تگزاس را داد",
-    "title_en": "Tesla proposes $3.1 bln Texas polysilicon plant for solar manufacturing",
-    "summary": [
-      "‏تسلا برنامه ساخت کارخانه خورشیدی با سرمایه‌گذاری ۳٫۱ میلیارد دلاری در تگزاس را اعلام کرد.",
-      "‏این پروژه می‌تواند زنجیره تأمین پلی‌سیلیکون را در آمریکا تقویت کرده و هزینه‌های انرژی خورشیدی را کاهش دهد.",
-      "‏شرکت برای جذب این پروژه درخواست مشوق‌های مالی از دولت ایالت کرد."
-    ],
-    "body_fa": "‏تسلا این هفته درخواست مشوق‌های مالی از ایالت تگزاس برای ساخت یک کارخانه خورشیدی با سرمایه‌گذاری ۳٫۱ میلیارد دلاری ارائه داد. این کارخانه قصد دارد پلی‌سیلیکون با کیفیت خورشیدی تولید کند و به زنجیره تأمین داخلی آمریکا کمک کند. با این سرمایه‌گذاری، وابستگی به واردات پلی‌سیلیکون کاهش می‌یابد و می‌تواند هزینه تولید پنل‌های خورشیدی را پایین بیاورد. تسلا امیدوار است این پروژه به گسترش استفاده از انرژی خورشیدی در ایالات متحده سرعت بخشد و نقش کلیدی در اهداف انرژی پاک ایالت ایفا کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "سرمایه‌گذاری خورشیدی",
-    "tag": "Tesla",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/tesla-proposes-31-bln-texas-polysilicon-plant-solar-manufacturing-2026-11-20/",
-    "clean_url": "https://www.reuters.com/business/energy/tesla-proposes-31-bln-texas-polysilicon-plant-solar-manufacturing-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795166520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fc5d378e00",
-    "title_fa": "‏کوک رزرو: باید نرخ بهره برای کاهش تورم افزایشی شود",
-    "title_en": "Fed's Cook says rate hikes needed to lower high inflation",
-    "summary": [
-      "‏لیسا کوک، عضو فدرال رزرو، گفت برای مهار تورم بالا باید نرخ بهره بیشتر شود.",
-      "‏این اظهارات می‌تواند فشار بر بازارهای مالی و پیش‌بینی‌های نرخ بهره آینده را تقویت کند.",
-      "‏کوک هنوز تصمیم نهایی فدرال رزرو را اعلام نکرده است."
-    ],
-    "body_fa": "‏لیسا کوک، یکی از اعضای هیئت‌مدیره فدرال رزرو، روز جمعه بر لزوم افزایش نرخ بهره برای کاهش تورم بالا تأکید کرد. او معتقد است نرخ بهره فعلی به اندازه کافی بالا نیست تا فشارهای قیمتی را مهار کند. کوک اشاره کرد که اگر تورم به سطوح هدف نزدیک نشود، بانک مرکزی ممکن است سیاست‌های پولی سخت‌تری اتخاذ کند. این اظهارات می‌تواند انتظارات بازارها را نسبت به تصمیمات آینده فدرال رزرو تغییر دهد و نوسان در اوراق قرضه و ارز دلار را تحریک کند. با این حال، هنوز تصمیم نهایی دربارهٔ افزایش نرخ بهره اعلام نشده و فدرال رزرو به بررسی داده‌های اقتصادی ادامه می‌دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "نرخ بهره",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/feds-cook-says-rate-hikes-needed-lower-high-inflation-2026-11-20/",
-    "clean_url": "https://www.reuters.com/business/feds-cook-says-rate-hikes-needed-lower-high-inflation-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795166340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c8ba7a5f07",
-    "title_fa": "‏هزینه ساخت دیتاسنترها در 2026 ۱۳٪ افزایش یافت",
-    "title_en": "Data center construction costs soar 13% in 2026",
-    "summary": [
-      "‏هزینه‌های ساخت دیتاسنترهای بزرگ در آمریکا در سال ۲۰۲۶ نسبت به سال قبل ۱۳٪ رشد کرد.",
-      "‏این افزایش به دلیل تقاضای شدید برای پردازش هوش مصنوعی و کمبود زمین و نیروی کار است که سرمایه‌گذاری در زیرساخت‌های فناوری را فشار می‌آورد.",
-      "‏هزینه برق در سیلیکون‌ولی تا ۱۵٫۰۱ دلار بر وات و در دالاس ۱۰٫۵۱ دلار بر وات متفاوت است."
-    ],
-    "body_fa": "‏در سال ۲۰۲۶ هزینه ساخت دیتاسنترهای بزرگ در ایالات متحده ۱۳٪ نسبت به سال قبل افزایش یافت؛ این رقم بیش از دو برابر نرخ جهانی است. این رشد به دلیل تقاضای سرسام‌آور برای توان محاسباتی هوش مصنوعی، کمبود زمین مناسب و نیروی کار ماهر رخ داده و زمان‌بندی پروژه‌ها را تحت فشار قرار داده است. پل باری، سرپرست دیتاسنترهای آمریکای شمالی در Turner & Townsend ، گفت که برنامه‌های تسریع‌شده باعث می‌شود پیمانکاران هزینه‌های ریسک و اضافه‌کاری را در قیمت‌گذاری بگنجانند. هزینه برق نیز به‌طور قابل‌توجهی متفاوت است؛ در سیلیکون‌ولی حدود ۱۵٫۰۱ دلار بر وات و در دالاس حدود ۱۰٫۵۱ دلار بر وات برای یک طرح ۶۰ مگاواتی محاسبه می‌شود. برآوردهای PwC نشان می‌دهد سرمایه‌گذاری جهانی در دیتاسنترها تا سال ۲۰۵۰ به ۱٫۸ تریلیون دلار سالانه خواهد رسید، که تقریباً نصف این سرمایه‌گذاری در ایالات متحده متمرکز خواهد شد.",
-    "category": "تکنولوژی",
-    "subcategory": "هزینه ساخت دیتاسنتر",
-    "tag": "دیتاسنتر",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html",
-    "clean_url": "https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108468983-1793107056007-gettyimages-2299246800-4075_48_th-0722-d.jpeg?v=1793107085&w=1920&h=1080",
-    "timestamp": 1795161600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4a4c54d5d6",
-    "title_fa": "‏شرکت بویینگ امکان اخراج‌های بیشتر را باز نگه داشته است",
-    "title_en": "Boeing leaves open possibility of more layoffs amid stalled production plans",
-    "summary": [
-      "‏شرکت بویینگ اعلام کرد ممکن است پس از دوره اخراجی ماه آینده، کارمندان بیشتری را برکنار کند.",
-      "‏این خبر نگرانی‌ها درباره توقف برنامه‌های تولید و تأثیر آن بر بازارهای سهام هوافضا را تشدید می‌کند.",
-      "‏اتحادیه بزرگ بویینگ پرسید و مدیریت پاسخ داد که هنوز تصمیم نهایی گرفته نشده است."
-    ],
-    "body_fa": "‏شرکت بویینگ در پاسخ به پرسش یکی از بزرگ‌ترین اتحادیه‌های خود، اعلام کرد که هنوز تصمیم قطعی درباره اخراج‌های بیشتر اتخاذ نکرده است. این ابهام پس از برنامه‌ریزی برای یک دوره اخراجی در ماه آینده و به‌دلیل توقف برخی خطوط تولید به وجود آمده است. مدیریت بویینگ گفت امکان ادامه اخراج‌ها وجود دارد اما هنوز برنامه‌ریزی نهایی نشده. این عدم قطعیت می‌تواند فشار بیشتری بر سهام بویینگ و سایر شرکت‌های هوافضا وارد کند. تحلیل‌گران بازار به دنبال نشانه‌های واضح‌تری برای ارزیابی تأثیر این وضعیت بر سودآوری شرکت هستند.",
-    "category": "تکنولوژی",
-    "subcategory": "صنعت هوافضا",
-    "tag": "Boeing",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/boeing-leaves-open-possibility-more-layoffs-amid-stalled-production-plans-2026-11-20/",
-    "clean_url": "https://www.reuters.com/legal/litigation/boeing-leaves-open-possibility-more-layoffs-amid-stalled-production-plans-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795160280.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "858178ce66",
-    "title_fa": "‏سهم Nvidia سقوط کرد و ارزشش زیر Alphabet رفت",
-    "title_en": "Nvidia's share slide knocks it below Alphabet in valuation",
-    "summary": [
-      "‏سهام Nvidia کاهش یافت و ارزش بازار این شرکت زیر Alphabet سقوط کرد، به‌طوری‌که چهارمین شرکت ارزش‌دار ایالات متحده شد",
-      "‏این تغییر نشان‌دهنده نوسان شدید در بازارهای هوش مصنوعی و می‌تواند فشار بر سهام فناوری‌های دیگر ایجاد کند",
-      "‏ارزش بازار Nvidia حدود 220 میلیارد دلار کاهش یافت"
-    ],
-    "body_fa": "‏شرکت Nvidia که به‌عنوان نماد اصلی معاملات هوش مصنوعی در وال‌استریت شناخته می‌شود، در روز جمعه با کاهش شدید قیمت سهام خود مواجه شد. این افت باعث شد ارزش بازار این شرکت از حدود 1.2 تریلیون دلار به زیر Alphabet برسد و به‌عنوان چهارمین شرکت ارزش‌دار ایالات متحده شناخته شود. پیش از این، Nvidia برای چندین ماه نخستین شرکت‌های فناوری بود که ارزش بازارش از Alphabet پیشی می‌گرفت. سقوط اخیر ناشی از فشارهای فروش گسترده در میان سرمایه‌گذاران است که به‌دلیل انتظارات بالای رشد هوش مصنوعی و نگرانی‌های مربوط به تقاضاهای آینده است. تحلیل‌گران هشدار دادند این نوسان می‌تواند تأثیر زنجیره‌ای بر سایر سهام فناوری داشته باشد و ریسک‌پذیری بازار را تحت فشار قرار دهد. در عین حال، Alphabet همچنان در رده سوم باقی مانده و این تغییر نشان‌دهنده رقابت فزاینده در بخش فناوری‌های پیشرفته است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ارزش بازار فناوری",
-    "tag": "Nvidia",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/nvidias-share-slide-knocks-it-below-alphabet-valuation-2026-11-20/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/nvidias-share-slide-knocks-it-below-alphabet-valuation-2026-11-20",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795159860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "410aec961a",
-    "title_fa": "‏یک میلیون بازیکن GTA 6 را پیش از موعد فعال کردند",
-    "title_en": "Ampere Analysis: Over 1m UK and US Xbox players accessed GTA 6 before official launch by switching location to New Zealand",
-    "summary": [
-      "‏بیش از یک میلیون بازیکن Xbox در آمریکا و بریتانیا با تغییر مکان به نیوزیلند، GTA 6 را یک روز قبل از تاریخ رسمی بازی کردند.",
-      "‏این روش دسترسی زودهنگام نشان‌دهنده تقاضای بالای بازی است و می‌تواند فروش پیش‌فروش و درآمد روز عرضه را به‌طور قابل‌توجهی افزایش دهد.",
-      "‏بازیکنان PlayStation 5 نیز با ایجاد حساب نیوزیلند، به‌صورت محدود به بازی دست یافتند."
-    ],
-    "body_fa": "‏طبق گزارش Ampere Analysis ، بیش از یک میلیون بازیکن Xbox در ایالات متحده و بریتانیا با تغییر مکان کنسول به نیوزیلند، GTA 6 را یک روز پیش از تاریخ رسمی انتشار، یعنی ۱۸ نوامبر، بازی کردند. در این میان ۱٫۵ میلیون بازیکن آمریکایی و ۶۰۰ هزار بازیکن بریتانیایی از این روش استفاده کردند، در حالی که در PlayStation 5 تنها حدود ۱۰۰ هزار بازیکن آمریکایی و ۲۵ هزار بازیکن بریتانیایی توانستند به‌این شکل پیش‌دسترس شوند. برای Xbox تغییر موقعیت جغرافیایی کنسول و راه‌اندازی مجدد کافی بود، اما در PS5 حساب کاربری پس از ایجاد به‌صورت ثابت به کشور مربوط می‌شود و برای دسترسی زودهنگام باید حساب نیوزیلند جدیدی ساخته و بازی را از فروشگاه آن منطقه خریداری می‌کردند. این دسترسی زودهنگام نشانگر تقاضای بسیار بالا برای GTA 6 است؛ این بازی با پیش‌بینی فروش بیش از ۲۴٫۵ میلیون نسخه و درآمد حدود ۲٫۳۶ میلیارد دلار در روز عرضه، به بزرگ‌ترین عنوان سال ۲۰۲۶ تبدیل شده است. با این حال، تحلیل‌گران Newzoo هشدار می‌دهند که تمرکز اولیه بر کنسول‌های غربی می‌تواند سهم بازار جهانی را محدود کند و موفقیت نهایی به عملکرد در پلتفرم‌های PC و آنلاین وابسته است.",
-    "category": "گیم",
-    "subcategory": "دسترسی زودهنگام",
-    "tag": "GTA6",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/ampere-analysis-over-1m-uk-and-us-xbox-players-accessed-gta-6-before-official-launch-by-switching-location-to-new-zealand",
-    "clean_url": "https://www.gamesindustry.biz/ampere-analysis-over-1m-uk-and-us-xbox-players-accessed-gta-6-before-official-launch-by-switching-location-to-new-zealand",
-    "image": "https://assetsio.gnwcdn.com/love-magazine-jason-and-lucia-motorcycle.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1795159260.0,
     "sent_to_telegram": true
   }
 ]
