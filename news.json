@@ -1,5 +1,49 @@
 [
   {
+    "id": "36e2d88e75",
+    "title_fa": "‏سیتی‌گروپ پیش‌بینی می‌کند S&P 500 تا 2027 به 8,300 برسد",
+    "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
+    "summary": [
+      "‏سیتی‌گروپ هدف 8,300 نقطه برای شاخص S&P 500 تا پایان 2027 اعلام کرد",
+      "‏این پیش‌بینی نشان‌دهنده انتظارات رشد اقتصادی و سودآوری شرکت‌هاست و می‌تواند تصمیمات سرمایه‌گذاران را تحت تأثیر قرار دهد",
+      "‏پیش‌بینی بر پایه تحلیل‌های درآمدی و نرخ بهره است"
+    ],
+    "body_fa": "‏سیتی‌گروپ در گزارشی جدید هدفی برابر با 8,300 نقطه برای شاخص S&P 500 تا پایان سال 2027 تعیین کرد. این عدد نسبت به سطح فعلی که حدود 4,500 است، افزایش قابل توجهی است. بانک بر این باور است که رشد سودآوری شرکت‌های بزرگ، بهبود شرایط اقتصادی آمریکا و سیاست‌های پولی مناسب می‌توانند این رشد را پشتیبانی کنند. تحلیل‌گران سیتی‌گروپ همچنین به کاهش نرخ بهره و افزایش سرمایه‌گذاری‌های فناوری به عنوان عوامل کلیدی اشاره کردند. این پیش‌بینی می‌تواند جریان سرمایه‌گذاری‌های بین‌المللی را به سمت بازار سهام آمریکا جذب کند و بر استراتژی‌های پرتفوی سرمایه‌گذاران تأثیر بگذارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "شاخص S&P 500",
+    "tag": "S&P 500",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/citigroup-sees-sp-500-index-hitting-8300-by-end-2027-2026-12-03/",
+    "clean_url": "https://www.reuters.com/business/citigroup-sees-sp-500-index-hitting-8300-by-end-2027-2026-12-03",
+    "image": "https://s.yimg.com/bo/834bb475-a687-5521-b9ef-80f02bd959b1_1795414635678.jpg",
+    "timestamp": 1796298248.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0a027a5515",
+    "title_fa": "‏تعدادی افسر سوری در تمرین نظامی عربستان کشته شدند",
+    "title_en": "Several Syrian officers killed in military exercise in Saudi Arabia, Syria says",
+    "summary": [
+      "‏چند افسر سوری در حین تمرین نظامی در عربستان سعودی کشته و زخمی شدند",
+      "‏این حادثه می‌تواند تنش‌های بین سوریه و عربستان را تشدید کند و روابط منطقه‌ای را تحت‌اثر قرار دهد",
+      "‏سوریه ادعا کرد عربستان مسئول این حادثه است"
+    ],
+    "body_fa": "‏وزارت دفاع سوریه اعلام کرد که چندین افسر نظامی این کشور در حین یک تمرین نظامی در عربستان سعودی کشته و تعدادی دیگر زخمی شدند. این حادثه را سوریه به عنوان یک «سقوط» در طول تمرین توصیف کرد و مسئولیت آن را به عربستان نسبت داد، در حالی که نیروی دفاع سعودی هنوز نظری نداده است. این رویداد می‌تواند روابط بین دو کشور را دچار تنش کند، به‌ویژه در پس‌زمینه رقابت‌های منطقه‌ای و حمایت‌های متقابل ایران و عربستان. تحلیل‌گران هشدار دادند که این حادثه ممکن است مذاکرات سیاسی و امنیتی بین سوریه و عربستان را به تعویق بیندازد و فضای ژئوپلیتیک خاورمیانه را پیچیده‌تر کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط سعودی-سوریه",
+    "tag": "سوریه",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/",
+    "clean_url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
+    "timestamp": 1796295728.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "0444fcf92f",
     "title_fa": "‏قیمت طلا پایین؛ عرضه پول افزایشی فرصت‌های Newmont و AgnicoEagle",
     "title_en": "Newmont, Lahontan Gold, Agnico Eagle – gold price at a low and rising money supply create opportunities",
@@ -66,6 +110,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "70ace1f040",
+    "title_fa": "‏پیشرفت‌های هوش مصنوعی در رمزنگاری، تهدیدی برای بیت‌کوین",
+    "title_en": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+    "summary": [
+      "‏پژوهشگران هوش مصنوعی توانستند روش‌های جدیدی برای شکستن الگوریتم‌های رمزنگاری کشف کنند.",
+      "‏این پیشرفت‌ها نگرانی‌های جدی درباره امنیت بیت‌کوین و احتمال سقوط ارزش آن ایجاد کرده‌اند.",
+      "‏متخصصان هشدار دادند تا پیش از وقوع خطر، راهکارهای مقاوم‌سازی بررسی شوند."
+    ],
+    "body_fa": "‏اخبار اخیر نشان می‌دهد که هوش مصنوعی به‌سرعت توانسته است تکنیک‌های پیشرفته‌ای برای تجزیه و تحلیل الگوریتم‌های رمزنگاری مانند SHA‑256 و ECDSA ارائه دهد. چند پژوهشگر برجسته در حوزهٔ امنیت سایبری اعلام کرده‌اند که این دستاوردها می‌توانند به‌طور نظری کلیدهای خصوصی بیت‌کوین را در معرض خطر قرار دهند. اگر چنین شکستی عملی شود، امکان دسترسی غیرمجاز به کیف‌پول‌های بیت‌کوین و تخریب اعتماد به این ارز دیجیتال وجود دارد. با این حال، کارشناسان تأکید می‌کنند که هنوز فاصلهٔ زمانی قابل‌توجهی بین کشف نظری و اجرای عملی وجود دارد. به همین دلیل، جامعهٔ بیت‌کوین به‌سرعت در حال بررسی روش‌های مقاوم‌سازی مانند الگوریتم‌های پس‌کووانتم و به‌روزرسانی‌های نرم‌افزاری است. این نگرانی‌ها می‌توانند نوسانات قیمتی را تشدید کرده و سرمایه‌گذاران را به بازنگری استراتژی‌های خود وادارند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "امنیت بیت‌کوین",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+    "clean_url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+    "image": "https://s.yimg.com/bo/626fb941-9fae-574e-8d6b-b9006bf9150d_1796270010622.jpg",
+    "timestamp": 1796266928.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c857002d90",
+    "title_fa": "‏EU بررسی Meta را برای کلاهبرداری هوش مصنوعی تشدید کرد",
+    "title_en": "EU Escalates Meta Probe Over AI Scams on Facebook, Instagram",
+    "summary": [
+      "‏اتحادیه اروپا بررسی متا را درباره کلاهبرداری‌های هوش مصنوعی در Facebook و Instagram تشدید کرد.",
+      "‏این اقدام می‌تواند منجر به جریمه‌های سنگین تحت قوانین Digital Services Act شود و بر سهام و هزینه‌های تطبیق متا تاثیر بگذارد.",
+      "‏پروژه‌ بررسی به تبلیغات فریبنده و محتوای Deepfake تولید شده توسط هوش مصنوعی متمرکز است."
+    ],
+    "body_fa": "‏کمیسیون اروپا رسماً بررسی متا را درباره کلاهبرداری‌های هوش مصنوعی در پلتفرم‌های Facebook و Instagram گسترش داد. این تحقیق به تبلیغات فریبنده، پیام‌های تقلبی و محتوای Deepfake تولید شده توسط هوش مصنوعی می‌پردازد که کاربران را هدف می‌گیرد. مقامات اروپایی اعلام کردند که در صورت تأیید تخلفات، می‌توانند جریمه‌های سنگین تحت چارچوب Digital Services Act اعمال کنند. این اقدام می‌تواند هزینه‌های تطبیق متا را افزایش داده و فشار بر قیمت سهام این شرکت را در بازارهای جهانی افزایش دهد. در عین حال، این گام نشان‌دهنده تقویت نظارت اتحادیه اروپا بر استفاده از هوش مصنوعی در شبکه‌های اجتماعی است.",
+    "category": "تکنولوژی",
+    "subcategory": "نظارت بر فناوری",
+    "tag": "Meta",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796266800.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "0f6e03702a",
     "title_fa": "‏میانمار: رهبری با دعوت‌های خارجی، هواپیماها بیمارستان‌ها را نابود می‌کنند",
     "title_en": "Myanmar's ruler is courted abroad. His air force is leveling hospitals at home.",
@@ -85,6 +173,50 @@
     "clean_url": "https://www.reuters.com/world/asia-pacific/myanmars-ruler-is-courted-abroad-his-air-force-is-leveling-hospitals-home-2026-12-03",
     "image": "https://s.yimg.com/bo/2dbf6a58-9e12-5ac2-a5b8-3e8bd2fc9332_1796267662744.jpg",
     "timestamp": 1796265370.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0986bfa875",
+    "title_fa": "‏دولت رمزنگاری کوانتومی را تسریع می‌کند؛ بیت‌کوین به ۵۲٬۰۰۰ دلار افت",
+    "title_en": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes ...",
+    "summary": [
+      "‏قیمت بیت‌کوین به ۵۲٬۰۰۰ دلار کاهش یافت پس از اعلام دولت آمریکا نیاز به رمزنگاری مقاوم به کوانتوم",
+      "‏این فشار باعث شد شرکت‌های بزرگ مانند Hunter Beast و Bit Paynet بخشی از BTC خود را بفروشند",
+      "‏قیمت سقوط ۲ درصدی می‌تواند نوسانات بازار رمزارزها را تشدید کند"
+    ],
+    "body_fa": "‏دولت آمریکا درخواست کرد که سازمان‌ها و شرکت‌ها به‌سرعت به رمزنگاری مقاوم به کوانتوم روی آورند. در همان روز، قیمت بیت‌کوین به ۵۲٬۰۰۰ دلار سقوط کرد، که نزولی حدود ۲ درصدی نسبت به روز قبل بود. این افت همراه با اعلام فروش بخشی از بیت‌کوین توسط شرکت‌های شناخته‌شده‌ای چون Hunter Beast و Bit Paynet بود. این اقدام نشان می‌دهد که نگرانان امنیتی به خطرات احتمالی کوانتومی برای رمزارزها واکنش نشان می‌دهند. تحلیل‌گران پیش‌بینی می‌کنند که فشارهای نظارتی و امنیتی می‌تواند نوسانات کوتاه‌مدت بازار رمزارزها را افزایش دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قیمت بیت‌کوین",
+    "tag": "bitcoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "clean_url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796264820.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "005f0eaee4",
+    "title_fa": "‏تورم ایالات متحده از رشد دستمزدها پیشی گرفت",
+    "title_en": "'Inflation has surpassed wage growth' | The Exchange",
+    "summary": [
+      "‏تورم در آمریکا به سرعت بالاتر از رشد دستمزدها شد",
+      "‏این اختلاف باعث می‌شود احساس بهبود اقتصادی در میان آمریکایی‌ها کمتر شود",
+      "‏اقتصاددانان پیش‌بینی می‌کنند داده‌های اشتغال این هفته نشانگر بازار کار قوی خواهد بود"
+    ],
+    "body_fa": "‏آمارهای اخیر نشان می‌دهند که نرخ تورم در ایالات متحده از سرعت رشد دستمزدها پیشی گرفته است. این وضعیت باعث شده است که حتی با وجود گزارش‌های مثبت درباره بازار کار، بسیاری از آمریکایی‌ها احساس بهبود اقتصادی نکنند. اقتصاددانان Gregory Daco از EY Parthenon و Odeta Kushi از First American به این نکته اشاره کردند که اختلاف بین تورم و دستمزدها می‌تواند فشار خرید مصرف‌کنندگان را افزایش دهد. در همین حال، داده‌های اشتغال که قرار است این هفته منتشر شود، انتظار می‌رود نشانگر یک بازار کار سالم باشد، اما تأثیر آن بر فشارهای قیمتی هنوز نامشخص است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "تورم و دستمزد",
+    "tag": "inflation",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW249201122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW249201122026RP1",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796262900.0,
     "sent_to_telegram": true
   },
   {
@@ -110,6 +242,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "a59ce9325e",
+    "title_fa": "‏شرکت‌های انرژی خلیج برای پوشش ریسک جنگ ایران سرمایه‌گذاری می‌کنند",
+    "title_en": "Gulf energy giants head overseas to hedge Iran war risks",
+    "summary": [
+      "‏شرکت‌های نفت و گاز خلیج فارس سرمایه‌گذاری‌های خارجی خود را سرعت دادند و ذخایر استراتژیک ساختند.",
+      "‏این اقدام نشان می‌دهد که آن‌ها انتظار سال‌ها اختلال در تأمین نفت به‌دلیل جنگ آمریکا‑ایران دارند.",
+      "‏این روند می‌تواند فشار بر قیمت جهانی نفت را افزایش دهد."
+    ],
+    "body_fa": "‏شرکت‌های بزرگ نفت و گاز خلیج فارس، از جمله Saudi Aramco و QatarEnergy ، سرمایه‌گذاری‌های خارجی خود را با سرعت بیشتری پیش می‌برند. همزمان با این حرکت، آن‌ها ذخایر استراتژیک نفت و گاز را در سطوح بالاتری نگه می‌دارند. این تصمیم‌ها نشانگر این است که این شرکت‌ها انتظار دارند جنگ بین ایالات متحده و ایران سال‌ها ادامه یابد و تأمین انرژی جهانی را مختل کند. انتظار می‌رود این روند باعث نوسان بیشتر در بازارهای نفتی و افزایش قیمت‌های بین‌المللی شود. در نهایت، این اقدامات می‌تواند نقش مهمی در شکل‌گیری استراتژی‌های تأمین انرژی سایر کشورها ایفا کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "سرمایه‌گذاری خارجی",
+    "tag": "سرمایه‌گذاری",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-energy-giants-head-overseas-hedge-iran-war-risks-2026-12-03/",
+    "clean_url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-energy-giants-head-overseas-hedge-iran-war-risks-2026-12-03",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796256000.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "407ccaa798",
     "title_fa": "‏سازمان Suncor تولید رکورد 2027 و خرید 12 میلیارد سهام",
     "title_en": "Suncor forecasts near-record 2027 volumes, plans C$12 billion share repurchase",
@@ -129,6 +283,28 @@
     "clean_url": "https://www.reuters.com/business/energy/suncor-forecasts-near-record-2027-volumes-plans-c12-billion-share-repurchase-2026-12-02",
     "image": "https://s.yimg.com/bo/afa2d6bf-b319-5f4e-b352-a314b0c27d18_1793775598634.jpg",
     "timestamp": 1796254570.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ecdbfa2778",
+    "title_fa": "‏قیمت‌نوییدیا در چین به‌دلیل تحریم‌های آمریکا ۵۰٪ جهش یافت",
+    "title_en": "Chinese tech reels amid US chip crackdown",
+    "summary": [
+      "‏قیمت‌نوییدیاهای پیشرفته AI در بازار خاکستری چین تقریباً ۵۰٪ نسبت به چند ماه پیش افزایش یافت",
+      "‏این افزایش ناشی از تشدید محدودیت‌های صادراتی آمریکا و فشار برای یافتن جایگزین‌های داخلی است",
+      "‏UBS پیش‌بینی می‌کند تا ۲۰۲۸، ۹۰٪ پردازنده‌های AI چین را خود تولید خواهد کرد"
+    ],
+    "body_fa": "‏قیمت‌نوییدیاهای پیشرفته هوش مصنوعی در بازار خاکستری چین نزدیک به ۵۰٪ نسبت به چند ماه پیش افزایش پیدا کرده است. این جهش پس از اعمال محدودیت‌های جدید صادراتی آمریکا بر فروش چیپ‌های پیشرفته به چین رخ داده و شرکت‌ها را به جستجوی راه‌حل‌های داخلی واداشته است. مقامات آمریکایی از هلند تا مالزی می‌خواهند روابط تجاری با بخش‌های فناوری و هوش مصنوعی چین را قطع کنند. این فشار می‌تواند به تسریع برنامه‌های خودکفایی چین در زمینه نیمه‌رساناها منجر شود؛ برآورد UBS نشان می‌دهد که سهم پردازنده‌های AI داخلی چین تا سال ۲۰۲۸ به ۹۰٪ خواهد رسید، در حالی که در ۲۰۲۵ تنها ۴۰٪ است. اگرچه این محدودیت‌ها در کوتاه‌مدت بازار را تحت فشار قرار می‌دهند، اما تحلیل‌گران معتقدند چین در درازمدت می‌تواند به استقلال بیشتری در تولید چیپ‌های AI دست یابد.",
+    "category": "تکنولوژی",
+    "subcategory": "چیپ و هوش مصنوعی",
+    "tag": "قیمت‌نوییدیا",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Semafor · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/chinese-tech-reels-amid-us-224310740.html",
+    "clean_url": "https://finance.yahoo.com/technology/ai/articles/chinese-tech-reels-amid-us-224310740.html",
+    "image": "https://media.zenfs.com/en/semafor_310/50cc47b1b77340b8a11e64460bd3fd12.jpg",
+    "timestamp": 1796252525.0,
     "sent_to_telegram": true
   },
   {
@@ -6420,182 +6596,6 @@
     "clean_url": "https://www.businessinsider.com/transferring-student-loans-to-treasury-top-challenge-oig-report-repayment-2026-11",
     "image": "https://i.insider.com/6b046247d6c5d341c9b4c321?width=1200&format=jpeg",
     "timestamp": 1795513200.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "48dc189eaa",
-    "title_fa": "‏استارتاپ Harbinger ۱۰۰ میلیون دلار از بانک Palmer Luckey دریافت کرد",
-    "title_en": "Electric truck startup Harbinger gets financing boost from Palmer Luckey’s bank",
-    "summary": [
-      "‏Harbinger بیش از ۱۰۰ میلیون دلار سرمایه از Erebor Bank و Pinegrove Venture Partners جذب کرد",
-      "‏این سرمایه‌گذاری به رشد خطوط تولید کامیون‌های الکتریکی، وسایل ذخیره‌سازی انرژی و فناوری‌های دفاعی کمک می‌کند",
-      "‏همزمان، Harbinger پیش از این ۲۴۰ میلیون دلار در دور Series D جمع‌آوری کرده بود"
-    ],
-    "body_fa": "‏Harbinger ، استارتاپ لس آنجلس در زمینه کامیون‌های الکتریکی، اعلام کرد که بیش از ۱۰۰ میلیون دلار تأمین مالی جدید دریافت کرده است. این مبلغ شامل یک نوت تبدیل‌پذیر از Pinegrove Venture Partners و بدهی بلندمدت از Erebor Bank است که توسط Palmer Luckey تأسیس شده و تا کنون بیش از یک میلیارد دلار وام داده است. این تأمین مالی تازه تنها سه هفته پس از جمع‌آوری ۲۴۰ میلیون دلار در دور Series D که توسط Tiger Global و دیگر سرمایه‌گذاران رهبری می‌شد، انجام شد. FedEx نیز به عنوان مشتری و سرمایه‌گذار در این دور حضور داشت و سفارش ۲,۰۰۰ کامیون از Harbinger را داشته است. مدیرعامل و هم‌بنیانگذار John Harris گفت برای مقیاس‌پذیری شرکت‌های صنعتی نیاز به ترکیبی از بدهی و سهام است و این مدل مالی به تولید سریع‌تر کمک می‌کند. Palmer Luckey افزود که بانک Erebor به‌دنبال حمایت از شرکت‌های فناوری‌محور آمریکایی است تا شغل‌های داخلی ایجاد شود. این گام می‌تواند به تسریع توسعه فناوری‌های حمل‌ونقل الکتریکی و ذخیره‌سازی انرژی در ایالات متحده منجر شود.",
-    "category": "تکنولوژی",
-    "subcategory": "مالی استارتاپ",
-    "tag": "Harbinger",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/electric-truck-startup-harbinger-gets-financing-boost-from-palmer-luckeys-bank/",
-    "clean_url": "https://techcrunch.com/2026/11/24/electric-truck-startup-harbinger-gets-financing-boost-from-palmer-luckeys-bank",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/harbinger.jpeg?resize=1200,799",
-    "timestamp": 1795512540.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "31bde7b6ca",
-    "title_fa": "‏پلتفرم Tidal تولید موسیقی هوش مصنوعی را ممنوع می‌کند",
-    "title_en": "Tidal will start banning AI-generated music next month",
-    "summary": [
-      "‏Tidal از 9 دسامبر آهنگ‌های تولید شده توسط هوش مصنوعی را حذف و پذیرش آن‌ها را متوقف می‌کند.",
-      "‏این اقدام به دلیل اینکه 43 ٪ آهنگ‌های جدید در 90 روز گذشته هوش مصنوعی بوده و به هنرمندان و حق‌الزحمه‌ها آسیب می‌زند، مهم است.",
-      "‏Tidal روزانه حدود 80,000 تا 85,000 آهنگ AI را رد خواهد کرد و 29 میلیون آهنگ موجود را پاک می‌کند."
-    ],
-    "body_fa": "‏Tidal تصمیم گرفته از 9 دسامبر تمام آهنگ‌های تولید شده به‌صورت کامل توسط هوش مصنوعی را از کتابخانه‌اش حذف کند. این سیاست منجر به پاک‌سازی حدود 29 میلیون آهنگ AI و رد روزانه 80,000 تا 85,000 اثر می‌شود. شرکت اعلام کرد که در 90 روز گذشته 43 درصد آهنگ‌های بارگذاری شده توسط هوش مصنوعی بوده‌اند. بر اساس آمار، 96 درصد این آهنگ‌ها هیچ پخش یا درآمدی ندارند، که برای هنرمندان و ناشران مضر است. Tidal از ابزار تشخیص Ircam Amplify و بررسی متادیتا برای رد ارسال‌کنندگان استفاده می‌کند، اما آهنگ‌های ترکیبی با کمک AI را ممنوع نمی‌داند. این گام پس از اقدامات مشابه Bandcamp ، Spotify و YouTube در برچسب‌گذاری و حذف آهنگ‌های AI انجام می‌شود و می‌تواند روند توزیع حق‌الزحمه‌ها را به نفع خالقان واقعی تغییر دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "پلتفرم استریم موسیقی",
-    "tag": "موسیقی‌AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "clean_url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "timestamp": 1795511820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1bf9952f91",
-    "title_fa": "‏ساعت شمارش معکوس عرضه عمومی OpenAI به سرعت می‌تپد",
-    "title_en": "OpenAI’s IPO Countdown Clock Is Ticking",
-    "summary": [
-      "‏OpenAI نزدیک به عرضه عمومی اولیه (IPO) خود است و زمان‌بندی آن به سرعت در حال نزدیک شدن است",
-      "‏این IPO می‌تواند بازار هوش مصنوعی و سرمایه‌گذاری‌های فناوری را به‌طور قابل‌توجهی تحت تأثیر قرار دهد",
-      "‏در همین حال، جنسن هوانگ به صحنه بازگشت و Anthropic به سمت سودآوری پیش می‌رود"
-    ],
-    "body_fa": "‏OpenAI اعلام کرده است که زمان عرضه عمومی اولیه‌اش (IPO) به زودی فرا می‌رسد و ساعت شمارش معکوس به سرعت در حال پیشروی است. این حرکت می‌تواند ارزش‌گذاری شرکت‌های هوش مصنوعی را بازنگری کند و سرمایه‌گذاران بزرگ را به سمت این بخش سوق دهد. در کنار این خبر، جنسن هوانگ، بنیان‌گذار و مدیرعامل Nvidia ، پس از مدتی غیبت به عرصه فناوری بازگشته و حضورش در کنفرانس‌های بین‌المللی مورد توجه قرار گرفته است. همچنین شرکت Anthropic ، رقیب OpenAI ، گام‌های مهمی در جهت رسیدن به سودآوری برداشته و گزارش‌های مالی مثبت منتشر کرده است. ترکیب این سه رویداد نشان‌دهنده رشد سریع و رقابتی در حوزه هوش مصنوعی است که می‌تواند تأثیرات گسترده‌ای بر بازارهای مالی داشته باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "شرکت‌های فناوری",
-    "tag": "OpenAI",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/tech/ai/openais-ipo-countdown-clock-is-ticking-7e12436c",
-    "clean_url": "https://www.wsj.com/tech/ai/openais-ipo-countdown-clock-is-ticking-7e12436c",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795510800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2ee5f81065",
-    "title_fa": "‏آمریکا قصد دارد تا سه‌شنبه تعرفه‌های جدید بر چین و کالاهای اتحادیه اروپا اعمال کند",
-    "title_en": "US Readies Tariff Hike on China, EU Goods as Soon as Tuesday",
-    "summary": [
-      "‏به گزارش Bloomberg ، ایالات متحده در حال آماده‌سازی افزایش تعرفه بر کالاهای چینی و اروپایی است.",
-      "‏این اقدام می‌تواند تنش‌های تجاری را تشدید کرده و بر جریان‌های تجاری جهانی تأثیر بگذارد.",
-      "‏تاریخ دقیق اجرای طرح هنوز مشخص نیست."
-    ],
-    "body_fa": "‏بلومبرگ اعلام کرد که دولت آمریکا در حال برنامه‌ریزی برای اعمال تعرفه‌های بالاتر بر واردات از چین و کالاهای اتحادیه اروپا است و این اقدام می‌تواند تا سه‌شنبه اجرا شود. افزایش تعرفه‌ها هدف فشار بر رقبا و حمایت از صنایع داخلی است، اما ممکن است به واکنش‌های متقابل از سوی چین و اروپا منجر شود و فشار بر زنجیره‌های تأمین جهانی را افزایش دهد. هنوز جزئیات دقیق نرخ‌های جدید و کالاهای هدف مشخص نشده است، اما این خبر نشان‌دهنده تشدید تنش‌های تجاری بین ایالات متحده و دو اقتصاد بزرگ است.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "سیاست تجاری",
-    "tag": "tariff",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-24/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-24/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795508160.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "61c49e4b57",
-    "title_fa": "‏کنگره دموکرات‌ها به بررسی سرمایه‌گذاری‌های Trump Jr. می‌پردازد",
-    "title_en": "House Democrats investigate Trump Jr.'s firm and related companies",
-    "summary": [
-      "‏دموکرات‌های مجلس نمایندگان آمریکا به شرکت سرمایه‌گذاری 1789 Capital و شرکت‌های مرتبط با Donald Trump Jr. نامه‌ای ارسال کردند.",
-      "‏این اقدام نشان‌دهندهٔ نگرانی کنگره دربارهٔ سرمایه‌گذاری‌های احتمالی است که ممکن است منافع سیاسی را تحت تأثیر قرار دهد.",
-      "‏Polymarket ، Juul و دیگر شرکت‌های مرتبط نیز در این بررسی گنجانده شدند."
-    ],
-    "body_fa": "‏کنگره دموکرات‌ها در ایالات متحده نامه‌هایی به Polymarket ، Juul و سایر شرکت‌های مرتبط با شرکت سرمایه‌گذاری 1789 Capital که توسط Donald Trump Jr. تأسیس شده است، ارسال کردند. این نامه‌ها درخواست اطلاعات دربارهٔ سرمایه‌گذاری‌ها و روابط تجاری این شرکت‌ها با فرزند رئیس‌جمهور پیشین می‌کند. کنگره به دنبال بررسی این است که آیا این سرمایه‌گذاری‌ها می‌توانند منافع سیاسی یا تضاد منافع ایجاد کنند. تحقیقات قبلی نشان داده بود که Trump Jr. در حوزهٔ سرمایه‌گذاری خطرپذیر فعال است و برخی از شرکت‌های فناوری و سیگار الکترونیکی را تحت پوشش خود دارد. در صورت کشف تخلفات، ممکن است اقدامات قانونی یا نظارتی بیشتری علیه این شرکت‌ها اتخاذ شود.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "تحقیقات کنگره",
-    "tag": "TrumpJr",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/house-democrats-investigate-trump-jrs-firm-related-companies-2026-11-24/",
-    "clean_url": "https://www.reuters.com/legal/government/house-democrats-investigate-trump-jrs-firm-related-companies-2026-11-24",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795506960.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2d7f5ef9d0",
-    "title_fa": "‏اعتماد مصرف‌کنندگان پس از پیروزی دمکرات‌ها در میانه‌دوره افزایش یافت",
-    "title_en": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-    "summary": [
-      "‏شاخص اعتماد مصرف‌کنندگان در نوامبر به 103.3 رسید، 11.4 امتیاز از اکتبر بالا رفت.",
-      "‏این افزایش پس از پیروزی دمکرات‌ها در انتخابات میانه‌دوره رخ داد و نشانگر بهبود انتظارات اقتصادی است.",
-      "‏با این حال، انتظارات تورم برای سال آینده هنوز 5.7 ٪ است."
-    ],
-    "body_fa": "‏Conference Board در روز سه‌شنبه نتایج نظرسنجی خود را منتشر کرد که نشان می‌دهد شاخص اعتماد مصرف‌کنندگان در نوامبر به 103.3 رسید و 11.4 امتیاز نسبت به اکتبر افزایش یافت، پیش‌بینی Dow Jones که 92.2 بود را به‌مرورده کرد. این بهبود به ویژه پس از پیروزی دمکرات‌ها در انتخابات میانه‌دوره مشاهده شد و حس امید به بهبود بازار کار را در میان آمریکایی‌ها تقویت کرد. با این حال، مصرف‌کنندگان همچنان نگران هزینه‌های بالای زندگی هستند؛ انتظارات تورم برای 12 ماه آینده 5.7 ٪ باقی مانده است. نظرسنجی نشان داد که درصد افراد که شغل «پربازار» می‌دانند به 30.8 ٪ افزایش یافت، در حالی که افرادی که شغل «سخت‌دست» می‌دانند به 18.4 ٪ کاهش یافت. فدرال‌رزرو در دو هفته آینده احتمالاً نرخ بهره پایه را به‌صورت یک‌چهارم درصدی افزایش خواهد داد. این داده‌ها می‌تواند تصمیم‌گیری‌های سیاست‌گذاری پولی و واکنش‌های بازارهای مالی را تحت تأثیر قرار دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "اعتماد مصرف‌کننده",
-    "tag": "اعتماد",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-    "clean_url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108415078-1792082627963-gettyimages-2297167568-_dsc4023.jpeg?v=1792082682&w=1920&h=1080",
-    "timestamp": 1795506060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "af380e169c",
-    "title_fa": "‏ETF های بیت‌کوین 570 میلیون دلار خروج خالص داشتند",
-    "title_en": "Bitcoin ETFs see another $570 million in net outflows as November total nears $5 billion and BTC dips below $60K",
-    "summary": [
-      "‏در روز دوشنبه، ETF های اسپات بیت‌کوین در آمریکا بیش از 570 میلیون دلار خروج خالص ثبت کردند.",
-      "‏این خروج‌ها همزمان با سقوط قیمت بیت‌کوین زیر 60,000 دلار پس از رونق ناشی از Nvidia رخ داد.",
-      "‏در مجموع، خروج‌های نوامبر به حدود 5 میلیارد دلار می‌رسد."
-    ],
-    "body_fa": "‏امروز، ETF های اسپات بیت‌کوین در ایالات متحده بیش از 570 میلیون دلار خروج خالص تجربه کردند. این رقم، بخش عمده‌ای از خروج‌های کل نوامبر است که به حدود 5 میلیارد دلار می‌رسد. قیمت بیت‌کوین هم پس از رشد قوی به‌دلیل انتظارات مثبت از Nvidia ، به زیر 60,000 دلار سقوط کرد. سرمایه‌گذاران به‌نظر می‌رسد به‌دنبال کاهش شتاب بازار و نگرانی‌های مرتبط با ارزیابی‌های فناوری‌های هوش مصنوعی، سرمایه خود را از ETF ها خارج کرده‌اند. این جریان خروج می‌تواند فشار فروش بیشتری بر قیمت بیت‌کوین ایجاد کند و نشان‌دهندهٔ نوسان‌پذیری بالای دارایی دیجیتال در مواجهه با اخبار فناوری است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "جریان خروج ETF",
-    "tag": "Bitcoin",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/markets/2026-11-24-bitcoin-etfs-another-570-million-net-outflows-november-total-nears-5-billion-btc-dips-below-60k-445548",
-    "clean_url": "https://www.theblock.co/news/markets/2026-11-24-bitcoin-etfs-another-570-million-net-outflows-november-total-nears-5-billion-btc-dips-below-60k-445548",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795500000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "25aa3a7f9c",
-    "title_fa": "‏کیف پول Ansem هک شد؛ ۲ میلیون دلار از دست",
-    "title_en": "Crypto trader Ansem says his wallet was hacked as $2 million in memecoins were sold",
-    "summary": [
-      "‏تجارت‌گر کریپتو Ansem اعلام کرد که کیف پولش در پلتفرم Bullpen هک شده و حدود ۲ میلیون دلار از توکن‌های meme فروخته شد.",
-      "‏این هک نشان‌دهنده خطرات امنیتی در استفاده از کلیدهای خصوصی وارد شده به ترمینال‌های معاملاتی است.",
-      "‏Ansem به فدراسیون Bullpen اطلاع داد و تحقیقات را طلب کرد."
-    ],
-    "body_fa": "‏Ansem ، یکی از بنیان‌گذاران ترمینال معاملاتی Bullpen ، اعلام کرد کیف پولش هک شده است. هکرها با دسترسی به کلید خصوصی که به این پلتفرم وارد شده بود، حدود ۲ میلیون دلار از توکن‌های meme را فروختند. این سرقت باعث شد تا موجودی او به‌سرعت خالی شود و او خسارت سنگینی را تجربه کند. Ansem به تیم Bullpen و مقامات مربوطه اطلاع داد و خواستار بررسی کامل این نفوذ شد. این حادثه نشان می‌دهد که حتی کاربران حرفه‌ای نیز در معرض خطرات امنیتی در فضای کریپتو هستند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "هک کیف پول",
-    "tag": "هک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered",
-    "clean_url": "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795495620.0,
     "sent_to_telegram": true
   }
 ]
