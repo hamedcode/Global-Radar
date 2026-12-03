@@ -1,5 +1,71 @@
 [
   {
+    "id": "174ee5cd38",
+    "title_fa": "‏گروه‌های هواپیمایی از کنگره خواستند از تعطیلی سوم دولت جلوگیری",
+    "title_en": "Aviation groups call lawmakers to avoid third partial government shutdown",
+    "summary": [
+      "‏گروه‌های هواپیمایی آمریکا از کنگره خواستند تا از تعطیلی سوم جزئی دولت جلوگیری شود",
+      "‏آنها می‌گویند تعطیلی می‌تواند پروازها، هزینه‌های شرکت‌ها و اقتصاد سفر را به شدت آسیب برساند",
+      "‏این فشارها در حالی است که مذاکرات بودجه هنوز به توافق نرسیده"
+    ],
+    "body_fa": "‏گروه‌های هواپیمایی آمریکا، از جمله انجمن هواپیمایی ایالات متحده (Airlines for America) و اتحادیه‌های کارگری، روز پنجشنبه از کنگره خواستند تا از وقوع تعطیلی سوم جزئی دولت جلوگیری کنند. آنها هشدار دادند که تعطیلی می‌تواند پروازهای داخلی و بین‌المللی را مختل کرده، خدمات کنترل ترافیک هوایی و امنیت فرودگاه‌ها را متوقف سازد. علاوه بر این، بسته شدن نهادهای دولتی می‌تواند به شرکت‌های هواپیمایی خساراتی بالغ بر چند میلیارد دلار وارد کند و بلیط‌های مسافران را تحت فشار قرار دهد. گروه‌ها تأکید کردند مذاکرات بودجه هنوز به توافق نرسیده و زمان برای یافتن راه‌حل محدود است. آنها از قانونگذاران می‌خواهند تا یک قانون موقت یا توافق مالی سریع اتخاذ کنند تا عملیات هواپیمایی بدون وقفه ادامه یابد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "حمل و نقل هوایی",
+    "tag": "shutdown",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/aviation-groups-call-lawmakers-avoid-third-partial-government-shutdown-2026-12-03/",
+    "clean_url": "https://www.reuters.com/world/aviation-groups-call-lawmakers-avoid-third-partial-government-shutdown-2026-12-03",
+    "image": "https://s.yimg.com/bo/8e48a005-84a0-52f7-98c8-f00a25b4a121_1796310635569.jpg",
+    "timestamp": 1796310411.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "223519d6b4",
+    "title_fa": "‏متا Muse Charm را به‌قیمت ۲۹۹ دلار عرضه کرد",
+    "title_en": "Meta starts selling $299 Muse Charm AI device",
+    "summary": [
+      "‏متا روز پنج‌شنبه دستگاه جیب‌پیکری Muse Charm را به قیمت ۲۹۹ دلار به فروش گذاشت.",
+      "‏این دستگاه برای دسترسی سریع به هوش مصنوعی Muse طراحی شده و می‌تواند تعامل صوتی و متنی را در هر مکان فراهم کند.",
+      "‏قیمت‌گذاری در حدود ۳۰۰ دلار نشان‌دهنده هدف متا برای ورود به بازار دستگاه‌های هوش مصنوعی مصرفی است."
+    ],
+    "body_fa": "‏متا پلتفرمز روز پنج‌شنبه اعلام کرد که دستگاه جیب‌پیکری Muse Charm را به قیمت ۲۹۹ دلار به فروش می‌رساند. Muse Charm یک دستگاه کوچک است که به کاربران امکان می‌دهد با هوش مصنوعی Muse به‌صورت صوتی یا متنی در هر زمان و مکانی تعامل داشته باشند. این محصول بخشی از استراتژی مارک زاکربرگ برای گسترش خدمات هوش مصنوعی شرکت و ورود به بازار سخت‌افزارهای مصرفی است. قیمت ۲۹۹ دلار، که نزدیک به ۳۰۰ دلار است، نشان می‌دهد متا می‌خواهد این فناوری را برای مصرف‌کنندگان عادی قابل دسترس کند. انتظار می‌رود Muse Charm رقابت شدیدی با دستگاه‌های مشابه مانند Amazon Astro یا Google Nest داشته باشد و می‌تواند نقش مهمی در پذیرش گسترده‌تر هوش مصنوعی داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "دستگاه هوش مصنوعی",
+    "tag": "Muse",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+    "clean_url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03",
+    "image": "https://s.yimg.com/bo/b0feb05f-09a4-5824-819e-603cced7d9b3_1796311197177.jpg",
+    "timestamp": 1796310411.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0093cbdb3e",
+    "title_fa": "‏Core & Main برای ۲٫۰۵ میلیارد دلار هارینگتون را خریداری کرد",
+    "title_en": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+    "summary": [
+      "‏Core & Main اعلام کرد هارینگتون پروسس سولوشنز را به قیمت ۲٫۰۵ میلیارد دلار خریداری می‌کند",
+      "‏این خرید توانمندی‌های شرکت در زیرساخت‌های آب و فاضلاب را گسترش می‌دهد",
+      "‏معامله می‌تواند حضور Core & Main را در بازارهای صنعتی تقویت کند"
+    ],
+    "body_fa": "‏Core & Main شرکت آمریکایی خدمات زیرساخت‌های آب است که برای گسترش دامنه فعالیت‌های خود به‌دنبال خرید Harrington Process Solutions می‌رود. Harrington Process Solutions ارائه‌دهنده راه‌حل‌های پردازش صنعتی و آب است و این معامله با ارزش ۲٫۰۵ میلیارد دلار انجام می‌شود. هدف اصلی این ادغام تقویت توانمندی‌های Core & Main در پوشش زیرساخت‌های داخل ساختمان‌ها و صنایع مختلف است. ترکیب دو شرکت می‌تواند به ارائه خدمات یکپارچه و مقیاس‌پذیر به مشتریان منجر شود و انتظار می‌رود در سال مالی آینده تأثیر مثبت بر درآمد داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "ادغام و تملک",
+    "tag": "خرید",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c",
+    "clean_url": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c",
+    "image": "https://s.yimg.com/bo/9cec53cb-5c8a-55b8-b9b4-ffb7719710e0_1796309221631.jpg",
+    "timestamp": 1796303211.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "36e2d88e75",
     "title_fa": "‏سیتی‌گروپ پیش‌بینی می‌کند S&P 500 تا 2027 به 8,300 برسد",
     "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
@@ -44,6 +110,138 @@
     "sent_to_telegram": true
   },
   {
+    "id": "039d76eaab",
+    "title_fa": "‏سقوط VIX نشانگر صعود بزرگ سهام می‌شود",
+    "title_en": "A Wall Street bull says the collapse in the stock market’s fear gauge points to a major rally ahead",
+    "summary": [
+      "‏شاخص VIX پس از صعود به 40 به حدود 20 افتاد",
+      "‏تحلیل‌گران می‌گویند این سقوط سیگنال rally بزرگ در بازار سهام است",
+      "‏S&P 500 از پایین 20 نوامبر 7 ٪ بازگشت داشته و نسبت پوت‌ها به کال‌ها در حال کاهش است"
+    ],
+    "body_fa": "‏شاخص نوسان بازار سهام آمریکا (VIX) پس از رسیدن به 40 ، به حدود 20 کاهش یافت. این کاهش تاریخی تنها دومین بار است که VIX در شش روز معاملاتی این‌چنین سقوط کرده است. تام لی، سرپرست تحقیقات Fundstrat ، بر این باور است که چنین افتی معمولاً پیش از شروع یک صعود قوی در سهام رخ می‌دهد. او اشاره کرد که در دوره‌های مشابه، پس از کاهش VIX به زیر 30 ، شاخص S&P 500 به‌طور متوسط 10 ٪ بازده در شش ماه آینده داشته است. در حال حاضر S&P 500 از پایین 20 نوامبر 7 ٪ بازگشت داشته و نسبت پوت‌های نزولی به کال‌های صعودی در حال کاهش است. لی پیش‌بینی کرده که سال آینده این شاخص می‌تواند به‌سوی سطوح بالاتر حرکت کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "شاخص نوسان",
+    "tag": "VIX",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Business Insider",
+    "url": "https://www.businessinsider.com/vix-stock-market-signal-rally-prediction-fundstrat-2026-12",
+    "clean_url": "https://www.businessinsider.com/vix-stock-market-signal-rally-prediction-fundstrat-2026-12",
+    "image": "https://i.insider.com/6b116aec9a499489f178c6f7?width=1200&format=jpeg",
+    "timestamp": 1796283600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "37219ac8ab",
+    "title_fa": "‏صادرات ترکیه به اسرائیل ۲۰۲۶ به ۹۵۰ میلیون دلار رسید",
+    "title_en": "Despite years of condemning Israel over Gaza, Iran and Somaliland, Turkey’s exports to the country surge to $950 million in 2026",
+    "summary": [
+      "‏صادرات ترکیه به اسرائیل از ژانویه تا اکتبر ۲۰۲۶ به ۹۵۰ میلیون دلار رسید.",
+      "‏این رشد ۲۵٪ نشان می‌دهد که روابط تجاری با وجود تنش‌های سیاسی همچنان تقویت می‌شود.",
+      "‏محصولات اصلی شامل آهن و فولاد بوده و ارزش کل ممکن است تا 1.9 میلیارد دلار برسد."
+    ],
+    "body_fa": "‏از ژانویه تا اکتبر ۲۰۲۶، واردات اسرائیل از ترکیه به 950 میلیون دلار رسید، که نسبت به دوره مشابه سال 2025 حدود 25 ٪ افزایش داشته است. مقامات گمرکی اسرائیل حتی برآورد می‌کنند که ارزش کل کالاهای ترکی به‌خصوص از طریق مسیرهای واسطه‌ای می‌تواند به 1.9 میلیارد دلار برسد. بیشترین سهم این رشد را محصولات آهن و فولاد به‌دست آورده‌اند که واردات آن‌ها 132 ٪ افزایش یافته و حدود 430 میلیون دلار ارزش دارد. این روند نشان می‌دهد که علیرغم تنش‌های سیاسی ناشی از مناقشات غزه، ایران و شناخت استقلال صومالی‌لند، روابط تجاری دو کشور همچنان در حال گسترش است. ترکیه همچنان مسیر مهمی برای تأمین انرژی اسرائیل محسوب می‌شود و این جدایی بین دیپلماسی و تجارت می‌تواند تأثیرات اقتصادی منطقه‌ای داشته باشد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت دو جانبه",
+    "tag": "ترکیه-اسرائیل",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Business Insider Africa",
+    "url": "https://africa.businessinsider.com/local/markets/despite-years-of-condemning-israel-over-gaza-iran-and-somaliland-turkeys-exports-to/lmpmzrv",
+    "clean_url": "https://africa.businessinsider.com/local/markets/despite-years-of-condemning-israel-over-gaza-iran-and-somaliland-turkeys-exports-to/lmpmzrv",
+    "image": "https://ocdn.eu/pulscms-transforms/1/rEJktkpTURBXy9mYmM4M2NhYjhkN2JmMDJkNmYwYWRjOTYyZWE1MmUxMi5qcGeSlQMAzETNDL7NBy2TBc0EsM0Cdg",
+    "timestamp": 1796282940.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c612408431",
+    "title_fa": "‏جنسن هوانگ در جلسه کمیته بانکی سنا گواهی داد",
+    "title_en": "Senate Banking Chair Scott opens Jensen Huang hearing: Allegiance to this country is not negotiable",
+    "summary": [
+      "‏مدیرعامل Nvidia ، جنسین هوانگ، پس از بازگشت به سمت CEO ، پیش‌روی کمیته بانکی سنا گواهی داد.",
+      "‏حضور او به دلیل نگرانی‌های ملی‌گرایانه درباره وفاداری شرکت به ایالات متحده است.",
+      "‏کمیته بر اهمیت عدم مذاکره در مورد وفاداری به کشور تأکید کرد."
+    ],
+    "body_fa": "‏جنسین هوانگ، مدیرعامل بازنشسته شده Nvidia ، امروز در جلسه کمیته بانکی سنا به شهادت پرداخت. کمیته، به رهبری رئیس خود، به بررسی نگرانی‌های امنیت ملی درباره فناوری‌های هوش مصنوعی و چیپ‌های پیشرفته Nvidia پرداخت. در حین جلسه، هوانگ تأکید کرد که وفاداری شرکت به ایالات متحده غیرقابل مذاکره است و هیچ‌گونه تعهدی به کشورهای دیگر ندارد. این اظهار نظر در پس زمینه‌ی فشارهای فدرال رزرو و دولت آمریکا برای محدود کردن صادرات فناوری‌های حساس به چین مطرح شد. تحلیل‌گران بر این باورند که شهادت هوانگ می‌تواند مسیر قوانین جدید صادراتی و سرمایه‌گذاری در حوزه هوش مصنوعی را شکل دهد. در عین حال، این جلسه نشان می‌دهد که دولت آمریکا به شدت به ریسک‌های ژئوپلیتیک مرتبط با فناوری‌های پیشرفته حساس است.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین فناوری",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/video/2026/12/03/senate-banking-chair-scott-opens-jensen-huang-hearing-allegiance-to-this-country-is-not-negotiable.html",
+    "clean_url": "https://www.cnbc.com/video/2026/12/03/senate-banking-chair-scott-opens-jensen-huang-hearing-allegiance-to-this-country-is-not-negotiable.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108563544-17963105011796310497-50014271310-1080pnbcnews.jpg?v=1796310499&w=1920&h=1080",
+    "timestamp": 1796282040.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7b83ded984",
+    "title_fa": "‏رئیس IT ریکسبانک در تحقیق فساد به سفرهای خارجی هدف شد",
+    "title_en": "Riksbank’s IT Chief Targeted in Graft Probe Over Foreign Trips",
+    "summary": [
+      "‏رئیس فناوری اطلاعات ریکسبانک به دلیل سفرهای خارجی تحت بررسی فساد قرار گرفت.",
+      "‏این موضوع می‌تواند به اعتبار بانک مرکزی سوئد و سیاست‌های پولی آن آسیب بزند.",
+      "‏پروژهٔ تحقیق توسط مقامات نظارتی سوئد انجام می‌شود."
+    ],
+    "body_fa": "‏رئیس فناوری اطلاعات ریکسبانک در حال حاضر مورد بررسی مقامات نظارتی سوئد به دلیل ادعای فساد مرتبط با سفرهای خارجی است. مقامات مالی سوئد (Ekobrottsmyndigheten) اعلام کردند که احتمال سوءاستفاده از منابع عمومی برای این سفرها وجود دارد. این تحقیق می‌تواند به اعتبار بانک مرکزی سوئد ضربه بزند و نگرانی‌هایی درباره شفافیت مدیریت داخلی ایجاد کند. اگر نتایج منفی باشد، ممکن است فشار بر سیاست‌گذاران پولی برای حفظ استقلال و اعتماد عمومی افزایش یابد. در حال حاضر هیچ اظهاری رسمی از ریکسبانک یا رئیس IT در خصوص این موضوع منتشر نشده است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بانک مرکزی",
+    "tag": "Riksbank",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/riksbank-s-it-chief-targeted-in-graft-probe-over-foreign-trips",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-03/riksbank-s-it-chief-targeted-in-graft-probe-over-foreign-trips",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796279940.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1393687e94",
+    "title_fa": "‏سهام امنیت سایبری پس از هشدار NSA AI رشد یافت",
+    "title_en": "Cybersecurity stocks surge after Big Tech and the NSA warn about AI cracking encryption",
+    "summary": [
+      "‏سهام شرکت‌های امنیت سایبری چون Cloudflare ، Palo Alto Networks و CrowdStrike پس از هشدار NSA و شرکت‌های فناوری، بیش از 10 ٪ رشد کرد.",
+      "‏هشدار بر این بود که هوش مصنوعی پیشرفته می‌تواند الگوریتم‌های رمزنگاری را بشکند و سازمان‌ها باید استانداردهای پساکوانتومی را زودتر پیاده کنند.",
+      "‏Cloudflare برنامه‌اش برای پیاده‌سازی رمزنگاری پساکوانتومی را از 2029 به سال آینده شتاب داد."
+    ],
+    "body_fa": "‏آژانس امنیت ملی (NSA) و چندین نهاد سایبری در بیانیه‌ای مشترک هشدار دادند که پیشرفت‌های اخیر هوش مصنوعی می‌تواند توانایی حل مسائل ریاضی پیچیده را داشته باشد و در آینده ممکن است الگوریتم‌های رمزنگاری را بشکند. این هشدار باعث شد سهام شرکت‌های بزرگ امنیت سایبری چون Cloudflare ، Palo Alto Networks ، CrowdStrike و Fortinet در روز بعد بیش از 10 ٪ افزایش یابد. اگرچه مقامات می‌گویند تهدید فوری نیست، اما توصیه می‌شود سازمان‌ها هم‌اکنون به ارتقاء استانداردهای رمزنگاری، به‌ویژه رمزنگاری پساکوانتومی، بپردازند. Cloudflare اعلام کرد برنامه‌اش برای تکمیل رمزنگاری پساکوانتومی را از سال 2029 به سال آینده پیش‌برده است. در همین روز، شرکت‌های فناوری بزرگ شامل Amazon ، Anthropic ، Apple ، Google ، Microsoft ، OpenAI و Oracle نیز بیانیه‌ای مشترک منتشر کردند و حمایت خود را از پذیرش سریع‌تر این استانداردها اعلام کردند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "رمزنگاری",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/cybersecurity-stocks-surge-after-nsas-encryption-warning-2026-12",
+    "clean_url": "https://www.businessinsider.com/cybersecurity-stocks-surge-after-nsas-encryption-warning-2026-12",
+    "image": "https://i.insider.com/6b116a37adbac2df3cb7688f?width=1200&format=jpeg",
+    "timestamp": 1796278080.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "22ea140283",
+    "title_fa": "‏شرکت Flo با خرید Elektra Health به تل‌هلت می‌پیوندد",
+    "title_en": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+    "summary": [
+      "‏Flo اپلیکیشن پیگیری قاعدگی، با راه‌اندازی Flo Clinic و خرید Elektra Health وارد تل‌هلت شد.",
+      "‏این حرکت به کاربران بالای 18 سال در آمریکا امکان دریافت مشاوره و درمان آنلاین در دوران پری‌منوپاز را می‌دهد.",
+      "‏شرکت قصد دارد خدمات را به حوزه‌های هورمونی و سلامت کلی نیز گسترش دهد."
+    ],
+    "body_fa": "‏شرکت Flo که تا به حال به‌عنوان اپلیکیشن پیگیری قاعدگی شناخته می‌شد، با راه‌اندازی Flo Clinic وارد حوزه تل‌هلت شد. برای این منظور، Elektra Health را خریداری کرد؛ جزئیات مالی معامله اعلام نشده است. Flo Clinic در اوایل 2027 برای کاربران آمریکایی بالای 18 سال فعال می‌شود و خدمات اولیه‌اش درمان پری‌منوپاز است. شرکت برنامه دارد پس از آن به حوزه‌های هورمونی و سلامت کلی گسترش یابد و گزینه‌های اشتراک و پرداخت تک‌بار را ارائه دهد. همچنین یک برنامه آزمایشی با Hello Alpha برای ارائه برنامه درمانی شخصی‌سازی‌شده در 24 ساعت راه‌اندازی شده است. این گسترش می‌تواند منبع درآمد جدیدی برای Flo ایجاد کند و فاصله مراقبت‌های بهداشتی زنان را کاهش دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "سلامت دیجیتال",
+    "tag": "Flo",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+    "clean_url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Copy-of-Flo-App-3.jpg?resize=1200,800",
+    "timestamp": 1796277600.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "0444fcf92f",
     "title_fa": "‏قیمت طلا پایین؛ عرضه پول افزایشی فرصت‌های Newmont و AgnicoEagle",
     "title_en": "Newmont, Lahontan Gold, Agnico Eagle – gold price at a low and rising money supply create opportunities",
@@ -63,6 +261,28 @@
     "clean_url": "https://www.msn.com/en-ca/news/other/newmont-lahontan-gold-agnico-eagle-gold-price-at-a-low-and-rising-money-supply-create-opportunities/ar-AA2iLibM",
     "image": "https://www.bing.com/th?id=ONUT.SVG8Og70q1YUSujkR3xN5w",
     "timestamp": 1796276509.4650924,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0b993a6a34",
+    "title_fa": "‏پتروشیمی NIS صربستان برای تمدید معافیت تحریم آمریکا درخواست داد",
+    "title_en": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
+    "summary": [
+      "‏پتروشیمی NIS صربستان برای تمدید معافیت تحریم آمریکا درخواست جدیدی داد",
+      "‏اگر تمدید شود، 80 ٪ بنزین و دیزل و بیش از 90 ٪ سوخت جت سرزمین را تأمین می‌کند",
+      "‏MOL گروه مجارستانی قصد خرید سهام روسی را دارد تا مالکیت را تغییر دهد"
+    ],
+    "body_fa": "‏پتروشیمی Naftna Industrija Srbije (NIS) که بیش از نیمه سهام آن متعلق به شرکت‌های دولتی روسی است، درخواست تمدید مجوز تحریمی از OFAC آمریکا را ارائه داد. مجوز فعلی در 11 دسامبر منقضی می‌شود و بدون تمدید، عملیات پالایشگاه در پانچوو که حدود 80 ٪ بنزین و دیزل و بیش از 90 ٪ سوخت جت صربستان را تأمین می‌کند، متوقف می‌شود. آمریکا پیش از این چندین بار معافیت را تمدید کرده اما در پایان سال گذشته درخواست تمدید رد شد و پالایشگاه برای هفته‌ها بسته شد. شرکت مجارستانی MOL در حال مذاکره برای خرید 56 ٪ سهام روسی است و اگر موفق شود، مالکیت اصلی پالایشگاه به دست این گروه خواهد آمد. تکمیل این معامله نیاز به تأییدهای نظارتی دارد و می‌تواند نقش مهمی در تأمین انرژی صربستان و کاهش نفوذ روسیه در بالکان ایفا کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "صنعت نفت",
+    "tag": "تحریم",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
+    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_20razylkio.jpg",
+    "timestamp": 1796275800.0,
     "sent_to_telegram": true
   },
   {
@@ -110,6 +330,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "95cd431750",
+    "title_fa": "‏GTA 6 بازیکنان را جذب کرد؛ بازی‌های دیگر ۲۵‑۳۸٪ افت داشتند",
+    "title_en": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+    "summary": [
+      "‏پس از عرضه GTA 6 ، تعداد بازیکنان سایر عناوین 38 ٪ در پلی‌استیشن و 25 ٪ در ایکس‌باکس کاهش یافت.",
+      "‏GTA 6 به‌طور متوسط 27.6 میلیون بازیکن روزانه در پلی‌استیشن و 7.9 میلیون در ایکس‌باکس ثبت کرد، پیشی‌گیرنده فورتنایت و روبلوکس.",
+      "‏شوترها، اکشن و ورزشی به‌طور متوسط 30‑40 ٪ بازیکن از دست دادند."
+    ],
+    "body_fa": "‏Sensor Tower گزارش داد که پس از عرضه Grand Theft Auto 6 ، تعداد بازیکنان روزانه سایر عناوین به‌طور چشمگیری کاهش یافت. به‌طور خاص، بازی‌های دیگر در پلی‌استیشن 38 ٪ و در ایکس‌باکس 25 ٪ بازیکن از دست دادند، در حالی که Call of Duty به ترتیب 56 ٪ و 48 ٪ افت داشت. GTA 6 به‌طور متوسط 27.6 میلیون بازیکن روزانه در پلی‌استیشن و 7.9 میلیون در ایکس‌باکس جذب کرد که از فورتنایت (6.9 M/2.9 M) و روبلوکس (4.1 M/2.6 M) پیشی گرفت. این بازی همچنین باعث کاهش 43 ٪ در شوترز، 42 ٪ در اکشن و 36 ٪ در ورزشی در پلی‌استیشن شد. در ایکس‌باکس، کاهش مشابهی در شوترز (32 ٪)، ورزشی (24 ٪) و اکشن (23 ٪) مشاهده شد. علاوه بر این، عناوین موبایل راکستار مانند Red Dead Redemption 2 و GTA 5 با افزایش بازیکنان 102 ٪ و 71 ٪ مواجه شدند. GTA 6 همچنین بهترین فروش فیزیکی سال 2026 در ایالات متحده را ثبت کرد، بزرگ‌ترین عرضه فیزیکی از زمان The Legend of Zelda: Tears of the Kingdom در 2023.",
+    "category": "گیم",
+    "subcategory": "آمار بازیکنان",
+    "tag": "GTA6",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "GamesIndustry.biz",
+    "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+    "clean_url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+    "image": "https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "timestamp": 1796274300.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "70ace1f040",
     "title_fa": "‏پیشرفت‌های هوش مصنوعی در رمزنگاری، تهدیدی برای بیت‌کوین",
     "title_en": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
@@ -151,6 +393,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796266800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "234e4624c2",
+    "title_fa": "‏هم‌بنیان‌گذار Upbit به دلیل قوانین سخت‌گیرانه در کره‌جنوبی استعفا داد",
+    "title_en": "Upbit co-founder to resign over 'excessive' regulations blocking innovation in South Korea: report",
+    "summary": [
+      "‏هم‌بنیان‌گذار Upbit اعلام کرد که از سمت خود استعفا می‌دهد.",
+      "‏دلیل او قوانین جدید کره‌جنوبی است که محدودیت سهام‌داران عمده را اعمال می‌کند و نوآوری را خفه می‌کند.",
+      "‏این اقدام می‌تواند فشار بر بازار رمزارزهای کره‌جنوبی و تصمیمات دیگر صرافی‌ها را افزایش دهد."
+    ],
+    "body_fa": "‏هم‌بنیان‌گذار صرافی بزرگ کره‌جنوبی Upbit تصمیم به استعفا از سمت خود گرفته است. او این قدم را به دلیل مقررات جدید دولت کره‌جنوبی می‌داند که قصد دارد سهم‌داران عمده صرافی‌های رمزارزی را محدود کند. این محدودیت‌ها به‌نظر او مانع نوآوری و رشد بازار می‌شود. خروج یک شخصیت کلیدی می‌تواند نشانگر فشارهای نظارتی بیشتر بر صنعت رمزارز در این کشور باشد. تحلیل‌گران پیش‌بینی می‌کنند این خبر ممکن است سرمایه‌گذاران را نسبت به صرافی‌های کره‌ای محتاط‌تر کند و به بحث‌های گسترده‌تری درباره تنظیمات جهانی رمزارز منجر شود.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "نظارت و مقررات",
+    "tag": "Upbit",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+    "clean_url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796265900.0,
     "sent_to_telegram": true
   },
   {
@@ -305,6 +569,28 @@
     "clean_url": "https://finance.yahoo.com/technology/ai/articles/chinese-tech-reels-amid-us-224310740.html",
     "image": "https://media.zenfs.com/en/semafor_310/50cc47b1b77340b8a11e64460bd3fd12.jpg",
     "timestamp": 1796252525.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "63e812d084",
+    "title_fa": "‏کشتی‌داران دو انتقال نفت برای دور زدن تهدید ایران می‌کنند",
+    "title_en": "Shipowners resort to double oil transfers to evade Iranian threats",
+    "summary": [
+      "‏مالکان کشتی‌های نفتی برای جلوگیری از تهدیدهای ایران، دو بار نفت را به‌صورت جداگانه منتقل می‌کنند.",
+      "‏این روش هزینه‌ها را افزایش می‌دهد و می‌تواند تأثیراتی بر قیمت نفت و زنجیره تأمین داشته باشد.",
+      "‏دولت ایران نسبت به این اقدام انتقادات شدیدی مطرح کرده است."
+    ],
+    "body_fa": "‏پس از افزایش تهدیدهای ایران برای توقیف کشتی‌های حامل نفت، مالکان کشتی‌های نفتی به‌منظور کاهش ریسک، روش دو انتقال نفت را به کار گرفته‌اند. در این روش، نفت ابتدا به یک کشتی واسط منتقل می‌شود و سپس به کشتی نهایی؛ این کار باعث می‌شود که هر کشتی تنها بخشی از محموله را در اختیار داشته باشد و هدف‌گیری آن دشوارتر شود. اگرچه این راهکار امنیتی است، اما هزینه‌های عملیاتی و بیمه را به‌طور قابل‌توجهی بالا می‌برد. افزایش هزینه‌ها می‌تواند فشار افزایشی بر قیمت نفت بین‌المللی وارد کند و زنجیره تأمین را تحت تأثیر قرار دهد. ایران نیز این اقدام را به‌عنوان تخلف از قوانین بین‌المللی محکوم کرده و هشدارهای بیشتری صادر کرده است.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و حمل‌ونقل",
+    "tag": "دو انتقال نفت",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+    "clean_url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796245200.0,
     "sent_to_telegram": true
   },
   {
@@ -6310,292 +6596,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-25/australian-inflation-accelerates-even-after-rba-rate-hikes",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795535940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3b15daecb9",
-    "title_fa": "‏چین با Shenzhou-24 ، فضانورد پاکستانی را به تیانگونگ می‌برد",
-    "title_en": "Shenzhou-24 live: China to launch crew including Pakistani to its space station",
-    "summary": [
-      "‏چین مأموریت Shenzhou-24 را با حضور فضانورد پاکستانی به ایستگاه فضایی تیانگونگ پرتاب کرد.",
-      "‏این پرتاب نشان‌دهنده تقویت همکاری فضایی چین و پاکستان و گسترش حضور چین در فضاست.",
-      "‏مأموریت شامل هفت خدمه است و برای پنج ماه در مدار باقی می‌ماند."
-    ],
-    "body_fa": "‏چین امروز موشک Shenzhou-24 را از مرکز فضایی ژین‌چائو به سمت ایستگاه فضایی تیانگونگ پرتاب کرد. خدمه این مأموریت شامل شش فضانورد چینی و یک فضانورد پاکستانی به نام سمیع‌الدین سمیع‌الملک است. این اولین حضور یک فضانورد پاکستانی در ایستگاه فضایی چین است و نشان‌دهنده گسترش همکاری‌های فضایی دو کشور می‌باشد. مأموریت برای حدود پنج ماه در مدار زمین ادامه خواهد داشت و به انجام آزمایش‌های علمی و فناوری می‌پردازد. این پرتاب در چارچوب برنامه بلندمدت چین برای توسعه ایستگاه فضایی خود و تقویت حضور بین‌المللی آن صورت می‌گیرد.",
-    "category": "تکنولوژی",
-    "subcategory": "فضای چین",
-    "tag": "Shenzhou-24",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/live/china-space-launch-live-shenzhou-24-crew-includes-first-pakistani-its-space-2026-11-25/",
-    "clean_url": "https://www.reuters.com/live/china-space-launch-live-shenzhou-24-crew-includes-first-pakistani-its-space-2026-11-25",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795535940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4f33e46003",
-    "title_fa": "‏سیتی به بررسی بازگشت به بازار بانکی ونزوئلا می‌پردازد",
-    "title_en": "Citi weighs return to Venezuela five years after exit, Bloomberg News reports",
-    "summary": [
-      "‏سیتی پس از پنج سال خروج، قصد دارد خدمات بانکی را در ونزوئلا از سر بگیرد.",
-      "‏این حرکت می‌تواند دسترسی سیتی به سیستم مالی آمریکا را بهبود دهد و نشانگر تغییر در سیاست‌های تحریمی باشد.",
-      "‏بلومبرگ اشاره کرد که این تصمیم هنوز در مرحله بررسی است."
-    ],
-    "body_fa": "‏سیتی، یکی از بزرگ‌ترین بانک‌های جهانی، در حال ارزیابی امکان بازگشت به ونزوئلا پس از پنج سال خروج از این کشور است. خروج سیتی در سال 2021 به دلیل تحریم‌های آمریکا علیه ونزوئلا و محدودیت‌های دسترسی به سیستم مالی بین‌المللی انجام شد. بازگشت احتمالی می‌تواند به بانک اجازه دهد تا دوباره به شبکهٔ مالی آمریکا متصل شود و خدماتی نظیر وام‌گذاری و تسهیل پرداخت‌ها را ارائه دهد. این تصمیم نشانگر احتمال تغییر یا تسهیل در سیاست‌های تحریمی آمریکا نسبت به ونزوئلا است و می‌تواند جریانات سرمایه‌ای را به این بازار جذب کند. بلومبرگ گزارش داد که هنوز جزئیات نهایی تصمیم‌گیری مشخص نیست و سیتی در حال بررسی ریسک‌های قانونی و تجاری می‌باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بانکداری بین‌المللی",
-    "tag": "Citi",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/finance/citi-weighs-return-venezuela-five-years-after-exit-bloomberg-news-reports-2026-11-25/",
-    "clean_url": "https://www.reuters.com/business/finance/citi-weighs-return-venezuela-five-years-after-exit-bloomberg-news-reports-2026-11-25",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795535940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "09b37b4a95",
-    "title_fa": "‏فاکس‌کان در هند بدهی معوق با دعوای ورشکستگی مواجه",
-    "title_en": "Foxconn Faces India Insolvency Lawsuit Over Unpaid Vendor Dues",
-    "summary": [
-      "‏فاکس‌کان در هند به دلیل بدهی معوق به فروشندگان با دعوای ورشکستگی مواجه شد.",
-      "‏این پرونده می‌تواند روابط تأمین‌کننده این شرکت در بازار بزرگ هند را تحت فشار قرار دهد و بر سودآوری آن اثر بگذارد.",
-      "‏دعاوی مشابه قبلاً به تأخیر در پروژه‌های الکترونیکی منجر شده بود."
-    ],
-    "body_fa": "‏شرکت فاکس‌کان، بزرگ‌ترین تولیدکننده قرارداد الکترونیکی جهان، در هند با دعوای ورشکستگی به دلیل عدم پرداخت بدهی‌های معوق به فروشندگان مواجه شد. دادگاه ورشکستگی هندی ادعا می‌کند که مبلغ قابل‌توجهی به تأمین‌کنندگان پرداخت نشده و این امر موجب درخواست قانونی برای احیای بدهی‌ها شده است. این پرونده می‌تواند زنجیره تأمین فاکس‌کان در هند را مختل کند و پروژه‌های تولیدی مرتبط را به تعویق بیندازد. سرمایه‌گذاران این شرکت نگران تأثیر منفی بر سودآوری و ارزش سهام هستند و انتظار دارند که فاکس‌کان برای حل اختلاف اقداماتی سریع انجام دهد. در صورت عدم توافق، ممکن است شرکت مجبور به فروش دارایی‌های هندی یا بازنگری در استراتژی بازار این کشور شود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "قضایای تجاری",
-    "tag": "Foxconn",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-24/foxconn-faces-india-insolvency-lawsuit-over-unpaid-vendor-dues",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-24/foxconn-faces-india-insolvency-lawsuit-over-unpaid-vendor-dues",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795532400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ab63211627",
-    "title_fa": "‏هک سامانه‌های باز CIA و ODNI افشا شد",
-    "title_en": "Intelligence Agencies Hacked in Cybersecurity Breach",
-    "summary": [
-      "‏سازمان‌های اطلاعاتی آمریکا CIA و ODNI گزارش دادند که سامانه‌های باز و بدون طبقه‌بندی در یک حمله سایبری افشا شدند.",
-      "‏این نفوذ نشان‌دهنده خطرات امنیتی حتی برای سیستم‌های غیرمحرمانه است و ممکن است نگرانی‌های جهانی دربارهٔ امنیت سایبری را تشدید کند.",
-      "‏هیچ اطلاعات طبقه‌بندی‌شده‌ای در این نفوذ فاش نشده است."
-    ],
-    "body_fa": "‏سازمان‌های اطلاعاتی آمریکا، یعنی CIA و دفتر مدیر کل اطلاعات ملی (ODNI)، اعلام کردند که در یک حمله سایبری برخی سامانه‌های باز و بدون طبقه‌بندی آنها افشا شده‌اند. این سامانه‌ها شامل ابزارهای نرم‌افزاری و داده‌های عمومی بودند که به‌صورت منبع باز در دسترس بودند. مقامات تأکید کردند که هیچ اطلاعات محرمانه یا طبقه‌بندی‌شده‌ای در این نفوذ به سرقت نرفته است. با این حال، این رخداد نشان می‌دهد که حتی زیرساخت‌های غیرمحرمانه می‌توانند هدف هکرها قرار گیرند و خطرات امنیتی گسترده‌تری را به‌وجود آورند. این حادثه ممکن است فشار بین‌المللی برای تقویت استانداردهای امنیت سایبری و بررسی مجدد سیاست‌های دسترسی به داده‌های باز را افزایش دهد. شرکت‌های فناوری و نهادهای دولتی دیگر نیز ممکن است اقدامات پیشگیرانه بیشتری برای محافظت از سامانه‌های خود اتخاذ کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/politics/national-security/intelligence-agencies-hacked-in-cybersecurity-breach-f147ad4f",
-    "clean_url": "https://www.wsj.com/politics/national-security/intelligence-agencies-hacked-in-cybersecurity-breach-f147ad4f",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795530960.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "677100959f",
-    "title_fa": "‏عراق خواستار کنترل فدرال بر میادین نفتی کردستان شد",
-    "title_en": "Iraq Seeks Federal Control Over Disputed Kurdistan Oilfields | OilPrice.com",
-    "summary": [
-      "‏دولت عراق پس از کشف قاچاق نفت، میادین نفتی متعلق به شرکت شمالی را تحت کنترل فدرال می‌خواهد.",
-      "‏این اقدام می‌تواند تولید و صادرات نفت عراق را تثبیت کند و تنش با حکومت خودمختار کردستان را تشدید کند.",
-      "‏دولت قصد دارد صادرات 400,000 بشکه روزی را از کردستان به SOMO تضمین کند."
-    ],
-    "body_fa": "‏وزیر نفت عراق، Basim Mohammed Khudair ، اعلام کرد که پس از کشف عملیات قاچاق نفت در میادین شمالی، دولت می‌خواهد این میادین را تحت کنترل فدرال قرار دهد. میادین مورد نظر متعلق به شرکت North Oil Company بوده و توسط دولت منطقه‌ای کردستان (KRG) به‌تصرف رسیده‌اند. بر اساس پیش‌نویس بودجه فدرال 2027 ، کردستان باید حداقل 400,000 بشکه در روز به سازمان بازاریابی دولتی (SOMO) تحویل دهد؛ در صورت عدم توانایی صادرات، این نفت برای مصرف داخلی به وزارت نفت مرکزی واگذار می‌شود. وزیر نفت افزود که نخست‌وزیر قصد دارد تمام مسائل معلق را حل کند و مرزهای خروجی نفت را از شمال تا جنوب تحت نظارت ارتش عراق قرار دهد. این جدال در حالی پیش می‌آید که عراق صادرات خام خود را به بندر ترکیه‌ای Ceyhan افزایش داده و روزانه 500,000 بشکه به بازارهای جهانی می‌فرستد. تصمیم فدرال می‌تواند نقش مهمی در تثبیت تولید و صادرات نفت عراق داشته باشد و تنش‌های سیاسی‑اقتصادی با کردستان را تشدید کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "اختلافات نفتی",
-    "tag": "کوردستان",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-Federal-Control-Over-Disputed-Kurdistan-Oilfields.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-Federal-Control-Over-Disputed-Kurdistan-Oilfields.html",
-    "image": "https://s.yimg.com/bo/05a3db97-9381-5688-b056-a79cdc2e5968_1795529570326.jpg",
-    "timestamp": 1795530013.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e1dd93bbc2",
-    "title_fa": "‏افزایش قیمت Nvidia پس از بازگشت ناگهانی متوقف شد",
-    "title_en": "Trading Day: Nvidia bounce fades",
-    "summary": [
-      "‏پس از بازگشت شگفت‌انگیز مدیرعامل Jensen Huang ، سهام Nvidia امروز سقوط کرد.",
-      "‏سرمایه‌گذاران دیدگاه محتاطانه‌تری نسبت به چشم‌انداز هوش مصنوعی اتخاذ کردند.",
-      "‏اکثریت شاخص‌های دیگر فناوری نیز تحت فشار قرار گرفتند."
-    ],
-    "body_fa": "‏پس از بازگشت ناگهانی Jensen Huang به صحنه و ایجاد یک رالی تسکین‌دهنده برای سهام Nvidia ، این افزایش در روز سه‌شنبه به سرعت از بین رفت. سرمایه‌گذاران با دیدی محتاطانه‌تر نسبت به پیش‌بینی‌های رشد هوش مصنوعی، به فروش فشار دادند و سهام فناوری به‌طور کلی افت کردند. شاخص Nasdaq-100 که به Nvidia وابسته است، کاهش یافت و فشار بر سایر نمادهای تکنولوژی مانند AMD و Microsoft نیز مشهود شد. تحلیل‌گران این افت را نشانه‌ای از بازنگری بازار در ارزیابی ارزش‌های مرتبط با هوش مصنوعی می‌دانند و پیش‌بینی می‌کنند نوسانات کوتاه‌مدت ممکن است ادامه یابد.",
-    "category": "تکنولوژی",
-    "subcategory": "بازار سهام فناوری",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-24/",
-    "clean_url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-24",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795528800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "374d5cbbd6",
-    "title_fa": "‏جنسن هوانگ به نودیا بازگشت؛ بدهی هوش مصنوعی ناآرام شد",
-    "title_en": "AI debt markets shudder as Nvidia's top 'banker' returns",
-    "summary": [
-      "‏جنسن هوانگ پس از بازگشت به عنوان مدیرعامل نودیا، بازارهای بدهی هوش مصنوعی را تکان داد.",
-      "‏سرمایه‌گذاران اعتبار، بازده اوراق CoreWeave را به بالای ۱۷٪ و CDS آن را به بیش از ۱۲۰۰ پایه ارتقا دادند.",
-      "‏اوراق و CDS شرکت‌های Oracle ، Meta و Amazon نیز با افزایش چشمگیر مواجه شدند."
-    ],
-    "body_fa": "‏بازگشت جنسن هوانگ به سمت مدیریت نودیا باعث نگرانی‌های جدی در بازارهای بدهی هوش مصنوعی شد. سرمایه‌گذاران پس از این خبر، بازده اوراق ۹٫۷۵٪ CoreWeave که تا سال ۲۰۳۱ سررسید دارد، به بالای ۱۷٪ ارتقا دادند و نرخ CDS پنج‌ساله این شرکت را ۸٫۵ درصد و به بیش از ۱۲۰۰ پایه افزایش دادند. این افزایش ریسک در CDS نه تنها برای CoreWeave بلکه برای شرکت‌های بزرگ دیگری چون Oracle ، Meta Platforms و Amazon نیز مشاهده شد؛ به‌طوری‌که CDS این شرکت‌ها نیز چند درصد افزایش یافت. برخی تحلیل‌گران این تحولات را نشانه‌ای از «اثر جنسن» می‌دانند و هشدار می‌دهند که مداخله دولتی در بازگرداندن او می‌تواند سرمایه‌گذاران اعتباری را دلسرد کند. در حالی که بازگشت هوانگ روز دوشنبه باعث ارتقای سهام و کاهش بازده اوراق شد، روز پس از آن بازارها دوباره به سمت نوسان برگشتند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازارهای بدهی هوش مصنوعی",
-    "tag": "Nvidia",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
-    "clean_url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108550383-17945082062026-11-12t182457z_38244363_rc2imoa59cm1_rtrmadp_0_nvidia-ceo.jpeg?v=1794508225&w=1920&h=1080",
-    "timestamp": 1795527480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9c24769a14",
-    "title_fa": "‏تجارت‌گران اوراق قرضه برای پوشش ریسک توقف رشد اقتصاد",
-    "title_en": "Bond Traders Rush to Hedge Risk of Fed Hikes Stalling Economy",
-    "summary": [
-      "‏تجارت‌گران اوراق قرضه به سرعت موقعیت‌های حفاظتی می‌گیرند تا خطر اثرات منفی افزایش نرخ بهره فدرال رزرو بر اقتصاد را کاهش دهند.",
-      "‏این حرکت نشان می‌دهد بازارهای مالی نگران هستند که سیاست‌های پولی سفت‌گیرانه می‌تواند رشد اقتصادی را متوقف کند.",
-      "‏پیشنهاد می‌شود سرمایه‌گذاران به استراتژی‌های تنوع‌بخشی توجه کنند."
-    ],
-    "body_fa": "‏پس از اظهارات اخیر فدرال رزرو مبنی بر احتمال ادامه افزایش نرخ بهره، تجارت‌گران اوراق قرضه به سرعت به سمت پوشش ریسک حرکت کردند. این اقدام نشانگر نگرانی بازارها از این است که سیاست‌های پولی سفت‌گیرانه می‌تواند رشد اقتصادی را متوقف سازد. در نتیجه، تقاضا برای اوراق قرضه‌ای با بازدهی بالاتر و ابزارهای مشتقه حفاظتی افزایش یافت. تحلیل‌گران پیش‌بینی می‌کنند این روند می‌تواند فشار بر قیمت‌های سهام و ارزها ایجاد کند. سرمایه‌گذاران به‌خصوص در بخش‌های حساس به نرخ بهره باید به تنوع‌بخشی پرتفوی خود توجه بیشتری داشته باشند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازارهای مالی",
-    "tag": "اوراق_قرضه",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-24/bond-traders-rush-to-hedge-risk-of-fed-hikes-stalling-economy",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-24/bond-traders-rush-to-hedge-risk-of-fed-hikes-stalling-economy",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795527060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c6d4f9513b",
-    "title_fa": "‏دل‌ل با سرورهای هوش مصنوعی درآمد سه‌ماهه را پیشی گرفت",
-    "title_en": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
-    "summary": [
-      "‏دل‌ل گزارش کرد که سود هر سهم 9.45 دلار و فروش 54.94 میلیارد دلار در سه‌ماهه سوم، از پیش‌بینی‌ها پیشی گرفت.",
-      "‏این رشد به‌دلیل تقاضای شدید سرورهای هوش مصنوعی است که 22 میلیارد دلار فروش داشت و 85 ٪ درآمد کل را تشکیل می‌دهد.",
-      "‏شرکت همچنین برنامه خرید سهام 25 میلیارد دلاری را تصویب کرد."
-    ],
-    "body_fa": "‏دل‌ل نتایج مالی سه‌ماهه سوم را منتشر کرد که سود هر سهم به‌صورت تنظیم‌شده 9.45 دلار و فروش 54.94 میلیارد دلار بود، در حالی که پیش‌بینی‌های بازار 6.59 دلار و 49.32 میلیارد دلار بود. رشد اصلی به‌دست‌آمده از بخش زیرساخت‌ها (Infrastructure Solutions Group) بود که فروش 41.97 میلیارد دلار را ثبت کرد و 22 میلیارد دلار آن مربوط به سرورهای بهینه‌سازی‌شده برای هوش مصنوعی بود، که سالانه 291 ٪ رشد داشته است. این بخش اکنون 85 ٪ کل درآمد دل‌ل را تشکیل می‌دهد و شرکت اعلام کرد که بیش از 7,500 مشتری سرورهای هوش مصنوعی خریداری کرده‌اند. دل‌ل پیش‌بینی می‌کند که فروش سرورهای هوش مصنوعی در سال مالی آینده به 78 میلیارد دلار برسد و سفارش‌های معوقه‌ای به ارزش 132.3 میلیارد دلار دارد. در عین حال، فروش لپ‌تاپ و PC در گروه مشتریان (Client Services Group) به 12.89 میلیارد دلار کاهش یافت که کمتر از انتظار بازار بود. علاوه بر این، شرکت برنامه خرید سهام 25 میلیارد دلاری را تصویب کرد و چشم‌انداز قوی برای فصل چهارم ارائه داد.",
-    "category": "تکنولوژی",
-    "subcategory": "سود و درآمد",
-    "tag": "Dell",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-    "clean_url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108356930-1788263231780-gettyimages-2280241265-jung-aipowere260610_npIEa.jpeg?v=1788263336&w=1920&h=1080",
-    "timestamp": 1795526940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ebd238008e",
-    "title_fa": "‏هکرهای ایرانی سامانه ناوبری تانکرهای نفتی را هک کردند",
-    "title_en": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
-    "summary": [
-      "‏حدود ۵۰ حمله سایبری به تانکرهای حامل نفت، گاز مایع و مواد شیمیایی در آسیا و اروپا صورت گرفت.",
-      "‏آمریکا هکرهای ایرانی را مقصر می‌داند و برای جلوگیری از اختلال در مسیرهای حمل‌ونقل، تیم‌های امنیتی FBI و Coast Guard سوار کشتی‌ها شدند.",
-      "‏هکرها از آسیب‌پذیری FortiBleed در روترهای Fortinet استفاده کرده‌اند."
-    ],
-    "body_fa": "‏سازمان‌های امنیتی ایالات متحده اعلام کردند که تا پنجاه حمله سایبری به کشتی‌های حامل نفت، گاز مایع و مواد شیمیایی در هفته‌های اخیر صورت گرفته است. این حملات به ناوبری خودکار این کشتی‌ها هدف گرفته و در مسیرهای آسیایی و اروپایی رخ داده‌اند. فدراسیون تحقیقاتی فدرال (FBI) و نیروی محافظ ساحلی (Coast Guard) برای بررسی و جلوگیری از خطرات احتمالی، تیم‌های خود را بر روی چند تانکر که به سمت سواحل آمریکا می‌رفتند، مستقر کردند. مقامات آمریکایی معتقدند که هکرهای ایرانی پشت این حملات هستند و هدف آن ایجاد ترس در میان حمل‌کنندگان، اختلال در مسیرهای تجاری یا حتی انفجار در بنادر می‌باشد. برخی از هکرها از یک آسیب‌پذیری به نام FortiBleed در روترهای تولیدی Fortinet بهره برده‌اند که امکان نفوذ به شبکه‌های کشتی‌ها را فراهم می‌کند. اگرچه کشتی‌ها سیستم‌های پشتیبان برای کنترل دستی دارند، این رخدادها نگرانی‌های جدی درباره امنیت سایبری حمل‌ونقل انرژی بین‌المللی ایجاد کرده است.",
-    "category": "انرژی و کالا",
-    "subcategory": "هک کشتی‌های نفتی",
-    "tag": "هک‌سایبری",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
-    "clean_url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/oil-tanker-1244308661.jpg?resize=1200,800",
-    "timestamp": 1795525740.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "77b5685154",
-    "title_fa": "‏تقاضای بانک‌های غذا در آمریکا بالاتر از دوران همه‌گیری شد",
-    "title_en": "Some U.S. food banks see demand top pandemic levels",
-    "summary": [
-      "‏بانک‌های غذا در ایالات متحده درخواست‌های غذایی را بیش از سطح اوج همه‌گیری کووید-۱۹ گزارش کردند.",
-      "‏این افزایش به دلیل تورم پایدار و کاهش کمک‌های دولتی است که دسترسی به غذا را برای ۱۸.۳ میلیون خانوار دشوار می‌کند.",
-      "‏نیویورک نیز با ۱ در ۵ نفر مواجه است؛ بازدیدهای ماهانه از غذاخانه‌ها ۸۵٪ افزایش یافته."
-    ],
-    "body_fa": "‏آمریکا شاهد افزایش تقاضای غذا از بانک‌های خیریه است که حتی از اوج همه‌گیری کووید‑۱۹ فراتر رفته است. گِرگ سیلورمن، مدیر West Side Campaign Against Hunger ، اعلام کرد که این سال سازمانش قصد دارد تا ۶ میلیون پوند غذا توزیع کند، در حالی که بسیاری از دریافت‌کنندگان شغل دارند. طبق گزارش وزارت کشاورزی، ۱۳.۷٪ خانوارهای آمریکایی (حدود ۱۸.۳ میلیون) در سال ۲۰۲۴ با ناامنی غذایی مواجه بودند که این رقم از سال‌های ۲۰۱۶ تا ۲۰۲۱ بسیار بالاتر است. تورم مداوم و کاهش برنامه‌های حمایتی فدرال مانند SNAP و اعتبار مالیاتی کودکان، فشار بر سیستم غذای اضطراری را تشدید کرده‌اند. در نیویورک، یک‌پنجم ساکنان شهر به ناامنی غذایی دچارند؛ بازدیدهای ماهانه از غذاخانه‌ها ۸۵٪ بیشتر از قبل است. این وضعیت نشان می‌دهد که حتی افراد شاغل نیز به دلیل هزینه‌های زندگی که با سرعتی بالا افزایش یافته‌اند، به کمک‌های غذایی نیاز دارند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ناامنی غذایی",
-    "tag": "غذای_غیر_امن",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/24/us-food-banks-demand-snap.html",
-    "clean_url": "https://www.cnbc.com/2026/11/24/us-food-banks-demand-snap.html",
-    "image": "https://s.yimg.com/bo/688e4315-806f-5cc0-adc7-e54b29aa569e_1795522639030.jpg",
-    "timestamp": 1795520263.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "87f59eb315",
-    "title_fa": "‏گورنر بانک کانادا تورم را پایدار پیش‌بینی کرد",
-    "title_en": "Bank of Canada Gov. Macklem Expects Inflation to Remain Persistent",
-    "summary": [
-      "‏گورنر بانک کانادا، Macklem ، گفت تورم در کانادا پایدار خواهد ماند",
-      "‏او افزود که تنش‌های خاورمیانه می‌تواند فشارهای قیمتی را تشدید کند",
-      "‏این پیش‌بینی می‌تواند تصمیمات نرخ بهره را تحت تأثیر قرار دهد"
-    ],
-    "body_fa": "‏مقامات بانک مرکزی کانادا در بیانیه‌ای اعلام کردند که تورم در کشور به‌صورت پایدار ادامه خواهد یافت. گورنر Bank of Canada ، Macklem ، بر این باور است که اگرچه سرعت افزایش قیمت‌ها ممکن است کمتر از پیش‌بینی‌ها باشد، اما شواهد نظرسنجی‌ها و داده‌های تاریخی نشان می‌دهد فشارهای قیمتی ناشی از درگیری‌های خاورمیانه ادامه خواهد داشت. او اشاره کرد که این عوامل می‌توانند به‌صورت مداوم بر سبد مصرف‌کنندگان فشار وارد کنند. پیش‌بینی ماندگاری تورم احتمالاً باعث خواهد شد که بانک مرکزی سیاست‌های پولی سختگیرانه‌تری را در پیش بگیرد تا هدف تورمی را حفظ کند. تحلیل‌گران بازار نیز این اظهارات را به‌عنوان نشانه‌ای برای احتمال افزایش یا حفظ نرخ بهره در جلسات آینده می‌نگرند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تورم و سیاست پولی",
-    "tag": "تورم",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/economy/central-banking/bank-of-canada-gov-macklem-expects-inflation-to-remain-persistent-1fbb15f1",
-    "clean_url": "https://www.wsj.com/economy/central-banking/bank-of-canada-gov-macklem-expects-inflation-to-remain-persistent-1fbb15f1",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795514160.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2582f1719b",
-    "title_fa": "‏انتقال ۱٫۷ تریلیون دلار بدهی دانشجویی به خزانه‌داری چالش ۲۰۲۷",
-    "title_en": "Transferring millions of student-loan accounts to the Treasury is a key challenge next year, a federal watchdog says",
-    "summary": [
-      "‏وزارت آموزش و پرورش آمریکا قصد دارد پرتفوی ۱٫۷ تریلیون دلاری وام‌های دانشجویی را به خزانه‌داری منتقل کند.",
-      "‏این انتقال که با کاهش نیروی کار و نظارت بر سرویس‌دهندگان وام همراه است، می‌تواند بر میلیون‌ها بدهکار و بازارهای اعتباری اثر بگذارد.",
-      "‏انتقال ابتدا حساب‌های معوق به خزانه‌داری و سپس حساب‌های غیرمعوق در فازهای بعدی انجام می‌شود."
-    ],
-    "body_fa": "‏دفتر بازرس کل وزارت آموزش و پرورش آمریکا در گزارشی برای سال مالی ۲۰۲۷، پنج چالش اصلی مدیریت را شناسایی کرد که از جمله آن‌ها انتقال پرتفوی ۱٫۷ تریلیون دلاری وام‌های دانشجویی به وزارت خزانه‌داری است. این انتقال نیازمند هماهنگی دقیق نقش‌ها، اشتراک‌گذاری داده‌ها و انتقال فعالیت‌های عملیاتی فعلی فدرال استودنت اید دارد. برنامه ابتدا حساب‌های بدهکاران معوق را به خزانه‌داری می‌سپارد و حساب‌های غیرمعوق در مرحله‌ای بعدی منتقل می‌شوند، اگرچه زمان‌بندی دقیق مشخص نیست. در ژوئن ۲۰۲۳، ۹٫۳ میلیون وام‌گیرنده در حالت پیش‌فرض و ۱٫۵ میلیون نفر دیگر در مرحله دیرکرد پیشرفته بودند، که این وضعیت خطر گزارش به نهادهای اعتباری را افزایش می‌دهد. اگر هماهنگی و نظارت کافی برقرار نشود، می‌تواند بر توان پرداخت وام‌گیرندگان و حتی بازارهای اعتباری گسترده‌تر تأثیر منفی بگذارد. وزارت آموزش و پرورش اعلام کرد پیشرفت‌های قابل توجهی در تقویت نظارت و اجرای تغییرات بازپرداخت داشته و ادامه همکاری با شرکای فدرال را تضمین می‌کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "وام دانشجویی",
-    "tag": "انتقال بدهی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/transferring-student-loans-to-treasury-top-challenge-oig-report-repayment-2026-11",
-    "clean_url": "https://www.businessinsider.com/transferring-student-loans-to-treasury-top-challenge-oig-report-repayment-2026-11",
-    "image": "https://i.insider.com/6b046247d6c5d341c9b4c321?width=1200&format=jpeg",
-    "timestamp": 1795513200.0,
     "sent_to_telegram": true
   }
 ]
