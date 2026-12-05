@@ -1,5 +1,49 @@
 [
   {
+    "id": "2498589cfa",
+    "title_fa": "‏محدودیت برداشت بانکی در هشت صرافی رمزارز اعمال شد",
+    "title_en": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against...",
+    "summary": [
+      "‏برداشت بانکی در هشت صرافی رمزارز با تشدید افت ارزش ریال با محدودیت مواجه شد.",
+      "‏این اقدام در شرایطی انجام می‌شود که تورم سالانه به ۸۰ درصد رسیده و ارزش پول ملی به شدت افت کرده است.",
+      "‏نهادهای نظارتی به دنبال کنترل جریان خروج سرمایه و تقاضای دلار از طریق بستر رمزارزها هستند."
+    ],
+    "body_fa": "‏مقامات نظارتی محدودیت‌های تازه‌ای را برای برداشت بانکی در هشت صرافی رمزارز اعمال کرده‌اند تا جریان خروج سرمایه را کنترل کنند. این تصمیم هم‌زمان با تشدید فشارهای تورمی و رسیدن نرخ تورم سالانه به ۸۰ درصد اتخاذ شده است. افت شدید ارزش پول ملی در برابر دلار سبب افزایش تمایل عمومی به خرید ارزهای دیجیتال و دارایی‌های امن شده است. به دنبال این تحولات، دسترسی به حساب‌های بانکی و تسویه ریالی کاربران در این پلتفرم‌ها با محدودیت روبه‌رو شده تا از نوسانات بیشتر در بازار ارز جلوگیری شود.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "محدودیت‌های بانکی و صرافی‌ها",
+    "tag": "صرافی‌های رمزارز",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "clean_url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "image": "https://s.yimg.com/bo/628de228-0f88-5709-a46a-7f4fd8878e16_1796488269587.jpg",
+    "timestamp": 1796487872.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6d023c339c",
+    "title_fa": "‏نهاد مالی آمریکا اجرای ممنوعیت صرافی MEXC را به تعویق انداخت",
+    "title_en": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering...",
+    "summary": [
+      "‏سازمان FinCEN اجرای ممنوعیت انتقال مالی برای صرافی رمزارز MEXC را موقتاً به تعویق انداخت.",
+      "‏وزارت خزانه‌داری این صرافی را به تسهیل بیش از 16 میلیارد دلار تراکنش غیرقانونی طی پنج سال متهم کرده است.",
+      "‏این تصمیم فرصت بیشتری برای بررسی پرونده اتهامات پولشویی این صرافی فراهم می‌کند."
+    ],
+    "body_fa": "‏شبکه مبارزه با جرایم مالی آمریکا موسوم به FinCEN تصمیم گرفت اعمال ممنوعیت انتقال وجه برای صرافی رمزارزی MEXC را به تعویق بیندازد. این اقدام پس از آن صورت گرفت که وزارت خزانه‌داری آمریکا اتهامات سنگینی را علیه این پلتفرم معاملاتی مطرح کرد. به ادعای مقامات نظارتی، صرافی MEXC در طول پنج سال گذشته در تسهیل دست‌کم 16 میلیارد دلار تراکنش مالی غیرقانونی و مشکوک به پولشویی نقش داشته است. این پرونده یکی از بزرگ‌ترین اقدامات نظارتی علیه صرافی‌های بین‌المللی رمزارز به شمار می‌رود و فعالان بازار نگران پیامدهای حقوقی و محدودیت‌های بیشتر برای فعالیت این صرافی هستند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "رگولاتوری صرافی‌ها",
+    "tag": "MEXC",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "clean_url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "image": "https://s.yimg.com/bo/edeb1236-28f5-5b39-a992-5a561e22a0ac_1796482114419.jpg",
+    "timestamp": 1796480672.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "412177d6e1",
     "title_fa": "‏پدافند هوایی عربستان یک موشک بالستیک را بر فراز ریاض رهگیری کرد",
     "title_en": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis...",
@@ -6553,50 +6597,6 @@
     "clean_url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795737120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f6bb5c92e7",
-    "title_fa": "‏شرکت Nvidia کمیته نظارت امنیت ملی و صادرات راه‌اندازی کرد",
-    "title_en": "Nvidia clamps down on export rules with new National Security and Export Control...",
-    "summary": [
-      "‏شرکت Nvidia یک کمیته نظارت سطح هیئت‌مدیره برای امنیت ملی و صادرات تشکیل داد.",
-      "‏این اقدام پس از افشای رابطهٔ Jensen Huang با یک جاسوس چینی و نگرانی‌های صادراتی انجام شد.",
-      "‏کمیته شامل کارشناسان مستقل حقوقی و امنیتی برای نظارت بر تبعیت از قوانین صادرات آمریکا خواهد بود."
-    ],
-    "body_fa": "‏شرکت Nvidia پس از انتشار گزارش‌هایی دربارهٔ رابطهٔ شخصی Jensen Huang با فردی که به عنوان جاسوس چینی شناخته می‌شود، تصمیم به ایجاد یک کمیته نظارت سطح هیئت‌مدیره برای امنیت ملی و کنترل صادرات گرفت. این کمیته مسئول تمرکز بر برنامه‌های تبعیت از قوانین صادرات، امنیت ملی و تجارت جهانی خواهد بود. شرکت اعلام کرد که متخصصان مستقل خارجی با تخصص در حقوق، امنیت ملی و تبعیت از مقررات تجاری به این گروه ملحق می‌شوند. این اقدام در پی نگرانی‌ها دربارهٔ امکان استفاده از شرکت Megaspeed ، متعلق به دوست‌دختر Huang ، برای واردات نیمه‌رساناهای Nvidia به چین و نقض محدودیت‌های صادراتی آمریکا اتخاذ شد. تشکیل چنین نهاد نظارتی می‌تواند ریسک‌های قانونی و جریمه‌های احتمالی را کاهش داده و اطمینان سرمایه‌گذاران و مقامات نظارتی را جلب کند.",
-    "category": "تکنولوژی",
-    "subcategory": "حاکمیت شرکتی",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Compliance Week",
-    "url": "https://www.complianceweek.com/risk-management/nvidia-clamps-down-on-export-rules-with-new-national-security-and-export-control-oversight-committee/",
-    "clean_url": "https://www.complianceweek.com/risk-management/nvidia-clamps-down-on-export-rules-with-new-national-security-and-export-control-oversight-committee",
-    "image": "https://s.yimg.com/bo/c3c07565-12eb-52ec-8059-45fd8797d2a9_1795208618199.jpg",
-    "timestamp": 1795730971.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "86f5741eb1",
-    "title_fa": "‏اتحادیه اروپا کنترل‌های صادراتی باتری‌های ضایعاتی را سخت‌تر می‌کند",
-    "title_en": "EU weighs tighter export controls to prevent battery waste going to China",
-    "summary": [
-      "‏اتحادیه اروپا در حال بررسی اعمال محدودیت‌های سختگیرانه‌تر برای صادرات ضایعات باتری به چین است.",
-      "‏این اقدام می‌تواند بازار بازیافت باتری را در اروپا تقویت و وابستگی به چین را کاهش دهد.",
-      "‏چین ممکن است به دنبال مسیرهای دیگر برای تأمین مواد اولیه باتری باشد."
-    ],
-    "body_fa": "‏کمیسیون اروپایی در حال بررسی طرحی برای سخت‌تر کردن قوانین صادراتی ضایعات باتری به چین است. هدف اصلی این سیاست، جلوگیری از انتقال زباله‌های الکترونیکی به خارج و تقویت صنعت بازیافت داخلی است. با اعمال این محدودیت‌ها، اتحادیه اروپا می‌خواهد چرخه‌اقتصادی باتری‌ها را گسترش دهد و ریسک‌های زیست‌محیطی را کاهش دهد. این تغییر می‌تواند تقاضای چین برای مواد اولیه بازیافتی را کاهش داده و رقابت در بازار جهانی بازیافت را بازتعریف کند. در صورت تصویب، شرکت‌های اروپایی باید فرآیندهای جمع‌آوری و پردازش داخلی را تقویت کنند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "صادرات و بازیافت",
-    "tag": "battery waste",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-    "clean_url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795728360.0,
     "sent_to_telegram": true
   }
 ]
