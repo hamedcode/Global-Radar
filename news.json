@@ -44,6 +44,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "7ebdd90b08",
+    "title_fa": "‏پنتاگون $45 میلیارد هزینه خلأ سلاحی را اعلام کرد",
+    "title_en": "Pentagon Official Puts $45 Billion Price Tag on Munitions Gap",
+    "summary": [
+      "‏پنتاگون اعلام کرد هزینهٔ پر کردن خلأ سلاحی حدود $45 میلیارد است.",
+      "‏این رقم نشان‌دهنده فشار مالی جدی بر بودجه دفاعی آمریکا و احتمال تغییر در برنامه‌های خرید نظامی است.",
+      "‏مقامات می‌گویند این خلأ می‌تواند توان عملیاتی نیروها را در درگیری‌های آینده تحت تأثیر قرار دهد."
+    ],
+    "body_fa": "‏یک مقام ارشد پنتاگون گفت که برای جبران خلأ موجود در ذخایر مهمات نظامی، حدود $45 میلیارد هزینه لازم است. این تخمین ناشی از افزایش تقاضا برای سلاح‌های پیشرفته، مشکلات زنجیره تأمین و ادامهٔ درگیری‌های بین‌المللی است. مقامات دفاعی هشدار دادند که اگر این خلأ برطرف نشود، توان عملیاتی نیروهای مسلح در مناطق بحرانی کاهش می‌یابد. برای تأمین این بودجه، احتمالاً باید منابع مالی دیگری از بودجه دفاعی یا هزینه‌های دیگر جابجا شوند. این موضوع می‌تواند منجر به بحث‌های جدی در کنگره دربارهٔ اولویت‌بندی هزینه‌های نظامی شود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "دفاع و هزینه",
+    "tag": "محدودیت سلاح",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/pentagon-official-puts-45-billion-price-tag-on-munitions-gap",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-05/pentagon-official-puts-45-billion-price-tag-on-munitions-gap",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796482800.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "6d023c339c",
     "title_fa": "‏نهاد مالی آمریکا اجرای ممنوعیت صرافی MEXC را به تعویق انداخت",
     "title_en": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering...",
@@ -154,6 +176,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "3a01088a50",
+    "title_fa": "‏تاخیر Nvidia در فرم 10‑Q نگرانی سرمایه‌گذاران را افزون کرد",
+    "title_en": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "summary": [
+      "‏Nvidia نتوانست فرم 10‑Q سه‌ماهه‌اش را تا تاریخ مقرر ارائه دهد.",
+      "‏این تاخیر سرمایه‌گذاران را در میان شهادت جنسن هوانگ و بررسی‌های کنگره نگران کرد.",
+      "‏تحلیل‌گران می‌گویند این موضوع می‌تواند نشانگر مشکلات حسابداری و قانونی باشد."
+    ],
+    "body_fa": "‏Nvidia نتوانست فرم 10‑Q سه‌ماهه خود را تا جمعه ارسال کند و این موضوع باعث نگرانی سرمایه‌گذاران شد. این تاخیر در حالی رخ داد که مدیرعامل جنسن هوانگ پس از بازگشت به سمت ریاست شرکت، در جلسات کنگره به سوالات حساسی پاسخ داد و برخی پاسخ‌های «نمی‌دانم» و «به یاد ندارم» مطرح شد. تحلیل‌گران بازار بر این باورند که شرکت ممکن است به دلایل قانونی از انتشار اطلاعاتی که با شهادت هوانگ مغایرت داشته باشد، خودداری کرده باشد. این گزارش مالی که معمولاً شامل درآمد، هزینه‌ها و سود هر سهم است، برای ارزیابی صحت اظهارات مدیرعامل در کنگره حیاتی است. تاخیر در ارائه این داده‌ها می‌تواند فشار بیشتری بر سهام Nvidia وارد کند و اثرات منفی بر بخش هوش مصنوعی که این شرکت به عنوان ستون اصلی آن شناخته می‌شود، داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "گزارش مالی",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "clean_url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796413916&w=1920&h=1080",
+    "timestamp": 1796475420.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c4541701d8",
     "title_fa": "‏تقاضای پایدارکوین‌ها بازده اوراق خزانه‌داری آمریکا را کاهش داد",
     "title_en": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
@@ -198,6 +242,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "e0ca555aec",
+    "title_fa": "‏امریکا اولین اعدام تفنگ‌دار در فورت هود را انجام داد",
+    "title_en": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "summary": [
+      "‏نیدال حسن، روانپزشک ارتش سابق، توسط تفنگ‌دار در فورت هود، تگزاس، اعدام شد.",
+      "‏این اولین اعدام نظامی آمریکا با تفنگ‌دار از سال 1945 است و واکنش‌های سیاسی گسترده‌ای برانگیخت.",
+      "‏حسن در حمله 2009 خود 13 نفر را کشته و بیش از 30 نفر را مجروح کرد."
+    ],
+    "body_fa": "‏نیدال حسن، روانپزشک ارتش سابق که در سال 2009 در فورت هود 13 نفر را کشته و بیش از 30 نفر را مجروح کرد، روز شنبه توسط تفنگ‌دار اعدام شد. این اعدام توسط بریگاد تصحیح ارتش ایالات متحده در یک گاراژ موتورپول فورت هود انجام شد و اولین بار از سال 1945 است که نظامی آمریکا از این روش استفاده می‌کند. حسن، 56 ساله، در حین حمله به دلیل شلیک پلیس فلج شد و پس از آن در حبس انفرادی در لس‌لئون، کانزاس نگهداری می‌شد. دادگاه نظامی او در سال 2013 حکم اعدام داد و درخواست‌های وکلای او برای توقف اعدام توسط دادگاه عالی رد شد. وزیر دفاع Pete Hegseth پس از اعدام در توییتر اظهار کرد که این اقدام عدالت برای قربانیان است، در حالی که رئیس‌جمهور دونالد ترامپ نیز غم خانواده‌های قربانیان را تأیید کرد. برنامه پیشنهادی ترامپ برای پخش زنده اعدام به دلیل واکنش‌های دوپارتی لغو شد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "اجرای نظامی",
+    "tag": "Hasan",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "clean_url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080",
+    "timestamp": 1796471100.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "cad7186919",
     "title_fa": "‏کایوساکی پس از سقوط ۳۰٪ طلا، خرید بیشتری می‌کند",
     "title_en": "Robert Kiyosaki says ‘weak hands’ are selling gold after a 30% crash, but he and...",
@@ -239,6 +305,50 @@
     "clean_url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_yru2klxhgp.jpg",
     "timestamp": 1796457600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "86ac50c6dc",
+    "title_fa": "‏صندوق پوشش ریسک Arini ضرر 35 درصدی ثبت کرد",
+    "title_en": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+    "summary": [
+      "‏صندوق پوشش ریسک Arini ضررهای خود را به 35 درصد پس از سقوط‌های نوامبر ارتقا داد",
+      "‏این کاهش نشان‌دهنده فشارهای بازار و احتمال بازنگری سرمایه‌گذاران در استراتژی‌های ریسک است",
+      "‏جزئیات دقیق درباره عوامل زیان‌زا هنوز منتشر نشده"
+    ],
+    "body_fa": "‏به گزارش Bloomberg ، صندوق پوشش ریسک Arini پس از کاهش‌های شدید در ماه نوامبر، ضررهای خود را به 35 درصد افزایش داد. این سقوط بزرگ نشان می‌دهد که شرایط بازار برای استراتژی‌های ریسک‌پذیر چالش‌برانگیز شده و ممکن است سرمایه‌گذاران به بازنگری در پرتفوی خود بپردازند. جزئیات دقیق درباره دلایل این ضررها و واکنش‌های مدیریت صندوق هنوز منتشر نشده است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "صندوق‌های سرمایه‌گذاری",
+    "tag": "Arini",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796451300.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "caa5cc135b",
+    "title_fa": "‏دموکرات‌ها به‌دنبال محدود کردن جنگ ترامپ در ایران هستند",
+    "title_en": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+    "summary": [
+      "‏دموکرات‌های کنگره معتقدند برای محدود کردن جنگ ترامپ در ایران اهرم جدیدی پیدا کرده‌اند.",
+      "‏این فشار می‌تواند مانع ادامه عملیات نظامی شود و در عین حال خطر تعطیلی دولت را افزایش دهد.",
+      "‏اگر دولت تعطیل شود، اقتصاد آمریکا و بازارهای جهانی تحت فشار قرار می‌گیرند."
+    ],
+    "body_fa": "‏دموکرات‌های کنگره این هفته اعلام کردند که برای محدود کردن مداخله نظامی ترامپ در ایران اهرم جدیدی به دست آورده‌اند. آن‌ها می‌خواهند با استفاده از تهدید تعطیلی دولت، فشار بیشتری بر رئیس‌جمهور بگذارند تا برنامه‌های نظامی او را متوقف کنند. این اقدام می‌تواند به کاهش تنش‌های نظامی در خاورمیانه منجر شود و از گسترش جنگ جلوگیری کند. در عین حال، احتمال تعطیلی دولت باعث نگرانی در بازارهای مالی و اقتصاد آمریکا شده است. تحلیل‌گران هشدار می‌دهند که هر گونه تعلیق بودجه می‌تواند نوسانات شدید در بورس و ارزهای دیجیتال ایجاد کند. اگر این فشارها موفق شوند، ممکن است سیاست خارجی آمریکا در قبال ایران تغییر اساسی پیدا کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "سیاست خارجی آمریکا",
+    "tag": "ایران",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+    "clean_url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796447460.0,
     "sent_to_telegram": true
   },
   {
@@ -6487,116 +6597,6 @@
     "clean_url": "https://www.ign.com/articles/bioware-fans-hit-out-at-ea-for-selling-new-dragon-age-merch-after-killing-the-studio",
     "image": "https://assets-prd.ignimgs.com/2023/05/03/cass-1683150827677.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "timestamp": 1795760280.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "242e84baed",
-    "title_fa": "‏عراق درباره سقف تولید نفت با اوپک مذاکره می‌کند",
-    "title_en": "Iraq Talking to OPEC About Its Production Ceiling, Minister Says",
-    "summary": [
-      "‏وزیر عراق اعلام کرد که کشور در حال مذاکره با اوپک برای تعیین سقف تولید نفت است",
-      "‏این موضوع می‌تواند تأثیر قابل‌توجهی بر عرضه جهانی نفت و قیمت‌ها داشته باشد",
-      "‏اگر سقف جدید پایین‌تر باشد، ممکن است فشار بر قیمت‌های نفت افزایشی شود"
-    ],
-    "body_fa": "‏وزیر نفت عراق اعلام کرد که کشور در حال مذاکره با اوپک برای تعیین سقف جدید تولید نفت است. این مذاکرات پس از کاهش تولید برخی اعضای اوپک و فشار بر قیمت‌های جهانی نفت صورت می‌گیرد. عراق که سومین تولیدکننده نفت در اوپک است، می‌خواهد سهم خود را در بازار حفظ کند و در عین حال از فشارهای قیمتی جلوگیری کند. هر تصمیمی درباره سقف تولید می‌تواند عرضه جهانی نفت را تحت تأثیر قرار داده و نوسان قیمت‌ها را تقویت یا تضعیف کند. تحلیل‌گران پیش‌بینی می‌کنند اگر سقف پیشنهادی پایین‌تر از سطح فعلی باشد، ممکن است قیمت نفت در کوتاه‌مدت افزایش یابد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "عراق",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/iraq-talking-to-opec-about-its-production-ceiling-minister-says",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-27/iraq-talking-to-opec-about-its-production-ceiling-minister-says",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795757880.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d852812028",
-    "title_fa": "‏چین در ۲۰۲۷ ذخایر نفت را پر می‌کند",
-    "title_en": "Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says",
-    "summary": [
-      "‏تحلیلگر Energy Aspect پیش‌بینی می‌کند در ۲۰۲۷ چین و دیگر کشورها برای پر کردن موجودی‌های خالی، خرید انبوه نفت انجام دهند.",
-      "‏این روند می‌تواند قیمت نفت را بالا نگه دارد، حتی اگر عرضه جهانی مازاد باشد.",
-      "‏چین همچنین ظرفیت ذخیره‌سازی خود را گسترش می‌دهد تا خریدهای ذخیره‌ای را تسهیل کند."
-    ],
-    "body_fa": "‏Energy Aspect در مصاحبه‌ای با Bloomberg TV اعلام کرد که موجودی‌های نفتی جهان به‌طور قابل‌توجهی کاهش یافته و در سال ۲۰۲۷ فشار برای پر کردن انبارها ایجاد خواهد شد. به‌نظر او، چین نقش پیشرو را در این خریدهای انبوه ایفا می‌کند، چرا که معمولاً هنگام سقوط قیمت‌ها به‌سرعت ذخیره‌سازی می‌کند و هم‌زمان ظرفیت ذخیره‌سازی خود را گسترش می‌دهد. اگرچه پیش‌بینی می‌شود بازار جهانی مازاد داشته باشد، اما پر کردن موجودی‌ها می‌تواند قیمت نفت را در سطح بالاتر نگه دارد. سن همچنین اشاره کرد که وضعیت ژئوپولیتیکی، به‌ویژه جنگ ایران، هنوز ریسک‌های عرضه را به‌طور کامل از بین نبرده و حاشیه ایمنی بازار را بسیار کم کرده است. به‌دلیل این عوامل، معامله‌گران ممکن است به‌سختی به کاهش قیمت‌ها عادت کنند و تمایل به فروش کوتاه‌مدت نفت کاهش یابد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و ذخیره‌سازی",
-    "tag": "نفت",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-27_96yllghgkx.jpg",
-    "timestamp": 1795753800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b82dbb9279",
-    "title_fa": "‏مطالعه ۱۷۰‑ساله احتمال سقوط بزرگ بازار را ۹۷٪ می‌سنجد",
-    "title_en": "This 170-year historical study says ‘major market collapse’ is coming",
-    "summary": [
-      "‏یک مطالعه ۱۷۰‑ساله احتمال حباب مالی هوش مصنوعی را تا ۹۷٪ برآورد کرد",
-      "‏تحلیل‌گران هشدار می‌دهند که این می‌تواند به سقوط بزرگ بازار منجر شود",
-      "‏شاخص حباب در دوره‌های قبلی پیش‌بینی کاهش بازده Nasdaq را نشان داده است"
-    ],
-    "body_fa": "‏یک پژوهش جدید از مدرسه کسب‌وکار لندن و دانشگاه کمبریج بر پایه ۱۷۰ سال تاریخ مالی، احتمال حباب مالی ناشی از هوش مصنوعی را تا ۹۷٪ در سپتامبر ۲۰۲۶ می‌سنجد. این احتمال در دو مدل جایگزین حدود ۴۰٪ برآورد شد، اما همگی بالاتر از میانگین تاریخی و نزدیک به سطوح حباب اینترنت در اواخر دههٔ ۱۹۹۰ هستند. پژوهشگران با استفاده از مدل‌های زبانی بزرگ، ۷۹۶,۰۰۰ مقالهٔ The Economist از سال ۱۸۴۳ تا ۲۰۱۳ را بررسی و ۲۲ حباب تاریخی در ۱۰ کشور را شناسایی کردند. نتایج نشان می‌دهد که افزایش شاخص حباب معمولاً پیش از کاهش قابل توجه بازده Nasdaq در ۱۲ تا ۲۴ ماه آینده می‌آید. این مطالعه همچنین نشان داد که رسانه‌های مالی به‌طور متوسط احتمال سقوط را ۲۰٪ اعلام می‌کردند، در حالی که نرخ واقعی وقوع فقط ۵.۷٪ بود. بر پایهٔ این یافته‌ها، پژوهشگران خطرات ارزشی‌گذاری‌های مبتنی بر انتظارات سفارشی را به‌ویژه در سهام مرتبط با AI و زیرساخت‌های داده‌ای هشدار می‌دهند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تحلیل بازار",
-    "tag": "حباب AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/ai-bubble-burst-market-study.html",
-    "clean_url": "https://www.cnbc.com/2026/11/27/ai-bubble-burst-market-study.html",
-    "image": "https://s.yimg.com/bo/fd8bcd41-cc58-569d-89b4-5eb8c63cfc78_1795568661803.jpg",
-    "timestamp": 1795753329.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "76b5d59809",
-    "title_fa": "‏رئیس ECB توکن‌سازی سپرده بانکی را بر استیبل‌کوین ترجیح می‌دهد",
-    "title_en": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "summary": [
-      "‏کاندیدای رئیس آینده بانک مرکزی اروپا توکن‌سازی سپرده‌های بانکی را به استیبل‌کوین‌های دلارپایه و بیت‌کوین ترجیح می‌دهد.",
-      "‏این موضع می‌تواند فشار بر استفاده از استیبل‌کوین‌ها را افزایش داده و سیاست پولی اروپا را تحت تأثیر قرار دهد.",
-      "‏سابقه‌بانک اسپانیا هشدار داد که استیبل‌کوین‌های دلارپایه می‌توانند سپرده‌های بانکی را خالی کنند."
-    ],
-    "body_fa": "‏کاندیدای رئیس آینده بانک مرکزی اروپا، که پیشتر فرماندار بانک اسپانیا بوده، اعلام کرد توکن‌سازی سپرده‌های بانکی را به استیبل‌کوین‌های دلارپایه و بیت‌کوین ترجیح می‌دهد. او استدلال می‌کند که استیبل‌کوین‌های مبتنی بر دلار می‌توانند سپرده‌های بانکی را جذب کرده و توان کنترل سیاست پولی داخلی را تضعیف کنند. این دیدگاه نشان‌دهنده تمایل اروپا به تقویت ابزارهای دیجیتال مبتنی بر بانک‌ها و محدود کردن نقش ارزهای دیجیتال مستقل است. اگر این سیاست اجرایی شود، ممکن است تقاضای بازار برای توکن‌های بانکی افزایش یابد و فشار بر قیمت بیت‌کوین و استیبل‌کوین‌ها کاهش یابد. نظرات مشابهی قبلاً توسط مقامات اروپایی مطرح شده بود، اما این بار به‌صورت واضح توسط شخصی با تجربه بانکی مطرح شد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "سیاست پولی",
-    "tag": "stablecoin",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "clean_url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795749660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b8b699ae14",
-    "title_fa": "‏هکرها به پلتفرم ابری Cloud One نیروی هوایی آمریکا نفوذ کردند",
-    "title_en": "Hackers breach US Air Force flagship Cloud One computing platform",
-    "summary": [
-      "‏هکرها به پلتفرم ابری پرچم‌دار نیروی هوایی ایالات متحده، Cloud One ، دسترسی پیدا کردند.",
-      "‏این نفوذ می‌تواند اطلاعات حساس نظامی و عملیات‌های فضایی را به خطر اندازد.",
-      "‏سه منبع نزدیک به این موضوع، جزئیات بیشتری درباره روش حمله و دامنه دسترسی را تأیید کردند."
-    ],
-    "body_fa": "‏هکرهای ناشناسی موفق شدند به پلتفرم ابری Cloud One که توسط نیروی هوایی ایالات متحده برای میزبانی داده‌های نظامی و فضایی استفاده می‌شود، نفوذ کنند. این دسترسی اولیه که توسط سه منبع نزدیک به این موضوع تأیید شد، می‌تواند به اطلاعات حساس شامل برنامه‌های پروازی، داده‌های ماهواره‌ای و نرم‌افزارهای دفاعی دسترسی داشته باشد. مقامات نظامی هنوز جزئیات دقیق روش حمله را فاش نکرده‌اند، اما گفته‌اند که بررسی‌های فوریتی برای ارزیابی دامنه نفوذ آغاز شده است. این رخداد نگرانی‌های گسترده‌ای درباره امنیت زیرساخت‌های ابری نظامی آمریکا و احتمال تأثیر آن بر عملیات‌های مشترک بین‌المللی ایجاد کرده است. کارشناسان امنیت سایبری هشدار می‌دهند که چنین نفوذهایی می‌توانند به دسترسی دشمنان به داده‌های استراتژیک منجر شوند و فشار بر دولت آمریکا برای تقویت دفاع سایبری را افزایش می‌دهند. در عین حال، این حادثه ممکن است به بازنگری در سیاست‌های استفاده از خدمات ابری تجاری توسط سازمان‌های نظامی منجر شود.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-    "clean_url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795748460.0,
     "sent_to_telegram": true
   }
 ]
