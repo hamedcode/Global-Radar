@@ -1,5 +1,27 @@
 [
   {
+    "id": "acd97e69f9",
+    "title_fa": "‏جهش سهام سایبری و سقوط Nvidia در هفته پرنوسان وال‌استریت",
+    "title_en": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+    "summary": [
+      "‏سهام امنیت سایبری رشد شدیدی را تجربه کرد در حالی که Nvidia پس از بازجویی مدیرعاملش در کنگره با ریزش مواجه شد.",
+      "‏انتشار آمار غافلگیرکننده افت 6,000 شغل در آمریکا و درگذشت Warren Buffett وال‌استریت را در شوک فرو برد.",
+      "‏هشدارها درباره نیاز فوری به ارتقای استانداردهای رمزنگاری هوش مصنوعی، تقاضا برای سهام شرکت‌های امنیتی را جهش داد."
+    ],
+    "body_fa": "‏بازار سهام آمریکا یکی از پرنوسان‌ترین هفته‌های خود را سپری کرد که با ریزش سنگین شاخص‌ها در روز جمعه به پایان رسید. در این میان، سهام شرکت‌های امنیت سایبری از جمله Palo Alto Networks و CrowdStrike جهش بیش از ۲۰ درصدی را ثبت کردند؛ رشدی که ناشی از هشدارها درباره لزوم به‌روزرسانی سریع سیستم‌های رمزنگاری در برابر خطرات هوش مصنوعی بود. در سوی دیگر، ارزش سهام Nvidia در پی بازجویی دو روزه سناتورهای آمریکایی از Jensen Huang درباره دسترسی چین به تراشه‌های تحریمی تحت فشار شدید فروش قرار گرفت. همزمان، افت پیش‌بینی‌نشده 6,000 شغل در ماه نوامبر به همراه خبر درگذشت Warren Buffett در سن ۹۶ سالگی، عدم‌قطعیت‌ها را پیرامون آینده نرخ بهره و سیاست‌های فدرال‌رزرو به اوج رساند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "وال استریت و فناوری",
+    "tag": "وال‌استریت",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+    "clean_url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+    "image": "https://s.yimg.com/bo/0fbf9671-710b-5259-83bc-b1ce699ac1f9_1796499931350.jpg",
+    "timestamp": 1796499187.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "2498589cfa",
     "title_fa": "‏محدودیت برداشت بانکی در هشت صرافی رمزارز اعمال شد",
     "title_en": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against...",
@@ -132,6 +154,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "c4541701d8",
+    "title_fa": "‏تقاضای پایدارکوین‌ها بازده اوراق خزانه‌داری آمریکا را کاهش داد",
+    "title_en": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "summary": [
+      "‏تقاضای پایدارکوین‌ها باعث کاهش حدود 0.3% بازده اوراق خزانه‌داری آمریکا شد",
+      "‏کاهش بازده باعث تقویت 0.3% دلار در برابر سبدی از ارزها شد",
+      "‏این روند در یک گزارش بانک بین‌المللی تسویه (BIS) بررسی شد"
+    ],
+    "body_fa": "‏یک گزارش جدید بانک بین‌المللی تسویه (BIS) نشان می‌دهد که افزایش تقاضا برای پایدارکوین‌ها منجر به کاهش بازده اوراق خزانه‌داری ایالات متحده شده است. به‌طور متوسط، بازده این اوراق حدود 0.3 درصد کاهش یافت که فشار خرید بر دلار ایجاد کرد. دلار در مقابل سبدی از ارزهای اصلی حدود 0.3 درصد افزایش یافت. تحلیلگران BIS این ارتباط را ناشی از جابه‌جایی سرمایه از دارایی‌های با بازده ثابت به دارایی‌های دیجیتال می‌دانند. این تغییر می‌تواند نشانگر تأثیر فزاینده بازارهای رمزارز بر سیاست‌های پولی و نرخ بهره باشد. اگر روند تقاضای پایدارکوین‌ها ادامه یابد، ممکن است فشار بیشتری بر نرخ‌های بهره و ارزش دلار وارد شود.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "پایدارکوین‌ها",
+    "tag": "stablecoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+    "clean_url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+    "image": "https://s.yimg.com/bo/8d75c88a-4fb8-5704-9e58-8b76d9091d52_1794086011596.jpg",
+    "timestamp": 1796473987.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e1fa4dc8e9",
+    "title_fa": "‏شرکت Epic Games فورتنایت را با حالت «Infinite» بازتعریف کرد",
+    "title_en": "Fortnite launches its ‘next era’ with a new way to play",
+    "summary": [
+      "‏فورتنایت با معرفی حالت جدید «Infinite» امکان انتقال سلاح‌های برنده به مسابقه دیگر را فراهم کرد.",
+      "‏این تغییر بزرگ می‌تواند تعامل بازیکنان را تازه کند و جذب مجدد کاربران را تحریک کند.",
+      "‏همچنین حالت اول شخص محدود و نقشه جدید «Barrier Bay» به‌همراه پاس زمان‌دار ثور معرفی شد."
+    ],
+    "body_fa": "‏Epic Games فورتنایت را برای بار دیگر بازآفرینی کرد و حالت «Fortnite Infinite» را معرفی کرد. در این حالت، بازیکنی که یک مسابقه بتل رویال را می‌برد می‌تواند سلاح‌ها و لوازم خود را به مسابقه زنده‌ای دیگر منتقل کند و با یک موج شوک حضورش اعلام می‌شود. این به‌روزرسانی شامل سلاح‌های قدرتمند جدید و یک نقشه جدید به نام «Barrier Bay» با دیوار عظیم است. علاوه بر این، یک حالت بتل رویال اول شخص به‌عنوان حالت محدود‑زمانی اضافه شد که می‌تواند تجربه‌ای شبیه به «Counter‑Strike» ارائه دهد. این تغییرات در حالی صورت می‌گیرد که فورتنایت در سال 2025 با کاهش مشارکت مواجه شد و شرکت برای حفظ جذابیت بازی به‌سرعت نوآوری می‌کند. شرکت همچنین پاس زمان‌دار با حضور شخصیت ثور برای هماهنگی با فیلم «Avengers: Doomsday» را عرضه کرده است.",
+    "category": "گیم",
+    "subcategory": "به‌روزرسانی Fortnite",
+    "tag": "Fortnite",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "clean_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "timestamp": 1796473980.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "cad7186919",
     "title_fa": "‏کایوساکی پس از سقوط ۳۰٪ طلا، خرید بیشتری می‌کند",
     "title_en": "Robert Kiyosaki says ‘weak hands’ are selling gold after a 30% crash, but he and...",
@@ -151,6 +217,28 @@
     "clean_url": "https://finance.yahoo.com/markets/commodities/articles/robert-kiyosaki-says-weak-hands-104500481.html",
     "image": "https://media.zenfs.com/en/moneywise_ecomm_711/631042c415a509ea327203277728af5c.png.cf.jpg",
     "timestamp": 1796467340.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8bd12edd5c",
+    "title_fa": "‏ترامپ برنامه‌های خورشیدی را محدود کرد؛ مخالفان جمهوری‌خواهی افزایش یافت",
+    "title_en": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+    "summary": [
+      "‏دولت ترامپ در اوکتبر 2026 برنامه‌های خورشیدی را با قطع اعتبار مالیاتی و حذف بودجه ۷ میلیارد دلاری «Solar for All» محدود کرد.",
+      "‏این تصمیم باعث کاهش سرمایه‌گذاری در انرژی تجدیدپذیر، کاهش اشتغال و عقب‌نشینی آمریکا از اهداف آب و هوایی می‌شود.",
+      "‏دادگاه فدرال برنامه را به‌دلیل نقض قانون بازگرداند؛ مخالفت‌های داخلی در حزب جمهوری‌خواهی را نشان داد."
+    ],
+    "body_fa": "‏در اوکتبر 2026 ، دولت ترامپ با اجرای بخش‌های جدید قانون One Big Beautiful Bill Act ، اعتبار مالیاتی 30 درصدی نصب پنل‌های خورشیدی را که تحت IRA بود، زودتر از موعد پایان می‌دهد. علاوه بر این، برنامهٔ 7 میلیارد دلاری «Solar for All» که برای گسترش انرژی خورشیدی در جوامع کم‌درآمد بود، توسط EPA لغو شد. این اقدامات با هدف کاهش هزینه‌های فدرال و حمایت از سوخت‌های فسیلی و هسته‌ای انجام شد. سازمان‌های کارگری و گروه‌های محیط‌زیستی، از جمله AFL‑CIO رودآیلند، به سرعت دادخواست علیه این تصمیم‌ها ارائه دادند. دادگاه فدرال رودآیلند در 18 سپتامبر 2026 به نفع متقاضیان حکم داد و برنامهٔ Solar for All را بازگرداند. این حکم نشان می‌دهد که مخالفت‌های داخلی در حزب جمهوری‌خواه نسبت به سیاست‌های انرژی ترامپ در حال تشدید است. اگر این روند ادامه یابد، می‌تواند سرمایه‌گذاری‌های بزرگ در بخش انرژی تجدیدپذیر آمریکا را کاهش داده و تأثیرات منفی بر بازار کار و اهداف اقلیمی داشته باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "سیاست انرژی",
+    "tag": "سولار",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+    "clean_url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_yru2klxhgp.jpg",
+    "timestamp": 1796457600.0,
     "sent_to_telegram": true
   },
   {
@@ -195,6 +283,28 @@
     "clean_url": "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05",
     "image": "https://s.yimg.com/bo/68077f58-dffb-52d4-9c03-e7d7defd77da_1795737853865.jpg",
     "timestamp": 1796438542.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1e1d0dbefe",
+    "title_fa": "‏معمای ریمن به کمک هوش مصنوعی Claude حل شد",
+    "title_en": "Claude helped crack the Riemann Hypothesis. Now comes the $1 million question.",
+    "summary": [
+      "‏یک ریاضیدان در Anthropic با Claude معمای ریمن را حل کرد",
+      "‏این موفقیت باعث بحث درباره اعطای جایزه یک‌میلیونی می‌شود",
+      "‏کلاِی ماتمتیک اینستیتوت هنوز تصمیم‌گیری درباره اعتباردهی را به تعویق انداخته است"
+    ],
+    "body_fa": "‏یک ریاضیدان در Anthropic به کمک Claude معمای ریمن، مشهورترین مسأله باز حل نشده ریاضیات، را حل کرد. سازمان Clay Mathematics Institute که جایزه 1,000,000 دلار برای حل این مسأله در نظر دارد، هنوز دربارهٔ اعطای جایزه و اعتباردهی به پژوهشگر تصمیم نهایی نگرفته است. رئیس این مؤسسه، مارتین بریدسون، در برنامه Numberphile گفت که تا زمانی که دانش انسانی کافی از روش Claude استخراج نشود، پول جایزه پرداخت نخواهد شد. این رویداد پس از حل مسألهٔ Navier‑Stokes توسط OpenAI در سپتامبر گذشته، نشان می‌دهد هوش مصنوعی می‌تواند نقش کلیدی در پیشرفت‌های بنیادی داشته باشد. اگرچه ریاضیدان Levent Alpöge قصد دریافت جایزه را اعلام نکرده، اما بحث دربارهٔ اعتبار علمی و نقش هوش مصنوعی در کشف‌های ریاضی ادامه دارد.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "Claude",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+    "clean_url": "https://www.businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12",
+    "image": "https://i.insider.com/6b1318e680c6c21ee3468412?width=1200&format=jpeg",
+    "timestamp": 1796436180.0,
     "sent_to_telegram": true
   },
   {
@@ -6487,116 +6597,6 @@
     "clean_url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795748460.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7bd86684ed",
-    "title_fa": "‏پیشرفت‌های ریاضی هوش مصنوعی نگرانی‌های امنیت بیت‌کوین را زنده کرد",
-    "title_en": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-    "summary": [
-      "‏یک الگوریتم ریاضی کارآمد توسط هوش مصنوعی مطرح شد که می‌تواند کلید خصوصی بیت‌کوین را بشکند.",
-      "‏تحلیل‌گران K33 می‌گویند حتی اگر ریاضیاً مؤثر باشد، زمان لازم برای بازیابی کلید در عمل بسیار طولانی است.",
-      "‏به همین دلیل تهدید واقعی برای امنیت بیت‌کوین هنوز ثابت نشده است."
-    ],
-    "body_fa": "‏اخیراً پیشرفت‌های ریاضی در حوزه هوش مصنوعی باعث شد برخی متخصصان به امکان شکستن کلیدهای خصوصی بیت‌کوین اشاره کنند. K33 ، یک شرکت تحلیل‌گری در زمینه کریپتو، اظهار داشت که حتی اگر الگوریتمی به‌صورت نظری کارآمد باشد، زمان لازم برای استخراج کلید خصوصی در عمل بسیار طولانی خواهد بود و به‌راحتی قابل اجرا نیست. این نظر نشان می‌دهد که تهدید واقعی برای امنیت شبکه بیت‌کوین هنوز ثابت نشده است. با این حال، این بحث دوباره نگرانی‌های جامعهٔ کریپتو را دربارهٔ مقاومت بیت‌کوین در برابر حملات پیشرفتهٔ محاسباتی برانگیخته کرده است. اگر در آینده الگوریتم‌های عملیاتی شوند، ممکن است تأثیرات قابل‌توجهی بر قیمت و اعتماد به بیت‌کوین داشته باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "امنیت بیت‌کوین",
-    "tag": "بیت‌کوین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-    "clean_url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795747500.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "58bc2488ad",
-    "title_fa": "‏Verizon برای خرید Fidium به 6 میلیارد دلار مذاکره می‌کند",
-    "title_en": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint",
-    "summary": [
-      "‏Verizon در حال مذاکره برای خرید شرکت Fidium به ارزش حدود 6 میلیارد دلار است",
-      "‏این معامله می‌تواند پوشش باندپهن Verizon را گسترش داده و رقابت در بازار اینترنت ثابت را تقویت کند",
-      "‏توافق نهایی هنوز در مرحله مذاکرات است"
-    ],
-    "body_fa": "‏شرکت Verizon در حال بررسی خرید Fidium ، یک ارائه‌دهندهٔ فناوری باندپهن مبتنی بر ابر، به ارزش حدود 6 میلیارد دلار است. این خرید می‌تواند زیرساخت‌های باندپهن Verizon را گسترش داده و توانایی ارائهٔ سرویس‌های ثابت و موبایل را در مناطق کمتر پوشش‌دار تقویت کند. معامله هنوز در مرحله مذاکرات است و برای نهایی شدن نیاز به تأیید نهادهای نظارتی دارد. اگر تکمیل شود، می‌تواند ترکیبی از فناوری‌های نوین را به پلتفرم‌های موجود Verizon اضافه کند و رقابت در بازار اینترنت ایالات متحده را تشدید نماید.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "Verizon",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398?syn-25a6b1a6=1",
-    "clean_url": "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795742940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "63b24eae09",
-    "title_fa": "‏Modern Warfare 4 ، Call of Duty به صدر PC رسید",
-    "title_en": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
-    "summary": [
-      "‏راه‌اندازی Call of Duty: Modern Warfare 4 باعث صعود Call of Duty به صدر جدول درآمدهای PC شد.",
-      "‏این تغییر نشان‌دهنده قدرت فروش این عناوین و تأثیر قابل‌توجه آن بر بازارهای بازی‌های ویدئویی است.",
-      "‏عناوین ورزشی EA Sports همچنان در صدر کنسول‌ها باقی مانده‌اند."
-    ],
-    "body_fa": "‏راه‌اندازی Call of Duty: Modern Warfare 4 در اکتبر باعث شد که پلتفرم Call of Duty به اولین جایگاه در چارت‌های درآمدی PC Newzoo برسد و در کنسول‌ها نیز به دومین جایگاه صعود کند. علاوه بر این، عناوین ورزشی سالانه مانند EA Sports FC 27 و NBA 2K27 همچنان در صدر جدول‌های کنسول باقی مانده‌اند. در میان بازی‌های جدید PC ، پنج عنوان وارد Top 20 درآمد شدند؛ از جمله Planet Zoo 3 و Star Wars: Galactic Racer. در کنسول، تنها دو بازی جدید به Top 10 رسیدند: Phantom Blade Zero و Star Wars: Galactic Racer. به‌روزرسانی‌های مختلف باعث شد بازی‌هایی مانند Cyberpunk 2077 و Arc Raiders نیز در رتبه‌های MAU و درآمدی پیشرفت کنند.",
-    "category": "گیم",
-    "subcategory": "چارت‌های درآمد بازی",
-    "tag": "Modern Warfare 4",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-    "clean_url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-    "image": "https://assetsio.gnwcdn.com/call-of-duty-hq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1795742640.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0e0c4267be",
-    "title_fa": "‏تولید خودرو در بریتانیا در اکتبر ۴٫۸٪ رشد کرد",
-    "title_en": "UK auto production rises 4.8% from a year ago in October, SMMT data shows",
-    "summary": [
-      "‏تولید وسایل نقلیه در بریتانیا در ماه اکتبر ۴٫۸٪ نسبت به سال گذشته افزایش یافت.",
-      "‏این افزایش نشانگر بهبود تولید خودروهای سواری و رفع موانع زنجیره تأمین است.",
-      "‏کل تولید به حدود ۱٫۰۳ million واحد رسید که برای اقتصاد ملی اهمیت دارد."
-    ],
-    "body_fa": "‏داده‌های انجمن سازندگان خودروهای بریتانیا (SMMT) نشان داد که تولید وسایل نقلیه در اکتبر ۴٫۸٪ نسبت به سال قبل رشد کرد. این افزایش عمدتاً به بهبود تولید خودروهای سواری برمی‌گردد که با رفع مشکلات زنجیره تأمین و افزایش تقاضا همراه بود. تولید کل به حدود ۱٫۰۳ million واحد رسید، در حالی که تولید وسایل نقلیه تجاری کمی کاهش یافت. این رشد می‌تواند به بهبود اشتغال در بخش خودروسازی که حدود ۸۰۰,۰۰۰ نفر را در بر می‌گیرد، کمک کند. صنعت خودروسازی بریتانیا حدود ۲٫۵٪ از تولید ناخالص داخلی کشور را تشکیل می‌دهد و این افزایش می‌تواند فشار مثبت بر رشد اقتصادی داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "صنعت خودرو",
-    "tag": "تولید خودرو",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/uk/uk-auto-production-rises-48-year-ago-october-smmt-data-shows-2026-11-27/",
-    "clean_url": "https://www.reuters.com/world/uk/uk-auto-production-rises-48-year-ago-october-smmt-data-shows-2026-11-27",
-    "image": "https://s.yimg.com/bo/3935ef67-9254-58d3-b001-bc0fd9e0fe21_1795738652909.jpg",
-    "timestamp": 1795738174.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "17751a59a2",
-    "title_fa": "‏بانک ژاپن: استیبل‌کوین‌ها باید قوانین ذخیره داشته باشند",
-    "title_en": "Bank of Japan official says stablecoins need reserve rules to preserve 'singleness of money'",
-    "summary": [
-      "‏یک مقام بانک ژاپن اعلام کرد استیبل‌کوین‌ها نیاز به قوانین ذخیره دارند",
-      "‏این موضوع برای حفظ اعتبار پول مرکزی و جلوگیری از ریسک‌های مالی مهم است",
-      "‏Kamiyama این نکته را در حالی که استیبل‌کوین‌ها و سپرده‌های توکنیزه رشد می‌کنند، مطرح کرد"
-    ],
-    "body_fa": "‏کامیاما، یکی از مسئولان بانک ژاپن، تأکید کرد که با گسترش استیبل‌کوین‌ها و سپرده‌های توکنیزه، نیاز به قوانین ذخیره‌ای برای این دارایی‌ها وجود دارد. او بیان کرد که حفظ یکپارچگی پول مرکزی به عنوان یک دارایی تسویه‌ناپذیر، برای اطمینان از ثبات مالی ضروری است. بانک ژاپن قصد دارد چارچوبی تنظیمی ایجاد کند که استیبل‌کوین‌ها را ملزم به نگهداری ذخایر کافی کند. این اقدام می‌تواند به کاهش ریسک‌های مرتبط با نقدینگی و اعتبار این ارزهای دیجیتال کمک کند. در صورت اجرای این قوانین، بازار استیبل‌کوین در ژاپن تحت نظارت بیشتری قرار خواهد گرفت.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قوانین استیبل‌کوین",
-    "tag": "stablecoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-    "clean_url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795737120.0,
     "sent_to_telegram": true
   }
 ]
