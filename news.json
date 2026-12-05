@@ -22,6 +22,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "b63521d47a",
+    "title_fa": "‏تهدید تعطیلی دولت می‌تواند سفرهای تعطیلات را به خطر بیندازد",
+    "title_en": "Government shutdown threat could derail holiday travel",
+    "summary": [
+      "‏کنگره یک هفته برای تصویب بودجه دارد و خطر تعطیلی دولت وجود دارد",
+      "‏صنعت سفر هشدار می‌دهد این تعطیلی می‌تواند سفرهای تعطیلات را مختل کرده و اقتصاد سفر را تا ۱ میلیارد دلار در هفته ضرر برساند",
+      "‏نیمه بیشتر آمریکایی‌ها در صورت تعطیلی برنامه‌های سفر خود را تغییر یا لغو می‌کنند"
+    ],
+    "body_fa": "‏کنگره تا ۱۱ دسامبر زمان دارد تا بودجه دولت را تصویب کند و از خطر تعطیلی جلوگیری کند. صنعت سفر هشدار می‌دهد که در صورت تعطیلی، خطوط امنیتی TSA و کنترل‌کنندگان هوایی بدون حقوق کار می‌کنند و مسافران ممکن است تا پنج ساعت در صف‌های امنیتی منتظر بمانند؛ این وضعیت می‌تواند هر هفته حدود ۱ میلیارد دلار به اقتصاد سفر خسارت برساند. نظرسنجی Morning Consult که توسط American Hotel & Lodging Association انجام شد، نشان داد ۵۲٪ آمریکایی‌ها در صورت تعطیلی برنامه‌های سفر خود را تغییر یا لغو می‌کنند و ۶۴٪ نگران صف‌های طولانی و تأخیرهای پروازی هستند. Geoff Freeman ، رئیس U.S. Travel Association ، گفت این مسأله برای میلیون‌ها مسافر و کسب‌وکارهای مرتبط غیرقابل تحمل است. Rosanna Maietta ، رئیس AHLA ، نیز از کنگره خواست تا از تعطیلی جلوگیری کند تا خدمات حیاتی در فصل پرتقاضا حفظ شوند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سفر و گردشگری",
+    "tag": "تعطیلی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+    "clean_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+    "image": "https://s.yimg.com/bo/0b02bbb5-2752-5acd-a313-ab2c4b8d4dbf_1796410264842.jpg",
+    "timestamp": 1796408074.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "5540805b6a",
     "title_fa": "‏قیمت طلا پس از کاهش استخدام در آمریکا افزایش یافت",
     "title_en": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged | FXStreet",
@@ -63,6 +85,116 @@
     "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/heard-on-the-street-an-ipo-flood-qiJbNbOYh2gtrgZo9CL2",
     "image": "https://s.yimg.com/bo/4bed5060-a580-55aa-ae0c-580eb01f37e4_1796405536906.png.cf.jpg",
     "timestamp": 1796401280.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0d38358bd1",
+    "title_fa": "‏اتحادیه اروپا شرکت‌های هوش مصنوعی را نقض قوانین هدف کرد",
+    "title_en": "EU Targets AI Companies Over Breaches",
+    "summary": [
+      "‏اتحادیه اروپا اقدام به هدف‌گیری شرکت‌های هوش مصنوعی به‌دلیل تخلفات قانونی شد.",
+      "‏این حرکت می‌تواند فشار بر رعایت مقررات داده و شفافیت در فناوری‌های AI را افزایش دهد.",
+      "‏شرکت‌ها ممکن است با جریمه‌های سنگین یا محدودیت‌های عملیاتی مواجه شوند."
+    ],
+    "body_fa": "‏کمیسیون اتحادیه اروپا اعلام کرد که چندین شرکت هوش مصنوعی به‌دلیل نقض مقررات GDPR و قانون جدید AI Act مورد بررسی قرار می‌گیرند. تمرکز اصلی بر حفظ حریم خصوصی داده‌ها، شفافیت الگوریتم‌ها و ارزیابی ریسک‌های مرتبط با سیستم‌های هوش مصنوعی است. در صورت تأیید تخلفات، این شرکت‌ها می‌توانند جریمه‌ای معادل تا ۶٪ از گردش مالی جهانی خود دریافت کنند یا با محدودیت‌های عملیاتی مواجه شوند. این اقدام نشان‌دهندهٔ سیاست سختگیرانهٔ اتحادیه در زمینهٔ حاکمیت هوش مصنوعی است و می‌تواند استانداردهای جهانی را تحت تأثیر قرار دهد. شرکت‌های فناوری در سراسر جهان احتمالاً برای تطبیق با این الزامات جدید سرمایه‌گذاری‌های قابل‌توجهی انجام خواهند داد.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین و مقررات",
+    "tag": "AI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/eu-targets-ai-companies-over-breaches-evening-briefing-americas",
+    "clean_url": "https://www.bloomberg.com/news/newsletters/2026-12-04/eu-targets-ai-companies-over-breaches-evening-briefing-americas",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796395320.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "280a91a4f5",
+    "title_fa": "‏هوآنگ، مدیرعامل Nvidia ، هفته کمیته اطلاعات مجلس را مطلع می‌کند",
+    "title_en": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+    "summary": [
+      "‏جنسن هوآنگ، مدیرعامل Nvidia ، قرار است هفته آینده در کمیته اطلاعات مجلس آمریکا گواهی بدهد.",
+      "‏این جلسه می‌تواند سیاست‌های صادرات چیپ‌های پیشرفته و مقررات هوش مصنوعی را تحت تأثیر قرار دهد.",
+      "‏بازتاب این گواهی می‌تواند بر قیمت سهام Nvidia و تصمیمات قانونگذاران اثر بگذارد."
+    ],
+    "body_fa": "‏جنسن هوآنگ، مدیرعامل Nvidia ، در برنامه‌ای برای هفته آینده به کمیته اطلاعات مجلس نمایندگان آمریکا می‌پیوندد. کمیته قصد دارد درباره برنامه‌های شرکت در زمینه هوش مصنوعی، تولید چیپ‌های پیشرفته و ریسک‌های امنیتی مرتبط سؤال کند. این جلسه در پس‌زمینه تنش‌های جاری بین ایالات متحده و چین بر سر صادرات فناوری‌های نیمه‌رسانا برگزار می‌شود. هرگونه تصمیم‌گیری یا توصیه از سوی قانونگذاران می‌تواند محدودیت‌های جدیدی برای فروش چیپ‌های پیشرفته Nvidia به چین ایجاد کند. علاوه بر این، نتایج این گواهی ممکن است بر قیمت سهام Nvidia و انتظارات سرمایه‌گذاران در بازارهای فناوری تأثیر بگذارد.",
+    "category": "تکنولوژی",
+    "subcategory": "شرکت‌های فناوری",
+    "tag": "Nvidia",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796395260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5ff978f244",
+    "title_fa": "‏مراکش خواستار معافیت از طرح صنعتی جدید اتحادیه اروپا شد",
+    "title_en": "Morocco presses Brussels over EU’s ‘Made in Europe’ plan, warning it could become collateral damage in China trade war as $15.4 billion automotive exports face risk",
+    "summary": [
+      "‏مراکش در حال مذاکره با اتحادیه اروپا برای معافیت صنعت خودروسازی خود از محدودیت‌های طرح صنعتی «ساخت اروپا» است.",
+      "‏در صورت عدم معافیت، صادرات خودرویی سالانه 15.4 میلیارد دلاری مراکش و دسترسی آن به یارانه‌های اروپایی به خطر می‌افتد.",
+      "‏مقامات مراکشی تأکید دارند که این کشور نباید در جریان تلاش بروکسل برای مهار رقابت با چین دچار خسارت جانبی شود."
+    ],
+    "body_fa": "‏مراکش در حال لابی گسترده با مسئولان اتحادیه اروپا است تا تحت سیاست صنعتی جدید این بلوک موسوم به «ساخت اروپا» وضعیت ترجیحی دریافت کند. این کشور شمال آفریقا نگران است که در میانه اقدامات بروکسل برای مقابله با رقابت اقتصادی چین، بخش صادرات خودروی 15.4 میلیارد دلاری آن آسیب جدی ببیند. بر اساس پیش‌نویس این قانون، خودروهای ساخت مراکش از دسترسی به مناقصات عمومی و مشوق‌های مالی کشورهای عضو اتحادیه اروپا محروم خواهند شد. هیئتی به رهبری Mehdi Tazi ، رئیس کنفدراسیون کارفرمایان مراکش یعنی CGEM ، با اشاره به نزدیکی جغرافیایی و پیوستگی زنجیره تولید، اعلام کرده که نباید با این کشور مانند سایر رقبای خارجی برخورد شود. مراکش تلاش می‌کند ذیل طرح پیشنهادی کشور ایرلند، در فهرست محدود کشورهای غیراروپایی قرار گیرد که از این مقررات سخت‌گیرانه معاف می‌شوند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست تجاری و صنعتی",
+    "tag": "صنعت خودرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Business Insider Africa",
+    "url": "https://africa.businessinsider.com/local/markets/morocco-presses-brussels-over-eus-made-in-europe-plan-warning-it-could-become/e9nyj72",
+    "clean_url": "https://africa.businessinsider.com/local/markets/morocco-presses-brussels-over-eus-made-in-europe-plan-warning-it-could-become/e9nyj72",
+    "image": "https://ocdn.eu/pulscms-transforms/1/ahMktkpTURBXy9hYTNmNTZlMWU3ZjAzZDM4ODUyMjBlMDYwMTEyNDAyYS5qcGeSlQMBAM0C4c0Bn5MFzQSwzQJ2",
+    "timestamp": 1796395200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a8d7c7b47e",
+    "title_fa": "‏سهم Nvidia پس از گزارش تأخیر 7.8 ٪ افت کرد",
+    "title_en": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+    "summary": [
+      "‏سهام Nvidia در روز جمعه 7.8 ٪ سقوط کرد",
+      "‏این افت پس از گزارش تأخیر در ارائه مدارک شرکت رخ داد",
+      "‏دو‑سومین سودهای به‌دست‌آمده از زمان بازگشت جنسن هوانگ از دست رفت"
+    ],
+    "body_fa": "‏در جمعه، سهام Nvidia با کاهش 7.8 ٪ مواجه شد؛ این سقوط پس از انتشار گزارشی بود که شرکت را ملزم به تأخیر در ارائه مدارک می‌کرد. این افت، بیش از دو‑سوم سودهای حاصل از بازگشت جنسن هوانگ به رده‌های مدیریتی را از بین برد. پیش از این، سهام شرکت پس از بازگشت هوانگ حدود 15 ٪ رشد کرده بود. تحلیل‌گران بازار این حرکت را نشانه‌ای از نگرانی سرمایه‌گذاران نسبت به مشکلات نظارتی می‌دانند. در صورت ادامه تأخیر، ممکن است فشار فروش بر سهام Nvidia افزایش یابد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "Nvidia",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
+    "clean_url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796394240.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "146bb66cec",
+    "title_fa": "‏ترامپ در فروش کشتی نفتی مصادره‌شده شکست خورد",
+    "title_en": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+    "summary": [
+      "‏ترامپ نتوانست کشتی نفتی مصادره‌شده را به فروش برساند.",
+      "‏این شکست نشان‌دهنده فشارهای تحریمی جدید و احتمال تأثیر بر بازار نفت است.",
+      "‏معامله قبلی توسط مقامات قبلی مسدود شد."
+    ],
+    "body_fa": "‏در یک اقدام قضایی، دادگاه تصمیم گرفت درخواست ترامپ برای فروش کشتی نفتی که تحت تحریم‌های بین‌المللی مصادره شده بود، رد شود. این تصمیم نشان‌دهنده جدیت اجرای تحریم‌ها علیه افراد و نهادهای مرتبط با تجارت نفت است و می‌تواند فشار بر قیمت‌های جهانی نفت ایجاد کند. پیش از این، مالکیت کشتی به دلیل نقض قوانین تحریمی مورد مناقشه قرار گرفته بود و تلاش برای فروش آن به‌عنوان راهی برای دور زدن تحریم‌ها مطرح شد. رد درخواست فروش، پیام واضحی به سایر فعالان بازار ارسال می‌کند که تحریم‌ها قابل عبور نیستند. کارشناسان پیش‌بینی می‌کنند این رویداد ممکن است باعث افزایش نوسانات در بازارهای انرژی شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و گاز",
+    "tag": "تحریم",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796391720.0,
     "sent_to_telegram": true
   },
   {
@@ -151,6 +283,28 @@
     "clean_url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796388120.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "12753979b8",
+    "title_fa": "‏فیدلیتی برای ETF های NEAR و Hyperliquid درخواست ثبت کرد",
+    "title_en": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+    "summary": [
+      "‏فیدلیتی، غول وال‌استریت، برای ETF های NEAR و Hyperliquid ثبت‌نام کرد",
+      "‏این اقدام در زمان نوسان بازار کریپتو و نگرانی‌های پساکوانتومی اهمیت دارد",
+      "‏ممکن است تقاضا برای دارایی‌های دیجیتال را تقویت کند"
+    ],
+    "body_fa": "‏فیدلیتی روز جمعه اظهارنامه‌های ثبت‌نام برای دو صندوق قابل معامله در بورس (ETF) که به ترتیب دارایی‌های دیجیتال NEAR Protocol و Hyperliquid را دنبال می‌کنند، ارائه داد. این اقدام در میانهٔ نوسانات شدید بازار کریپتو و نگرانی‌های مربوط به رمزنگاری پساکوانتومی صورت گرفت. ورود یک موسسهٔ مالی بزرگ به حوزه ETF های رمزارز می‌تواند نشانگر پذیرش گسترده‌تر سرمایه‌گذاران نهادی باشد و به افزایش نقدینگی و اعتبار این دارایی‌ها کمک کند. در عین حال، عدم اطمینان دربارهٔ تأثیر فناوری‌های پساکوانتومی بر امنیت دارایی‌های دیجیتال ممکن است مانع جذب سرمایه‌گذاران جدید شود. نظارت‌کنندگان هنوز تصمیم نهایی دربارهٔ تصویب این صندوق‌ها نگرفته‌اند، اما این پرونده می‌تواند مسیر توسعهٔ محصولات مالی مبتنی بر بلاکچین را تحت تأثیر قرار دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "ETFهای کریپتو",
+    "tag": "Fidelity",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "clean_url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796387820.0,
     "sent_to_telegram": true
   },
   {
@@ -261,6 +415,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796382480.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2f0e7f75bc",
+    "title_fa": "‏خرابی سایبری تگزاس، صدور مجوز دیتاسنترها را به تأخیر انداخت",
+    "title_en": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
+    "summary": [
+      "‏یک خرابی سایبری در ناظر ایالتی تگزاس باعث تعویق صدور مجوزهای دیتاسنتر شد.",
+      "‏این تاخیر می‌تواند پروژه‌های ساخت مراکز داده را به خطر اندازد و رشد فناوری منطقه را کند کند.",
+      "‏دولت ایالت هنوز زمان‌بندی رفع مشکل را اعلام نکرده است."
+    ],
+    "body_fa": "‏یک خرابی سایبری در ناظر ایالتی تگزاس باعث اختلال در سامانه‌های داخلی شد و صدور مجوزهای ساخت دیتاسنترها را به تعویق انداخت. این مراکز داده برای جذب شرکت‌های فناوری و توسعه زیرساخت‌های دیجیتال در ایالت حیاتی هستند. به‌دلیل این مشکل، پروژه‌های جدید ممکن است با تأخیر مواجه شوند و سرمایه‌گذاران به دنبال مسیرهای دیگر بگردند. مقامات تگزاس هنوز زمان دقیق رفع اختلال را اعلام نکرده‌اند و در حال بررسی راه‌حل‌های اضطراری برای بازگرداندن عملکرد سامانه هستند.",
+    "category": "تکنولوژی",
+    "subcategory": "دیتاسنتر",
+    "tag": "دیتاسنتر",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796380380.0,
     "sent_to_telegram": true
   },
   {
@@ -525,6 +701,28 @@
     "clean_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
     "timestamp": 1796362200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2388792f89",
+    "title_fa": "‏هکرها با ابزارهای هوش مصنوعی به اطلاعات کاربران DoorDash دستبرد زدند",
+    "title_en": "DoorDash says hackers used AI to access customers’ delivery addresses",
+    "summary": [
+      "‏نفوذگران سایبری با کمک هوش مصنوعی به نشانی تحویل و اطلاعات تماس کاربران DoorDash دسترسی پیدا کردند.",
+      "‏این رخداد نشان‌دهنده ورود ابزارهای هوش مصنوعی به حملات سایبری واقعی و افزایش پیچیدگی آن‌ها است.",
+      "‏رمزهای عبور و اطلاعات کارت‌های بانکی سرقت نشده و دسترسی غیرمجاز متوقف شده است."
+    ],
+    "body_fa": "‏شرکت تحویل غذای DoorDash اعلام کرد هکرها در ماه نوامبر با به‌کارگیری ابزارهای هوش مصنوعی به بخشی از اطلاعات کاربران، از جمله نشانی‌های تحویل سفارش و اطلاعات تماس نفوذ کرده‌اند. به گفته این شرکت، داده‌های مالی حساس مانند رمزهای عبور، اطلاعات کارت‌های اعتباری و جزئیات حساب‌های بانکی افشا نشده است. این حمله سایبری علاوه بر مشتریان، اطلاعات کاری گروه کوچکی از پیک‌های این پلتفرم را نیز هدف قرار داده است. شرکت DoorDash ضمن قطع دسترسی غیرمجاز و همکاری با پلیس، از کاربران خواسته نسبت به پیام‌های فیشینگ و کلاهبرداری هشیار باشند. افشای این نفوذ هم‌زمان با هشدارهای گسترده نهادهای امنیتی مانند NSA درباره افزایش توانایی هکرها در استفاده از هوش مصنوعی برای توسعه بدافزارها و تسهیل حملات سایبری رخ می‌دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "امنیت سایبری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+    "clean_url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+    "image": "https://i.insider.com/6b12ad62c7bb376ccbdde164?width=1200&format=jpeg",
+    "timestamp": 1796360100.0,
     "sent_to_telegram": true
   },
   {
@@ -6398,204 +6596,6 @@
     "clean_url": "https://www.theblock.co/news/markets/2026-11-26-spot-bitcoin-etfs-worst-month-november-446814",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795681080.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "23cc56e399",
-    "title_fa": "‏شرکت Sentvia خدمات OTC استیبل‌کوین را به صنایع گسترش داد",
-    "title_en": "Sentvia Expands Stablecoin to Fiat OTC Service to All Sectors",
-    "summary": [
-      "‏شرکت Sentvia سرویس OTC استیبل‌کوین‑به‑فیات را برای تمام صنایع فعال کرد",
-      "‏این گسترش امکان تبدیل مستقیم ارزهای دیجیتال به پول نقد برای شرکت‌ها را فراهم می‌کند و می‌تواند پذیرش استیبل‌کوین‌ها را افزایش دهد",
-      "‏سرویس از دفتر اصلی در ونکوور ارائه می‌شود و به مشتریان تجاری در سراسر جهان دسترسی می‌دهد"
-    ],
-    "body_fa": "‏شرکت Sentvia ، ارائه‌دهنده پرداخت‌های مرزی مستقر در ونکوور، در ۲۶ نوامبر ۲۰۲۶ سرویس Prime OTC خود را به تمام صنایع واجد شرایط گسترش داد. این سرویس به کسب‌وکارها اجازه می‌دهد تا استیبل‌کوین‌ها را به‌صورت مستقیم با فیات معامله کنند، بدون نیاز به صرافی‌های عمومی. هدف تسهیل تراکنش‌های بزرگ و کاهش هزینه‌های تبدیل است. گسترش این سرویس می‌تواند پذیرش استیبل‌کوین‌ها در زنجیره تأمین و تجارت بین‌المللی را تقویت کند و حجم معاملات OTC را افزایش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "خدمات پرداخت",
-    "tag": "Sentvia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/press-releases/sentvia-expands-stablecoin-to-fiat-otc-service-to-all-sectors-447021",
-    "clean_url": "https://www.theblock.co/press-releases/sentvia-expands-stablecoin-to-fiat-otc-service-to-all-sectors-447021",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795680840.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f33db60d95",
-    "title_fa": "‏نوسان شدید Nvidia خطرات ETF های تک‌سهمی را نشان داد",
-    "title_en": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-    "summary": [
-      "‏ETF های ۲× کوتاه و بلند Nvidia به ترتیب ۶۳٪ سقوط و ۶۲٪ صعود کردند",
-      "‏این نوسان شدید نشان‌دهنده ریسک بالای صندوق‌های لوریج‌دار تک‌سهمی برای سرمایه‌گذاران خرد است",
-      "‏تحلیل‌گران هشدار دادند که لوریج می‌تواند زیان‌های بزرگ ایجاد کند"
-    ],
-    "body_fa": "‏در روز دوشنبه، نوسان شدید سهام Nvidia باعث شد صندوق‌های لوریج‌دار تک‌سهمی این شرکت به‌طور چشمگیری تغییر کنند؛ صندوق کوتاه‌مدت ۲× GraniteShares NVD ۶۳٪ سقوط کرد در حالی که صندوق بلند ۲× NVDL نزدیک به ۶۲٪ افزایش یافت. این حرکات پس از بازگشت جنسن هوانگ به عنوان مدیرعامل رخ داد و قیمت سهام Nvidia در همان روز ۳۱٪ رشد کرد. مایک آکینز، شریک مؤسس ETF Action ، این نوسانات را نشانه‌ای از ریسک‌های بالای این نوع صندوق‌ها در بازارهای غیرنزولی می‌داند و افزود که لوریج برای سرمایه‌گذاران خرد می‌تواند خطرناک باشد. ویلا رند، بنیان‌گذار GraniteShares ، اگرچه به راه‌اندازی ETF های جدید Anthropic اشاره کرد، اما گفت نوسان Nvidia «یک ساید شو» نسبت به این محصولات است. تحلیل‌گران دیگر نیز بر این نکته تأکید کردند که لوریج عامل اصلی زیان‌های بزرگ است و سرمایه‌گذاری در چنین صندوق‌هایی نیاز به دقت ویژه دارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه‌گذاری بورس",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "clean_url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108557772-1795464253141-gettyimages-2306068172-NVIDIA_HQ.jpeg?v=1795464293&w=1920&h=1080",
-    "timestamp": 1795680060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b490f50f61",
-    "title_fa": "‏رهبران یوروپید رئیس جدید بانک مرکزی اروپا را انتخاب کردند",
-    "title_en": "Leaders choose Spain’s former central bank head as next European Central Bank president",
-    "summary": [
-      "‏رهبران منطقه یوروپید پابلو هرناندز دِ کُس را به عنوان رئیس جدید بانک مرکزی اروپا برگزیدند.",
-      "‏این انتصاب می‌تواند سیاست‌های پولی و نرخ بهره یورو را تحت تأثیر قرار دهد و بازارهای مالی را تحت فشار یا حمایت قرار دهد.",
-      "‏هرناندز دِ کُس پیش از این رئیس بانک مرکزی اسپانیا بود."
-    ],
-    "body_fa": "‏رهبران اتحادیهٔ یوروپید تصمیم‌گیری کردند و پابلو هرناندز دِ کُس را به عنوان رئیس جدید European Central Bank معرفی کردند. او پیش از این به‌عنوان رئیس بانک مرکزی اسپانیا شناخته می‌شود و تجربهٔ مدیریتی گسترده‌ای در حوزهٔ سیاست پولی دارد. انتصاب او در زمان بحرانی نرخ بهره و تورم در منطقه یورو، توجه سرمایه‌گذاران را به خود جلب کرده است. تحلیل‌گران انتظار دارند که هرناندز دِ کُس ممکن است رویکردی محتاطانه‌تر نسبت به افزایش نرخ بهره اتخاذ کند. بازارهای ارز و اوراق قرضه اروپا به‌سرعت واکنش نشان دادند و نوسان‌های کوتاه‌مدت در یورو مشاهده شد. این تغییر رهبری می‌تواند مسیر سیاست‌های پولی آیندهٔ اروپا را شکل دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "ECB",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/ecb-eurozone-pablo-hernandez-de-cos-lagarde-d308b6cfbe6399b131255f2a678b10e4",
-    "clean_url": "https://apnews.com/article/ecb-eurozone-pablo-hernandez-de-cos-lagarde-d308b6cfbe6399b131255f2a678b10e4",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795679400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9ccfd8a396",
-    "title_fa": "‏ترامپ تعرفه‌های جدید را برای کاهش وابستگی به چین اعمال کرد",
-    "title_en": "Trump's new tariffs aim to prise global trade from China's grip",
-    "summary": [
-      "‏ترامپ ایالات متحده را با اعمال تعرفه‌های جدید علیه چین هدف قرار داد",
-      "‏این اقدام می‌تواند تنش‌های تجاری را تشدید کرده و زنجیره تأمین جهانی را دگرگون سازد",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند که این تعرفه‌ها به‌سرعت بر قیمت‌های کالاهای وارداتی تأثیر می‌گذارند"
-    ],
-    "body_fa": "‏دولت ترامپ در هفته جاری تعرفه‌های جدیدی را علیه چین اعلام کرد تا وابستگی جهانی به تولیدات این کشور را کاهش دهد. این تعرفه‌ها بر بخش‌های کلیدی مانند الکترونیک، خودرو و ماشین‌آلات صنعتی اعمال می‌شوند و هدفشان فشار بر چین برای تغییر سیاست‌های تجاری است. وزرا و مقامات تجاری آمریکا این گام را به‌عنوان بخشی از برنامه‌ای برای «بازآفرینی» زنجیره تأمین جهانی توصیف کردند. چین پیش از این تهدید به پاسخ‌گویی متقابل کرده و احتمال دارد که اقدامات تلافی‌جویانه‌ای اتخاذ کند. کارشناسان هشدار می‌دهند که این تحریم‌های تجاری می‌تواند به افزایش قیمت کالاهای مصرفی در بازارهای جهانی منجر شود و نوساناتی در بورس‌ها ایجاد کند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تعرفه‌های تجاری",
-    "tag": "تعارف",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/china/trumps-new-tariffs-aim-prise-global-trade-chinas-grip-2026-11-26/",
-    "clean_url": "https://www.reuters.com/world/china/trumps-new-tariffs-aim-prise-global-trade-chinas-grip-2026-11-26",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795677840.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "50fe84c53f",
-    "title_fa": "‏یونی‌کریدت از کامرز‌بانک برای برگزاری رأی‌گیری سهامداران درخواست کرد",
-    "title_en": "UniCredit seeks Commerzbank shareholder vote as it completes process to take...",
-    "summary": [
-      "‏یونی‌کریدت از کامرز‌بانک خواست تا جلسه‌ای برای رأی‌گیری سهامداران درباره ادغام دو بانک برگزار شود.",
-      "‏این گام نهایی پس از تأییدات نظارتی، می‌تواند بزرگ‌ترین بانک ترکیبی ایتالیا‑آلمان را شکل دهد و بازارهای مالی اروپا را تحت تأثیر قرار دهد.",
-      "‏اگر رأی مثبت باشد، ترکیب دو بانک ارزش دارایی‌های مشترک را به بیش از ۲۲۰ میلیارد یورو می‌رساند."
-    ],
-    "body_fa": "‏بانک ایتالیایی یونی‌کریدت روز پنجشنبه از کامرز‌بانک درخواست کرد تا جلسه‌ای برای رأی‌گیری سهامداران درباره ادغام دو بانک برگزار کند. این درخواست پس از دریافت تأییدات اولیه از کمیسیون اروپا و نظارت‌گران آلمانی، آخرین گام برای تکمیل فرآیند خرید کامرز‌بانک است. در صورت تصویب، ترکیب دو مؤسسه مالی منجر به تشکیل یک بانک با دارایی‌های بیش از ۲۲۰ میلیارد یورو می‌شود که حضور یونی‌کریدت را در بازار آلمان تقویت می‌کند. این ادغام می‌تواند رقابت در بخش بانکداری اروپایی را تغییر داده و تأثیر قابل‌توجهی بر قیمت سهام هر دو بانک داشته باشد. تحلیل‌گران انتظار دارند که نتایج این رأی‌گیری، نوسان قابل‌توجهی در بازارهای مالی اروپا ایجاد کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام بانکی",
-    "tag": "UniCredit",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/finance/unicredit-seeks-commerzbank-shareholder-vote-it-completes-process-take-control-2026-11-26/",
-    "clean_url": "https://www.reuters.com/business/finance/unicredit-seeks-commerzbank-shareholder-vote-it-completes-process-take-control-2026-11-26",
-    "image": "https://s.yimg.com/bo/82c8936c-8765-5595-9a0d-d28ef7f4dbf6_1795676826106.jpg",
-    "timestamp": 1795675642.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "27e78e28d8",
-    "title_fa": "‏حملات سایبری ایران به بریتانیا و هلند افزایش یافت",
-    "title_en": "UK and Netherlands Hit by Surge in Iran-Linked Attacks, Report Says",
-    "summary": [
-      "‏گزارش‌ها نشان می‌دهد حملات سایبری مرتبط با ایران به زیرساخت‌های دیجیتال بریتانیا و هلند به شدت افزایش یافته‌اند.",
-      "‏این افزایش می‌تواند روابط تجاری و امنیتی دو کشور با ایران را تحت فشار قرار دهد.",
-      "‏هنوز جزئیات دقیق حمله‌ها منتشر نشده است."
-    ],
-    "body_fa": "‏بلومبرگ گزارش داد که حملات سایبری مرتبط با ایران به زیرساخت‌های دیجیتال بریتانیا و هلند در ماه‌های اخیر به طور قابل توجهی افزایش یافته‌اند. این حملات شامل نفوذ به سامانه‌های دولتی و شرکت‌های خصوصی بوده و به‌نظر می‌رسد هدف اصلی ایجاد اختلال در خدمات حیاتی باشد. مقامات امنیتی هر دو کشور هشدار داده‌اند که این تهدیدات می‌توانند به تجارت، داده‌های حساس و اعتماد بین‌المللی آسیب برسانند. دولت بریتانیا اعلام کرده است که تیم‌های سایبری خود را برای مقابله با این تهدیدات تقویت می‌کند و در حال بررسی ارتباط مستقیم با ایران است. هلند نیز قصد دارد همکاری‌های اطلاعاتی خود با شرکای اروپایی را گسترش دهد تا از گسترش حملات جلوگیری کند. جزئیات دقیق روش‌های مورد استفاده و مقیاس خسارت هنوز به‌صورت عمومی منتشر نشده است.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "حملات سایبری",
-    "tag": "Iran cyber",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/uk-and-netherlands-hit-by-surge-in-iran-linked-attacks-report-says",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-26/uk-and-netherlands-hit-by-surge-in-iran-linked-attacks-report-says",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795672800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2ae2e08c51",
-    "title_fa": "‏OPEC هدف ۲۰۲۷ را تعیین می‌کند؛ نفت و ریسک هرمز",
-    "title_en": "OPEC, Allies Face Tough Choices as Surplus Builds, Hormuz Risks Persist",
-    "summary": [
-      "‏OPEC و متحدانش در جلسهٔ یک‌شنبه تصمیم‌گیری درباره هدف تولید نفت برای ۲۰۲۷ را بررسی می‌کنند.",
-      "‏این تصمیم با افزایش مازاد تولید و ادامهٔ ریسک‌های عبور کشتی‌ها از تنگه هرمز، می‌تواند نوسان قیمت نفت را تقویت کند.",
-      "‏در صورت عدم توافق، فشار بر قیمت نفت و بازارهای انرژی جهانی افزایش می‌یابد."
-    ],
-    "body_fa": "‏OPEC و کشورهای هم‌پیمان در جلسهٔ یکشنبه به بررسی هدف تولید نفت برای سال ۲۰۲۷ می‌پردازند، در حالی که توافق‌های فعلی به پایان سال نزدیک می‌شود. گروه با افزایش مازاد تولید نفت مواجه است که می‌تواند فشار نزولی بر قیمت‌ها ایجاد کند. در عین حال، ریسک‌های امنیتی در تنگه هرمز، جایی که بخش عمدهٔ حمل و نقل نفتی جهان عبور می‌کند، همچنان پابرجاست. ترکیب این دو عامل—مازاد تولید و خطرات جغرافیایی—می‌تواند نوسان شدید قیمت نفت را در بازارهای جهانی تشدید کند. تصمیم نهایی OPEC تأثیر مستقیم بر سیاست‌های انرژی کشورهای مصرف‌کننده و صادرکننده خواهد داشت.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "OPEC",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/business/energy-oil/opec-allies-face-tough-choices-as-surplus-builds-hormuz-risks-persist-769f8d98",
-    "clean_url": "https://www.wsj.com/business/energy-oil/opec-allies-face-tough-choices-as-surplus-builds-hormuz-risks-persist-769f8d98",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795670820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a3b80358ef",
-    "title_fa": "‏بانک مرکزی اروپا نیاز به افزایش نرخ بهره را می‌بیند",
-    "title_en": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
-    "summary": [
-      "‏مسئولان بانک مرکزی اروپا اعلام کردند که در صورت عدم بهبود چشمگیر پیش‌بینی تورم، احتمال افزایش دیگر نرخ بهره وجود دارد.",
-      "‏این اظهارات می‌تواند بازارهای مالی را تحت فشار قرار دهد و نشانگر ادامه سیاست سختگیرانه پولی است.",
-      "‏ECB هنوز تصمیم نهایی نگرفته است."
-    ],
-    "body_fa": "‏طبق گزارشی از Wall Street Journal ، بسیاری از مسئولان بانک مرکزی اروپا (ECB) بر این باورند که برای حفظ ثبات قیمت‌ها نیاز به افزایش دیگر نرخ بهره است. این نظر مشروط بر این است که پیش‌بینی‌های تورمی به‌طور قابل‌توجهی خنک نشود. در حال حاضر، ECB نرخ بهره اصلی را در سطح ۴٫۵٪ نگه داشته است، پس از دو افزایش متوالی در سال‌های اخیر. اگر تورم در ناحیه یورو به هدف ۲٪ نزدیک نشود، ممکن است بانک مرکزی در جلسه‌های آینده تصمیم به رفع این سطح بگیرد. چنین اقدامی می‌تواند ارز یورو را تقویت کرده و فشار بر بازارهای سهام و اوراق قرضه جهانی وارد کند. با این حال، هنوز تصمیم نهایی اتخاذ نشده و ECB به نظارت دقیق بر داده‌های اقتصادی ادامه می‌دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "نرخ بهره",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b",
-    "clean_url": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795670520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3f7cf64e23",
-    "title_fa": "‏کنگو به‌سرعت به پیشتاز مس جهان، شیلی، نزدیک می‌شود",
-    "title_en": "Congo Closes on Top Copper Supplier Chile as Exports Soar Again",
-    "summary": [
-      "‏صادرات مس کنگو دوباره افزایش یافت و فاصله‌اش با شیلی، بزرگ‌ترین صادرکننده مس، کم شد",
-      "‏این نزدیک شدن می‌تواند عرضه جهانی مس و قیمت‌هایش را تحت تأثیر قرار دهد",
-      "‏بازارهای فلزی و صنایع وابسته به مس به‌دقت این تحولات را دنبال می‌کنند"
-    ],
-    "body_fa": "‏کنگو، دومین تولیدکننده مس در آفریقا، در ماه‌های اخیر صادرات خود را به‌طور قابل‌توجهی افزایش داده است. این رشد باعث شده است که فاصله‌اش با شیلی، بزرگ‌ترین صادرکننده مس جهان، به‌طور چشمگیری کم شود. تحلیل‌گران بر این باورند که افزایش تولید کنگو می‌تواند فشار بر قیمت‌های جهانی مس را کاهش دهد، به‌ویژه در حالی که تقاضا در چین و سایر بازارهای صنعتی همچنان قوی است. در عین حال، نوسانات قیمت مس می‌تواند بر هزینه‌های تولید در صنایع سنگین و ساخت‌وساز تأثیر بگذارد. این تحولات نشان می‌دهد که ترکیب عرضه‑تقاضای مس در حال تغییر است و سرمایه‌گذاران باید به تغییرات صادرات کنگو توجه ویژه‌ای داشته باشند.",
-    "category": "انرژی و کالا",
-    "subcategory": "صادرات مس",
-    "tag": "مس",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/congo-closes-on-top-copper-supplier-chile-as-exports-soar-again",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-26/congo-closes-on-top-copper-supplier-chile-as-exports-soar-again",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795667100.0,
     "sent_to_telegram": true
   }
 ]
