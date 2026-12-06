@@ -1,5 +1,27 @@
 [
   {
+    "id": "fbf76f076a",
+    "title_fa": "‏کنگره آمریکا نظارت بر چین Nvidia را سؤال کرد",
+    "title_en": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+    "summary": [
+      "‏کنگره آمریکا خواست نظارت بر فعالیت‌های چین شرکت Nvidia را بررسی کند",
+      "‏این اقدام پس از افشای رسوایی مرتبط با انتقال فناوری به چین صورت گرفت",
+      "‏ممکن است منجر به قوانین سخت‌گیرانه‌تر صادراتی شود"
+    ],
+    "body_fa": "‏در جلسه‌ای از کنگره آمریکا نمایندگان به بررسی دقیق‌تر کسب‌وکار چین شرکت نیمه‌رسانای Nvidia پرداختند. این درخواست پس از افشای رسوایی‌ای بود که نشان داد Nvidia ممکن است اطلاعات فنی پیشرفته‌ای را به مشتریان چینی منتقل کرده باشد. قانونگذاران اسناد مربوط به فروش و صادرات را طلب کرده و نظارت بر عملکرد مدیرعامل، جف لوتنیک، را مورد سؤال قرار دادند. این موضوع نگرانی‌های امنیت ملی آمریکا درباره انتقال فناوری‌های حساس به چین را برجسته می‌کند و می‌تواند به اعمال محدودیت‌های جدید بر صادرات منجر شود. در صورت تأیید تخلفات، سهام Nvidia و کل صنعت نیمه‌رسانا ممکن است تحت فشار قرار گیرد.",
+    "category": "تکنولوژی",
+    "subcategory": "نیمه‌رسانا",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/",
+    "clean_url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06",
+    "image": "https://s.yimg.com/bo/d8c4c5f1-f88d-5549-9c8f-43befa6479cf_1796596903972.jpg",
+    "timestamp": 1796596746.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c10ec9c7e5",
     "title_fa": "‏Eisenkot دولت جدیدی اعلام کرد؛ نتانیو برکنار می‌شود",
     "title_en": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
@@ -41,6 +63,28 @@
     "clean_url": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06",
     "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
     "timestamp": 1796578264.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c71ed541f2",
+    "title_fa": "‏هفته پیش‌رو در بازار سهام: روزهای سرمایه‌گذار Lilly و J&J",
+    "title_en": "5 big things we're watching in the stock market in the week ahead",
+    "summary": [
+      "‏Eli Lilly و Johnson & Johnson این هفته روزهای سرمایه‌گذار خود را برگزار می‌کنند.",
+      "‏این رویدادها همراه با تصمیم فدرال رزرو و داده‌های تورم می‌توانند نوسان بازار سهام را شکل دهند.",
+      "‏سرمایه‌گذاران به دنبال جزئیات استراتژی‌های رشد و چشم‌اندازهای درآمدی این داروسازان هستند."
+    ],
+    "body_fa": "‏این هفته بازار سهام تحت تأثیر چند رویداد کلیدی قرار خواهد گرفت. شرکت‌های دارویی Eli Lilly و Johnson & Johnson روزهای سرمایه‌گذار خود را برگزار می‌کنند؛ Lilly در روز دوشنبه به بررسی خط لوله دارویی و برنامه‌های گسترش پس از GLP‑1 می‌پردازد و هدفش نشان دادن رشد فراتر از داروهای چاقی است. J&J در روز سه‌شنبه به بررسی امکان رشد دو رقمی درآمد تا پایان دهه می‌پردازد، هرچند تحلیل‌گران هنوز به این هدف شک دارند. در کنار این رویدادها، تصمیم فدرال رزرو درباره نرخ بهره و انتشار داده‌های تورم نیز انتظار می‌رود نوسانات قابل توجهی در شاخص‌های اصلی ایجاد کند. ترکیب این عوامل می‌تواند جهت‌گیری سرمایه‌گذاران را در هفته پیش‌رو تعیین کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "سرمایه‌گذاری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+    "clean_url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+    "image": "https://s.yimg.com/bo/11fd74b2-6648-5213-9261-08a0f4974e1d_1783737676111.jpg",
+    "timestamp": 1796575148.0,
     "sent_to_telegram": true
   },
   {
@@ -132,6 +176,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "bfc0524477",
+    "title_fa": "‏NSA محدودیت‌های جدید بر رمزنگاری هوش مصنوعی را بررسی می‌کند",
+    "title_en": "NSA is weighing restrictions on AI-powered cryptography work",
+    "summary": [
+      "‏آژانس امنیت ملی آمریکا (NSA) در حال بررسی اعمال محدودیت‌های گسترده بر پژوهش‌های رمزنگاری مبتنی بر هوش مصنوعی توسط شرکت‌های AI است.",
+      "‏این اقدام می‌تواند دسترسی به الگوریتم‌های رمزنگاری را محدود کند و تأثیر قابل‌توجهی بر اقتصاد دیجیتال و تحقیقات AI داشته باشد.",
+      "‏گوگل، OpenAI و Anthropic پیش از این پژوهش‌های مرتبط را به درخواست NSA متوقف کرده‌اند."
+    ],
+    "body_fa": "‏آژانس امنیت ملی ایالات متحده (NSA) به دنبال اعمال محدودیت‌های گسترده‌ای بر پژوهش‌های رمزنگاری که از هوش مصنوعی استفاده می‌کنند، است. طبق گزارش منابع نزدیک، این قوانین ممکن است شامل الزام داشتن مجوز امنیتی دولتی برای کارهای حساس در حوزه رمزنگاری و محدود کردن توانایی کاربران تجاری AI برای کشف ضعف‌های الگوریتم‌های رمزنگاری باشد. NSA همچنین می‌خواهد پیش‌نمایشی از هر کشف مهم در زمینه شکستن کدهای مبتنی بر AI را دریافت کند. گوگل، OpenAI و Anthropic پیش از این پژوهش‌های رمزنگاری AI را به درخواست NSA متوقف کرده‌اند؛ گوگل از نوامبر و Anthropic از اکتبر این کار را انجام داده‌اند. پیشنهادات هنوز به‌صورت رسمی تصویب نشده‌اند و نحوه اجرای آن‌ها و نهاد مسئول نظارت هنوز نامشخص است. اگر این محدودیت‌ها اعمال شوند، می‌توانند سرعت پیشرفت در امنیت سایبری و کاربردهای رمزنگاری AI را کاهش داده و تأثیر قابل‌توجهی بر بازارهای فناوری داشته باشند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "رمزنگاری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "clean_url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080",
+    "timestamp": 1796568000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "56749abd88",
+    "title_fa": "‏ایالات متحده مانع گسترش تولید موشک Patriot توسط ژاپن شد",
+    "title_en": "US Frustrates Japanese Push to Expand Patriot Missile Production",
+    "summary": [
+      "‏ایالات متحده موانعی برای برنامه ژاپن جهت افزایش تولید موشک Patriot ایجاد کرد.",
+      "‏این تصمیم می‌تواند روابط دفاعی دو کشور و زنجیره تأمین نظامی را تحت فشار قرار دهد.",
+      "‏واشنگتن نگرانی‌های مربوط به انتقال فناوری حساس را مطرح کرده است."
+    ],
+    "body_fa": "‏دولت ایالات متحده موانعی قانونی و اداری برای برنامه ژاپن جهت افزایش تولید موشک‌های Patriot اعمال کرد. نیروی دفاعی ژاپن خواست با گسترش تولید داخلی، وابستگی به تجهیزات آمریکایی را کاهش دهد، اما واشنگتن به خطر انتقال فناوری‌های حساس نظامی هشدار داد. این اقدام می‌تواند تنش‌های دیپلماتیک بین دو متحد را تشدید کند و زنجیره تأمین صنایع دفاعی را مختل سازد. کارشناسان پیش‌بینی می‌کنند که مذاکراتی برای یافتن راه‌حل میان‌پیمان‌ه‌ای در پیش باشد تا هر دو کشور بتوانند منافع امنیتی خود را حفظ کنند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست دفاعی",
+    "tag": "Patriot",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-frustrates-japanese-push-to-expand-patriot-missile-production",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-06/us-frustrates-japanese-push-to-expand-patriot-missile-production",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796567340.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "137cac6104",
     "title_fa": "‏بورس‌های آمریکا به‌سرعت به‌ساعت ۲۳/۵ می‌رسند",
     "title_en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity...",
@@ -151,6 +239,28 @@
     "clean_url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
     "image": "https://s.yimg.com/bo/fe64c4e5-923e-5ec3-bd31-f21f2a2ffbd4_1796567069664.jpg",
     "timestamp": 1796565948.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9515be51a9",
+    "title_fa": "‏صندوق‌های هج‌ماکرو در برابر رونق سهام هوش مصنوعی مقاومت نداشتند",
+    "title_en": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+    "summary": [
+      "‏صندوق‌های هج‌ماکرو سرمایه‌گذاری‌های بزرگ در سهام هوش مصنوعی را افزایش دادند.",
+      "‏این حرکت نشان از تقاضای شدید بازار برای فناوری‌های AI دارد.",
+      "‏افزایش سرمایه‌گذاری می‌تواند نوسان قیمت‌ها را تشدید کند."
+    ],
+    "body_fa": "‏صندوق‌های هج‌ماکرو در ماه اخیر به‌سرعت سرمایه‌گذاری خود را در سهام مرتبط با هوش مصنوعی گسترش دادند. این روند پس از رشد چشمگیر ارزش شرکت‌های AI و افزایش انتظارات بازار برای فناوری‌های پیشرفته رخ داد. تحلیل‌گران بر این باورند که ورود گسترده سرمایه‌گذاران نهادی می‌تواند فشار خرید بر این سهام را تقویت کند و نوسانات قیمتی را تشدید نماید. با این حال، برخی هشدار می‌دهند که قیمت‌ها ممکن است بیش از حد گران شوند و خطر بازگشت سریع داشته باشد. در کل، این حرکت نشانگر تمایل سرمایه‌گذاران به بهره‌برداری از فرصت‌های رشد در بخش AI است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سرمایه‌گذاری نهادی",
+    "tag": "AI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
+    "clean_url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796565600.0,
     "sent_to_telegram": true
   },
   {
@@ -195,6 +305,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796561700.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "fd12d868e6",
+    "title_fa": "‏دادستان فدرال می‌گوید Nvidia هنوز مرتکب جرم نشده",
+    "title_en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "summary": [
+      "‏دادستان کل ایالات متحده اعلام کرد که Nvidia و جنسن هوانگ هنوز قانون صادرات را نقض نکرده‌اند.",
+      "‏بررسی‌های جاری درباره ارسال چیپ‌های محدود به چین می‌تواند بر زنجیره تأمین و بازارهای فناوری اثرگذار باشد.",
+      "‏Nvidia نقش جدیدی برای مسئول تطبیق قوانین ایجاد کرده و ارسال‌های خود در تایوان را بازنگری می‌کند."
+    ],
+    "body_fa": "‏دادستان کل ایالات متحده، تاد بلانچ، در برنامه‌های تلویزیونی اعلام کرد که تا کنون شواهدی مبنی بر ارتکاب جرم توسط Nvidia یا جنسن هوانگ، بنیان‌گذار و مدیرعامل این شرکت، یافت نشده است. با این حال، تحقیقات فدرال درباره احتمال انتقال سرورهای محدود حاوی چیپ‌های Nvidia به چین همچنان ادامه دارد. بلانچ افزود که وزارت دادگستری چندین پرونده مرتبط با نقض قوانین صادرات دارد و Nvidia در این بررسی‌ها همکاری می‌کند. شرکت Nvidia روز دوشنبه نقش جدیدی به نام مسئول ارشد تطبیق (Chief Compliance Officer) ایجاد کرد و ارسال محصولات کنترل‌شده به تایوان را برای اطمینان از رعایت قوانین بازنگری می‌کند. این موضوع پس از مصاحبه‌های بسته در مجلس نمایندگان و کمیته بانکداری سنا درباره ارتباط هوانگ با افراد مشکوک به جاسوسی چین، توجه رسانه‌ها را به خود جلب کرده است. اگرچه هیچ اتهامی قطعی صادر نشده، اما ادامهٔ این بررسی‌ها می‌تواند تأثیر قابل‌توجهی بر زنجیره تأمین چیپ‌های پیشرفته و بازارهای فناوری داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین صادرات",
+    "tag": "Nvidia",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "clean_url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
+    "timestamp": 1796559060.0,
     "sent_to_telegram": true
   },
   {
@@ -6465,138 +6597,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795846380.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "10804bbe8d",
-    "title_fa": "‏خریدهای آنلاین جمعه سیاه آمریکا به ۱۳٫۱ میلیارد دلار رسید",
-    "title_en": "Black Friday online shopping rises to $13.1 billion in the US, Adobe Analytics data shows",
-    "summary": [
-      "‏در جمعه سیاه ۲۰۲۳، خریداران آمریکایی ۱۳٫۱ میلیارد دلار به صورت آنلاین هزینه کردند",
-      "‏این رقم نسبت به سال گذشته ۱۱٫۱٪ رشد داشته و نشان‌دهنده تقویت تقاضای مصرف‌کننده است",
-      "‏بیشترین هزینه‌ها به الکترونیک و اسباب‌بازی‌ها اختصاص یافت"
-    ],
-    "body_fa": "‏آمار Adobe Analytics نشان می‌دهد که خریداران آمریکایی در جمعه سیاه سال جاری ۱۳٫۱ میلیارد دلار به صورت آنلاین هزینه کردند. این مقدار نسبت به همان دورهٔ سال گذشته ۱۱٫۱ درصد افزایش داشته و بزرگ‌ترین رشد سالانهٔ فروش آنلاین را ثبت کرد. بخش‌های الکترونیک و اسباب‌بازی‌ها بیشترین سهم را از این هزینه‌ها به خود اختصاص دادند. رشد چشمگیر خریدهای دیجیتال نشان از تمایل مصرف‌کنندگان به خرید آنلاین به جای فروشگاه‌های فیزیکی دارد. این افزایش می‌تواند بهبود کوتاه‌مدت در آمار مصرف داخلی آمریکا و فشار مثبت بر شرکت‌های فناوری و خرده‌فروشی آنلاین ایجاد کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "خرده‌فروشی آنلاین",
-    "tag": "BlackFriday",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795846020.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "da31225ea0",
-    "title_fa": "‏حزب حاکم در انتخابات محلی تایوان پیشی گرفت",
-    "title_en": "Ruling party makes gains in Taiwan local elections watched by China",
-    "summary": [
-      "‏حزب حاکم تایوان در انتخابات شهرداری‌ها و شهرستان‌ها برتری یافت.",
-      "‏نتیجه نشانگر حمایت از دولت پیش از انتخابات ریاست‌جمهوری 2028 است.",
-      "‏چین این روند را به دقت دنبال می‌کند و نگرانی‌های خود را ابراز کرده است."
-    ],
-    "body_fa": "‏در روز شنبه، رای‌دهندگان تایوان برای انتخاب شهرداران و روسای شهرستان‌ها به صندوق‌های رأی رفتند. نتیجه این انتخابات نشان داد که حزب دموکراتیک پیشرو (DPP) که در حال حاضر در قدرت است، توانست در بیشترین مناطق برتری پیدا کند. این پیشرفت برای DPP حائز اهمیت است زیرا نشانگر حمایت مردمی از دولت پیش از انتخابات ریاست‌جمهوری 2028 می‌باشد. چین، که به شدت به تحولات سیاسی تایوان حساس است، این روند را با دقت زیر نظر دارد و در بیانیه‌های خود به خطرات احتمالی برای ثبات منطقه اشاره کرد. تحلیل‌گران پیش‌بینی می‌کنند که نتایج محلی می‌تواند استراتژی‌های کمپین‌های احزاب را برای انتخابات ملی شکل دهد و فشارهای دیپلماتیک میان پکن و تائیپه را تشدید کند.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "انتخابات تایوان",
-    "tag": "تایوان",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
-    "clean_url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795845000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6de418a950",
-    "title_fa": "‏قضات دادگاه عالی آمریکا درباره ممنوعیت سلاح‌های تهاجمی تصمیم می‌گیرند",
-    "title_en": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-    "summary": [
-      "‏قضات عالی‌دادگاه آمریکا روز چهارشنبه به بررسی این می‌پردازند که آیا ممنوعیت سلاح‌های حمله‌ای خلاف متمم دوم قانون اساسی است.",
-      "‏این پرونده می‌تواند سرنوشت قوانین سلاح در ایالات متحده و بازار اسلحه‌سازی را تغییر دهد.",
-      "‏دست‌اندرکاران گروه Sandy Hook Promise و خانواده‌های قربانیان در واشنگتن حضور خواهند داشت."
-    ],
-    "body_fa": "‏در پی تیراندازی خونین در مدرسه Sandy Hook در سال ۲۰۱۲، ایالت کنتیکت قوانین سخت‌تری برای ممنوعیت سلاح‌های حمله‌ای مانند AR‑15 تصویب کرد. این قانون‌گذاری با حضور خانواده‌های قربانیان، از جمله نیکول هوکلی که هم‌بنیانگذار Sandy Hook Promise است، به واشنگتن منتقل شد تا در دادگاه عالی‌دادگاه آمریکا مورد بررسی قرار گیرد. حامیان حقوق اسلحه، به‌ویژه بنیاد Second Amendment Foundation ، استدلال می‌کنند که ممنوعیت این سلاح‌ها نقض متمم دوم قانون اساسی است و تأثیر کمی بر خشونت کلی دارد. حدود دوازده ایالت و شهرهای بزرگ مانند نیویورک، لس آنجلس و شیکاگو قوانین مشابهی دارند، در حالی که قانون فدرالی محدودکننده فروش این سلاح‌ها از سال ۲۰۰۴ منقضی شده است. بر اساس اسناد دادگاهی، فروش سلاح‌های AR‑15 پس از آن به‌سرعت افزایش یافته و دومین محصول پرفروش پس از اسلحه‌های نیمه‌خودکار است. اگر دادگاه تصمیم به لغو ممنوعیت بگیرد، می‌تواند بازار اسلحه‌سازی را رونق دهد و بحث ملی درباره کنترل سلاح‌ها را تشدید کند.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "قوانین اسلحه",
-    "tag": "آر-15",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-    "clean_url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108326901-1782402782515-gettyimages-2282733148-AFP_B8BN4GJ.jpeg?v=1782405357&w=1920&h=1080",
-    "timestamp": 1795844220.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a9091caf1d",
-    "title_fa": "‏دنگوت با عرضه عمومی بزرگ‌ترین شرکت نفتی آفریقا می‌شود",
-    "title_en": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-    "summary": [
-      "‏شرکت Dangote Petroleum Refinery با عرضه ۱۰٪ سهام در بورس لاگوس، ارزش‌گذاری ۴۷ میلیارد دلاری می‌شود.",
-      "‏این IPO بزرگ‌ترین فهرست‌گذاری تاریخی در آفریقاست و می‌تواند سرمایه‌گذاری‌های گسترده در انرژی و بازارهای مالی قاره را تحریک کند.",
-      "‏پیشنهاد با قیمت 525 نایرا (۰.۳۹ دلار) به‌صورت حداقل ۱۰ سهم برای همهٔ آفریقایی‌ها عرضه شد."
-    ],
-    "body_fa": "‏شرکت Dangote Petroleum Refinery and Petrochemicals FZE که توسط میلیاردر نیجریه‌ای Aliko Dangote تأسیس شده، تصمیم به عرضه عمومی بخشی از سهام خود در بورس لاگوس گرفته است. بر اساس قیمت پیشنهادی 525 نایرا (حدود 0.39 دلار) برای هر سهم، ارزش کل شرکت حدود 47 میلیارد دلار تخمین زده می‌شود که این رقم بزرگ‌ترین فهرست‌گذاری تاریخ بورس آفریقاست. عرضه با حداقل خرید 10 سهم برای همهٔ شهروندان و سرمایه‌گذاران از 120 کشور، از جمله تمام 54 کشور آفریقا، به‌صورت فراوانی تقاضا شده است. پروژه پالایشگاه دنگوت که با هزینه حدود 20 میلیارد دلار ساخته شده و ظرفیت 650,000 تا 700,000 بشکه در روز دارد، از زمان راه‌اندازی در سال 2024 نقش کلیدی در تأمین سوخت‌های نفتی نیجریه و منطقه ایفا می‌کند. تحلیل‌گران بر این باورند که این IPO نه تنها منبع سرمایه برای گسترش ظرفیت به 1.4 میلیون بشکه در روز تا سال 2029 خواهد بود، بلکه می‌تواند جذابیت سرمایه‌گذاری در بازارهای انرژی و مالی قاره را به‌طور قابل‌توجهی افزایش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "صنعت نفت",
-    "tag": "Dangote",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-    "clean_url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-    "image": "https://s.yimg.com/bo/425dfd19-9e22-51b2-8e83-354c3bc5b0b7_1795847622184.jpg",
-    "timestamp": 1795843891.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cd31bfac7f",
-    "title_fa": "‏حزب Reform UK طرح حذف ویزای Graduate را پیشنهاد داد",
-    "title_en": "Fresh visa crackdown threat from UK party puts 20,000 Nigerians and thousands of African graduates in focus ahead of 2027",
-    "summary": [
-      "‏حزب Reform UK طرح حذف مسیر ویزای Graduate را مطرح کرد",
-      "‏این اقدام می‌تواند بیش از 20000 نیجریه‌ای و هزاران دانشجوی آفریقایی را که در بریتانیا تحصیل می‌کنند تحت فشار قرار دهد",
-      "‏در عین حال دولت کارگر زمان ویزا را از دو سال به 18 ماه تا سال 2027 کاهش می‌دهد"
-    ],
-    "body_fa": "‏حزب Reform UK در برنامه‌ریزی‌های خود برای تشکیل دولت آینده، پیشنهاد حذف مسیر ویزای Graduate را که به فارغ‌التحصیلان بین‌المللی اجازه می‌دهد پس از اتمام تحصیل در بریتانیا بمانند، مطرح کرد. بر اساس این طرح، دانشجویان باید ظرف 30 روز پس از فارغ‌التحصیلی شغلی با مهارت و درآمد مناسب پیدا کنند وگرنه مجبور به ترک کشور خواهند شد. در آخرین سال مالی، بیش از 20478 نفر از نیجریه‌ای‌ها از این ویزا استفاده کرده بودند که این گروه سومین بزرگ‌ترین دریافت‌کننده پس از هندی‌ها و پاکستانی‌ها است. اگر این پیشنهاد به قانون تبدیل شود، هزاران دانشجوی آفریقایی که به دنبال تجربه و مدرک بین‌المللی هستند، با عدم امکان ادامه اقامت مواجه می‌شوند. همزمان، دولت کارگر نیز تصمیم گرفته است مدت زمان ویزای Graduate را از دو سال به 18 ماه برای درخواست‌های جدید از اول ژانویه 2027 کاهش دهد. این تغییرات می‌تواند جریان مهاجرت تحصیلی از آفریقا به بریتانیا را کاهش داده و تأثیرات اقتصادی و نیروی کار متخصص را در بازار کار بریتانیا تحت تأثیر قرار دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "سیاست ویزا",
-    "tag": "ویزای تحصیلی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Business Insider Africa",
-    "url": "https://africa.businessinsider.com/local/lifestyle/fresh-visa-crackdown-threat-from-uk-party-puts-20000-nigerians-and-thousands-of/bczbn8g",
-    "clean_url": "https://africa.businessinsider.com/local/lifestyle/fresh-visa-crackdown-threat-from-uk-party-puts-20000-nigerians-and-thousands-of/bczbn8g",
-    "image": "https://ocdn.eu/pulscms-transforms/1/0Q3ktkuTURBXy83MTUzZDMwYS03ZjhhLTQ4ZTItOWYwZi03ZDVjYjUyYjJiYjguanBlZ5KVAwDNAp3NESPNCaSTBc0EsM0Cdg",
-    "timestamp": 1795842660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4af76698bc",
-    "title_fa": "‏سازمان بورس هند به بررسی پلتفرم پیش‌عرضه سهام می‌پردازد",
-    "title_en": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-    "summary": [
-      "‏سازمان بورس هند (SEBI) قصد دارد پلتفرمی برای معامله پیش از عرضه اولیه سهام ایجاد کند.",
-      "‏این اقدام می‌تواند فرآیند IPO ها را شفاف‌تر کند و فرصت‌های سرمایه‌گذاری جدیدی فراهم آورد.",
-      "‏اگر اجرا شود، ممکن است حجم معاملات پیش‌IPO را به چند برابر افزایش دهد."
-    ],
-    "body_fa": "‏سازمان بورس و اوراق بهادار هند (SEBI) در حال ارزیابی طرحی برای ایجاد یک بازار مبادله پیش‌عرضه سهام (Pre‑IPO) است. این پلتفرم به سرمایه‌گذاران اجازه می‌دهد قبل از عرضه عمومی، در سهام شرکت‌های نوپا شرکت کنند. SEBI می‌گوید هدف اصلی ارتقای شفافیت و کارایی در فرآیند IPO هاست. اگر این طرح اجرایی شود، می‌تواند نقدینگی بیشتری به بازارهای اولیه تزریق کرده و جذب سرمایه برای شرکت‌های نوپا را تسهیل کند. هنوز زمان‌بندی دقیق برای راه‌اندازی اعلام نشده است، اما نظارت دقیق بر این پروژه ادامه دارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سرمایه",
-    "tag": "SEBI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795838160.0,
     "sent_to_telegram": true
   }
 ]
