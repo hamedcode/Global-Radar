@@ -1,5 +1,71 @@
 [
   {
+    "id": "c10ec9c7e5",
+    "title_fa": "‏Eisenkot دولت جدیدی اعلام کرد؛ نتانیو برکنار می‌شود",
+    "title_en": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+    "summary": [
+      "‏Eisenkot ، رئیس پیشین ارتش، دولت جدیدی اعلام کرد که قصد دارد نتانیو را برکنار کند.",
+      "‏این تغییر می‌تواند سیاست خاورمیانه و روابط اسرائیل با آمریکا و ایران را تحت تأثیر قرار دهد.",
+      "‏حزب‌های حاکم در کنگره اسرائیل هنوز به توافق نرسیده‌اند."
+    ],
+    "body_fa": "‏گادی Eisenkot ، رئیس پیشین ارتش اسرائیل، امروز دولت جدیدی را که می‌خواهد بنیامین نتانیو را از سمت نخست‌وزیری برکنار کند، اعلام کرد. این ائتلاف شامل احزاب میانه‌رو و برخی جناح‌های راست می‌شود و انتظار می‌رود طی چند هفته آینده به مجلس معرفی شود. تشکیل دولت جدید می‌تواند مسیر مذاکرات صلح با فلسطینیان و سیاست‌های امنیتی در برابر ایران را تغییر دهد. ایالات متحده نیز به سرعت واکنش نشان خواهد داد، چرا که روابط نزدیک با نتانیو در سال‌های اخیر نقش مهمی در سیاست خاورمیانه ایفا کرده بود. در صورت تصویب، این دولت می‌تواند فشارهای داخلی و بین‌المللی را بر اسرائیل بازنگری کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "دولت جدید اسرائیل",
+    "tag": "Eisenkot",
+    "urgency": 8,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06/",
+    "clean_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06",
+    "image": "https://s.yimg.com/bo/a2e49032-3394-516a-a0ca-a840a9ffb883_1796585831962.jpg",
+    "timestamp": 1796585464.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0c1e1a8728",
+    "title_fa": "‏هواپیمای دولتی آمریکا به‌صورت ناگهانی به مسکو فرود آمد",
+    "title_en": "US-registered government plane lands in Moscow without announced visit, flight...",
+    "summary": [
+      "‏هواپیمای دولتی آمریکا مدل Boeing 757-200 در شب یکشنبه به مسکو فرود آمد.",
+      "‏این ورود بدون اعلام قبلی می‌تواند تنش‌های دیپلماتیک میان واشنگتن و مسکو را تشدید کند.",
+      "‏ردیاب‌های پروازی نشان دادند که هواپیما مستقیماً از ایالات متحده به سمت روسیه پرواز کرده بود."
+    ],
+    "body_fa": "‏یک هواپیمای دولتی ایالات متحده با ثبت‌نام Boeing 757-200 در ساعت‌های پایانی یکشنبه به فرودگاه مسکو رسید. این پرواز توسط ردیاب‌های هواپیمایی شناسایی شد اما هیچ اعلام رسمی یا برنامه‌ای از سوی دولت آمریکا یا روسیه پیش از آن منتشر نشده بود. مقامات روسیه هنوز دلیل این حضور را توضیح نداده‌اند و برخی تحلیل‌گران آن را نشانه‌ای از مذاکرات پنهان یا اقدام دیپلماتیک ویژه می‌دانند. در عین حال، سفارت آمریکا در مسکو نیز از این رویداد خبری نکرده و به پرسش‌های رسانه‌ها پاسخی نداد. این اتفاق می‌تواند به افزایش تنش‌های موجود بین دو کشور منجر شود و نگرانی‌های بین‌المللی درباره روابط دوجانبه را تقویت کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط دیپلماتیک",
+    "tag": "هواپیمای دولتی",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
+    "timestamp": 1796578264.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "01c5016b08",
+    "title_fa": "‏دروان‌پرتاب‌ها برج فیسالیاه ریاض را هدف گرفت",
+    "title_en": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+    "summary": [
+      "‏هوتی‌ها با پهپاد روز یکشنبه به برج فیسالیاه، اولین آسمان‌خراش ریاض، حمله کردند.",
+      "‏هیچ‌کس صدمه‌ای ندید اما این هدف‌گیری نمادین تنش‌های منطقه‌ای و حمایت ایران از حوثی‌ها را تشدید می‌کند.",
+      "‏این حمله پس از تهدید حوثی‌ها به هدف قرار دادن آرماکو و ادعای انتقام از حمله سعودی به سنا صورت گرفت."
+    ],
+    "body_fa": "‏حوتی‌های یمن‌پشتیبان ایران روز یکشنبه با پهپاد به برج فیسالیاه، اولین آسمان‌خراش ریاض، حمله کردند. دفاع مدنی سعودی اعلام کرد که خسارت محدود و هیچ مصدومی ثبت نشده است. این هدف‌گیری پس از تهدید قبلی حوتی‌ها به ضربه زدن به این برج و مرکز نفتی دولتی آرماکو انجام شد. حوتی‌ها این حمله را انتقام از حمله سعودی به سنا، پایتخت یمن، می‌دانند. این اقدام نمادین فشار بر عربستان، یکی از مهم‌ترین متحدان آمریکا در خاورمیانه، را افزایش می‌دهد. در همین روز، ایالات متحده نیز یک تانکر تجاری را در خلیج عمان غیرفعال کرد که سعی در عبور از محاصره بندرهای ایرانی داشت. این تحولات نشان می‌دهد که درگیری‌های منطقه‌ای می‌تواند به زیرساخت‌های اقتصادی و تجاری مهم نیز سرایت کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حملات هوایی خاورمیانه",
+    "tag": "دروان",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported.html",
+    "clean_url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported.html",
+    "image": "https://s.yimg.com/bo/1281cbba-c802-5f71-8d1b-537a768fe2de_1796576907288.jpg",
+    "timestamp": 1796574665.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aee2062a97",
     "title_fa": "‏کنی‌دی صادرات چیپ‌های AI Nvidia را به خزانه‌داری پیشنهاد کرد",
     "title_en": "Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control ...",
@@ -107,6 +173,50 @@
     "clean_url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
     "image": "https://s.yimg.com/bo/93663c7a-f9fb-564d-aa14-4bbe04d13c25_1796566460958.jpg",
     "timestamp": 1796565048.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "64df39471c",
+    "title_fa": "‏جنگنده F-16 نزدیک ایران به دلیل آتش‌سازان دوستانه سقوط کرد",
+    "title_en": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
+    "summary": [
+      "‏جنگنده F-16 ایالات متحده در نزدیکی مرز ایران سقوط کرد",
+      "‏دولت آمریکا علت سقوط را آتش‌سازان دوستانه اعلام کرد، که می‌تواند تنش‌های منطقه‌ای را تشدید کند",
+      "‏این حادثه اولین مورد سقوط جنگنده آمریکایی به دلیل اشتباه داخلی در این منطقه است"
+    ],
+    "body_fa": "‏ایالات متحده اعلام کرد که یک جنگنده F-16 در نزدیکی مرز ایران به دلیل آتش‌سازان دوستانه سقوط کرده است. این حادثه در فضای هوایی نزدیک به ایران رخ داد و نیروی هوایی آمریکا به سرعت گزارش داد که اشتباه داخلی منجر به سقوط شده. مقامات نظامی آمریکا در حال بررسی دقیق علل این اشتباه هستند و احتمالاً گزارشی رسمی دربارهٔ مسئولیت‌ها منتشر خواهند کرد. سقوط یک هواپیمای جنگی آمریکایی در این منطقه می‌تواند تنش‌های موجود بین واشنگتن و تهران را افزایش دهد. برخی تحلیل‌گران هشدار می‌دهند که این رویداد ممکن است بر مذاکرات هسته‌ای و حضور نظامی آمریکا در خاورمیانه تأثیر بگذارد. در عین حال، ایران هنوز پاسخی رسمی به این حادثه نداده است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حوادث نظامی",
+    "tag": "F-16",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796561700.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5270b6421e",
+    "title_fa": "‏تلفات حملات در ایالت Plateau نیجریه به 80 رسید",
+    "title_en": "Death toll in Nigeria's Plateau attacks rises to 80, local official, youth group...",
+    "summary": [
+      "‏تلفات حملات به جوامع در ایالت Plateau نیجریه به 80 نفر رسید.",
+      "‏این حملات باعث تشدید تنش‌های قومی و امنیتی در منطقه شد و نگرانی‌های بین‌المللی را برانگیخت.",
+      "‏مقامات محلی و گروه‌های جوانان خواستار واکنش سریع دولت شدند."
+    ],
+    "body_fa": "‏طبق گزارش مقامات محلی و یک گروه جوانان، تلفات حملات مسلحانه به روستاهای ایالت Plateau در نیجریه به 80 نفر افزایش یافت. این حملات که هدف آن جوامع خاصی بود، در چند روز گذشته رخ داد و شامل تیراندازی و سوزاندن خانه‌ها شد. مسئولین ایالتی اعلام کردند که نیروهای امنیتی به دنبال عاملان هستند، اما هنوز شواهد قطعی در دست نیست. این رویداد باعث تشدید تنش‌های قومی و دینی در ناحیه شد و نهادهای بین‌المللی خواستار بررسی وضعیت حقوق بشر شدند. مقامات محلی درخواست کمک فوری دولت فدرال برای حفظ امنیت مردم کردند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حملات مسلحانه",
+    "tag": "Plateau",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/africa/death-toll-nigerias-plateau-attacks-rises-80-local-official-youth-group-say-2026-12-06/",
+    "clean_url": "https://www.reuters.com/world/africa/death-toll-nigerias-plateau-attacks-rises-80-local-official-youth-group-say-2026-12-06",
+    "image": "https://s.yimg.com/bo/e618434a-4cc5-5b43-bdbf-ef8b2b63949b_1795896090879.jpg",
+    "timestamp": 1796556664.0,
     "sent_to_telegram": true
   },
   {
@@ -305,6 +415,28 @@
     "clean_url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
     "image": "https://i.insider.com/6b13182880c6c21ee346840b?width=1200&format=jpeg",
     "timestamp": 1796522640.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "17f0bcfd87",
+    "title_fa": "‏فروش‌افزون سازنده‌خانه بریتانیا ۱۹۲ میلیون پوند به فروشندگان کوتاه‌مدت داد",
+    "title_en": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+    "summary": [
+      "‏فروش‌افزون شرکت‌های ساخت‌وساز مسکن در بریتانیا در یک هفته ۱۹۲ میلیون پوند به فروشندگان کوتاه‌مدت داد.",
+      "‏این سود نشان می‌دهد فشار فروشندگان بر سهام‌سازهای مسکن در حال افزایش است و می‌تواند قیمت‌ها را تحت فشار قرار دهد.",
+      "‏این حرکت پس از انتشار داده‌های ضعیف فروش خانه‌ها رخ داد."
+    ],
+    "body_fa": "‏در هفتهٔ اخیر، فروشندگان کوتاه‌مدت از کاهش قیمت سهام سازندگان مسکن در بریتانیا ۱۹۲ میلیون پوند سود کسب کردند. این سود نشانگر فشار فروشندگان بر این شرکت‌هاست و نشان می‌دهد که بازار مسکن بریتانیا تحت فشار منفی قرار دارد. کاهش قیمت‌ها می‌تواند باعث کاهش ارزش بازار این شرکت‌ها و کاهش سرمایه‌گذاری در بخش مسکن شود. اگر این روند ادامه یابد، ممکن است فشار بر قیمت‌های مسکن و هزینه‌های ساخت‌وساز افزایش یابد. سرمایه‌گذاران باید به تحولات داده‌های فروش مسکن و سیاست‌های نرخ بهره توجه کنند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "مسکن بریتانیا",
+    "tag": "shortselling",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796521800.0,
     "sent_to_telegram": true
   },
   {
@@ -6465,138 +6597,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795838160.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "24be706268",
-    "title_fa": "‏بانک United Fidelity به دلیل شکست بزرگ بسته شد",
-    "title_en": "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens...",
-    "summary": [
-      "‏بانک United Fidelity توسط ناظران آمریکایی بسته شد؛ بزرگ‌ترین سقوط بانکی در دو سال اخیر",
-      "‏این رویداد می‌تواند نگرانی‌های سرمایه‌گذاران در بخش بانکی را تشدید کند و بر بازارهای مالی اثر بگذارد",
-      "‏دارایی‌های بانک به First Citizens منتقل شد"
-    ],
-    "body_fa": "‏بانک United Fidelity در تاریخ جمعه توسط ناظران مالی ایالات متحده، از جمله FDIC ، بسته شد. این اقدام بزرگ‌ترین سقوط بانکی در ایالات متحده در دو سال اخیر است، پس از فروپاشی Silicon Valley Bank در سال 2023. FDIC اعلام کرد که تمام سپرده‌های بیمه‌شده تا 250,000 دلار برای مشتریان حفظ خواهد شد. دارایی‌های این بانک، شامل وام‌ها و حساب‌های جاری، به بانک First Citizens منتقل شد تا عملیات به‌سرعت ادامه یابد. خبر بسته شدن بانک باعث نگرانی‌های موقت در بازارهای سهام بانکی شد و اندکی فشار بر شاخص‌های مالی ایجاد کرد. اگرچه این سقوط به‌صورت محلی بوده، اما نشان‌دهنده ریسک‌های مداوم در بخش بانکی پس از دوره‌های نوسان اخیر است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "شکست بانکی",
-    "tag": "بانک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/",
-    "clean_url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28",
-    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
-    "timestamp": 1795836691.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1711ee1b87",
-    "title_fa": "‏هند رشد اقتصاد را پیش‌بینی و ال‌نینو را هشدار داد",
-    "title_en": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
-    "summary": [
-      "‏هند رشد اقتصادی قوی را پیش‌بینی کرد و خطرهای ال‌نینو و تنش‌های خاورمیانه را مطرح کرد.",
-      "‏این نکات می‌تواند بر بازارهای جهانی، به‌ویژه کالاها و ارزها، تأثیرگذار باشد.",
-      "‏سیاست‌گذاران سرمایه‌گذاران را نسبت به ریسک‌های آب و هوایی هشدار می‌دهد."
-    ],
-    "body_fa": "‏هند با اشاره به شتاب رشد اقتصادی خود، پیش‌بینی کرد که اقتصاد کشور در سال‌های آینده به‌سرعت گسترش یابد. در عین حال، بانک مرکزی و مقامات مالی خطرهای احتمالی ال‌نینو را که می‌تواند بارش باران موسمی را تحت‌تأثیر قرار دهد، برجسته کردند. علاوه بر این، تنش‌های جاری در خاورمیانه به‌عنوان یک عامل ریسک ژئوپولیتیک مطرح شد که می‌تواند بر قیمت نفت و سایر کالاهای اساسی تأثیر بگذارد. این عوامل ترکیبی ممکن است نوساناتی در بازارهای ارز، به‌ویژه روپیه هند، و در بازارهای کالایی جهانی ایجاد کند. سرمایه‌گذاران جهانی به‌دقت این تحولات را دنبال می‌کنند تا استراتژی‌های خود را تنظیم کنند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "اقتصاد کلان",
-    "tag": "هند",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795836180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4e028aef82",
-    "title_fa": "‏تایلند صادرات مواد شیمیایی به معادن عناصر نادر خاکی میانمار را ممنوع کرد",
-    "title_en": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
-    "summary": [
-      "‏تایلند تصمیم گرفت صادرات شیمیایی مورد نیاز معادن نادر‑زمین در میانمار را مسدود کند.",
-      "‏این اقدام می‌تواند تولید نادر‑زمین در میانمار را محدود کرده و تأثیراتی بر زنجیره تأمین جهانی داشته باشد.",
-      "‏تایلند به دلیل نگرانی‌های زیست‌محیطی و فشارهای بین‌المللی این تصمیم را اتخاذ کرد."
-    ],
-    "body_fa": "‏دولت تایلند اعلام کرد که از تاریخ مشخصی صادرات مواد شیمیایی مورد استفاده در فرآیندهای استخراج نادر‑زمین به معادن واقع در میانمار ممنوع خواهد شد. این مواد شامل اسیدها و سایر ترکیبات شیمیایی هستند که برای جداسازی عناصر نادر‑زمین از سنگ‌های معدنی ضروری‌اند. تایلند این گام را به عنوان بخشی از سیاست‌های حفاظتی محیط‌زیست و در پاسخ به فشارهای بین‌المللی برای محدود کردن تأثیرات زیست‌محیطی استخراج نادر‑زمین اتخاذ کرده است. ممنوعیت صادرات می‌تواند تولید نادر‑زمین در میانمار را کاهش داده و عرضه جهانی این مواد حساس را تحت فشار قرار دهد. تحلیل‌گران پیش‌بینی می‌کنند که کاهش عرضه ممکن است قیمت نادر‑زمین را در بازارهای بین‌المللی افزایش دهد، اگرچه تأثیر دقیق آن به مقیاس تولید میانمار بستگی دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "معادن نادر‑زمین",
-    "tag": "صادرات شیمیایی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795829880.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ea1a4bcc97",
-    "title_fa": "‏توکن WLFI مرتبط با ترامپ 50 ٪ سقوط کرد",
-    "title_en": "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "summary": [
-      "‏قیمت توکن WLFI که به World Liberty Financial و ترامپ مرتبط است، 50 ٪ کاهش یافت و به کمترین سطح تاریخی رسید.",
-      "‏این سقوط نشان‌دهنده خروج بزرگ اتر از کیف پولی است که به World Liberty Financial وصل می‌شود و نگرانی‌ها را در بازار کریپتو تشدید کرد.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند این روند می‌تواند فشار بیشتری بر توکن‌های مرتبط با سیاست‌مداران وارد کند."
-    ],
-    "body_fa": "‏توکن WLFI که توسط World Liberty Financial و به‌طور غیرمستقیم به دونالد ترامپ مرتبط است، امروز قیمت خود را 50 درصد کاهش داد و به پایین‌ترین سطح تاریخی خود رسید. این افت ناگهانی همزمان با گزارش ردیاب‌های بلاکچین از خروج بزرگ اتر از یک کیف پول مرتبط با World Liberty Financial بود. خروج حجم قابل‌توجهی از اتر نشان می‌دهد سرمایه‌گذاران در حال فروش دارایی‌های خود هستند و فشار فروش بر توکن را افزایش می‌دهد. تحلیل‌گران بازار کریپتو این حرکت را نشانه‌ای از عدم اطمینان نسبت به پروژه‌های سیاسی‌محور می‌دانند و پیش‌بینی می‌کنند نوسانات مشابه ممکن است در توکن‌های دیگر با ارتباط سیاسی نیز دیده شود. با این حال، حجم کلی معاملات WLFI هنوز نسبت به سایر توکن‌های بزرگ محدود است و تأثیر آن بر کل بازار کریپتو به‌نظر می‌رسد محدود بماند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قیمت توکن",
-    "tag": "WLFI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-    "clean_url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795829520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fce81acc0a",
-    "title_fa": "‏قیمت سرورهای Nvidia در چین به ۳ میلیون دلار رسید",
-    "title_en": "Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown...",
-    "summary": [
-      "‏چین ویدیوهایی از فروش سرورهای Nvidia B300 به قیمت ۳ میلیون دلار منتشر کرد.",
-      "‏این قیمت‌ها پس از فشارهای واشنگتن و رسوایی مدیرعامل Nvidia به شدت بالا رفت و نشان‌دهنده کمبود چیپ‌های پیشرفته است.",
-      "‏برخی فروشندگان ادعا می‌کنند سرورهای مشابه با پیش‌پرداخت فروخته می‌شوند، اما صحت این ادعاها تأیید نشده است."
-    ],
-    "body_fa": "‏ویدیوهای چینی در پلتفرم Douyin نشان می‌دهند که سرورهای Nvidia مدل B300 به قیمت حدود ۳ میلیون دلار (۲۳ میلیون یوان) به فروش می‌رسند، که بیش از پنج برابر قیمت آمریکایی آن است. این افزایش قیمت پس از اعلام محدودیت‌های جدید واشنگتن بر خرید و اجاره توان محاسباتی توسط شرکت‌های چینی و پس از رسوایی مدیرعامل Nvidia ، جنسن هوانگ، با فردی که ادعا می‌شود جاسوس چینی بوده، رخ داده است. معامله‌گران محلی می‌گویند موجودی‌های موجود در چین تنها تا حدود دو یا سه ماه آینده می‌تواند تأمین شود و پس از آن دسترسی به این چیپ‌های پیشرفته بسیار دشوار خواهد شد. برخی فروشندگان در بازار هوآکیانگ‌بی می‌خواهند برای یک سرور هشت‌چیپی تا ۳.۴ میلیون دلار پیش‌پرداخت بگیرند، در حالی که مقامات تایوانی ادعا می‌کنند ۷۴ سرور مشابه به چین فروخته شده و حدود ۲۱ میلیون دلار درآمد داشته‌اند. اگرچه برخی ادعاهای فروش ممکن است کلاهبرداری باشد، اما این وضعیت نشان می‌دهد که تقاضا برای چیپ‌های AI پیشرفته همچنان بالا است و فشارهای ژئوپولیتیکی می‌تواند قیمت‌ها را به سطوح بی‌سابقه برساند.",
-    "category": "تکنولوژی",
-    "subcategory": "چپ‌های AI",
-    "tag": "Nvidia",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "NY Post · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chips-sale-3m-china-211840132.html",
-    "clean_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chips-sale-3m-china-211840132.html",
-    "image": "https://media.zenfs.com/en/ny_post_articles_869/09d2063754a01900ecc4a1a84aba7716.jpg",
-    "timestamp": 1795814527.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "928f931221",
-    "title_fa": "‏قیمت‌های سوخت هواپیماها خطر ورشکستگی خطوط هوایی را افزایش می‌دهد",
-    "title_en": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy |...",
-    "summary": [
-      "‏مدیرعامل Easyjet هشدار داد که افزایش شدید قیمت سوخت جت می‌تواند خطوط هوایی بیشتری را به ورشکستگی سوق دهد.",
-      "‏اگرچه Easyjet 69 ٪ سوخت خود را با قیمت‌های مناسب پیش‌خرید کرده، بسیاری دیگر توان یا تمایل به هجینگ ندارند و فشار بر صنعت افزایش می‌یابد.",
-      "‏سود پیش‌مالی Easyjet 89 ٪ به 71 ملیون پوند کاهش یافت و شرکت‌های دیگری مثل Norse Atlantic به بحران نقدینگی نزدیک شده‌اند."
-    ],
-    "body_fa": "‏قیمت‌های سوخت جت پس از جنگ در ایران به شدت بالا رفت و فشار مالی بر شرکت‌های هواپیمایی را تشدید کرد. مدیرعامل Easyjet ، Kenton Jarvis ، گفت که 69 ٪ سوخت شرکت برای سال مالی تا سپتامبر با نرخ‌های مطلوب پیش‌خرید شده، اما بسیاری از خطوط هوایی دیگر توان یا تمایل به هجینگ ندارند. این اختلاف باعث می‌شود برخی خطوط هوایی به ورشکستگی نزدیک شوند و احتمال ادغام یا خرید توسط شرکت‌های بزرگ افزایش یابد. Easyjet نیز سود پیش‌مالی خود را 89 ٪ کاهش داده و به 71 ملیون پوند رسیده است، در حالی که به‌سرعت به سمت ناوگان کارآمدتر و خدمات پرمیوم می‌رود. سایر شرکت‌ها مانند Norse Atlantic و AirBaltic نیز با مشکلات نقدینگی و حتی اعلام ورشکستگی مواجه شده‌اند.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت سوخت هواپیما",
-    "tag": "سوخت",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-    "image": "https://s.yimg.com/bo/273e8ebf-ccbb-5687-b34f-3a98270f54d2_1795801122327.jpg",
-    "timestamp": 1795799430.0,
     "sent_to_telegram": true
   }
 ]
