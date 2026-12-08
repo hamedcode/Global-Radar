@@ -1,5 +1,71 @@
 [
   {
+    "id": "bccbc84de8",
+    "title_fa": "‏حمله سایبری باعث لغو IPO WHI Holdings در توکیو شد",
+    "title_en": "Cyberattack Leads Software Firm WHI Holdings to Cancel Planned Tokyo IPO |...",
+    "summary": [
+      "‏شرکت نرم‌افزاری منابع انسانی WHI Holdings به دلیل حمله سایبری برنامه عرضه عمومی سهام خود در توکیو را لغو کرد.",
+      "‏این عرضه می‌توانست ارزش بازار تا ۲٫۳۸ میلیارد دلار برای شرکت ایجاد کند، بنابراین لغو آن اثرات مالی قابل‌توجهی دارد.",
+      "‏رپورترز روز دوشنبه این خبر را گزارش داد."
+    ],
+    "body_fa": "‏شرکت نرم‌افزاری منابع انسانی WHI Holdings به دلیل یک حمله سایبری برنامه عرضه عمومی سهام (IPO) خود را که قرار بود در بورس توکیو انجام شود، لغو کرد. این عرضه می‌توانست ارزش بازار شرکت را تا ۲٫۳۸ میلیارد دلار برآورد کند. حمله به زیرساخت‌های فناوری اطلاعات شرکت باعث شد مدیران تصمیم بگیرند تا تا زمان اطمینان از امنیت داده‌ها، فرآیند لیست شدن را متوقف کنند. لغو IPO نه تنها فرصت جذب سرمایه بزرگ را از دست داد، بلکه نشان‌دهنده خطرات فزاینده امنیت سایبری برای شرکت‌های فناوری است. خبر این تصمیم توسط Reuters در روز دوشنبه منتشر شد. این رویداد می‌تواند نگرانی‌های سرمایه‌گذاران در بازارهای آسیایی را درباره ریسک‌های سایبری افزایش دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "WHI Holdings",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "PYMNTS.com",
+    "url": "https://www.pymnts.com/cybersecurity/2026/cyberattack-leads-software-firm-whi-holdings-to-cancel-planned-tokyo-ipo/",
+    "clean_url": "https://www.pymnts.com/cybersecurity/2026/cyberattack-leads-software-firm-whi-holdings-to-cancel-planned-tokyo-ipo",
+    "image": "https://s.yimg.com/bo/a07e1397-faaa-5c64-b1e6-c82821165242_1796696036409.jpg",
+    "timestamp": 1796695986.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ba84d505b1",
+    "title_fa": "‏کنگره آمریکا با خطر تعطیلی دولت پیش‌روی کریسمس مواجه شد",
+    "title_en": "War in Iran and CBD ban threaten to trigger another government shutdown before...",
+    "summary": [
+      "‏کنگره تا جمعه 11 دسامبر برای توافق هزینه‌ای با خطر تعطیلی دولت مواجه است",
+      "‏این تعطیلی می‌تواند هزاران کارمند فدرال را به مرخصی بفرستد و اقتصاد آمریکا را پیش از فصل خرید کریسمس تحت فشار قرار دهد",
+      "‏مسئله‌های اصلی شامل کاهش هزینه جنگ در ایران و تعویق ممنوعیت محصولات CBD است"
+    ],
+    "body_fa": "‏کنگره آمریکا با مهلت 11 دسامبر برای تمدید بودجه فدرال روبه‌روست و در صورت عدم توافق، هزاران کارمند دولت به مرخصی اجباری می‌روند. دو موضوع کلیدی در این مناقشه وجود دارد: دموکرات‌ها می‌خواهند هزینه‌های جنگ آمریکا در ایران را کاهش دهند و جمهوری‌خواهان با دولت ترامپ درباره تعویق ممنوعیت محصولات مشتق‌شده از کنف و CBD اختلاف دارند. این مسأله‌ها می‌توانند تأثیر قابل‌توجهی بر قیمت بنزین، زنجیره تأمین و تقاضای مصرف‌کنندگان در فصل خرید کریسمس داشته باشند. اگر توافقی حاصل نشود، تعطیلی دولت می‌تواند به کاهش رشد اقتصادی کوتاه‌مدت منجر شود. رهبران هر دو حزب هنوز امیدوارند که از این بحران جلوگیری کنند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بودجه دولت",
+    "tag": "بسته‌شدن دولت",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "TheGrio · via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/war-iran-cbd-ban-threaten-003150715.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/war-iran-cbd-ban-threaten-003150715.html",
+    "image": "https://media.zenfs.com/en/thegrio_yahoo_articles_946/4d1044d216930ea9ec8b56e1caa9548c.png.cf.jpg",
+    "timestamp": 1796688786.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4d5a221169",
+    "title_fa": "‏ایالات متحده هشت تانکر ایرانی را از تحریم حذف کرد",
+    "title_en": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way...",
+    "summary": [
+      "‏دولت آمریکا هشت تانکر مرتبط با ایران یا گروه‌های وابسته را از فهرست تحریم‌ها برداشت.",
+      "‏این اقدام مسیر حمل‌ونقل نفت ایران را تسهیل کرده و می‌تواند فشار بر بازار نفت را کاهش دهد.",
+      "‏حذف تحریم‌ها پس از مذاکرات هسته‌ای اخیر و ممکن است به بازگشت حجم صادرات نفت منجر شود."
+    ],
+    "body_fa": "‏وزارت خزانه‌داری ایالات متحده هشت کشتی نفتی که ارتباطی با ایران یا گروه‌های وابسته به آن داشتند، از فهرست تحریم‌های خود حذف کرد. این تصمیم پس از مذاکرات هسته‌ای اخیر و فشارهای بین‌المللی برای تسهیل تجارت انرژی ایران اتخاذ شد. حذف این تانکرها می‌تواند مسیر حمل‌ونقل نفت خام ایرانی را باز کند و به‌خصوص در بازارهای جهانی نفت فشار کمتری ایجاد کند. تحلیل‌گران پیش‌بینی می‌کنند که این گام می‌تواند حجم صادرات نفت ایران را افزایش داده و قیمت نفت را تحت تأثیر قرار دهد. در عین حال، برخی کشورها ممکن است نگرانی‌های خود را نسبت به گسترش دسترسی ایران به سیستم مالی بین‌المللی ابراز کنند. این اقدام نشان‌دهنده تغییر در سیاست‌های تحریمی آمریکا نسبت به ایران است.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم‌های مالی",
+    "tag": "تحریم",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/",
+    "clean_url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07",
+    "image": "https://s.yimg.com/bo/d33117c3-f568-5773-bfd1-cb497e5260ca_1796686412033.jpg",
+    "timestamp": 1796685188.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4663ec9eff",
     "title_fa": "‏حمله‌سایبری تولید جهانی باتری‌های LG Energy را متوقف کرد",
     "title_en": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network | Oi...",
@@ -19,6 +85,28 @@
     "clean_url": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
     "image": "https://s.yimg.com/bo/84ac86ec-c95b-5024-9356-635a9e100f5d_1796678451218.jpg",
     "timestamp": 1796678222.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5ad400252c",
+    "title_fa": "‏ترامپ در صورت تعطیلی دولت، نیروها را عقب می‌کشد",
+    "title_en": "Trump threatens to pull troops and cut foreign aid if government shuts down",
+    "summary": [
+      "‏ترامپ گفت اگر دولت آمریکا تعطیل شود، نیروهای آمریکایی را عقب می‌کشد",
+      "‏این تهدید فشار بر کنگره برای تصویب بودجه می‌آورد",
+      "‏او همچنین وعده کاهش کمک‌های خارجی را داد"
+    ],
+    "body_fa": "‏دونالد ترامپ، که هنوز در صحنه سیاسی فعال است، در بیانیه‌ای هشدار داد که در صورت تعطیلی دولت آمریکا، نیروهای نظامی آمریکایی را از خارج کشور عقب می‌کشد و کمک‌های خارجی را به‌طور چشمگیری کاهش می‌دهد. او این اظهارات را به‌منظور فشار بر کنگره برای رسیدن به توافق در مورد بودجه فدرال و جلوگیری از بسته شدن دولت بیان کرد. این تهدید می‌تواند تأثیرات اقتصادی و ژئوپلیتیکی داشته باشد، زیرا قطع کمک‌های خارجی می‌تواند به کشورهای دریافت‌کننده فشار وارد کند و خروج نیروها می‌تواند تعادل امنیتی در مناطق مختلف را تغییر دهد. کارشناسان هشدار دادند که اگر چنین اقداماتی اجرا شوند، می‌تواند نوسانات در بازارهای مالی جهانی ایجاد کند. در عین حال، هنوز مشخص نیست که این اظهارات تا چه حد به‌صورت عملی اجرا خواهد شد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "سیاست داخلی آمریکا",
+    "tag": "ترامپ",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
+    "clean_url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
+    "image": "https://s.yimg.com/bo/ae82fedc-c75a-5ec7-8260-b1b8d88b388e_1796674118367.jpg",
+    "timestamp": 1796674388.0,
     "sent_to_telegram": true
   },
   {
@@ -129,6 +217,72 @@
     "clean_url": "https://www.yahoo.com/news/us/articles/liberty-mutual-investigates-data-breach-163624222.html",
     "image": "https://media.zenfs.com/en/techradar_949/29b78dde58cd7a89fd184d3968d307ac.jpg_up.jpg",
     "timestamp": 1796660220.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7df23f0994",
+    "title_fa": "‏کشتی LNG قطر در تنگه هرمز پس از حمله آتش گرفت",
+    "title_en": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+    "summary": [
+      "‏یک تانکر LNG قطر در تنگه هرمز پس از حمله به آتش کشیده شد",
+      "‏این حادثه می‌تواند امنیت مسیرهای انرژی و قیمت نفت و گاز را تحت تأثیر قرار دهد",
+      "‏جزئیات بیشتر دربارهٔ مسئولین و خسارات هنوز منتشر نشده"
+    ],
+    "body_fa": "‏یک کشتی مایع‌گاز مایع (LNG) متعلق به قطر در تنگه هرمز پس از حمله‌ای به آتش کشیده شد. این تانکر که در مسیر انتقال گازهای مایع به خاورمیانه و آسیا بود، به سرعت توسط تیم‌های نجات مورد بررسی قرار گرفت. هیچ گزارشی از تلفات جانی منتشر نشده اما خطر آلودگی محیط‌زیست در این منطقه حساس مطرح است. مقامات محلی و بین‌المللی در حال بررسی منبع حمله و پیامدهای احتمالی برای ترافیک دریایی و بازارهای انرژی هستند. این رویداد می‌تواند فشار بر قیمت نفت و گاز را افزایش دهد و تنش‌های ژئوپلیتیک در اطراف تنگه هرمز را تشدید کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "نقل و انتقالات دریایی",
+    "tag": "LNG",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796659200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0b6f86b7bf",
+    "title_fa": "‏دولت آمریکا سامانه SHIFTS را پس از هک تعطیل کرد",
+    "title_en": "U.S. State Department payment system hacked, shut down: NBC",
+    "summary": [
+      "‏سیستم پرداخت SHIFTS وزارت امور خارجه آمریکا پس از نفوذ هکری دو هفته پیش تعطیل شد.",
+      "‏این قطع‌خدمات پرداخت‌های مسکن، حمل‌ونقل و حقوق دیپلمات‌ها را به خطر انداخته و ریسک افشای اطلاعات حساس را افزایش می‌دهد.",
+      "‏هکرها می‌توانستند فهرست حساب‌های آمریکا را استخراج کنند؛ این حمله به احتمال زیاد توسط گروه‌های چینی‌مبتنی بر هوش مصنوعی انجام شده است."
+    ],
+    "body_fa": "‏سامانه Secure HTTP Internet File Transfer System یا SHIFTS برای پردازش پرداخت‌های مسکن، حمل‌ونقل، آموزش و حقوق دیپلمات‌های آمریکایی در سفارت‌ها استفاده می‌شد. دو هفته پیش این سیستم پس از شناسایی نفوذ هکری به طور کامل تعطیل شد و وزارت امور خارجه مجبور به جستجوی روش‌های جایگزین برای پرداخت هزینه‌های خارجی شد. مسئولان اعلام کردند آسیب‌پذیری‌ها را سریعاً رفع کرده و راه‌حل موقتی برای ادامه پردازش‌های ضروری پیدا کرده‌اند. این هک به‌عنوان آخرین مورد از یک سری نفوذهای اخیر به شبکه‌های فدرال، از جمله وزارت کشاورزی و نیروی هوایی، شناخته می‌شود. مقامات آمریکایی معتقدند هکرهای مرتبط با چین، با استفاده از ابزار هوش مصنوعی Artex ، این حمله را انجام داده‌اند. چین این ادعاها را رد کرده و می‌گوید به‌طور مستمر علیه فعالیت‌های هکری اقدام می‌کند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "هک",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+    "clean_url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108566012-1796689588966-gettyimages-2177493970-_d2_8016_crtycw8x.jpeg?v=1796689601&w=1920&h=1080",
+    "timestamp": 1796659200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "759256930b",
+    "title_fa": "‏دولت ترامپ اقدام به تقویت گزارش‌دهی تهدیدات سایبری کرد",
+    "title_en": "Trump Administration Moves to Boost Cyber Threat Reporting",
+    "summary": [
+      "‏دولت ترامپ برنامه‌ای برای افزایش گزارش‌گیری تهدیدات سایبری معرفی کرد",
+      "‏این اقدام می‌تواند شفافیت بهتر و واکنش سریع‌تر به حملات دیجیتال را فراهم کند",
+      "‏شرکت‌ها ملزم به گزارش حملات جدی به مراجع فدرال می‌شوند"
+    ],
+    "body_fa": "‏دولت ترامپ طرح جدیدی برای بهبود گزارش‌دهی تهدیدات سایبری ارائه داد. بر اساس این برنامه، شرکت‌های فناوری و زیرساخت‌های حیاتی ملزم می‌شوند هرگونه حمله سایبری جدی را به نهادهای فدرال گزارش کنند. هدف اصلی افزایش شفافیت و تسهیل واکنش سریع مقامات امنیتی به تهدیدات است. این تغییر می‌تواند فشار بیشتری بر شرکت‌ها برای تقویت دفاع‌های دیجیتال ایجاد کند و در نهایت به بهبود امنیت ملی منجر شود. کارشناسان معتقدند این گام می‌تواند استانداردهای گزارش‌دهی را در سطح بین‌المللی ارتقا دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "گزارش‌گیری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796659200.0,
     "sent_to_telegram": true
   },
   {
@@ -286,6 +440,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "ddefc349da",
+    "title_fa": "‏قیمت بیت‌کوین زیر سطح فیبوناچی کلیدی افت کرد",
+    "title_en": "BTC price drops through key Fibonacci level, crash may be nearing bottom: Crypto...",
+    "summary": [
+      "‏در تاریخ 7 دسامبر 2026 ، قیمت بیت‌کوین زیر سطح فیبوناچی مهمی سقوط کرد.",
+      "‏این حرکت نشان می‌دهد که سقوط بزرگ ممکن است به انتها نزدیک شود و نوسان‌های آینده را تحت تأثیر قرار می‌دهد.",
+      "‏تحلیل‌گران هشدار دادند که شکست این سطح حمایت می‌تواند روند صعودی را دشوارتر کند."
+    ],
+    "body_fa": "‏در روز 7 دسامبر 2026 ، بیت‌کوین به‌طور قابل‌توجهی زیر سطح فیبوناچی کلیدی خود سقوط کرد؛ این سطح معمولاً به‌عنوان حمایت مهم در تحلیل تکنیکال شناخته می‌شود. سقوط زیر این نقطه نشان می‌دهد که روند نزولی ممکن است به انتهای خود نزدیک شده باشد، اما همچنان ریسک برگشت قیمتی وجود دارد. برخی تحلیل‌گران بر این باورند که اگر سطح حمایت شکسته شود، بازگشت به سطوح بالاتر دشوارتر خواهد شد. این رویداد برای معامله‌گران و سرمایه‌گذاران کریپتو اهمیت دارد، زیرا می‌تواند تصمیمات خرید یا فروش را تحت تأثیر قرار دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قیمت بیت‌کوین",
+    "tag": "BTC",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+    "clean_url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+    "image": "https://s.yimg.com/bo/3d31e0a4-a8c4-5890-862b-e8784e927b05_1796647123892.png.cf.jpg",
+    "timestamp": 1796645589.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "678943bb4c",
     "title_fa": "‏جنسن هوانگ: کنگره باید کنترل‌های صادراتی را تقویت کند",
     "title_en": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
@@ -308,6 +484,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "0673e1dcd6",
+    "title_fa": "‏کیون وارش شش ماه پس چشم‌انداز را به فدرال‌رزرو می‌فروشد",
+    "title_en": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "summary": [
+      "‏کیون وارش، عضو پیشین فدرال‌رزرو، پس از شش ماه تلاش می‌کند دیدگاه خود را برای سیاست‌های بانک مرکزی بفروشد.",
+      "‏این ابهام در رهبری می‌تواند تأثیر بر تصمیمات نرخ بهره و نوسانات بازارهای مالی داشته باشد.",
+      "‏برخی اعضای فدرال‌رزرو نسبت به برنامه‌های او شک دارند و انتظار می‌رود در جلسهٔ پنجم این هفته بحث‌های شدیدی پیش آید."
+    ],
+    "body_fa": "‏کیون وارش، که پیش از این به عنوان عضو فدرال‌رزرو شناخته می‌شد، پس از شش ماه سعی دارد چشم‌انداز خود را برای سیاست‌های بانک مرکزی به دیگران بفروشد. او این هفته در پنجمین جلسهٔ سیاست‌گذاری فدرال‌رزرو حضور خواهد داشت. اما نظرات او با تردیدهای شدیدی از سوی برخی اعضای دیگر فدرال‌رزرو مواجه شده است. این اختلاف نظر می‌تواند بر تصمیمات نرخ بهره، که به‌طور مستقیم بر بازارهای سهام و اوراق قرضه تأثیر می‌گذارد، اثر بگذارد. تحلیل‌گران پیش‌بینی می‌کنند که اگر دیدگاه وارش پذیرفته نشود، احتمال نوسان بیشتر در بازارهای مالی وجود دارد. در عین حال، فشارهای سیاسی و اقتصادی داخلی نیز بر روند تصمیم‌گیری فدرال‌رزرو افزوده‌اند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "فدرال‌رزرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-federal-reserve-vision-dfbb1673",
+    "clean_url": "https://www.wsj.com/economy/central-banking/kevin-warsh-federal-reserve-vision-dfbb1673",
+    "image": "https://s.yimg.com/bo/47aa74db-7d57-5c19-9498-6cb41a6f1b4e_1796640484809.jpg",
+    "timestamp": 1796638388.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9726d7e14c",
+    "title_fa": "‏دولت بریتانیا بررسی وضعیت صنعت بازی‌های ویدئویی را آغاز کرد",
+    "title_en": "UK Government launches enquiry into the state of the games industry",
+    "summary": [
+      "‏دولت بریتانیا تحقیق رسمی درباره وضعیت صنعت بازی‌های ویدئویی و حمایت‌های لازم از آن راه‌اندازی کرد",
+      "‏این بررسی می‌تواند به تقویت رشد اقتصادی، ایجاد شغل و جذب استعدادهای جهانی کمک کند",
+      "‏کمیته برای جمع‌آوری شواهد تا 19 فوریه فراخوان داد"
+    ],
+    "body_fa": "‏کمیته منتخب دیجیتال، فرهنگ، رسانه و ورزش (DCMS) دولت بریتانیا یک تحقیق درباره وضعیت صنعت بازی‌های ویدئویی و چگونگی حمایت از آن آغاز کرد. اعضای کمیته پس از بازدید از استودیوهای Edinburgh و Dundee ، از جمله 4J ، Waters Edge و GLITCHERS ، درباره فرصت‌ها و چالش‌های این بخش گوش دادند. آنها به تأثیرات جانبی بازی‌ها اشاره کردند، از جمله پروژه Sea Hero Quest که به پژوهش دمانس کمک می‌کند. دیم کارولین دینِیج، رئیس کمیته، به موفقیت بزرگ GTA VI و نقش اقتصادی و فرهنگی بازی‌ها اشاره کرد. کمیته همچنین به نیاز به تقویت حفاظت از بازیکنان آنلاین، به‌ویژه در زمینه جعبه‌های لوت، پرداخته و از صنعت خواست تا شواهدی تا 19 فوریه ارائه دهد. هدف نهایی این است که راهکارهایی برای رشد، نوآوری و جذب استعدادهای بین‌المللی در صنعت بازی‌های ویدئویی پیدا شود.",
+    "category": "گیم",
+    "subcategory": "سیاست‌گذاری بازی",
+    "tag": "بازی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "GamesIndustry.biz",
+    "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+    "clean_url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+    "image": "https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "timestamp": 1796637120.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "057ba53cf0",
+    "title_fa": "‏چین با پایان تعهد تجاری آمریکا، کارخانه‌ها را نوین می‌کند",
+    "title_en": "China pledges to modernise factories as US trade truce nears expiry",
+    "summary": [
+      "‏چین قصد دارد سال آینده کارخانه‌های صنعتی خود را مدرن‌سازی و انقلاب فناوری را رهبری کند.",
+      "‏این برنامه در پیش‌زمینهٔ پایان تعهد تجاری با آمریکا و احتمال افزایش تعرفه‌ها تا ۴۰٪ اهمیت دارد.",
+      "‏نشست‌های آتی بین شی جین‌پینگ و دونالد ترامپ می‌تواند مسیر مذاکرات تجاری را تعیین کند."
+    ],
+    "body_fa": "‏چین در جلسهٔ اخیر پلی‌توبورو اعلام کرد که در سال ۲۰۲۴ کارخانه‌های صنعتی خود را به‌روز کرده و رهبری یک انقلاب فناوری را هدف قرار می‌دهد. این تصمیم در حالی اتخاذ شد که توافق تجاری موقت با ایالات متحده که تا ۱۰ ژانویه ۲۰۲۴ اعتبار دارد، در آستانهٔ پایان است. واشنگتن قصد دارد تعرفه‌های جدید بر چین را به ۲۰٪ افزوده و در صورت شکست توافق، این نرخ می‌تواند تا ۴۰٪ برسد. چنین افزایش هزینه‌های تجاری می‌تواند فشار بر صادرات چین، که سالانه بیش از یک تریلیون دلار مازاد تجاری دارد، وارد کند. در همین حال، نشست پیش‌رو بین شی جین‌پینگ و دونالد ترامپ در میامی می‌تواند سرنوشت این مذاکرات و سیاست‌های تجاری دو کشور را شکل دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت چین-آمریکا",
+    "tag": "صنعت",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/china-vows-push-industrial-upgrading-075359933.html",
+    "clean_url": "https://finance.yahoo.com/news/china-vows-push-industrial-upgrading-075359933.html",
+    "image": "https://media.zenfs.com/en/reuters.com/a25fc89748b53f932777ef68ef903c31.jpg_up.jpg",
+    "timestamp": 1796634786.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "8a3316d1a1",
     "title_fa": "‏ضعف‌کردن OPEC می‌تواند برای تولیدکنندگان نفت آمریکا خطرناک باشد",
     "title_en": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
@@ -327,6 +569,28 @@
     "clean_url": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-06_9nzlkmg485.jpg",
     "timestamp": 1796634000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6d7bb599ed",
+    "title_fa": "‏قیمت طلا به ۳۷۵۷ دلار رسید؛ بازده واقعی بالا رفت",
+    "title_en": "Gold and Real Yields: What the Fed's December Projections Can Tell Owners",
+    "summary": [
+      "‏قیمت لحظه‌ای طلا به ۳۷۵۷ دلار در هر اونس کاهش یافت، ۱٪ کمتر از بسته شدن قبلی.",
+      "‏بازده واقعی ۱۰ ساله به ۲٫۹۵٪ ارتقا یافت، که هزینه فرصت نگهداری طلا را افزایش می‌دهد.",
+      "‏فدرال رزرو روز آینده تصمیمات نرخ بهره و پیش‌بینی‌های اقتصادی خود را منتشر می‌کند، که می‌تواند روند طلا را تحت تأثیر قرار دهد."
+    ],
+    "body_fa": "‏قیمت لحظه‌ای طلا در ساعت ۷:۳۰ صبح به وقت شرق آمریکا، ۳۷۵۷٫۰۱ دلار برای هر اونس ثبت شد که نسبت به بسته شدن قبلی ۱٪ کاهش یافت. در همین روز، بازده واقعی ۱۰ ساله اوراق خزانه‌داری به ۲٫۹۵٪ رسید، پس از افزایش ۱۶ نقطه پایه نسبت به اواخر نوامبر. بازده اسمی ۱۰ ساله نیز از ۴٫۹۴٪ به ۵٫۰۸٪ ارتقا یافت، که نشان‌دهنده فشارهای تورمی و انتظارات بازار از نرخ‌های بالاتر است. اختلاف بین این دو بازده، که به عنوان تورم سررسید شناخته می‌شود، در ۲٫۱۳ درصد ثابت ماند و نشان می‌دهد انتظارات تورمی کمی کاهش یافته است. فدرال رزرو در جلسهٔ ۸ تا ۹ دسامبر تصمیمات نرخ بهره کوتاه‌مدت را اعلام می‌کند و به‌همین ترتیب پیش‌بینی‌های اقتصادی خود را منتشر خواهد کرد. این پیش‌بینی‌ها می‌توانند بازده‌های بلندمدت و به‌خصوص بازده واقعی را تحت تأثیر قرار دهند؛ در نتیجه هزینه فرصت نگهداری طلا برای سرمایه‌گذاران افزایش می‌یابد، هرچند این عوامل به تنهایی قیمت طلا را تعیین نمی‌کنند.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "GoldSilver",
+    "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-real-yields-december-fed-projections-2026/",
+    "clean_url": "https://goldsilver.com/industry-news/goldsilver-news/gold-real-yields-december-fed-projections-2026",
+    "image": "https://goldsilver.com/wp-content/uploads/2024/06/GS-main-logo.svg",
+    "timestamp": 1796632740.0,
     "sent_to_telegram": true
   },
   {
@@ -371,6 +635,28 @@
     "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/fed-meeting-cpi-broadcom-earnings-what-to-watch-this-week-JkfxkI8wWZp5PsqEa8uw",
     "image": "https://s.yimg.com/bo/337fa41b-aab9-5189-b98e-04ef13c2bfe1_1794929833226.jpg",
     "timestamp": 1796631422.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d8f38728ae",
+    "title_fa": "‏حملات سایبری تولید و IPO های آسیایی را مختل کردند",
+    "title_en": "Cyberattacks hamper Asia Inc, from factory floors to IPOs",
+    "summary": [
+      "‏شرکت LG Energy Solution به‌دلیل حمله سایبری تولید باتری را در داخل و خارج متوقف کرد و سه‌ درصد سهامش افت کرد.",
+      "‏همچنین WHI Holdings برنامه IPO خود را پس از حمله سایبری لغو کرد، نشان‌دهنده خطرات گسترده این تهدیدهاست.",
+      "‏تحقیقات نشان می‌دهد تعداد حوادث سایبری در ژاپن در ماه‌های اخیر به بیش از ۲۵۰ مورد رسیده است."
+    ],
+    "body_fa": "‏حمله سایبری اخیر به LG Energy Solution ، تأمین‌کننده اصلی تسلا، باعث توقف تولید باتری در کارخانه‌های داخلی و خارجی شد و سهام این شرکت را ۳٪ کاهش داد. در ژاپن، شرکت WHI Holdings که تحت حمایت Bain Capital است، به دلیل همان نوع حمله برنامه IPO خود را لغو کرد تا به پاسخگویی به بحران بپردازد. این حوادث نشان می‌دهد که هک‌های مبتنی بر هوش مصنوعی نه تنها به دسترسی به داده‌ها محدود می‌شوند، بلکه می‌توانند عملیات واقعی تولید و برنامه‌های مالی شرکت‌ها را مختل کنند. شرکت‌های فناوری اطلاعات گروه LG CNS نیز نشانه‌های نفوذ در سیستم‌های ابری خود برای چندین شرکت وابسته به گروه LG را شناسایی کرده‌اند. بر اساس داده‌های TrendAI ، تعداد حوادث سایبری در ژاپن در اکتبر و نوامبر به ترتیب ۲۶۵ و ۲۴۴ رسید، که نسبت به سپتامبر که ۹۶ حادثه ثبت شده بود، افزایش چشمگیری دارد. رتبه‌بندی‌های ملی امنیت سایبری نشان می‌دهد کره‌جنوبی و ژاپن در مقیاس ۱۶۱ کشور، به ترتیب ۳۲ و ۳۵ جایگاه دارند، که نشان از ضعف نسبی در پیشگیری و مدیریت این تهدیدها دارد. متخصصان هشدار می‌دهند که شرکت‌ها باید به‌سرعت از رمزنگاری پیشرفته استفاده کنند تا از گسترش این حملات جلوگیری شود.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "حملات‌سایبری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "BusinessWorld",
+    "url": "https://bworldonline.com/technology/2026/12/07/799228/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipos/",
+    "clean_url": "https://bworldonline.com/technology/2026/12/07/799228/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipos",
+    "image": "https://s.yimg.com/bo/6f845434-17f1-52ee-9e5b-ed7a256e3d7d_1796635066120.jpg",
+    "timestamp": 1796631186.0,
     "sent_to_telegram": true
   },
   {
@@ -6311,292 +6597,6 @@
     "clean_url": "https://www.reuters.com/world/middle-east/israel-seek-death-penalty-palestinian-first-case-under-amended-law-2026-11-29",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795946340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6600afc8ff",
-    "title_fa": "‏هیئت مدیره Tata Steel خرید سهام APL Apollo را می‌سنجد",
-    "title_en": "Tata Steel board to weigh feedback on APL Apollo offer",
-    "summary": [
-      "‏هیئت مدیره Tata Steel در ۱ دسامبر بازخورد ذینفعان درباره پیشنهاد خرید سهام APL Apollo را بررسی می‌کند.",
-      "‏این تصمیم می‌تواند مسیر ادغام دو شرکت فولادی هندی را تعیین کند و بر قیمت سهام بازار فولاد تأثیر بگذارد.",
-      "‏اگر پیشنهاد پذیرفته شود، Tata Steel سهمی از بازار لوله‌سازی را به دست می‌آورد."
-    ],
-    "body_fa": "‏Tata Steel روز یکشنبه اعلام کرد که هیئت مدیره این شرکت در تاریخ ۱ دسامبر جلسه‌ای برگزار خواهد کرد تا بازخورد ذینفعان درباره پیشنهاد خرید سهام شرکت APL Apollo Tubes را بررسی کند. این پیشنهاد شامل خرید بخشی از سهام APL Apollo است که به Tata Steel امکان گسترش حضورش در بخش لوله‌سازی فولاد را می‌دهد. در صورت پذیرش، این ادغام می‌تواند ترکیب دو بازیگر مهم صنعت فولاد هندی را به‌وجود آورد و فشار بر قیمت سهام این دو شرکت را افزایش دهد. بازارهای مالی منطقه‌ای نیز به این خبر واکنش نشان داده و سهام Tata Steel کمی نوسان کرده است. تصمیم نهایی هیئت مدیره می‌تواند مسیر استراتژیک Tata Steel در بازارهای داخلی و بین‌المللی را شکل دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "Tata Steel",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
-    "clean_url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795942800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "69629b76d4",
-    "title_fa": "‏روسی‌ها کارخانه تنباکو Philip Morris در خارکیف را هدف گرفت",
-    "title_en": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
-    "summary": [
-      "‏روسی‌ها ادعای ضربه به کارخانه تنباکو Philip Morris در خارکیف، شرق اوکراین را کردند",
-      "‏این حمله نشان‌دهنده گسترش هدف‌گیری زیرساخت‌های اقتصادی در جنگ است",
-      "‏شرکت Philip Morris ممکن است خسارات مالی و تولیدی را تجربه کند"
-    ],
-    "body_fa": "‏وزارت دفاع روسیه اعلام کرد که نیروهای روسی به تأسیسات کارخانه تنباکو Philip Morris در شهر خارکیف، در شمال‌شرقی اوکراین ضربه زده‌اند. این کارخانه یکی از واحدهای تولید سیگار این شرکت چندملیتی در اوکراین است و هدف‌گیری آن می‌تواند تولید سیگار را مختل کند. حمله در چارچوب ادامه درگیری‌های نظامی بین روسیه و اوکراین رخ داده و نشان می‌دهد که هدف‌گیری زیرساخت‌های اقتصادی به‌عنوان ابزار فشار افزایشی استفاده می‌شود. هنوز اطلاعاتی درباره تلفات انسانی یا میزان خسارت‌های مادی منتشر نشده است. واکنش‌های بین‌المللی ممکن است به‌سرعت شکل بگیرد، زیرا این اقدام می‌تواند نگرانی‌های سرمایه‌گذاران خارجی را درباره امنیت دارایی‌هایشان در مناطق جنگ‌زده تشدید کند.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "جنگ اوکراین",
-    "tag": "PhilipMorris",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
-    "clean_url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795942140.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "42b51a0374",
-    "title_fa": "‏چه رویدادهایی هفته آینده بازار سهام را تحت تأثیر می‌گذارند",
-    "title_en": "4 big things we're watching in the stock market in the week ahead",
-    "summary": [
-      "‏سرمایه‌گذاران منتظر شهادت Jensen Huang از Nvidia و گزارش شغلی آخرین هفته هستند",
-      "‏این رویدادها می‌توانند جهت‌گیری بازار سهام را در دسامبر شکل دهند",
-      "‏همچنین گزارش ISM تولید و سفارشات کارخانه نیز مورد توجه است"
-    ],
-    "body_fa": "‏هفته آینده بازار سهام تحت تأثیر چند رویداد کلیدی قرار خواهد گرفت. نخست، جنسن هوانگ، مدیرعامل Nvidia ، برای اولین بار پس از استعفایش به دلیل اتهامات جاسوسی چین، در دو جلسه مصاحبه با کمیته‌های مجلس آمریکا شرکت می‌کند که می‌تواند قیمت سهام Nvidia و شاخص‌های فناوری را تحت فشار قرار دهد. دوم، گزارش شغلی ماه نوامبر که شامل اضافه شدن حدود 87,500 شغل و نرخ بیکاری 4.1 درصد است، به عنوان آخرین داده‌های کاری سال، برای ارزیابی تقاضای مصرف‌کننده در فصل تعطیلات مهم است. علاوه بر این، نظرسنجی‌های ADP و JOLTS پیش از گزارش رسمی نیز مورد توجه سرمایه‌گذاران قرار می‌گیرند. سوم، داده‌های ISM Manufacturing PMI برای نوامبر و سفارشات کارخانه اکتبر، وضعیت تولید را نشان می‌دهند و می‌توانند انتظارات درباره رشد اقتصادی را تنظیم کنند. در نهایت، این ترکیب از اخبار سیاسی، اقتصادی و صنعتی می‌تواند نوسان‌های قابل توجهی در شاخص‌های اصلی بازار ایجاد کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-    "clean_url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108139648-1746134589250-GettyImages-2188101054.jpg?v=1794627082&w=1920&h=1080",
-    "timestamp": 1795938480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7dd2f028b8",
-    "title_fa": "‏بارگیری نفت سعودی در خلیج پس از رکود افزایش یافت",
-    "title_en": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
-    "summary": [
-      "‏ماهواره‌ها نشان دادند بارگیری نفت سعودی در خلیج پس از دوره‌ای کمبود افزایش یافت",
-      "‏این افزایش می‌تواند فشار بر عرضه جهانی نفت و قیمت‌ها را تقویت کند",
-      "‏حجم بارگیری در هفتهٔ اخیر به سطح پیشین بازگشت"
-    ],
-    "body_fa": "‏ماهواره‌های نظارتی بارگیری‌های نفتی را در خلیج فارس رصد می‌کنند. پس از دوره‌ای کاهش بارگیری‌ها، این ماهواره‌ها گزارش دادند که حجم بارگیری‌های کشتی‌های سوخت‌رسانی سعودی در چند روز اخیر افزایش یافته. این بازگشت به سطوح قبلی نشان می‌دهد که تقاضا یا برنامه‌های صادراتی ممکن است دوباره فعال شده باشد. تحلیل‌گران بر این باورند که این روند می‌تواند بر قیمت نفت در بازارهای جهانی تأثیر مثبت داشته باشد، به‌ویژه در شرایطی که عرضه محدود است. همچنین این داده‌ها برای شرکت‌های حمل‌ونقل و پالایشگاه‌های خاورمیانه اهمیت دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت خلیج",
-    "tag": "نفت",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795938060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1ee3696293",
-    "title_fa": "‏ایالات متحده کنترل‌های صادراتی تراشه‌های پیشرفته را به چین سخت‌تر می‌کند",
-    "title_en": "US to Tighten Controls If Chips Reached China, Hassett Says",
-    "summary": [
-      "‏ایالات متحده اعلام کرد در صورت رسیدن تراشه‌های پیشرفته به چین، کنترل‌های صادراتی را سخت‌تر خواهد کرد.",
-      "‏این اقدام می‌تواند زنجیره تأمین نیمه‌رساناها و روابط تجاری آمریکا‑چین را تحت فشار قرار دهد.",
-      "‏وزیر خزانه‌داری جاستین هاسِت این ایده را در مصاحبه‌ای مطرح کرد."
-    ],
-    "body_fa": "‏وزیر خزانه‌داری آمریکا، جاستین هاسِت، گفت که دولت ایالات متحده آماده است تا در صورت شناسایی عبور تراشه‌های پیشرفته به چین، قوانین صادراتی را به‌طور قابل‌توجهی سخت‌تر کند. این تصمیم در پی نگرانی‌های امنیتی و رقابتی آمریکا نسبت به پیشرفت‌های فناوری چین اتخاذ می‌شود. اعمال محدودیت‌های جدید می‌تواند دسترسی چین به تجهیزات نیمه‌رساناهای پیشرفته را محدود کرده و باعث تغییر در زنجیره تأمین جهانی شود. شرکت‌های آمریکایی تولیدکننده تراشه، به‌ویژه Nvidia و Intel ، ممکن است با محدودیت‌های جدید در فروش به چین مواجه شوند. تحلیل‌گران پیش‌بینی می‌کنند این سیاست می‌تواند فشار بر روابط تجاری دو کشور را افزایش دهد و نوساناتی در بازارهای فناوری ایجاد کند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "صادرات فناوری",
-    "tag": "کنترل‌چپ",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795936440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "148e0367be",
-    "title_fa": "‏ایرلند طرحی برای رفع اختلافات بازار کربن اتحادیه اروپا داد",
-    "title_en": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
-    "summary": [
-      "‏ایرلند پیشنهادی برای حل اختلافات اعضای اتحادیه اروپا درباره اصلاحات بازار کربن ارائه کرد.",
-      "‏هدف این طرح تسهیل اجرای ETS و جلوگیری از تقسیم بازار کربن است.",
-      "‏طرح شامل سازوکارهای مشترک برای تخصیص سهم‌های انتشار می‌شود."
-    ],
-    "body_fa": "‏ایرلند روز دوشنبه پیشنهادی برای رفع اختلافات میان کشورهای عضو اتحادیه اروپا درباره اصلاحات بازار کربن (EU ETS) ارائه داد. این طرح به دنبال ایجاد سازوکارهای مشترک برای تخصیص سهم‌های انتشار، تعیین حداقل قیمت کربن و تسهیل انتقال به انرژی‌های پاک است. اگر مورد پذیرش قرار گیرد، می‌تواند اجرای اصلاحات ETS را تسریع کرده و نوسانات قیمت کربن را کاهش دهد. پیشنهاد ایرلند در زمانی مطرح شد که مذاکرات بین‌المللی برای بازنگری ETS تا سال 2025 با چالش‌های جدی مواجه است. این اقدام می‌تواند تأثیر قابل‌توجهی بر بازارهای انرژی اروپا و سرمایه‌گذاری‌های مرتبط با آب و هوا داشته باشد.",
-    "category": "انرژی و کالا",
-    "subcategory": "بازار کربن",
-    "tag": "کربن",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/ireland-floats-plan-to-bridge-eu-divide-on-carbon-market-reform",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/ireland-floats-plan-to-bridge-eu-divide-on-carbon-market-reform",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795932660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0b3147e49a",
-    "title_fa": "‏ایسین‌کوت تشکیل دولت ائتلافی با نتانیاهو را کم‌اهمیت می‌داند",
-    "title_en": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
-    "summary": [
-      "‏گادی ایسین‌کوت پس از ملاقات با نتانیاهو، احتمال تشکیل دولت ائتلافی را کم‌اهمیت جلوه داد.",
-      "‏این موضع می‌تواند مذاکرات برای دولت یکپارچه اسرائیل را پیچیده‌تر کند و بر روابط منطقه‌ای اثر بگذارد.",
-      "‏حزب یاشار که مرکز‑راست است، هنوز به ائتلاف قطعی نرسیده است."
-    ],
-    "body_fa": "‏گادی ایسین‌کوت، رهبر حزب یاشار مرکز‑راست اسرائیل، پس از جلسه‌ای با بنیامین نتانیاهو، احتمال تشکیل دولت ائتلافی یا یکپارچه را کم‌اهمیت جلوه داد. او گفت که مسیر سیاسی پیش رو پیچیده است و هنوز توافقی قطعی بین احزاب به دست نیامده است. این اظهارات در حالی مطرح شد که نتانیاهو به دنبال تقویت موقعیت خود در پارلمان و جلوگیری از برگزاری انتخابات زودهنگام است. اگرچه برخی تحلیل‌گران انتظار داشتند که ترکیب دو جناح اصلی می‌تواند ثبات سیاسی را بهبود بخشد، اما ایسین‌کوت به عدم ضرورت چنین ائتلافی اشاره کرد. این موضع می‌تواند مذاکرات برای تشکیل دولت ائتلافی را به تعویق بیندازد و بر روابط اسرائیل با همسایگان، به‌ویژه ایران، تأثیر بگذارد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "سیاست داخلی اسرائیل",
-    "tag": "اتحاد",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/",
-    "clean_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795930380.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "db95d27b4a",
-    "title_fa": "‏لوئی ویتون برای تقویت فروش چین، تغییر مدیرعامل می‌گیرد",
-    "title_en": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
-    "summary": [
-      "‏لوئی ویتون قصد دارد مدیرعامل چین را به‌دلیل ضعف فروش عوض کند",
-      "‏این تغییر می‌تواند استراتژی‌های بازاریابی و رشد برند در بازار چین را تحت تأثیر قرار دهد",
-      "‏فروش‌های این برند در چین در ماه‌های اخیر کاهش یافته‌اند"
-    ],
-    "body_fa": "‏لوئی ویتون، یکی از بزرگ‌ترین برندهای لوکس جهان، به‌دلیل کاهش فروش در چین برنامه‌ریزی برای تعویض مدیرعامل این کشور دارد. گزارش‌ها حاکی از این است که فروش در چین به‌طور قابل‌توجهی کاهش یافته و فشار رقابتی از سوی برندهای چینی و دیگر برندهای بین‌المللی افزایش یافته است. شرکت قصد دارد با انتصاب یک مدیر جدید، استراتژی‌های بازاریابی و توزیع را بازنگری کند تا سهم بازار خود را بازپس‌گیرد. این تغییر مدیریتی می‌تواند نشانگر تلاش‌های جدی برای بهبود عملکرد در بزرگ‌ترین بازار لوکس جهان باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "مدیریت شرکت",
-    "tag": "LouisVuitton",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795929720.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c15d7e7171",
-    "title_fa": "‏رهبر معظم ایران بازسازی وزارت اطلاعات را دستور داد",
-    "title_en": "Iran's supreme leader orders intelligence ministry overhaul",
-    "summary": [
-      "‏رهبر معظم ایران، Ayatollah Mojtaba Khamenei ، دستور بازسازی کل سیستم اطلاعاتی کشور را داد.",
-      "‏این تصمیم پس از چندین حادثه امنیتی در سال‌های اخیر و با هدف تقویت کارایی نهادهای اطلاعاتی اتخاذ شد.",
-      "‏سخنگوی مجلس Mohammad Baqer Qalibaf این تغییرات را به رسانه‌ها اعلام کرد."
-    ],
-    "body_fa": "‏Ayatollah Mojtaba Khamenei ، رهبر معظم ایران، به‌صورت رسمی دستور بازسازی کامل ساختار وزارت اطلاعات را صادر کرد. این تصمیم توسط سخنگوی مجلس Mohammad Baqer Qalibaf پس از گزارش حوادث امنیتی متعددی که در سال‌های اخیر رخ داده بود، به رسانه‌ها اعلام شد. بر اساس گفته‌های Qalibaf ، بازنگری در سطوح رده‌بالا و میانی سازمان اطلاعاتی به منظور رفع نقص‌های عملکردی و جلوگیری از تکرار حوادث پیشین انجام می‌شود. تحلیل‌گران بر این باورند که این اقدام می‌تواند تأثیراتی بر روابط منطقه‌ای داشته باشد، به‌ویژه در زمینهٔ مقابله با گروه‌های مخالف و تهدیدات خارجی. همچنین انتظار می‌رود که این بازسازی منجر به تغییر در سیاست‌های اطلاعاتی و شاید تقویت نظارت بر فعالیت‌های داخلی و خارجی شود.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "نظام اطلاعات",
-    "tag": "اطلاعات",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29/",
-    "clean_url": "https://www.reuters.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul-2026-11-29",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795926120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "134624f300",
-    "title_fa": "‏سهام‌های غیر هوش مصنوعی در بازار نوسانی توصیه می‌شوند",
-    "title_en": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
-    "summary": [
-      "‏معامله هوش مصنوعی در بازار سقوط کرد؛ شاخص S&P 500 بیش از ۴٪ در نوامبر کاهش یافت.",
-      "‏تحلیل‌گران برای مقابله با نوسان، سهام‌های غیر هوش مصنوعی مانند Dollar General و General Dynamics را پیشنهاد دادند.",
-      "‏Dollar General ارتقا به وزن بیش از متوسط شد و هدف قیمتش به ۱۷۰ دلار افزایش یافت."
-    ],
-    "body_fa": "‏معامله مرتبط با هوش مصنوعی در بازار سهام دچار افت شد و شاخص‌های اصلی در نوامبر کاهش چشمگیری داشتند؛ S&P 500 بیش از ۴٪، Dow Jones ۲٫۳٪ و Nasdaq ۶٫۵٪ سقوط کردند. به همین دلیل تحلیل‌گران به دنبال سهام‌های کم‌تکیه بر فناوری AI برای کاهش ریسک هستند. در این میان، Dollar General به‌عنوان یک خرده‌فروش تخفیفی با رشد ثابت، توسط Piper Sandler به وزن بیش از متوسط ارتقا یافت و هدف قیمت آن به ۱۷۰ دلار، یعنی ۲۲٪ افزایش نسبت به قیمت فعلی، تنظیم شد. این شرکت در سه ماه گذشته حدود ۱۳٪ رشد داشته و بهبود حاشیه‌ها و افزایش درآمد واقعی و اسمی مصرف‌کنندگان می‌تواند به ادامه این روند کمک کند. همچنین، در بخش دفاعی، شرکت‌هایی چون General Dynamics ، RTX و L3Harris Technologies به‌عنوان گزینه‌های مقاوم در برابر نوسان بازار معرفی شدند. تحلیل‌گران معتقدند پس‌زمینه ژئوپولیتیکی و هزینه‌های دفاعی بلندمدت می‌تواند این سهام‌ها را حتی در صورت عدم بهبود معامله هوش مصنوعی، جذاب نگه دارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تحلیل سهام",
-    "tag": "دلار جنرال",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
-    "clean_url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960&w=1920&h=1080",
-    "timestamp": 1795926120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c0615151a6",
-    "title_fa": "‏OPEC+ تولید نفت 2027 را ثابت نگه می‌دارد",
-    "title_en": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-    "summary": [
-      "‏OPEC+ در جلسه یک‌شنبه تصمیم گرفت هدف‌های تولید نفت را برای سه ماه اول 2027 تغییر ندهد.",
-      "‏این تصمیم در حالی است که جنگ ایران صادرات خلیج را مختل کرده و اختلافات ظرفیت بین اعضا ادامه دارد.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند عرضه جهانی در 2027 با مازاد 5 میلیون بشکه در روز مواجه شود."
-    ],
-    "body_fa": "‏OPEC+ در جلسهٔ آنلاین یکشنبه توافق کرد که هدف‌های تولید نفت برای سه ماه اول سال 2027 بدون تغییر باقی بمانند. این تصمیم پس از مذاکراتی است که در آن عراق و قزاقستان نسبت به ارزیابی ظرفیت تولید خود انتقاد کردند و اعضا دربارهٔ سهم‌های خود درگیر شدند. جنگ بین ایالات متحده و ایران که صادرات خلیج را مختل کرده، به عدم قطعیت در بازار نفت افزوده و باعث شده تا قیمت نفت به بالای 100 دلار در بشکه برسد. با این حال، افزایش صادرات خلیج و پیش‌بینی مازاد جهانی حدود 5 میلیون بشکه در روز برای سال آینده، فشار بر قیمت‌ها را کاهش داده است. تحلیل‌گران ریتست اد انرژی انتظار دارند که این مازاد باعث کاهش قیمت نفت در طول 2027 شود، اگرچه تنش‌های ژئوپلیتیک می‌تواند نوسان ایجاد کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "OPEC+",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
-    "clean_url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108348624-1786556071951-gettyimages-1060639398-SAUDI_ARAMCO_RAS_TANURA.jpeg?v=1786556124&w=1920&h=1080",
-    "timestamp": 1795924860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0d1cda804e",
-    "title_fa": "‏درگیری‌های سیاسی در بنگلادش دو کشته و صدها زخمی شد",
-    "title_en": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina’s announcement to end exile",
-    "summary": [
-      "‏دو نفر کشته و صدها نفر زخمی شدند پس از درگیری بین حامیان حزب حاکم و حامیان نخست‌وزیر پیشین بنگلادش.",
-      "‏این درگیری پس از اعلام شِیخ حَسینا برای پایان دادن به تبعید او رخ داد و نشانگر تنش‌های سیاسی عمیق است.",
-      "‏پلیس کشوری وضعیت را تحت کنترل قرار داد اما تظاهرات ادامه دارد."
-    ],
-    "body_fa": "‏حامیان حزب حاکم بنگلادش و حامیان نخست‌وزیر پیشین پس از اعلام شِیخ حَسینا برای پایان دادن به تبعید خود به درگیری‌های مسلحانه کشیده شدند. در این درگیری دو نفر کشته و صدها نفر زخمی شدند. نیروهای امنیتی سعی کردند وضعیت را مهار کنند اما تظاهرات در نقاط مختلف شهرها ادامه یافت. این حادثه نشانگر تنش‌های عمیق سیاسی در بنگلادش است و می‌تواند بر ثبات داخلی و روابط منطقه‌ای تأثیر بگذارد. مقامات دولتی اعلام کردند که برای جلوگیری از گسترش خشونت اقدامات بیشتری اتخاذ خواهد شد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "ناآرامی سیاسی",
-    "tag": "بنگلادش",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/bangladesh-sheikh-hasina-violence-b41f6a307f402252416c56e6bdc902b5",
-    "clean_url": "https://apnews.com/article/bangladesh-sheikh-hasina-violence-b41f6a307f402252416c56e6bdc902b5",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795924500.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d59b2bbc0b",
-    "title_fa": "‏استودیوی افسانه‌ای Bethesda روی Elder Scrolls VI کار می‌کند",
-    "title_en": "Inside the legendary studio working every day on Elder Scrolls VI",
-    "summary": [
-      "‏Bethesda به‌مناسبت 40 سالگی‌اش، در حال توسعهٔ Elder Scrolls VI است",
-      "‏این بازی یکی از پرانتظارترین عناوین بازار بازی‌های ویدئویی است و می‌تواند فروش و توجه جهانی را تقویت کند",
-      "‏استودیوی Bethesda که پیش از این عناوین مشهوری مثل Fallout و The Elder Scrolls را تولید کرده، به‌سرعت پیش می‌رود"
-    ],
-    "body_fa": "‏استودیوی Bethesda که این سال به‌مناسبت 40 سالگی‌اش جشن می‌گیرد، به‌طور جدی روی توسعهٔ Elder Scrolls VI کار می‌کند. این عنوان پس از موفقیت‌های قبلی در سری‌های Fallout و The Elder Scrolls ، به‌عنوان یکی از پرانتظارترین پروژه‌های سال شناخته می‌شود. تیم توسعه‌گر با استفاده از فناوری‌های جدید گرافیکی و موتور بازی‌سازی پیشرفته، سعی دارد تجربه‌ای غنی و بازیکن‌محور ارائه دهد. انتظار می‌رود انتشار این بازی تأثیر قابل‌توجهی بر فروش کلی صنعت بازی‌های ویدئویی داشته باشد و توجه جهانیان را به خود جلب کند. علاوه بر این، موفقیت این پروژه می‌تواند موقعیت Bethesda را به‌عنوان یکی از پیشروان صنعت بازی تقویت کند.",
-    "category": "گیم",
-    "subcategory": "استودیوهای بازی",
-    "tag": "Elder Scrolls VI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Washington Post on MSN",
-    "url": "https://www.msn.com/en-us/news/other/inside-the-legendary-studio-working-every-day-on-elder-scrolls-vi/ar-AA2itiVq",
-    "clean_url": "https://www.msn.com/en-us/news/other/inside-the-legendary-studio-working-every-day-on-elder-scrolls-vi/ar-AA2itiVq",
-    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795921201.0,
     "sent_to_telegram": true
   }
 ]
