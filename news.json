@@ -1,5 +1,27 @@
 [
   {
+    "id": "b84a1dd690",
+    "title_fa": "‏یک مدیر چینی به تلاش برای قاچاق تراشه‌های Nvidia متهم شد",
+    "title_en": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+    "summary": [
+      "‏وزارت دادگستری آمریکا یک مدیر چینی را به تبانی برای انتقال غیرقانونی سرورهای مجهز به تراشه‌های Nvidia به چین متهم کرد.",
+      "‏این پرونده نخستین اقدام قضایی رسمی آمریکا علیه دور زدن تحریم‌های صادراتی تراشه‌های هوش‌مصنوعی محسوب می‌شود.",
+      "‏متهمان از یک شرکت سنگاپوری به‌عنوان پوشش برای رساندن این سخت‌افزارها به نهادهای نظامی چین استفاده کرده‌اند."
+    ],
+    "body_fa": "‏وزارت دادگستری آمریکا اعلام کرد سه نفر، از جمله مدیر یک شرکت تولیدکننده قطعات موشکی و راداری در چین، به تبانی برای دور زدن قوانین کنترل صادرات و قاچاق سرورهای مجهز به فناوری‌های Nvidia به این کشور متهم شده‌اند. طبق کیفرخواست ارائه‌شده، فردی به نام Shuwei Shao با همکاری شرکت سنگاپوری Megaspeed اقدام به تأمین مالی و ارسال این پردازنده‌ها به مشتریانی در چین کرده است که ارتباط نزدیکی با ارتش این کشور دارند. این پرونده کیفری که در دادگاه فدرال نیویورک به جریان افتاده، نخستین پیگرد قانونی رسمی علیه دور زدن تحریم‌های تراشه‌های پیشرفته Nvidia به مقصد چین به شمار می‌رود. شرکت Megaspeed پیش‌تر نیز به دلیل ارتباطات حاشیه‌ساز با Jensen Huang ، مدیرعامل Nvidia ، توجه تحقیقات کنگره آمریکا درباره خطرات احتمالی علیه امنیت ملی را به خود جلب کرده بود. متهمان این پرونده اکنون با اتهاماتی جدی مانند نقض قوانین صادراتی و تلاش برای فریب دولت آمریکا روبه‌رو هستند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم‌های تراشه و نیمه‌هادی",
+    "tag": "Nvidia",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "clean_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "image": "https://s.yimg.com/bo/8562192c-018d-5b8c-ba75-473a68bedbff_1796748735226.jpg",
+    "timestamp": 1796747298.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "dd96714aa5",
     "title_fa": "‏بانک ژاپن نرخ بهره را به ۱٫۵٪ ارتقا داد",
     "title_en": "Global Inflation and the Bank of Japan's Monetary Policy: Identifying Inflation Factors and a Critical Examination of the December 2026 Interest Rate Hike Decision",
@@ -6575,28 +6597,6 @@
     "clean_url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
     "image": "https://s.yimg.com/bo/53b3b861-d8db-5f67-9a10-feb2e59a2a1d_1795957974544.jpg",
     "timestamp": 1795955603.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8e64ad8b50",
-    "title_fa": "‏اسرائیل ورود نیروی تثبیت‌گر بین‌المللی به غزه را تصویب کرد",
-    "title_en": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
-    "summary": [
-      "‏دولت اسرائیل تصمیم گرفت یک نیروی تثبیت‌گر بین‌المللی را به‌صورت آزمایشی به غزه بپذیرد.",
-      "‏این گام هدف دارد گروه حماس را خنثی کرده و شرایط امنیتی را در نوار ساحلی بهبود بخشد.",
-      "‏تصویب این طرح توسط کابینه در روز یکشنبه انجام شد."
-    ],
-    "body_fa": "‏کابینه اسرائیل روز یکشنبه تصمیم گرفت یک نیروی تثبیت‌گر بین‌المللی را به‌صورت آزمایشی به غزه اجازه ورود بدهد. این نیرو، که تحت نظارت سازمان ملل و کشورهای حامی است، مأموریت خنثی‌سازی تسلیحات حماس و ایجاد ثبات در نوار را دارد. پیشنهاد اولیه این طرح توسط مقامات خارجی اسرائیل مطرح شد و پس از مذاکرات کوتاهی با مقامات بین‌المللی تصویب شد. اگر موفق باشد، می‌تواند زمینه‌ساز کاهش درگیری‌های نظامی و بازگشت به مذاکرات صلحی باشد. اما حماس و برخی گروه‌های فلسطینی نسبت به حضور نیروهای خارجی هشدار داده‌اند و احتمال مقاومت را اعلام کرده‌اند.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "استقرار نیرو در غزه",
-    "tag": "غزه",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
-    "clean_url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795955040.0,
     "sent_to_telegram": true
   }
 ]
