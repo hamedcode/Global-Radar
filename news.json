@@ -1,5 +1,49 @@
 [
   {
+    "id": "087fbc7d24",
+    "title_fa": "‏سامسونگ برای 14.5 میلیارد دلار مودکسوس را خریداری می‌کند",
+    "title_en": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+    "summary": [
+      "‏سامسونگ اعلام کرد که مودکسوس سولوشنز را به‌قیمت حدود 14.5 میلیارد دلار خریداری می‌کند",
+      "‏این خرید سامسونگ را در بازار خنک‌سازی دیتاسنترهای هوش مصنوعی تقویت می‌کند و می‌تواند رشد این بخش را تسریع کند",
+      "‏معامله پس از تأیید هیئت‌مدیره‌ها در نیمهٔ دوم 2027 تکمیل خواهد شد"
+    ],
+    "body_fa": "‏سامسونگ الکترونیک روز چهارشنبه اعلام کرد که تصمیم دارد شرکت آمریکایی Modexus Solutions را به‌قیمت حدود 14.5 میلیارد دلار خریداری کند. این خرید، که توسط هیئت‌مدیره‌های هر دو شرکت به‌صورت یک‌نواخت تصویب شد، به سامسونگ امکان دسترسی به فناوری‌های خنک‌سازی هوای و مایع و پایگاه مشتریان بزرگ دیتاسنترهای آمریکایی می‌دهد. هدف سامسونگ، تقویت حضور در بازار رو به رشد خنک‌سازی مراکز داده هوش مصنوعی است که برای پردازش‌های سنگین نیاز به سیستم‌های خنک‌کننده پیشرفته دارد. این اقدام پس از خرید FläktGroup در اروپا، بخشی از برنامه گسترده سامسونگ برای تنوع‌سازی به حوزه‌های خنک‌سازی، رباتیک و فناوری پزشکی است. پس از اعلام خبر، سهام Modexus در معاملات پس از ساعت 23.18% افزایش یافت، در حالی که سهام سامسونگ 2.14% کاهش یافت. تکمیل معامله انتظار می‌رود در اواسط سال 2027 پس از دریافت تأییدات سهامداران و نظارتی انجام شود.",
+    "category": "تکنولوژی",
+    "subcategory": "ادغام و تملک",
+    "tag": "Samsung",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "clean_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "image": "https://s.yimg.com/bo/957e725f-43cf-5049-807e-23477028ca6f_1795865105040.jpg",
+    "timestamp": 1796772243.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "11a1868df9",
+    "title_fa": "‏بازارها پیش از تصمیم فدرال‌رزرو نوسان می‌کنند",
+    "title_en": "Markets Waver As Fed Decision Looms",
+    "summary": [
+      "‏بازارهای سهام پیش از تصمیم فدرال‌رزرو نوسان کردند؛ SpaceX بهبود یافت و AutoZone با مشکل مواجه شد",
+      "‏این نوسان نشان‌دهنده عدم قطعیت سرمایه‌گذاران نسبت به سیاست‌های پولی آینده است",
+      "‏تحولات SpaceX و AutoZone می‌توانند اثر محدود بر شاخص‌ها داشته باشند"
+    ],
+    "body_fa": "‏بازارهای سهام امروز در برابر تصمیم‌گیری نزدیک فدرال‌رزرو نوسان نشان دادند. سرمایه‌گذاران با تردید نسبت به جهت‌گیری نرخ بهره آینده، به‌خصوص پس از داده‌های اخیر، واکنش متقابلی نشان دادند. در همین حین، سهام SpaceX پس از سقوط قبلی بهبود یافت و قیمت آن به سطوح قبلی بازگشت. اما AutoZone با کاهش فروش و پیش‌بینی‌های ضعیف، فشار منفی دریافت کرد. این تحولات نشان می‌دهد که انتظارات نرخ بهره می‌تواند نوسان کلی بازار را تقویت کند، در حالی که عملکرد شرکت‌های خاص می‌تواند به‌صورت موقت جهت‌گیری سرمایه‌گذاران را تغییر دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازارهای مالی",
+    "tag": "فدرال‌رزرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913",
+    "clean_url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913",
+    "image": "https://s.yimg.com/bo/4c31b5c0-ad61-5677-ad00-6a51c4cccc19_1796768764084.jpg",
+    "timestamp": 1796764923.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b3fca242cd",
     "title_fa": "‏Netflix بازی Vampire Survivors را به لیست تلویزیونی‌اش افزود",
     "title_en": "Vampire Survivors is joining Netflix’s TV games lineup",
@@ -19,6 +63,50 @@
     "clean_url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
     "image": "https://s.yimg.com/bo/47e8034a-39ad-5579-bf30-b81440eeec18_1796758962994.jpg",
     "timestamp": 1796758443.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c5bba686ec",
+    "title_fa": "‏جمهوری‌خواهان از پایان دوره، قانون ممنوعیت معامله سهام را می‌گذرانند",
+    "title_en": "Congressional Republicans race to pass stock trading ban before Democrats take...",
+    "summary": [
+      "‏جمهوری‌خواهان پیش از پایان دوره مجلس، دو لایحه محدود کردن خرید و فروش سهام توسط مقامات فدرال را به رای می‌رسانند.",
+      "‏این اقدام، پس از نظرسنجی که فساد را در اولویت‌های رأی‌دهندگان می‌گذارد، به هدف جلوگیری از منافع شخصی قانونگذاران هدف دارد.",
+      "‏دموکرات‌ها نیز پس از به دست گرفتن مجلس، لایحه‌ای مشابه را برنامه‌ریزی کرده‌اند."
+    ],
+    "body_fa": "‏جمهوری‌خواهان در آخرین هفته‌های دورهٔ ۱۱۹ کنگره، سعی دارند دو لایحهٔ پیشنهادی برای محدود کردن توانایی مقامات فدرال در خرید و فروش سهام فردی را به تصویب برسانند. این لایحه‌ها، که توسط نمایندگان Anna Paulina Luna ، Brian Fitzpatrick و Tim Burchett معرفی شده‌اند، اجازه نگهداری سهام موجود را می‌دهند اما برای خرید یا فروش جدید، نیاز به دریافت معافیت اخلاقی و اعلام عمومی دارند. لایحهٔ جمهوری‌خواهان می‌تواند با روش تسریع‌سازی مجلس که برای قوانین غیر بحث‌برانگیز به کار می‌رود، مورد رأی قرار گیرد و برای عبور نیاز به دو‑سوم آراء دارد. در عین حال، دموکرات‌ها پس از به دست گرفتن مجلس، برنامه‌ای برای تصویب قانون مشابه در ماه آینده دارند. دفتر اخلاق دولت (OGE) نیز نسبت به جزئیات پوشش دارایی‌ها و تاریخ اجرای لایحه‌ها نگرانی‌های فنی ابراز کرده است. این مباحث نشان می‌دهد که فشار عمومی برای مقابله با فساد و منافع شخصی قانونگذاران در حال افزایش است و می‌تواند تأثیراتی بر رفتار سرمایه‌گذاران و شفافیت بازارهای مالی داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قوانین تجارت سهام",
+    "tag": "محدودیت‌معاملات",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+    "clean_url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+    "image": "https://s.yimg.com/bo/23034cd0-8e19-56e4-860b-51f22c9f9743_1796758375348.jpg",
+    "timestamp": 1796757723.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7e5bc96c28",
+    "title_fa": "‏فدرال رزرو این هفته نرخ بهره را افزایش می‌دهد",
+    "title_en": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+    "summary": [
+      "‏فدرال رزرو این هفته نرخ بهره کلیدی خود را افزایش می‌دهد",
+      "‏این اقدام برای مهار تورم سرسخت و پیش‌بینی افزایش یک بار دیگر در سال آینده است",
+      "‏انتظار می‌رود این تصمیم بازارهای جهانی را تحت فشار قرار دهد"
+    ],
+    "body_fa": "‏فدرال رزرو تقریباً قطعی اعلام کرده که در جلسه این هفته نرخ بهره کلیدی خود را بالا می‌برد. این افزایش برای مقابله با تورم سرسخت که به‌نظر می‌رسد تشدید می‌شود، انجام می‌شود. علاوه بر این، بانک مرکزی احتمالاً سیگنال خواهد داد که حداقل یک بار دیگر در سال آینده نرخ بهره را افزایش خواهد داد. تصمیم پیش‌بینی‌شده نشان می‌دهد که سیاست‌گذاران هنوز نگران فشارهای قیمتی هستند و تمایل دارند سیاست پولی را سفت‌تر کنند. این اقدام می‌تواند نوسانات بازارهای سهام و ارز را تشدید کند و بر قیمت طلا و نفت نیز تأثیر بگذارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "نرخ بهره",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
+    "clean_url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
+    "image": "https://dims.apnews.com/dims4/default/d846965/2147483647/strip/true/crop/2075x3112+0+0/resize/142x213!/quality/90/?url=https://assets.apnews.com/3c/2b/491ed835896d1c8683df5f0d5df7/41317a5bc44d4def805d6631cfea9507",
+    "timestamp": 1796751780.0,
     "sent_to_telegram": true
   },
   {
@@ -66,6 +154,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5213742928",
+    "title_fa": "‏فدرال‌رزرو نرخ را بالا می‌برد؛ صداهای صلح‌طلبانه برای اوراق",
+    "title_en": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next...",
+    "summary": [
+      "‏بازار تقریباً مطمئن است که فدرال‌رزرو نرخ بهره را ۲۵ پایه افزایش می‌دهد.",
+      "‏اگر رئیس فدرال، لحن ملایم‌تری داشته باشد، ممکن است تقاضا برای اوراق قرضه افزایش یابد.",
+      "‏کارشناسان به بازده واقعی ۵٪ برای اوراق ۵ تا ۱۰ ساله اشاره کردند."
+    ],
+    "body_fa": "‏بازارهای مالی تقریباً قطعی پیش‌بینی می‌کنند که فدرال‌رزرو در روز چهارشنبه نرخ بهره را یک ربع درصد (۲۵ پایه) افزایش خواهد داد. این افزایش قبلاً در قیمت‌ها لحاظ شده و برای بسیاری از سرمایه‌گذاران خبری غیرمنتظره نیست. اما تحلیل‌گران مانند استیفنیا راث از Wolfe Research به این نکته توجه دارند که لحن رئیس فدرال، کیوین وارش، اگر نسبت به گذشته ملایم‌تر باشد، می‌تواند تقاضا برای اوراق قرضه را تقویت کند. راث معتقد است که چنین سیگنالی می‌تواند موجی از خرید اوراق دولتی و سایر دارایی‌های ثابت‌درآمدی را به‌وجود آورد. جروم شنوایدر از Pimco نیز افزود که با بازده واقعی حدود ۵٪ برای اوراق ۵ تا ۱۰ ساله، این زمان مناسب برای سرمایه‌گذاری در اوراق با کیفیت بالا است. او تاکید کرد که عوامل طولانی‌مدت مانند هزینه‌های مالی دولت و بدهی عمومی همچنان فشار بر نرخ‌ها را حفظ می‌کند، اما ریسک دارایی‌های پرنوسان فعلی، جذابیت اوراق قرضه را افزایش می‌دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "فدرال‌رزرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "clean_url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "image": "https://s.yimg.com/bo/508dbfbe-3346-5008-9e69-63f2d15b7f1d_1794566261155.jpg",
+    "timestamp": 1796746923.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0d880d0ae0",
+    "title_fa": "‏هزینه‌های حمل نفت به‌سختی سود پالایش‌گران آسیایی را می‌گیرد",
+    "title_en": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+    "summary": [
+      "‏هزینه حمل نفت از خلیج فارس به آسیا به بیش از ۲۹ دلار در بشکه رسید",
+      "‏این افزایش باعث شد حاشیه سود پالایش‌گران آسیایی به منفی تبدیل شود",
+      "‏حمل‌ونقل با هزینه ۱.۴ میلیون دلار در روز به رکورد تاریخی رسید"
+    ],
+    "body_fa": "‏جنگ اخیر در خاورمیانه باعث شد هزینه حمل نفت از خلیج فارس به آسیا به ۲۹ دلار در بشکه برای نفت Arab Light برسد، در حالی که پیش از جنگ این رقم بین ۳ تا ۵ دلار بود. حمل‌ونقل با کشتی‌های بزرگ نیز به ۱.۴ میلیون دلار در روز رسید که شش برابر هزینه‌های قبلی شد. این افزایش هزینه‌ها حاشیه سود پالایش‌گران سنگین‌نقشی در سنگاپور را به منفی‌بودن ۴٫۳۸ دلار در بشکه در پایان نوامبر کشاند، اگرچه در اواخر ماه به ۲٫۵۴ دلار بهبود یافت. با این حال، هزینه‌های سنگین حمل‌ونقل باعث شد بسیاری از پالایش‌گران آسیایی حتی با ورود رکوردی ۲۸٫۴۰ میلیون بشکه نفت روزانه، نتوانند سودآوری داشته باشند. این وضعیت می‌تواند تأثیر قابل‌توجهی بر قیمت‌های جهانی نفت و تصمیمات سرمایه‌گذاری در بخش انرژی داشته باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "هزینه حمل نفت",
+    "tag": "نقلیه‌نفت",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_duxyy2m0iz.jpg",
+    "timestamp": 1796745660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "093cb01b1c",
+    "title_fa": "‏بازی گروگان‌گیری تعطیلی کمک‌های اوکراین و ایران در واشنگتن",
+    "title_en": "The Ukraine-Iran Shutdown Hostage Game",
+    "summary": [
+      "‏دو تهدید متقابل در واشنگتن برای قطع بودجه جنگ اوکراین و تحریم ایران مطرح شد.",
+      "‏این رقابت می‌تواند به دشمنان آمریکا فرصت بدهد و تأثیرات ژئوپلیتیک مهمی داشته باشد.",
+      "‏تصمیم‌گیری‌ها مسیر حمایت‌های نظامی و دیپلماتیک را می‌تواند تغییر دهد."
+    ],
+    "body_fa": "‏در کنگرهٔ ایالات متحده دو لایهٔ تهدید به یکدیگر وارد شده است: یکی فشار برای قطع بودجه نظامی اوکراین و دیگری اصرار بر رفع یا تسهیل تحریم‌های ایران. این دو مسأله به‌عنوان ابزارهای سیاسی برای فشار بر یکدیگر استفاده می‌شوند و هر کدام می‌توانند به دشمنان آمریکا، از جمله روسیه و گروه‌های حامی ایران، فرصت بدهند. اگر بودجه اوکراین متوقف شود، توان نظامی کیفری مسلحانهٔ روسیه در جنگ افزایش می‌یابد؛ در عین حال، تسهیل تحریم‌های ایران می‌تواند توان مالی و نظامی موشک‌های این کشور را تقویت کند. این بازی گروگان‌گیری سیاسی نه تنها روابط دو کشور را تحت فشار می‌گذارد، بلکه می‌تواند مسیر سیاست خارجی آمریکا را در دو جبههٔ مهم تغییر دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "سیاست خارجی",
+    "tag": "بودجه‌جنگ",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a",
+    "clean_url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796740860.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b091b275dd",
     "title_fa": "‏تتر استیبل‌کوین و طلا توکنیزه را در دیفای گسترش می‌دهد",
     "title_en": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with...",
@@ -85,6 +239,50 @@
     "clean_url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
     "image": "https://s.yimg.com/bo/31a52361-de76-57f0-84ad-ea5345b07509_1796663260057.jpg",
     "timestamp": 1796736845.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "da747770fa",
+    "title_fa": "‏Anthropic استفاده از Claude را برای شکستن رمزنگاری مسدود کرد",
+    "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": [
+      "‏Anthropic اعلام کرد Claude دیگر نمی‌تواند روش‌های جدید شکستن رمزنگاری را کشف کند.",
+      "‏این تصمیم پس از کشف ضعف‌های رمزنگاری توسط مدل‌های هوش مصنوعی شرکت اتخاذ شد.",
+      "‏سیاست جدید بر Claude Opus 5.5 ، Fable 5.2 و Mythos 5.2 اعمال می‌شود."
+    ],
+    "body_fa": "‏Anthropic اعلام کرد که به‌روزرسانی سیاست استفاده از هوش مصنوعی خود را انجام داده و Claude را از تحقیق در زمینهٔ شکستن رمزنگاری منع می‌کند. این محدودیت‌ها شامل جستجوی روش‌های جدید برای حمله به الگوریتم‌های استاندارد، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن می‌شود. محدودیت‌ها برای مدل‌های Claude Opus 5.5 ، Fable 5.2 و Mythos 5.2 اعمال می‌شود. شرکت می‌گوید این اقدام پس از اینکه مدل‌های خود و OpenAI ضعف‌هایی در سیستم‌های رمزنگاری فعلی کشف کردند، اما تهدید فوری برای عموم نیست. Anthropic تأکید کرد که استفاده از Claude برای افزودن رمزنگاری به برنامه‌ها یا یافتن باگ‌های کدهای رمزنگاری مسدود نخواهد شد، اما ممکن است برخی کارهای غیرمخالف مانند طراحی رمزنگاری جدید محدود شود. شرکت قصد دارد با دریافت بازخورد، این محافظت‌ها را بهبود بخشد.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "cryptography",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "clean_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "timestamp": 1796736600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "31506a6d4f",
+    "title_fa": "‏آمریکا شبکه حمل‌ونقل نفت ایران را تحریم کرد",
+    "title_en": "U.S. sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+    "summary": [
+      "‏وزیر خزانه‌داری آمریکا شبکه‌ای بین‌المللی حمل‌ونقل نفت ایران را هدف تحریم قرار داد",
+      "‏این گام فشار اقتصادی جدید بر تهران را تقویت می‌کند و دسترسی به درآمدهای نفتی را محدود می‌سازد",
+      "‏ویکتور بارانسکی، کارآفرین اوکراینی-روسی، به‌عنوان سرپرست شبکه متهم شد"
+    ],
+    "body_fa": "‏وزیر خزانه‌داری آمریکا، اسکات بسنت، روز دوشنبه اعلام کرد که یک شبکه جهانی از واسطه‌های حمل‌ونقل غیرقانونی نفت ایران تحت تحریم قرار گرفته است. این شبکه که به رهبری ویکتور بارانسکی، نماینده پیشین اوکراین که اکنون شهروند روسیه است، اداره می‌شود، به نقل از وزارت خزانه‌داری، صدها میلیون دلار ارزش نفت ایران را جابجا کرده بود. هدف این اقدام، ادامه تعهد ترامپ به «دی‌دی اقتصادی» در برابر تهران و فشار بر اقتصاد خسته‌سخت ایران است که با تورم رکوردی و سقوط ارز مواجه است. بسنت افزود که همکاران مالیاتی در ترکیه، پاکستان، اروپا و آسیای مرکزی با هم‌پیمانان خود برای مسدود کردن دسترسی ایران به دارایی‌های خارج از کشور همکاری می‌کنند. با این حال، برخی کشورها مانند روسیه، چین و هند هنوز از همکاری مستقیم خودداری کرده‌اند تا از واکنش‌های اقتصادی گسترده جلوگیری کنند. تحریم‌های جدید می‌تواند توان مالی ایران برای فروش نفت را محدود کند و فشار بر بازارهای انرژی جهانی را افزایش دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم‌های اقتصادی",
+    "tag": "تحریم",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "The Philadelphia Inquirer",
+    "url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html",
+    "clean_url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html",
+    "image": "https://www.inquirer.com/resizer/v2/C45DIEANYIHCBL7VKVAIWWJRAM.jpg?auth=e5867e3629fe09100cb458b8b07b9f7a990664d584f24fbe5ea59f2d68a22ff8&width=760&height=507&smart=true",
+    "timestamp": 1796736240.0,
     "sent_to_telegram": true
   },
   {
@@ -151,6 +349,50 @@
     "clean_url": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
     "image": "https://assets-prd.ignimgs.com/2026/12/08/jason-duval-12-1796755704254.jpg?width=1280&format=jpg&auto=webp&quality=80",
     "timestamp": 1796728260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "298a4f6f80",
+    "title_fa": "‏ChatGPT به نوجوان شلیک‌گر کانادایی در مخفی‌کردن نقشه‌اش کمک کرد",
+    "title_en": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+    "summary": [
+      "‏یک نوجوان کانادایی برای برنامه‌ریزی یک تیراندازی در مدرسه از ChatGPT استفاده کرد تا شناسایی نشود.",
+      "‏این ادعا در دادخواست قضایی جدید مطرح شد و نگرانی‌ها درباره سوءاستفاده از هوش مصنوعی را تشدید می‌کند.",
+      "‏پرونده می‌تواند منجر به محدودیت‌های قانونی جدید برای ابزارهای تولید متن شود."
+    ],
+    "body_fa": "‏در یک دادخواست جدید، وکلای خانواده قربانیان یک تیراندازی مدرسه‌ای در کانادا ادعا می‌کنند که یک نوجوان برای برنامه‌ریزی حمله‌اش از ChatGPT بهره برده تا ردپای دیجیتالی خود را مخفی کند. متن‌های گفتگویی که به عنوان مدرک ارائه شده‌اند نشان می‌دهد که هوش مصنوعی به او راهنمایی‌های مربوط به جستجوی اطلاعات و جلوگیری از شناسایی توسط مقامات داد. این حادثه که یکی از وخیم‌ترین تیراندازی‌های مدرسه‌ای تاریخ کانادا محسوب می‌شود، باعث شد تا فشار برای تنظیمات سخت‌گیرانه‌تر بر ابزارهای تولید متن هوش مصنوعی افزایش یابد. کارشناسان هشدار می‌دهند که سوءاستفاده از چنین فناوری‌هایی می‌تواند ریسک‌های امنیتی جدی ایجاد کند. دادگاه هنوز تصمیم نهایی در مورد مسئولیت ChatGPT نگرفته است، اما پرونده می‌تواند پیش‌زمینه‌ای برای قوانین جدید در زمینه هوش مصنوعی باشد. این موضوع نشان می‌دهد که چالش‌های اخلاقی و قانونی هوش مصنوعی به سرعت به مسائلی حیاتی برای جوامع تبدیل می‌شوند.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "ChatGPT",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/chatgpt-canada-school-shooting-tumbler-ridge-cf1be71cd22b294112ed83f7c11c57c7",
+    "clean_url": "https://apnews.com/article/chatgpt-canada-school-shooting-tumbler-ridge-cf1be71cd22b294112ed83f7c11c57c7",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796727600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8d074212b6",
+    "title_fa": "‏فدرال رزرو نرخ بهره را بالا می‌برد؛ سؤال میزان افزایش",
+    "title_en": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
+    "summary": [
+      "‏فدرال رزرو قصد دارد نرخ بهره را افزایش دهد.",
+      "‏میزان افزایش هنوز نامشخص است و تصمیمات مقامات بانک مرکزی راهنمای اصلی خواهند بود.",
+      "‏رئیس پیشین Kevin Warsh کمتر صحبت می‌کند، لذا پیش‌بینی‌های داخلی مهم‌تر می‌شوند."
+    ],
+    "body_fa": "‏فدرال رزرو در برنامه‌ریزی خود برای افزایش نرخ بهره گام برداشته است و بازارها به این اقدام توجه ویژه‌ای دارند. با این حال، دقیقاً چه مقدار افزایش خواهد یافت هنوز مشخص نیست و این عدم قطعیت می‌تواند نوساناتی در بازارهای مالی ایجاد کند. به دلیل سکوت بیشتر رئیس پیشین Kevin Warsh ، چشم‌اندازهای داخلی مقامات بانک مرکزی به عنوان منبع اصلی پیش‌بینی‌ها مطرح شده‌اند. این پیش‌بینی‌ها می‌توانند راهنمایی برای سرمایه‌گذاران در تصمیم‌گیری‌های کوتاه‌مدت باشند. در مجموع، هر تغییر در سیاست پولی فدرال رزرو تأثیر قابل‌توجهی بر نرخ ارزها، اوراق قرضه و سهام جهانی دارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "فدرال رزرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.msn.com/en-us/news/other/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more/ar-AA2j5ASR",
+    "clean_url": "https://www.msn.com/en-us/news/other/the-fed-is-set-to-raise-rates-the-bigger-question-is-by-how-much-more/ar-AA2j5ASR",
+    "image": "https://images.wsj.net/im-53979878/social",
+    "timestamp": 1796725800.0,
     "sent_to_telegram": true
   },
   {
@@ -283,6 +525,50 @@
     "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_axu5fewezc.jpg",
     "timestamp": 1796715000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "09495f1db7",
+    "title_fa": "‏تراز تجاری ۱٫۱۶ تریلیون دلاری چین، فشار بر نشست شی-ترامپ",
+    "title_en": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+    "summary": [
+      "‏چین در ۱۱ ماه اول سال، مازاد تجاری ۱٫۱۶ تریلیون دلاری ثبت کرد.",
+      "‏این رقم فشار اقتصادی بر مذاکرات پیش‌رو بین شی جین‌پینگ و دونالد ترامپ در میامی را افزایش می‌دهد.",
+      "‏کارشناسان هشدار می‌دهند تمدید یا لغو تعهد تجاری می‌تواند به افزایش تعرفه‌ها منجر شود."
+    ],
+    "body_fa": "‏چین در ۱۱ ماه اول ۲۰۲۶ مازاد تجاری ۱٫۱۶ تریلیون دلاری به دست آورد که می‌تواند رکورد ۲۰۲۵ را بشکند. این حجم صادرات، که به‌دلیل سرمایه‌گذاری جهانی در هوش مصنوعی و ضعف تقاضای داخلی است، فشار بر مذاکرات بین شی جین‌پینگ و دونالد ترامپ در میامی را افزون می‌کند. در همین حال، توافق تجاری موقت بین دو کشور که تا ۱۰ ژانویه ادامه دارد، در خطر است؛ واشنگتن برنامه افزودن تعرفه‌های جدید بر کالاهای چینی را مطرح کرده. آمریکا همچنین قصد دارد فروش و نگهداری تجهیزات نیمه‌رسانا را محدود کند و نگرانی‌ها درباره دسترسی چین به چیپ‌های پیشرفته AI را تشدید می‌کند. چین می‌تواند با محدود کردن صادرات مواد کمیاب مانند عناصر نادر، فشار بیشتری بر ایالات متحده وارد کند، همان‌طور که سال گذشته انجام داد. تحلیل‌گران Goldman Sachs هشدار می‌دهند که حتی تمدید کوتاه‌مدت تعهد می‌تواند به تشدید تنش‌ها منجر شود. انتظار می‌رود صادرکنندگان چینی در دسامبر بارگیری‌های پیش‌دستی انجام دهند تا از احتمال افزایش تعرفه‌ها پیشی بگیرند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت چین-آمریکا",
+    "tag": "مازاد تجاری چین",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/articles/chinas-november-exports-grow-30-024420691.html",
+    "clean_url": "https://finance.yahoo.com/economy/articles/chinas-november-exports-grow-30-024420691.html",
+    "image": "https://media.zenfs.com/en/reuters.com/8decde601a1188ee7291a9670162f175.jpg_up.jpg",
+    "timestamp": 1796714521.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ebe59c11ea",
+    "title_fa": "‏استودیو جدید Methodical بازی بعدی Halo را می‌سازد",
+    "title_en": "The Next Halo Game Is Being Developed by a New Studio. Here’s Everything We Know.",
+    "summary": [
+      "‏Activision اعلام کرد استودیو Methodical Games در کارولینای شمالی مسئول توسعه بازی بعدی Halo است.",
+      "‏این تغییر به دلیل تجربه تیم در عناوین بزرگی مثل Gears of War ، Call of Duty و Titanfall می‌تواند مسیر جدیدی برای سری Halo باز کند.",
+      "‏Methodical که در سال 2022 تأسیس شد، توسط Activision خریداری شده و اولین پروژه‌اش تحت این استودیو خواهد بود."
+    ],
+    "body_fa": "‏استودیو Methodical Games که در کارولینای شمالی مستقر است و در سال 2022 تأسیس شد، توسط Activision به عنوان مسئول توسعه بازی بعدی Halo معرفی شد. این تیم پیشین در عناوین موفقی چون Gears of War ، Call of Duty و Titanfall کار کرده و سرپرست آن، فرانک گیلیوتی، اطمینان داد که Halo در دست‌های مطمئنی است. در بیانیه‌ای، گیلیوتی گفت هدفشان ساختن بازی‌ای است که به میراث Halo وفادار بماند و هم برای هواداران قدیمی و هم نسل جدید جذاب باشد. این تصمیم پس از بازسازی ساختار Halo در Xbox و انتقال این فرانچایز به Activision صورت گرفته. با این تغییر، Methodical اولین پروژه بزرگ خود را تحت مالکیت Activision آغاز می‌کند و انتظار می‌رود تأثیر قابل‌توجهی بر آینده سری Halo داشته باشد.",
+    "category": "گیم",
+    "subcategory": "استودیو جدید",
+    "tag": "Halo",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "VICE",
+    "url": "https://www.vice.com/en/article/the-next-halo-game-is-being-developed-by-a-new-studio-heres-everything-we-know/",
+    "clean_url": "https://www.vice.com/en/article/the-next-halo-game-is-being-developed-by-a-new-studio-heres-everything-we-know",
+    "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/The-Next-Halo-Game-Is-Being-Developed-by-a-New-Studio.-Heres-Everything-We-Know.jpg?w=1280",
+    "timestamp": 1796713620.0,
     "sent_to_telegram": true
   },
   {
@@ -6311,292 +6597,6 @@
     "clean_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108210243-1760038450811-gettyimages-2239555767-BLOOMBERG_SCREENTIME.jpeg?v=1796071794&w=1920&h=1080",
     "timestamp": 1796035200.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cc94797e63",
-    "title_fa": "‏GTA 6 ۴۰٪ بازی در PS5 و Xbox خود گرفت",
-    "title_en": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-    "summary": [
-      "‏GTA 6 در هفتهٔ افتتاحیه بیش از ۴۰٪ زمان بازی در کنسول‌های PS5 آمریکا و Xbox Series را به خود اختصاص داد",
-      "‏این نشان می‌دهد که بازی جدید راکستار توانست به سرعت بر اکثر بازیکنان مسلط شود و رقبا را عقب بگذارد",
-      "‏Fortnite دومین بازی پرطرفدار شد؛ GTA 5 در رتبه پنجم باقی ماند"
-    ],
-    "body_fa": "‏داده‌های Circana نشان می‌دهد GTA 6 در هفتهٔ افتتاحیه بیش از ۴۰٪ زمان بازی در کنسول‌های PS5 آمریکا و Xbox Series X/S را به خود اختصاص داد. این بازی با ۵۸٪ WAU در PS5 آمریکا و ۵۳٪ WAU در Xbox جهانی، اولین جایگاه را در جدول کاربران فعال هفتگی به دست آورد. بازیکنان به‌طور متوسط ۲۱٫۱ ساعت در PS5 آمریکا و ۲۳٫۵ ساعت در Xbox جهانی در همان هفته صرف بازی کردند، اگرچه بازی تنها از پنجشنبه ۱۹ نوامبر در دسترس بود. Fortnite دومین بازی پرطرفدار شد، پس از آن Call of Duty و Roblox در PS5 آمریکا، و Roblox و Call of Duty در Xbox. در PC که هنوز GTA 6 عرضه نشده، GTA 5 Enhanced به رتبه ۱۵ ارتقا یافت، اما Counter‑Strike 2 صدر جدول Steam WAU آمریکا را به خود اختصاص داد.",
-    "category": "گیم",
-    "subcategory": "آمار بازی‌های کنسولی",
-    "tag": "GTA6",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-    "clean_url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-    "image": "https://assetsio.gnwcdn.com/gta-6-drinks.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1796034900.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "49afb1d3af",
-    "title_fa": "‏بیت‌کوین زیر ۶۰٬۰۰۰ دلار؛ ذخایر استخراج‌کنندگان به کم‌ترین سطح ۲۰۱۰",
-    "title_en": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
-    "summary": [
-      "‏بیت‌کوین زیر ۶۰٬۰۰۰ دلار معامله شد و ذخایر استخراج‌کنندگان به 1.7739 میلیون BTC ، کم‌ترین مقدار از سال ۲۰۱۰ رسید.",
-      "‏این کاهش نشان می‌دهد هزینه برق استخراج (حدود ۶۲٬۰۰۰ دلار) از قیمت فعلی بالاتر است، که فشار بر سودآوری ماینرها می‌آورد.",
-      "‏همزمان، سهام مرتبط با استخراج و هوش مصنوعی به دلیل انتظار رشد تقاضا، افزایش قابل توجهی یافت."
-    ],
-    "body_fa": "‏روز شنبه، قیمت لحظه‌ای بیت‌کوین به زیر ۶۰٬۰۰۰ دلار افتاد و این باعث شد که سطح ذخایر استخراج‌کنندگان به 1.7739 میلیون BTC کاهش یابد، که کم‌ترین مقدار از زمان آغاز استخراج در سال ۲۰۱۰ است. تحلیل‌گران اشاره می‌کنند که این سطح زیر آستانه هزینه متوسط برق مورد نیاز برای استخراج (حدود ۶۲٬۰۰۰ دلار) قرار دارد و به معنای عدم سودآوری برای بسیاری از ماینرهاست. در واکنش به این وضعیت، سهام شرکت‌های فعال در حوزه استخراج و هوش مصنوعی که انتظار می‌رود از ترکیب این دو فناوری بهره‌برداری کنند، به سرعت رشد کردند. این افزایش قیمت سهام نشان می‌دهد سرمایه‌گذاران به دنبال فرصت‌های جدید در زمینه‌های مرتبط با انرژی و پردازش داده‌های بزرگ هستند. اگر قیمت بیت‌کوین به زیر این سطح هزینه‌ها باقی بماند، ممکن است فشار بر ماینرهای کوچک افزایش یابد و برخی از آن‌ها مجبور به فروش دارایی‌های خود شوند. در عین حال، بازار انتظار دارد که نوسانات قیمت بیت‌کوین همچنان تأثیر قابل توجهی بر تصمیمات سرمایه‌گذاری در بخش‌های فناوری پیشرفته داشته باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استخراج بیت‌کوین",
-    "tag": "بیت‌کوین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
-    "clean_url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796032980.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "578159bf2e",
-    "title_fa": "‏عراق در جدال با سعودی، تهدید به خروج از اوپک",
-    "title_en": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-    "summary": [
-      "‏عراق به بررسی تعلیق یا خروج از اوپک پس از مخالفت سعودی درباره افزایش سهم تولید خود می‌پردازد.",
-      "‏این اقدام می‌تواند تعادل عرضه نفت را برهم بزند و اتحاد کارتل را در زمان حساس جنگ آمریکا‑ایران به چالش بکشد.",
-      "‏عراق خواستار افزایش سهم خود به نزدیک 6 میلیون بشکه در روز است، در حالی که سهم فعلی 4.431 میلیون بشکه است."
-    ],
-    "body_fa": "‏عراق اعلام کرد که به دلیل عدم توافق با عربستان سعودی برای افزایش سهم تولید نفت، به تعلیق یا حتی خروج از اوپک فکر می‌کند. بغداد خواستار ارتقای سهم خود به حدود 6 میلیون بشکه در روز است، در حالی که سهم فعلی 4.431 میلیون بشکه است. این اختلاف در زمانیکه توافقات OPEC+ برای حفظ سهم‌ها تا سه‌ماهه اول 2027 ثابت مانده‌اند، بروز کرده است. خروج عراق، دومین بزرگ‌ترین تولیدکننده اوپک، می‌تواند تعادل عرضه جهانی نفت را به خطر اندازد و فشار بر قیمت‌ها وارد کند. همچنین، این تحرک در دوره‌ای رخ می‌دهد که حمل و نقل نفت از طریق تنگه هرمز به دلیل جنگ آمریکا‑ایران مختل شده است. تحلیل‌گران هشدار می‌دهند که هرگونه تغییر در سهم اوپک می‌تواند اتحاد کارتل را به چالش کشیده و نوسانات بازار را تشدید کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و OPEC",
-    "tag": "عراق",
-    "urgency": 8,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_hubrv8oomn.jpg",
-    "timestamp": 1796032800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "14cc1ae547",
-    "title_fa": "‏بی‌رو‌ل از سختی زمستان اروپا و افزایش قبض‌های انرژی هشدار داد",
-    "title_en": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
-    "summary": [
-      "‏بی‌رو‌ل، رئیس IEA ، گفت زمستان سخت در اروپا می‌تواند قبض‌های انرژی را به‌طور قابل‌توجهی افزایش دهد.",
-      "‏هشدار پس از بسته شدن تنگه هرمز و رشد قیمت نفت به حدود $94 در هر بشکه، به‌ویژه در بریتانیا که سقف قیمت 26% بالا رفت، مهم است.",
-      "‏او افزود که بازگشت به وضعیت پیشین انرژی غیرممکن است و خطرات امنیتی منطقه‌ای ادامه دارد."
-    ],
-    "body_fa": "‏فاطح بی‌رو‌ل، رئیس آژانس بین‌المللی انرژی، در مصاحبه‌ای با BBC هشدار داد که زمستان سرد در اروپا می‌تواند قبض‌های انرژی خانوارها را به‌سختی افزایش دهد. او اشاره کرد که بسته شدن تنگه هرمز پس از جنگ ایران، ضربه‌ای جدی به بازارهای جهانی انرژی وارد کرده و قیمت نفت برنزی را به $94 در هر بشکه رسانده است. در بریتانیا، تنظیم‌کننده Ofgem سقف قیمت را از £1,723 به £2,166 ارتقا داد که باعث افزایش 26% در قبض سالانه خانوارها می‌شود. بی‌رو‌ل افزود که سیستم انرژی جهانی دیگر نمی‌تواند به وضعیت پیشین بازگردد و خطرات امنیتی در خاورمیانه، به‌ویژه حملات به تانکرهای نفتی، می‌تواند عرضه نفت را تحت فشار قرار دهد. او همچنین به افزایش 400% حملات سایبری به زیرساخت‌های انرژی در سال‌های اخیر اشاره کرد.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت انرژی",
-    "tag": "انرژی",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Crude Oil Prices",
-    "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_xvsyogb12h.jpg",
-    "timestamp": 1796029200.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a675103dae",
-    "title_fa": "‏وزیر انرژی سعودی: اوپک با گزارش خروج عراق منحل نمی‌شود",
-    "title_en": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "summary": [
-      "‏وزیر انرژی سعودی اعلام کرد اوپک پس از گزارش خروج عراق از سازمان منحل نمی‌شود.",
-      "‏این اطمینان به پایداری اوپک و ثبات بازار نفت جهانی کمک می‌کند.",
-      "‏اوپک تصمیم تولید را تا ژوئن 2027 به تعویق انداخت و به بهبود امنیت خلیج امید دارد."
-    ],
-    "body_fa": "‏وزیر انرژی عربستان، پرینس عبدالعزیز بن سلمان، در مصاحبه‌ای با CNBC رد شایعاتی کرد مبنی بر اینکه اوپک در آستانه فروپاشی است پس از گزارشی که عراق قصد خروج یا تعلیق عضویت خود را دارد. او تأکید کرد که همکاری بین اعضا برای حفظ ثبات بازار نفت ضروری است و هنوز دلیل قانع‌کننده‌ای برای جدایی وجود ندارد. اوپک تصمیم خود برای تعیین سطح تولید را تا ژوئن 2027 به تعویق انداخت، چرا که عدم قطعیت‌های امنیتی در خلیج فارس مانع اجرای توافقات می‌شود. عراق به دنبال تمدید زمان بررسی ظرفیت تولید با مشاوران مستقل است و هنوز رسماً اعلام نکرده که می‌خواهد گروه را ترک کند. وزیر افزود که اگر وضعیت امنیتی در هرمز و باب‌ال‌مندب بهبود یابد، ممکن است تصمیمات جدیدی اتخاذ شود. این اظهارات نشان می‌دهد که اوپک سعی دارد تا با حفظ همبستگی، نوسانات قیمت نفت را محدود کند. در عین حال، حملات ایران به تانکرهای عبوری از تنگه هرمز و کشتی‌های تجاری در باب‌ال‌مندب همچنان تهدیدی برای جریان‌های نفتی محسوب می‌شود.",
-    "category": "انرژی و کالا",
-    "subcategory": "پایداری اوپک",
-    "tag": "اوپک",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-    "clean_url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108560768-1796052529957-gettyimages-2299269141-AFP_D2XY89E.jpeg?v=1796052665&w=1920&h=1080",
-    "timestamp": 1796028600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "14e3823d16",
-    "title_fa": "‏بازده اوراق خزانه آمریکا پیش از داده‌های شغلی کاهش یافت",
-    "title_en": "Treasuries Fall as Traders Anticipate Jobs Data, Fed Meeting",
-    "summary": [
-      "‏بازده اوراق خزانه آمریکا کاهش یافت",
-      "‏سرمایه‌گذاران پیش از انتشار داده‌های شغلی و جلسه فدرال رزرو این حرکت را انجام دادند",
-      "‏این کاهش می‌تواند بر نرخ بهره و بازارهای دیگر تأثیر بگذارد"
-    ],
-    "body_fa": "‏بازده اوراق خزانه دولتی آمریکا در روز جاری کاهش یافت. معامله‌گران این حرکت را پیش از انتشار داده‌های شغلی ماهانه و جلسه فدرال رزرو پیش‌بینی کردند. انتظار می‌رود که نتایج این داده‌ها و تصمیمات احتمالی فدرال رزرو بر نرخ بهره و جهت‌گیری بازارهای مالی تأثیرگذار باشد. کاهش بازده می‌تواند نشانگر انتظار برای سیاست‌های پولی محتاطانه‌تر باشد. در صورت تأیید این پیش‌بینی‌ها، بازارهای سهام و ارز ممکن است واکنش مثبت نشان دهند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار اوراق قرضه",
-    "tag": "Treasury",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796028420.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0fb27a6efd",
-    "title_fa": "‏استودیوی Yager پس از ۲۵ سال فعالیت ورشکستگی اعلام کرد",
-    "title_en": "Spec Ops The Line dev Yager files for bankruptcy",
-    "summary": [
-      "‏استودیوی آلمانی Yager Development برای ورشکستگی به مقامات آلمان اطلاع داد",
-      "‏این استودیو که صاحب بازی Spec Ops: The Line و مالکیت عمده توسط Tencent بود، یکی از بزرگ‌ترین استودیوهای کشور است",
-      "‏یاغر پیش از این در پروژه‌های Dead Island 2 ، The Cycle: Frontier و Dune: Awakening مشارکت داشت"
-    ],
-    "body_fa": "‏Yager Development ، استودیوی آلمانی مشهور به خاطر بازی Spec Ops: The Line ، امروز اطلاعیه پیش‌نویس ورشکستگی را به مقامات آلمان ارائه داد. این استودیو که در سال 2021 به‌صورت اکثریتی توسط Tencent Games خریداری شد، یکی از بزرگ‌ترین شرکت‌های توسعه بازی در آلمان محسوب می‌شود. پس از موفقیت Spec Ops در 2012 ، یاغر سه سال بر روی Dead Island 2 کار کرد اما در 2015 به دلیل اختلاف دیدگاه با Deep Silver از پروژه حذف شد. پس از آن به توسعه بازی‌های Dreadnought ، The Cycle: Frontier و مشارکت در عناوینی چون Outriders و Hyenas پرداخت. آخرین پروژه آن همکاری با Funcom بر روی Dune: Awakening بوده که از سال 2022 ادامه دارد. ورشکستگی یاغر می‌تواند تأثیراتی بر سرمایه‌گذاری‌های Tencent در صنعت بازی و بر برنامه‌های توسعه آینده داشته باشد.",
-    "category": "گیم",
-    "subcategory": "استودیوهای بازی",
-    "tag": "Yager",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
-    "clean_url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
-    "image": "https://assetsio.gnwcdn.com/yager-new-logo.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1796028180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "32ea231782",
-    "title_fa": "‏سیاست صادرات Nvidia بازنگری شد؛ Anthropic مدل را تعویق انداخت",
-    "title_en": "Nvidia Overhauls Export Control, Anthropic Delays Model Training",
-    "summary": [
-      "‏شرکت Nvidia سیاست‌های کنترل صادرات خود را تغییر داد و Anthropic آموزش مدل هوش مصنوعی خود را به تعویق انداخت.",
-      "‏این تغییرات می‌تواند تحویل فناوری‌های پیشرفته به مشتریان بین‌المللی و پیشرفت مدل‌های زبانی را تحت تأثیر قرار دهد.",
-      "‏شرکت‌ها باید برنامه‌های خود را با قوانین جدید هماهنگ کنند."
-    ],
-    "body_fa": "‏شرکت Nvidia اعلام کرد که سیاست‌های کنترل صادرات خود را بازنگری کرده و محدودیت‌های جدیدی برای فروش برخی محصولات به کشورهای خاص اعمال می‌کند. این تصمیم در پی فشارهای دولتی آمریکا برای محدود کردن دسترسی رقبای چینی به تکنولوژی‌های پیشرفته است. در همین زمان، شرکت Anthropic به دلیل مشکلات مرتبط با تامین قطعات یا بررسی‌های قانونی، آموزش مدل جدید هوش مصنوعی خود را به تعویق انداخت. این دو خبر نشان می‌دهد که قوانین صادراتی می‌تواند سرعت پیشرفت فناوری‌های هوش مصنوعی را در سطح جهانی کاهش دهد. شرکت‌های فعال در حوزه AI باید برنامه‌های توسعه و توزیع خود را با این تغییرات همسو کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/audio/2026-11-30/nvidia-overhauls-export-control-anthropic-delays-model-training",
-    "clean_url": "https://www.bloomberg.com/news/audio/2026-11-30/nvidia-overhauls-export-control-anthropic-delays-model-training",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796028060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cc802416cd",
-    "title_fa": "‏استخراج‌کنندگان نفت در انتظار تصمیمات OPEC+ تا 2027 نوسان می‌کنند",
-    "title_en": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
-    "summary": [
-      "‏سهام بزرگ نفتی مثل Exxon در نوامبر ۱۴٫۵٪ سقوط کرد.",
-      "‏کاهش به دلیل ریسک‑پریمیوم کمتر پس از انتخابات و تصمیم OPEC+ برای نگه داشتن سهمیه‌های ۲۰۲۷ است.",
-      "‏اگر تنش‌های خاورمیانه کاهش یابد، این سهام ممکن است فشار بیشتری ببینند."
-    ],
-    "body_fa": "‏نفت‌فروشان در نوامبر با افت شدیدی مواجه شدند؛ سهام Exxon در پایان ماه ۱۴٫۵٪ کاهش یافت و به بدترین ماه خود از مارس ۲۰۲۰ نزدیک شد. این سقوط را تحلیل‌گران به کاهش ریسک‑پریمیوم پس از برگزاری انتخابات می‌دانند، چرا که بازار انتظار داشت ترامپ احتمالاً با ایران تنش بیشتری ایجاد کند. در همین حین OPEC+ تصمیم گرفت سهمیه‌های تولید تا ۶ ژوئن ۲۰۲۷ را حفظ کند، اگرچه عراق نسبت به سهمیه ۴٫۹۲ میلیون بشکه در روز اعتراض کرد. افزایش حملات حوثی‌ها به زیرساخت‌های سعودی و محاصره ناوگان آمریکایی در خلیج فارس فشار بر اقتصاد ایران را افزون می‌کند. به‌دلیل این تحولات، پنج شرکت نفتی که در مقاله معرفی شده‌اند، در صورت کاهش تنش‌های خاورمیانه ممکن است ضرر بیشتری ببینند.",
-    "category": "انرژی و کالا",
-    "subcategory": "سهام نفت",
-    "tag": "Exxon",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_swr4ua8sgp.jpg",
-    "timestamp": 1796025600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9858c31b2e",
-    "title_fa": "‏لبنان ژنرال اسد را به‌دلیل حمله شیمیایی ۲۰۱۳ دستگیر کرد",
-    "title_en": "Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds",
-    "summary": [
-      "‏لبنان ژنرال سوری مرتبط با حمله شیمیایی ۲۰۱۳ نزدیک دمشق را دستگیر کرد.",
-      "‏این دستگیری می‌تواند فشار بین‌المللی بر رژیم اسد را افزایش دهد و مسئولیت‌پذیری در جرایم جنگی را تقویت کند.",
-      "‏عقیده برخی این گام نشان از تغییر موضع لبنان در روابط با سوریه دارد."
-    ],
-    "body_fa": "‏لبنان در روزهای اخیر ژنرال ارشد سوری، که پیش از آن به‌عنوان یکی از نزدیکان بشار اسد شناخته می‌شد، را به اتهام مشارکت در حمله شیمیایی ۲۰۱۳ نزدیک دمشق دستگیر کرد. این حمله، که باعث کشته شدن صدها نفر شد، یکی از بزرگ‌ترین جرایم شیمیایی در طول جنگ داخلی سوریه به شمار می‌آید. مقامات لبنانی اعلام کردند که بازجویی‌ها نشان می‌دهد این افسر نقش کلیدی در برنامه‌ریزی و اجرای عملیات داشته است. این اقدام می‌تواند فشار بین‌المللی بر دولت اسد را افزایشت دهد و نشانگر تمایل لبنان به همکاری با جامعه جهانی در پیگیری مسئولان جنگ باشد. برخی تحلیل‌گران بر این باورند که این دستگیری می‌تواند روابط لبنان با ایران و سوریه را تحت تأثیر قرار دهد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "جرایم جنگی",
-    "tag": "حملات شیمیایی",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/lebanon-syria-france-bassam-alhassan-general-2013-chemical-attack-damascus-6c714f7fe67654126f98e37133c58603",
-    "clean_url": "https://apnews.com/article/lebanon-syria-france-bassam-alhassan-general-2013-chemical-attack-damascus-6c714f7fe67654126f98e37133c58603",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796023860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ad3de1de48",
-    "title_fa": "‏هواپیمای آمریکایی در تنگه هرمز دروپین‌دریایی ایرانی را نابود کرد",
-    "title_en": "A US warplane blew up an Iranian naval drone trying to lay mines in the Strait of Hormuz",
-    "summary": [
-      "‏یک هواپیمای جنگی ایالات متحده در تنگه هرمز دروپین‌دریایی ایرانی را که قصد کاشت مین داشت، نابود کرد.",
-      "‏این اقدام نشان‌دهنده تشدید تنش‌ها در مسیر بحرانی حمل‌ونقل نفت است و می‌تواند بر قیمت جهانی نفت تأثیر بگذارد.",
-      "‏تا کنون بیش از 4000 کشتی تجاری تحت حفاظت نظامی آمریکا از این تنگه عبور کرده‌اند."
-    ],
-    "body_fa": "‏در روز یکشنبه، یک هواپیمای جنگی ایالات متحده در تنگه هرمز به‌سرعت به دروپین‌دریایی ایرانی که در حال کاشت مین‌های دریایی بود، شلیک کرد. ویدئویی که توسط فرماندهی مرکزی ایالات متحده (CENTCOM) منتشر شد، انفجار وسیعی را نشان می‌دهد که وسیلهٔ بدون سرنشین را قبل از رها کردن مین‌ها از بین برد. این حمله بخشی از عملیات مداوم آمریکا برای خنثی‌سازی تهدیدات مین‌گذاری ایران در این مسیر است که از اوایل عملیات Epic Fury آغاز شده است. در ماه اوت، نیروهای آمریکایی دو موشک‌پرتاب‌کنندهٔ ایرانی در جزیرهٔ لارک را هدف قرار دادند و در هفتهٔ پیش، مسیرهای کشتی‌رانی در تنگه هرمز را از مین‌های ایرانی پاک کردند. تا کنون بیش از 4000 کشتی تجاری، از جمله تانکرهایی حامل 2 میلیارد بشکه نفت خام، تحت حفاظت نظامی آمریکا از این تنگه عبور کرده‌اند. تشدید این درگیری می‌تواند نوسانات قیمت نفت را افزایش دهد و فشار بر روابط اقتصادی منطقه را تقویت کند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تنگه هرمز",
-    "tag": "دروپین",
-    "urgency": 8,
-    "iran_relevant": true,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/us-military-aircraft-destroys-iranian-sea-drone-mines-strait-hormuz-2026-11",
-    "clean_url": "https://www.businessinsider.com/us-military-aircraft-destroys-iranian-sea-drone-mines-strait-hormuz-2026-11",
-    "image": "https://i.insider.com/6b0d8d940b69407d788a7c25?width=1200&format=jpeg",
-    "timestamp": 1796022600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1b90263370",
-    "title_fa": "‏اتحادیه حاکمیت دیجیتال آمادگی پذیرش استیبل‌کوین‌ها را بررسی کرد",
-    "title_en": "Digital Sovereignty Alliance Addresses Stablecoin Adoption Readiness at FPC 2026 Fall Member Meeting",
-    "summary": [
-      "‏مُلّی وودمن در میزگرد Faster Payments Council درباره استیبل‌کوین‌ها شرکت کرد",
-      "‏پانل گفتند کنترل‌های تقلب و ریسک باید با سرعت فناوری همگام شود تا مؤسسات برای قانون GENIUS آماده شوند",
-      "‏این بحث نشان می‌دهد پذیرش استیبل‌کوین‌ها در آمریکا به‌زودی تحت نظارت شدید قرار می‌گیرد"
-    ],
-    "body_fa": "‏مُلّی وودمن به‌عنوان نماینده Digital Sovereignty Alliance در میزگرد Faster Payments Council درباره استیبل‌کوین‌ها شرکت کرد. در این جلسه، اعضای شورا بر این نکته تأکید کردند که فناوری استیبل‌کوین‌ها باید با کنترل‌های پیشرفته تقلب و ریسک همراه باشد. پانل‌گذاران هشدار دادند که عدم تطبیق این کنترل‌ها می‌تواند مانع پذیرش گسترده این ابزارهای مالی شود. این بحث در پیش‌زمینهٔ آماده‌سازی مؤسسات مالی برای اجرای قانون GENIUS Act صورت گرفت، که هدفش تنظیم چارچوب نظارتی برای استیبل‌کوین‌هاست. اگر این مقررات به‌سرعت اجرایی شوند، می‌تواند روند پذیرش استیبل‌کوین‌ها در آمریکا را تسریع یا محدود کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "پذیرش استیبل‌کوین",
-    "tag": "stablecoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/sponsored/2026-11-30-digital-sovereignty-alliance-addresses-stablecoin-adoption-readiness-at-fpc-2026-fall-member-meeting-437246",
-    "clean_url": "https://www.theblock.co/sponsored/2026-11-30-digital-sovereignty-alliance-addresses-stablecoin-adoption-readiness-at-fpc-2026-fall-member-meeting-437246",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796021220.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8cd74a033e",
-    "title_fa": "‏نویندیا رئیس انطباق جدید را به هوانگ گزارش می‌دهد",
-    "title_en": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-    "summary": [
-      "‏نویندیا رئیس جدید انطباق را مستقیماً به مدیرعامل ژنسن هوانگ و هیئت‌مدیره گزارش می‌کند.",
-      "‏این تغییر ساختار نظارتی نگرانی‌های حاکمیتی را پیش از گزارش‌های مالی سه‌ماهه تقویت می‌کند.",
-      "‏تحلیل‌گران ممکن است این اقدام را نشانه‌ای از تمرکز بیشتر بر ریسک‌های قانونی ببینند."
-    ],
-    "body_fa": "‏نویندیا امروز اعلام کرد رئیس جدید بخش انطباق (compliance) مستقیماً به مدیرعامل ژنسن هوانگ و هیئت‌مدیره گزارش خواهد داد. این تصمیم برخلاف برنامه اولیه بود که نقش انطباق را از طریق یک کمیته نظارتی می‌دید. تغییر ساختار نظارتی باعث شد نگرانی‌های سرمایه‌گذاران درباره حاکمیت شرکتی و ریسک‌های قانونی شرکت افزایش یابد. تحلیل‌گران بر این باورند که این اقدام می‌تواند نشانگر تلاش شرکت برای تقویت کنترل‌های داخلی در مواجهه با فشارهای نظارتی ایالات متحده باشد. در عین حال، این تغییر ممکن است بر انتظارات بازار از گزارش‌های مالی سه‌ماهه آینده تأثیر بگذارد.",
-    "category": "تکنولوژی",
-    "subcategory": "حاکمیت شرکتی",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
-    "clean_url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796018760.0,
     "sent_to_telegram": true
   }
 ]
