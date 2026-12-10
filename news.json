@@ -1,5 +1,27 @@
 [
   {
+    "id": "9a22f2901c",
+    "title_fa": "‏بانک مرکزی هنگ‌کنگ نرخ بهره پایه را افزایش داد",
+    "title_en": "Hong Kong Monetary Authority raises interest rate, tracking Fed move",
+    "summary": [
+      "‏بانک مرکزی هنگ‌کنگ (HKMA) نرخ بهره پایه را 0.125 درصد افزایش داد.",
+      "‏این تصمیم برای همگام‌سازی با آخرین افزایش نرخ فدرال رزرو آمریکا اتخاذ شد.",
+      "‏افزایش نرخ می‌تواند هزینه وام‌ها و فشار بر بازار مسکن در هنگ‌کنگ را بالا ببرد."
+    ],
+    "body_fa": "‏در روز پنج‌شنبه، بانک مرکزی هنگ‌کنگ (HKMA) نرخ بهره پایه خود را 0.125 درصد افزایش داد و آن را به 5.75 درصد رساند. این اقدام پس از افزایش 0.25 درصدی نرخ بهره فدرال رزرو آمریکا صورت گرفت و نشان‌دهنده ادامه سیاست پیروی هنگ‌کنگ از تغییرات پولی ایالات متحده است. بانک مرکزی تاکید کرد که این تغییر برای حفظ ثبات نرخ تبدیل دلار هنگ‌کنگ به دلار آمریکا ضروری است. انتظار می‌رود این افزایش هزینه‌های وام مسکن و تجاری را در شهر مالی آسیا افزایش دهد و ممکن است فشار بر بازار مسکن را تقویت کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "HKMA",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10/",
+    "clean_url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10",
+    "image": "https://s.yimg.com/bo/77108ad3-6737-55f5-9fd5-a1ee09e2f7b4_1796872348216.jpg",
+    "timestamp": 1796870467.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "649d7a4577",
     "title_fa": "‏شتاب تورم تولیدکننده ژاپن مسیر افزایش نرخ بهره را هموار کرد",
     "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
@@ -22,6 +44,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "66434beb9c",
+    "title_fa": "‏سنای آمریکا نتوانست لایحه بودجه سالانه را پیش ببرد",
+    "title_en": "US Senate fails to advance its own government funding bill to avert a shutdown",
+    "summary": [
+      "‏سنای جمهوری‌خواهی آمریکا نتوانست لایحه کلان بودجه سالانه را تصویب کند",
+      "‏این شکست خطر بسته شدن دولت و اختلال در خدمات عمومی و بازارها را افزایش می‌دهد",
+      "‏در صورت عدم توافق، احتمال ادامه مذاکرات یا تصویب لایحه توسط مجلس نمایندگان وجود دارد"
+    ],
+    "body_fa": "‏سنای ایالات متحده که تحت رهبری جمهوری‌خواهان است، روز چهارشنبه نتوانست لایحه بزرگ پایان سال برای تأمین مالی دولت را پیش ببرد. این عدم پیشرفت باعث شد خطر بسته شدن دولت و توقف خدمات اساسی برای چند روز افزایش یابد. اگر مجلس نمایندگان لایحه خود را نتواند تصویب کند، احتمال دارد که یک قطعنامه موقت (continuing resolution) برای جلوگیری از تعطیلی کامل به کار گرفته شود. بازارهای مالی به این وضعیت واکنش نشان داده و نوسان‌های کوتاه‌مدت در شاخص‌های سهام و ارزها مشاهده شد. مذاکرات بین دو مجلس ادامه دارد و هر دو طرف تحت فشار برای یافتن راه‌حلی سریع هستند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بودجه دولت",
+    "tag": "shutdown",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+    "clean_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10",
+    "image": "https://s.yimg.com/bo/f09c27d6-970d-5f45-9a25-895eb22bf0b3_1796862020210.jpg",
+    "timestamp": 1796859667.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "8a21b5a63c",
     "title_fa": "‏آمریکا تحقیقات ضد انحصار علیه غول‌های گوشت برزیل را آغاز کرد",
     "title_en": "US to probe Brazilian-owned meatpackers JBS, National Beef under antitrust law",
@@ -41,6 +85,50 @@
     "clean_url": "https://www.reuters.com/world/usda-starts-new-probe-into-brazilian-meatpackers-jbs-national-beef-wsj-reports-2026-12-09",
     "image": "https://s.yimg.com/bo/3c2ca1de-01b8-5737-b87e-3c200375025e_1783378111638.jpg",
     "timestamp": 1796851304.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2d803b2599",
+    "title_fa": "‏وارش: کاهش تورم بدون فشار بر بازار سهام",
+    "title_en": "Cooling Off Inflation Doesn't Require Stock-Market Pain, Warsh Says",
+    "summary": [
+      "‏وارش، رئیس فدرال رزرو، گفت کاهش تورم نیازی به ضربه به بازار سهام ندارد",
+      "‏این اظهارات می‌تواند انتظارات سرمایه‌گذاران را دربارهٔ سیاست‌های پولی آرام کند",
+      "‏او افزود ابزارهای دیگر برای کنترل قیمت‌ها کافی هستند"
+    ],
+    "body_fa": "‏کیوان وارش، رئیس فدرال رزرو، در پاسخ به پرسشی دربارهٔ نیاز به فشار بر بازار سهام برای کاهش تورم، گفت که این امر ضروری نیست. او تأکید کرد که تورم در حال خنک شدن است و فدرال رزرو می‌تواند با ابزارهای نرخ بهره و سیاست‌های دیگر قیمت‌ها را تحت کنترل بگیرد. وارش افزود که هدف اصلی حفظ ثبات قیمت‌هاست و نیازی به ایجاد نوسانات شدید در بازارهای مالی نیست. این اظهارات می‌تواند انتظارات سرمایه‌گذاران را دربارهٔ مسیر سیاست پولی آمریکا آرام کند و فشار کمتری بر شاخص‌های سهام وارد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "تورم",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/cooling-off-inflation-doesn-t-require-stock-market-pain-warsh-says-1szycf03jxYAfjgtbRF5",
+    "clean_url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/cooling-off-inflation-doesn-t-require-stock-market-pain-warsh-says-1szycf03jxYAfjgtbRF5",
+    "image": "https://s.yimg.com/bo/02b53b41-31c9-55e8-a94c-387c89fd4a39_1790505440345.jpg",
+    "timestamp": 1796845267.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a3ef77a5ee",
+    "title_fa": "‏پچ Path of Exile 2 کلاس‌های قوی را تضعیف کرد",
+    "title_en": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is...",
+    "summary": [
+      "‏پچ جدید Path of Exile 2 بیش از ۷۰ تغییر منفی در ارتقاهای Mercenary و سایر کلاس‌ها اعمال کرد.",
+      "‏این تضعیف‌ها باعث سخت‌تر شدن بازی قبل از عرضهٔ کامل می‌شود و جامعه بازیکنان را خوشحال کرده است.",
+      "‏کلاس‌های Deadeye و Titan تقریباً دست‌نخورده یا حتی تقویت شده‌اند."
+    ],
+    "body_fa": "‏Grinding Gear Games (GGG) روز دوشنبه پچ نهایی پیش‌نمایش Path of Exile 2 را منتشر کرد، که کمتر از ۴۸ ساعت پیش از خروج رسمی بازی است. در این به‌روزرسانی بیش از هفتاد تغییر منفی در ارتقاهای Mercenary ، به‌ویژه مسیر Gemling Legionnaire ، و همچنین در Martial Artist ، Spirit Walker و Oracle اعمال شد. کلاس Deadeye تنها تغییرات متنی دریافت کرد و Titan حتی با افزایش ۱۰ درصدی شانس Aftershock در ارتقای Earthbreaker تقویت شد. بازیکنان در subreddit مسیر بازی با هزاران لایک به این nerf‌ها خوش‌آمد گفتند و آن را «کاملاً ضروری» توصیف کردند. این تغییرات احتمالاً دشواری بازی را قبل از عرضهٔ کامل افزایش می‌دهد و می‌تواند متاهای موجود را بازنگری کند.",
+    "category": "گیم",
+    "subcategory": "به‌روزرسانی تعادل",
+    "tag": "nerf",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "IGN Videogames",
+    "url": "https://nordic.ign.com/path-of-exile-2/116612/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+    "clean_url": "https://nordic.ign.com/path-of-exile-2/116612/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+    "image": "https://s.yimg.com/bo/12cf0aa6-c756-5dce-8e2b-9658ba269d6a_1796847947709.jpg",
+    "timestamp": 1796845267.0,
     "sent_to_telegram": true
   },
   {
@@ -198,6 +286,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "f9d9ea032b",
+    "title_fa": "‏بازارهای آسیایی پس از افزایش نرخ فدرال‌رزرو صعود کردند",
+    "title_en": "Asian Stock Markets Rise Post-Fed as AI Gains",
+    "summary": [
+      "‏بازارهای سهام آسیا صبح پنجشنبه پس از افزایش نرخ بهره فدرال‌رزرو رشد کردند",
+      "‏سرمایه‌گذاران این تصمیم را پذیرفتند و سهام مرتبط با هوش مصنوعی افزایش یافت",
+      "‏این رشد نشان‌دهنده تمایل بازار به فناوری‌های نوین است"
+    ],
+    "body_fa": "‏صبح پنجشنبه، شاخص‌های اصلی بورس‌های آسیایی پس از اعلام افزایش نرخ بهره توسط فدرال‌رزرو صعود کردند. این تصمیم که پیش‌بینی شده بود، به‌سرعت توسط سرمایه‌گذاران جذب شد و فشارهای نزولی را کاهش داد. به‌ویژه سهام شرکت‌های فعال در حوزه هوش مصنوعی، مانند Nvidia و سایر شرکت‌های فناوری، رشد قابل‌توجهی نشان دادند. تحلیل‌گران معتقدند این افزایش نشان‌دهنده اعتماد بازار به رشد فناوری‌های نوین است. اگر این روند ادامه یابد، می‌تواند فشار خرید بر شاخص‌های آسیایی را تقویت کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازارهای سهام آسیا",
+    "tag": "هوش مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f",
+    "clean_url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796832000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "058c607074",
+    "title_fa": "‏چینی‌ها برای دسترسی به تراشه‌های Nvidia به آمریکا می‌جست‌وجو می‌کنند",
+    "title_en": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+    "summary": [
+      "‏مدیر اجرایی شرکت فناوری چینی، لیدیا ژانگ، هفته‌ای در سیلیکون‌ولی را صرف بررسی امکان خرید تراشه‌های Nvidia از آمریکا کرد.",
+      "‏این تلاش نشان می‌دهد چین سعی دارد با دور زدن محدودیت‌های صادراتی، به فناوری پیشرفته دست یابد.",
+      "‏اگر موفق شود، می‌تواند رقابت تکنولوژیک بین دو کشور را تشدید کند."
+    ],
+    "body_fa": "‏در اواخر نوامبر، لیدیا ژانگ، مدیر اجرایی یک شرکت فناوری چینی، یک هفته را در سیلیکون‌ولی گذراند تا امکان خرید تراشه‌های Nvidia را از آمریکا بررسی کند. این اقدام پس از اعمال محدودیت‌های صادراتی ایالات متحده بر فروش فناوری‌های پیشرفته به چین صورت گرفته است. چین به دنبال راه‌های دور زدن این محدودیت‌هاست تا به توان محاسباتی بالا دست یابد. اگر این روش موفق شود، می‌تواند فشار رقابتی بر شرکت‌های آمریکایی را افزایش دهد و تعادل قدرت تکنولوژیک را تغییر دهد. این موضوع نشانگر تشدید رقابت فناوری میان دو قدرت بزرگ است.",
+    "category": "تکنولوژی",
+    "subcategory": "صنعت نیمه‌رسانا",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404",
+    "clean_url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796832000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "20ed470d03",
+    "title_fa": "‏فدرال‌رزرو سعی می‌کند رشد را بدون شکستن آرام کند",
+    "title_en": "The Fed Bets It Can Slow the Boom Without Breaking It",
+    "summary": [
+      "‏فدرال‌رزرو قصد دارد با کاهش نرخ بهره، رونق اقتصادی را آرام کند.",
+      "‏این حرکت برای مهار تورم سرسخت و جلوگیری از رکود مهم است.",
+      "‏رئیس‌جمهور تمایل به حفظ نرخ‌های پایین دارد."
+    ],
+    "body_fa": "‏رئیس فدرال‌رزرو، Kevin Warsh ، اعلام کرد هدف اصلی بانک مرکزی مهار تورم سرسخت است. او بر این باور است که می‌توان با کاهش تدریجی نرخ بهره، سرعت رشد اقتصادی را کاهش داد بدون اینکه اقتصاد به‌طور جدی متوقف شود. این استراتژی به‌ویژه در مواجهه با فشارهای قیمتی که در سال‌های اخیر افزایش یافته‌اند، اهمیت دارد. در عین حال، رئیس‌جمهور ایالات متحده تمایل خود را برای حفظ نرخ‌های بهره پایین ابراز کرده و می‌خواهد از فشارهای مالی بر مصرف‌کنندگان جلوگیری کند. بازارهای مالی به این رویکرد واکنش مثبت نشان دادند و اوراق قرضه دولتی و سهام‌های مرتبط با نرخ بهره بهبود یافتند. تحلیل‌گران هشدار می‌دهند که اگر تورم به‌سرعت کاهش نیابد، فدرال‌رزرو ممکن است دوباره سیاست‌های سختگیرانه‌تری اتخاذ کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "نرخ بهره",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f",
+    "clean_url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796832000.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "e998f8a90e",
     "title_fa": "‏قیمت بیت‌کوین با افزایش نرخ فدرال‌رزرو به ۵۰٬۰۰۰ دلار رسید",
     "title_en": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
@@ -305,6 +459,28 @@
     "clean_url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
     "image": "https://s.yimg.com/bo/f7afe2bc-d8ed-51b5-863d-b13f1158655e_1796822583208.png.cf.jpg",
     "timestamp": 1796822504.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "12adb3ba73",
+    "title_fa": "‏World Mechanics با 30 میلیون هوش مصنوعی ربات‌ها را شفاف می‌کند",
+    "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "summary": [
+      "‏World Mechanics با جذب 30 میلیون دلار سرمایه، شرکت تحقیقاتی هوش مصنوعی رباتیک شد",
+      "‏هدفش فراهم کردن ابزارهای شفاف‌سازی و اعتبارسنجی مدل‌های هوش مصنوعی که ربات‌ها را کنترل می‌کنند",
+      "‏شرکت توسط a16z رهبری شد و با صنایع امنیت، بهداشت و هوافضا همکاری می‌کند"
+    ],
+    "body_fa": "‏درک عملکرد مدل‌های یادگیری عمیق به‌ویژه آن‌هایی که ربات‌ها را کنترل می‌کنند، همچنان دشوار است. استارتاپ Safeworld با شبیه‌سازی حاشیه‌خط‌ها سعی در ایمن‌سازی ربات‌های هوش مصنوعی داشت، اما هنوز نمی‌توان به‌طور کامل رفتار مدل‌ها را پیش‌بینی کرد. World Mechanics که این سال در سان‌فرانسیسکو تأسیس شد، برای حل این مشکل به تحقیق در زمینهٔ تفسیرپذیری (interpretability) می‌پردازد و می‌خواهد ساختار داخلی شبکه‌های عصبی فیزیکی را بررسی کند. بنیان‌گذاران این شرکت، سونیا جوزف، کنستانتین ونهوف و آنانیا کاچرو، پیش از این در Meta AI ، Anthropic و مشاوره‌های دیگر کار کرده‌اند. این شرکت 30 میلیون دلار «پیش‌دانه» جذب کرده که توسط a16z رهبری و توسط Radical Ventures ، Laude Ventures و دیگران پشتیبانی می‌شود. World Mechanics با شرکت‌های حوزه‌های امنیت، بهداشت و هوافضا همکاری می‌کند تا ابزارهای «جعبه سفید» برای دیباگ، تفسیر و تأیید مدل‌های هوش مصنوعی ارائه دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی رباتیک",
+    "tag": "interpretability",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "clean_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+    "timestamp": 1796822220.0,
     "sent_to_telegram": true
   },
   {
@@ -459,6 +635,28 @@
     "clean_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
     "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
     "timestamp": 1796809800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "63bb4093d6",
+    "title_fa": "‏استیبل‌کوین‌ها در 2027 با تقاضای وال‌استریت و هوش مصنوعی رشد می‌کنند",
+    "title_en": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+    "summary": [
+      "‏استیبل‌کوین‌ها در سال 2026 با نوسان شدید مواجه شدند.",
+      "‏تحلیل‌گران می‌گویند تقاضای وال‌استریت برای معاملات ۲۴ ساعته و پرداخت‌های هوش مصنوعی می‌تواند رشدشان را در 2027 تسریع کند.",
+      "‏اجرای این روند توسط شرکت‌های Circle ، BlackRock و JPMorgan می‌تواند بازار را تغییر دهد."
+    ],
+    "body_fa": "‏سال 2026 برای استیبل‌کوین‌ها سالی پر نوسان بود؛ بسیاری از پروژه‌ها با کاهش نقدینگی و فشارهای نظارتی مواجه شدند. اما متخصصان از شرکت‌های Circle ، BlackRock ، Google Cloud ، B2C2 و JPMorgan Asset Management بر این باورند که تقاضای وال‌استریت برای معاملات بی‌وقفه و مدیریت نقدینگی شرکت‌ها می‌تواند استفاده از استیبل‌کوین‌ها را افزایش دهد. علاوه بر این، هوش مصنوعی و ربات‌های پرداختی که توسط پلتفرم‌های مالی پیشرفته توسعه می‌یابند، نیاز به توکن‌های پایدار با سرعت بالا و هزینه کم را تقویت می‌کنند. این عوامل ممکن است در سال 2027 باعث رشد قابل توجه حجم تراکنش‌های استیبل‌کوین‌ها و پذیرش گسترده‌تر آنها در خدمات مالی شود. در عین حال، ریسک‌های نظارتی و نوسانات بازار همچنان چالش‌برانگیز باقی می‌مانند و شرکت‌ها باید زیرساخت‌های امن و سازگار با قوانین را تقویت کنند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "استیبل‌کوین‌ها",
+    "tag": "stablecoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+    "clean_url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796807700.0,
     "sent_to_telegram": true
   },
   {
@@ -6399,204 +6597,6 @@
     "clean_url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
     "timestamp": 1796120580.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cbde21788c",
-    "title_fa": "‏چین صادرات ربات‌های پیشرفته با کاربرد نظامی را محدود کرد",
-    "title_en": "What to know as China tightens export controls on advanced robots, citing...",
-    "summary": [
-      "‏چین مقررات جدیدی برای صادرات ربات‌های پیشرفته با کاربرد نظامی اعمال کرد.",
-      "‏این اقدام می‌تواند زنجیره تأمین فناوری پیشرفته را تحت فشار قراردهد و رقابت‌های ژئوپلیتیک را تشدید کند.",
-      "‏شرکت‌های خارجی ممکن است برای دریافت مجوزهای جدید یا تغییر استراتژی‌های صادراتی خود، برنامه‌ریزی کنند."
-    ],
-    "body_fa": "‏چین دیروز مقررات جدیدی برای صادرات ربات‌های پیشرفته‌ای که قابلیت‌های نظامی دارند، اعلام کرد. این قوانین بر ربات‌های هوش مصنوعی، سامانه‌های خودمختار و تجهیزات مرتبط با دفاع اعمال می‌شود و شرکت‌ها باید گواهی‌های نهایی استفاده و مجوزهای خاصی ارائه دهند. هدف این اقدام، جلوگیری از انتقال فناوری‌های حساس به کشورهای مورد تحریم یا رقیب است. این تصمیم در پی محدودیت‌های مشابهی است که ایالات متحده بر صادرات چیپ‌های هوش مصنوعی اعمال کرده و نشانگر تشدید رقابت فناوری بین دو قدرت بزرگ است. شرکت‌های بین‌المللی ممکن است زنجیره تأمین خود را به مناطق دیگر منتقل کنند یا به دنبال استثناهای قانونی باشند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "کنترل‌های فناوری",
-    "tag": "رباتیک",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Associated Press",
-    "url": "https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242",
-    "clean_url": "https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242",
-    "image": "https://s.yimg.com/bo/cdc79662-4b4d-5c43-9706-4a1bff427fb5_1788880781849.png.cf.jpg",
-    "timestamp": 1796120566.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e9398982c5",
-    "title_fa": "‏عراق از شرکت‌های نفتی خارجی برای افزایش تولید درخواست کرد",
-    "title_en": "Iraq Asks Oil Majors For More Despite OPEC Fight",
-    "summary": [
-      "‏عراق می‌خواهد تولید نفت خود را به 5.9 میلیون بشار در روز ارتقا دهد و از شرکت‌های خارجی کمک بخواهد",
-      "‏این درخواست با مخالفت اوپک درباره ظرفیت تولید عراق در تضاد است و می‌تواند عرضه جهانی نفت را تحت تأثیر قرار دهد",
-      "‏دولت بغداد قول داد موانع بر سر راه شرکت‌های خارجی را برطرف کند"
-    ],
-    "body_fa": "‏وزیر معاون امور انرژی عراق، محسن المندلاوی، اعلام کرد که نخست‌وزیر دستور داده تا دولت مستقیماً با شرکت‌های نفتی خارجی برای افزایش تولید و صادرات همکاری کند. بغداد می‌خواهد سهم سهمیه تولید خود در اوپک را از 4.431 میلیون بشار به 5.9 میلیون بشار ارتقا دهد، در حالی که بررسی مستقل اوپک ظرفیت تولید عراق را 4.9 میلیون بشار برآورد کرده است. اختلاف بین دو عدد باعث تنش‌های جدی شده و شایعاتی مبنی بر خروج عراق از اوپک به وجود آمده که دولت آن را رد کرد. اگر اوپک سهمیه جدیدی به عراق اعطا کند، می‌تواند عرضه نفت جهانی را افزایش داده و فشار بر قیمت‌ها را کاهش دهد. این تصمیم برای اقتصاد عراق که به شدت به درآمدهای نفتی وابسته است، اهمیت ویژه‌ای دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "عراق",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_6fzbuptpgm.jpg",
-    "timestamp": 1796117340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "61cd989977",
-    "title_fa": "‏Binance آدرس‌های بیت‌کوین را به‌دست‌دادهای هک ۶٫۴ میلیاردی مسدود کرد",
-    "title_en": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-    "summary": [
-      "‏Binance با اجرای دستورات دادگاهی، بیت‌کوین‌های هک ۶٫۴ میلیارد دلاری را از بیش از هزار آدرس برداشت.",
-      "‏این اقدام نشان‌دهنده فشار قانونی بر تبادل‌های بزرگ و ممکن است تأثیر قابل‌توجهی بر بازار کریپتو داشته باشد.",
-      "‏85 ٪ از 21,543 بیت‌کوین، معادل 1.36 میلیارد دلار، در 19 آدرس شناخته‌شده توسط FBI متمرکز بود."
-    ],
-    "body_fa": "‏Binance اعلام کرد که با اجرای دستورات دادگاهی، بیت‌کوین‌های مرتبط با هک ۶٫۴ میلیارد دلاری را از هزاران آدرس برداشت کرده است. این بیت‌کوین‌ها مجموعاً 21,543 واحد بوده که حدود 1.36 میلیارد دلار ارزش دارند. بر اساس Alex Thorn از Galaxy ، 85 ٪ این مقدار در 19 آدرس که پیشتر توسط FBI به‌عنوان دارایی‌های سرقت‌شده شناخته شده بودند، متمرکز بود. اقدام Binance نشان می‌دهد که تبادل‌های بزرگ تحت فشار قانونی برای بازگرداندن دارایی‌های سرقت‌شده قرار می‌گیرند. این رویداد می‌تواند به‌عنوان پیش‌نمونه‌ای برای همکاری‌های قانونی بیشتر در حوزه کریپتو عمل کند و تأثیراتی بر قیمت بیت‌کوین و اعتماد سرمایه‌گذاران داشته باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "هک کریپتو",
-    "tag": "Binance",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-    "clean_url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796114700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "997a55e248",
-    "title_fa": "‏Symbiotic سامانه Merkle Adapter را برای استراتژی‌های DeFi عرضه کرد",
-    "title_en": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
-    "summary": [
-      "‏Symbiotic سامانه Merkle Adapter را برای اجرای استراتژی‌های چند‑بازاری در یک والِت عرضه کرد",
-      "‏این ابزار به مدیران دارایی امکان می‌دهد تا استراتژی‌های DeFi را به‌صورت مؤثرتر و با هزینه کمتر اجرا کنند",
-      "‏پروژه با حمایت Paradigm به‌ویژه برای کاربران نهادی طراحی شده است"
-    ],
-    "body_fa": "‏Symbiotic امروز سامانه Merkle Adapter را معرفی کرد. این سیستم به مدیران دارایی اجازه می‌دهد تا استراتژی‌های سرمایه‌گذاری چند‑بازاری را در یک والِت واحد ترکیب کنند. با استفاده از Merkle Adapter ، عملیات‌های DeFi می‌توانند به‌صورت خودکار و با هزینه‌های تراکنش کمتر انجام شوند. محصول توسط سرمایه‌گذار بزرگ حوزه بلاکچین Paradigm پشتیبانی می‌شود و به‌ویژه برای نهادهای مالی و سرمایه‌گذاران نهادی طراحی شده است. انتظار می‌رود این ابزار به تسهیل پذیرش DeFi در سطوح سازمانی کمک کند و مسیر جدیدی برای استراتژی‌های ترکیبی ایجاد نماید.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استراتژی‌های DeFi",
-    "tag": "Merkle Adapter",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-    "clean_url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796114700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2ac4eb288b",
-    "title_fa": "‏Fidelity تأیید کرد صندوق Hyperliquid ؛ درباره ETF HYPE سکوت کرد",
-    "title_en": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-    "summary": [
-      "‏Fidelity ثبت‌نام صندوق Hyperliquid را در 19 نوامبر تأیید کرد.",
-      "‏این گام می‌تواند حضور Fidelity در بازار ETF های کریپتو را تقویت کند.",
-      "‏شرکت هنوز درباره راه‌اندازی ETF نقدی HYPE اظهار نظری نکرده است."
-    ],
-    "body_fa": "‏Fidelity در تاریخ 19 نوامبر درخواست ثبت‌نام صندوق Hyperliquid Fund را به The Block اعلام کرد و این اقدام را تأیید کرد. این پرونده نشان می‌دهد که Fidelity به دنبال گسترش حضور خود در حوزه ETF های کریپتو است. با این حال، شرکت درباره برنامه‌ریزی برای راه‌اندازی یک ETF نقدی تحت نماد HYPE هنوز نظری نداده است. عدم اظهار نظر می‌تواند نشانگر بررسی دقیق شرایط نظارتی باشد. اگر Fidelity در آینده ETF HYPE را راه‌اندازی کند، می‌تواند حجم سرمایه‌گذاری در بازارهای دیجیتال را افزایش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "ETFهای کریپتو",
-    "tag": "Hyperliquid",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-    "clean_url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796114700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "238c118201",
-    "title_fa": "‏استودیوی Sandbox راه‌اندازی شد و بازی‌های چندنفره منتشر می‌شوند",
-    "title_en": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
-    "summary": [
-      "‏استودیوی جدید Sandbox در هنگ‌کنگ راه‌اندازی شد و به خالقان امکان تبدیل نمونه‌های اولیه به بازی‌های چندنفره منتشرشده را می‌دهد",
-      "‏این سرویس با استفاده از هوش مصنوعی Chainwire و انتشار مرورگری، به دارندگان SAND و LAND امکان کسب درآمد از طریق Xsolla را می‌دهد",
-      "‏این گام به تقویت اکوسیستم بازی‌های مبتنی بر بلاکچین و جذب توسعه‌دهندگان جدید کمک می‌کند"
-    ],
-    "body_fa": "‏استودیوی جدید Sandbox امروز در هنگ‌کنگ راه‌اندازی شد. این پلتفرم با فناوری هوش مصنوعی Chainwire به خالقان اجازه می‌دهد تا نمونه‌های اولیه بازی را به بازی‌های چندنفره منتشرشده تبدیل کنند. انتشار بازی‌ها به‌صورت مرورگری انجام می‌شود و می‌توانند از طریق سرویس Xsolla به‌صورت مستقیم درآمد کسب کنند. این قابلیت جدید برای دارندگان توکن‌های SAND و مالکین زمین‌های دیجیتال (LAND) ارزش افزوده ایجاد می‌کند. با این گام، Sandbox سعی دارد اکوسیستم بازی‌های بلاکچین را گسترش داده و توسعه‌دهندگان بیشتری را جذب کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "بازی‌های بلاکچین",
-    "tag": "Sandbox",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/press-releases/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games-448259",
-    "clean_url": "https://www.theblock.co/press-releases/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games-448259",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796108820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6809d41285",
-    "title_fa": "‏شرکت VinFast خرید کارخانه مشترک نسان‑مرسدس در مکزیک را تکمیل کرد",
-    "title_en": "Behind the Scenes of VinFast's Acquisition of Nissan's Mexico Plant",
-    "summary": [
-      "‏شرکت VinFast برای حدود 370 میلیون دلار تمام سهام کارخانه مشترک نسان و مرسدس در آگوآسکالینتس مکزیک را خرید",
-      "‏این خرید ظرفیت سالانه 200 هزار خودرو را به VinFast می‌دهد و نشانگر گسترش سریع تولیدات الکتریکی شرکت ویتنامی است",
-      "‏چین‌پذیرندگان دیگر مانند BYD و Geely هم در مناقصه شرکت کردند اما دولت مکزیک سرمایه‌گذاری چینی را محدود کرد"
-    ],
-    "body_fa": "‏شرکت VinFast در تاریخ 30 نوامبر اعلام کرد که تمام سهام کارخانه مشترک COMPAS ، که توسط نسان و مرسدس‑بنز در شهر آگوآسکالینتس مکزیک اداره می‌شود، را به مبلغ حدود 370 میلیون دلار (تقریباً 59 میلیارد ین) خریداری کرده است. این کارخانه با ظرفیت طراحی شده تا 200 هزار خودرو در سال، یکی از بزرگ‌ترین واحدهای تولیدی خودروسازی در آمریکای لاتین است. فروش این واحد بخشی از برنامه بازسازی نسان تحت عنوان «Re:Nissan» است که شامل بسته شدن هفت کارخانه داخلی و خارجی می‌شود و تولید در این کارخانه برای سال 2025 متوقف شد. به‌همین دلیل، این معامله نه تنها به VinFast امکان می‌دهد تا ظرفیت تولید الکتریکی خود را به‌سرعت گسترش دهد، بلکه نشانگر حضور جدی شرکت‌های نوظهور EV در بازارهای بین‌المللی است. در مناقصه، شرکت‌های چینی مانند BYD و Geely نیز حضور داشتند، اما دولت مکزیک به دلیل نگرانی‌های امنیتی نسبت به سرمایه‌گذاری چینی، VinFast را برگزید. این توافق با اصلاحات جدید قانون سرمایه‌گذاری خارجی مکزیک که برای سرمایه‌گذاری‌های بالای 49 ٪ بررسی امنیت ملی الزامی می‌کند، هم‌زمان شد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه‌گذاری خودروسازی",
-    "tag": "VinFast",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "note",
-    "url": "https://note.com/news_knowledge/n/ne7fa3105ccd2?hl=en",
-    "clean_url": "https://note.com/news_knowledge/n/ne7fa3105ccd2",
-    "image": "https://www.bing.com/th?id=ONUT.6zyrBxkEon__Mx8ghGs7ew",
-    "timestamp": 1796098875.5046673,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "680e2238a9",
-    "title_fa": "‏ویتنام هدف‌گذاری نصب خورشیدهای سقفی را تسریع می‌کند",
-    "title_en": "Vietnam seeks to speed up rooftop solar development as power demand rises",
-    "summary": [
-      "‏وزارت صنعت و تجارت ویتنام هدف‌گذاری نصب خورشیدهای سقفی را برای رفع تقاضای رو به رشد برق پیشنهاد کرد.",
-      "‏این اقدام می‌تواند سرعت توسعه انرژی تجدیدپذیر را افزایش داده و وابستگی به سوخت‌های فسیلی را کاهش دهد.",
-      "‏هدف دولت ۲۰۲۷ نصب ۲۵ گیگاوات توان خورشیدی سقفی است."
-    ],
-    "body_fa": "‏وزارت صنعت و تجارت ویتنام طرحی جدید برای تسریع نصب سیستم‌های خورشیدی سقفی ارائه داد. بر اساس این طرح، به شرکت‌ها و خانوارها اهداف مشخصی برای ظرفیت نصب سالانه اختصاص می‌شود. هدف اصلی، پاسخ به افزایش تقاضای برق است که به‌دلیل رشد صنعتی و جمعیتی در حال بالا رفتن است. دولت قصد دارد تا سال ۲۰۲۷ به ۲۵ گیگاوات نصب خورشیدی سقفی دست یابد. برای تشویق سرمایه‌گذاری، مشوق‌های مالی شامل کاهش مالیات و وام‌های کم‌بهره معرفی می‌شود. این گام می‌تواند سهم انرژی تجدیدپذیر در ترکیب تولید برق ویتنام را به‌طور قابل‌توجهی افزایش دهد و وابستگی به سوخت‌های فسیلی را کاهش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "انرژی تجدیدپذیر",
-    "tag": "خورشید سقفی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/vietnam-seeks-speed-up-rooftop-solar-development-power-demand-rises-2026-12-01/",
-    "clean_url": "https://www.reuters.com/business/energy/vietnam-seeks-speed-up-rooftop-solar-development-power-demand-rises-2026-12-01",
-    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
-    "timestamp": 1796097536.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9a2e34ff0e",
-    "title_fa": "‏سهام تاتا با گزارش لیست شدن تاتا سونز رشد کرد",
-    "title_en": "India's Tata Group stocks rise on reports of Tata Sons moving ahead with listing...",
-    "summary": [
-      "‏سهام شرکت‌های گروه تاتا پس از گزارش برنامه لیست شدن تاتا سونز افزایش یافت",
-      "‏بازار انتظار دارد این اقدام ارزش کل گروه را بالا برده و سرمایه‌گذاری جدید جذب کند",
-      "‏به‌ویژه سهام Tata Motors و Tata Steel بیشترین افزایش را داشتند"
-    ],
-    "body_fa": "‏سهام شرکت‌های تابعه گروه تاتا در بورس هند پس از انتشار گزارش‌های خبری درباره برنامه هیئت مدیره تاتا سونز برای ارائه طرح لیست شدن به مقامات نظارتی، به‌طور قابل‌توجهی افزایش یافت. تحلیل‌گران بر این باورند که عرضه اولیه سهام این شرکت می‌تواند میلیاردها دلار جذب کند و ارزش کل گروه را به‌طور قابل‌ملاحظه‌ای ارتقا دهد. در نتیجه، سهام Tata Motors و Tata Steel بیشترین رشد را نشان دادند، در حالی که سایر شرکت‌های تابعه نیز به‌طور کلی مثبت عمل کردند. این خبر نشان‌دهنده اعتماد بازار به توانمندی‌های مالی و استراتژیک تاتا سونز برای گسترش سرمایه‌گذاری‌هایش است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سهام تاتا",
-    "tag": "Tata",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/india/indias-tata-group-stocks-rise-reports-tata-sons-moving-ahead-with-listing-plan-2026-12-01/",
-    "clean_url": "https://www.reuters.com/world/india/indias-tata-group-stocks-rise-reports-tata-sons-moving-ahead-with-listing-plan-2026-12-01",
-    "image": "https://s.yimg.com/bo/c61cb737-7ba8-521e-bcd6-acc89e2d4377_1796098140290.jpg",
-    "timestamp": 1796097356.0,
     "sent_to_telegram": true
   }
 ]
