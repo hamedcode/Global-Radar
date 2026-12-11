@@ -1,5 +1,115 @@
 [
   {
+    "id": "43cdec3a02",
+    "title_fa": "‏آلمان رادارهای ضد بالستیک را در شرق ناتو مستقر می‌کند",
+    "title_en": "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source...",
+    "summary": [
+      "‏آلمان در حال مذاکره با لهستان و رومانی برای نصب رادارهای طولانی‌برد ضد بالستیک در خاک آن‌هاست.",
+      "‏این اقدام به تقویت دفاع هوایی ناتو در برابر تهدیدات موشکی روسیه کمک می‌کند.",
+      "‏پیشنهاد مستقر شدن این سامانه‌ها می‌تواند هزینه‌های دفاعی کشورهای عضو را افزایش دهد."
+    ],
+    "body_fa": "‏آلمان مذاکراتی را با لهستان و رومانی برای نصب رادارهای طولانی‌برد ضد بالستیک در خاک این دو کشور آغاز کرده است. این رادارها می‌توانند پرتاب موشک‌های بالستیک را در فواصل دور شناسایی و رهگیری کنند. طرح در چارچوب برنامه دفاعی ناتو برای تقویت خط مشی شرق ائتلاف و مقابله با تهدیدات روسیه مطرح شده است. قرار است این سامانه‌ها در سال آینده به‌صورت آزمایشی نصب شوند و سپس به‌صورت دائم در اختیار نیروهای ناتو قرار گیرند. اگرچه این گام می‌تواند توان دفاعی ناتو را بالا ببرد، اما احتمال افزایش هزینه‌های نظامی برای لهستان و رومانی و تنش‌های بیشتر با مسکو را نیز به همراه دارد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "دفاع و امنیت",
+    "tag": "رادار ضد بالستیک",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/germany-talks-deploy-anti-ballistic-radars-natos-eastern-flank-source-says-2026-12-11/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/germany-talks-deploy-anti-ballistic-radars-natos-eastern-flank-source-says-2026-12-11",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
+    "timestamp": 1796976584.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "69d7baf295",
+    "title_fa": "‏چین و آمریکا مشاوره دفاعی را در پکن برگزار کردند",
+    "title_en": "China, US hold defence working consultation in Beijing, China's defence ministry...",
+    "summary": [
+      "‏وزارت دفاع چین و وزارت دفاع ایالات متحده در پکن جلسه کاری برگزار کردند",
+      "‏نشست برای کاهش تنش‌های نظامی و بررسی مسائلی چون تایوان و دریای چین جنوبی مهم است",
+      "‏هر دو طرف بر ادامه مکالمات مستقیم تأکید کردند"
+    ],
+    "body_fa": "‏وزارت دفاع چین و وزارت دفاع ایالات متحده روز دوشنبه در پکن جلسه کاری برگزار کردند. در این نشست، مقامات سطح بالا به بررسی تنش‌های نظامی در آسیا‑پاسیفیک، به‌ویژه مسأله تایوان و فعالیت‌های ناوهای نظامی در دریای چین جنوبی پرداختند. هر دو طرف بر ضرورت حفظ ارتباطات مستقیم و جلوگیری از سوءتفاهم‌های نظامی تأکید کردند. بیانیه مشترک نشان داد که گفتگوهای دفاعی همچنان ادامه دارد و هدف کاهش خطر تصادم است. این ملاقات نشانگر تمایل هر دو کشور به مدیریت رقابت‌های استراتژیک از طریق دیپلماسی نظامی است.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط چین-آمریکا",
+    "tag": "دفاع",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china-us-hold-defence-working-consultation-beijing-chinas-defence-ministry-says-2026-12-11/",
+    "clean_url": "https://www.reuters.com/world/china-us-hold-defence-working-consultation-beijing-chinas-defence-ministry-says-2026-12-11",
+    "image": "https://s.yimg.com/bo/e618434a-4cc5-5b43-bdbf-ef8b2b63949b_1795896090879.jpg",
+    "timestamp": 1796976164.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2d17740418",
+    "title_fa": "‏نقص امنیتی در سیستم مهاجرت، پاسپورت مقامات فاش شد",
+    "title_en": "Immigration system flaws expose passport data of royals and business leaders,...",
+    "summary": [
+      "‏سیستم‌های مهاجرت شش کشور به دلیل نقص‌های امنیتی، اطلاعات پاسپورت افراد برجسته را در معرض قرار دادند.",
+      "‏این افشا خطر سرقت هویت و سوءاستفاده‌های جاسوسی را برای شاهزادگان، رهبران تجاری و مقامات دولتی افزایش می‌دهد.",
+      "‏دولت‌های متاثر در حال بررسی و به‌روزرسانی پروتکل‌های امنیتی هستند."
+    ],
+    "body_fa": "‏یک گزارش اخیر Reuters نشان داد که نقص‌های امنیتی در سامانه‌های مهاجرت شش کشور، شامل ایالات متحده، بریتانیا، استرالیا، کانادا، نیوزیلند و سنگاپور، منجر به افشای داده‌های پاسپورت افراد برجسته شد. اطلاعات شامل شماره پاسپورت، تاریخ تولد و جزئیات سفر برای شاهزادگان، مدیران بزرگ شرکت‌ها و مقامات دولتی فاش شده است. این رویداد نگرانی‌های جدی درباره سرقت هویت و احتمال استفاده مخرب از این داده‌ها را برانگیخته است. مقامات هر کشور اعلام کردند که فوراً به‌روزرسانی‌های امنیتی را اجرا و بررسی‌های داخلی را برای شناسایی منبع نقص آغاز می‌کنند. کارشناسان امنیت سایبری هشدار دادند که چنین ضعف‌هایی می‌تواند به حملات هدفمند علیه افراد حساس منجر شود.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "پاسپورت",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+    "clean_url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11",
+    "image": "https://s.yimg.com/bo/2a36b6f9-b7b2-544e-b639-0ab4e18c4a08_1796975938869.jpg",
+    "timestamp": 1796975324.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "74147e5e6e",
+    "title_fa": "‏Reliance 1.77 میلیارد دلار برای تسویه گاز به دولت می‌پردازد",
+    "title_en": "Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas...",
+    "summary": [
+      "‏Reliance Industries توافق کرد 163.71 میلیارد روپیه (معادل 1.77 میلیارد دلار) به دولت هند پرداخت کند تا منازعه گاز حل شود.",
+      "‏این پرداخت بزرگ باعث افزایش درآمد دولت و پایان یک اختلاف طولانی‌مدت در قیمت‌گذاری گاز می‌شود.",
+      "‏مبلغ در چند قسط در طول سال‌های آینده واریز خواهد شد."
+    ],
+    "body_fa": "‏شرکت Reliance Industries در روز جمعه موافقت کرد 163.71 میلیارد روپیه، معادل 1.77 میلیارد دلار، به دولت هند پرداخت کند تا منازعه‌ای که سال‌ها بر سر قیمت‌گذاری گاز طبیعی وجود داشت، پایان یابد. این اختلاف مربوط به قراردادهای گاز استخراجی از میادین دریایی بود که باعث فشار بر سودآوری شرکت و نقدینگی دولت شده بود. پرداخت مبلغ به صورت قسطی در چند سال آینده انجام می‌شود و انتظار می‌رود بهبود روابط تجاری بین شرکت و دولت را به همراه داشته باشد. این تسویه‌حساب به دولت کمک می‌کند تا بخشی از هزینه‌های مالی خود را جبران کند و بازار گاز داخلی را با ثبات بیشتری پیش ببرد. همچنین نشانگر توان مالی قوی Reliance و تعهد آن به حل اختلافات قانونی است.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت‌گذاری گاز",
+    "tag": "Reliance",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/energy/ambanis-reliance-pay-177-billion-indian-government-settle-gas-migration-dispute-2026-12-11/",
+    "clean_url": "https://www.reuters.com/business/energy/ambanis-reliance-pay-177-billion-indian-government-settle-gas-migration-dispute-2026-12-11",
+    "image": "https://s.yimg.com/bo/42603442-9fa8-51e9-a5c1-207802eefc06_1796974081475.jpg",
+    "timestamp": 1796974844.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "81516a4bc4",
+    "title_fa": "‏چین و بریتانیا توافق کردند همکاری نظامی را گسترش دهند",
+    "title_en": "China, Britain agree to expand military cooperation",
+    "summary": [
+      "‏چین و بریتانیا در مذاکرات دفاعی در چین توافق کردند همکاری نظامی خود را گسترش دهند.",
+      "‏این تصمیم نشان‌دهنده نزدیک شدن دفاعی دو کشور و می‌تواند تعادل قدرت در اقیانوس هند و اروپا را تحت تأثیر قرار دهد.",
+      "‏گفتگوها شامل تبادل اطلاعات، تمرینات مشترک و فروش تجهیزات نظامی بود."
+    ],
+    "body_fa": "‏چین و بریتانیا در روز جمعه در پکن به مذاکرات دفاعی پرداختند و توافق کردند همکاری نظامی خود را گسترش دهند. بر اساس بیانیه وزارت دفاع چین، این گسترش شامل تبادل اطلاعات، برگزاری تمرینات مشترک و همکاری در حوزه صنایع دفاعی خواهد بود. بریتانیا این گام را در چارچوب استراتژی خود برای تقویت حضور در اقیانوس هند و ارتقای روابط با شرکای آسیایی می‌داند. چین نیز با این توافق به دنبال تنوع‌بخشی به روابط دفاعی خود و کاهش وابستگی به روسیه است. این تصمیم می‌تواند تعادل قدرت در منطقه را تحت تأثیر قرار داده و نگرانی‌های واشنگتن را درباره نزدیک شدن لندن به پکن تشدید کند. با این حال، هر دو کشور تأکید کردند که همکاری‌هایشان با رعایت قوانین بین‌المللی و بدون تهدید به امنیت دیگران انجام می‌شود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "همکاری نظامی",
+    "tag": "چین-بریتانیا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/uk/china-britain-agree-expand-military-cooperation-2026-12-11/",
+    "clean_url": "https://www.reuters.com/world/uk/china-britain-agree-expand-military-cooperation-2026-12-11",
+    "image": "https://s.yimg.com/bo/e618434a-4cc5-5b43-bdbf-ef8b2b63949b_1795896090879.jpg",
+    "timestamp": 1796974844.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7540b096dc",
     "title_fa": "‏موسسه چینی به اتهام جاسوسی، پژوهش‌های غرب را تأمین کرد",
     "title_en": "EXCLUSIVE: China institute accused of spy links funds research across US, Europe",
@@ -132,6 +242,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "64eef16bb0",
+    "title_fa": "‏صرافی KuCoin طرح تحریم‌های اتحادیه اروپا را گیج‌کننده خواند",
+    "title_en": "KuCoin calls EU sanctions plan as confusing, says it was never heard",
+    "summary": [
+      "‏صرافی KuCoin اعلام کرد گزارش‌ها درباره گنجاندن نامش در بسته تحریم‌های اتحادیه اروپا علیه روسیه مبهم و ناعادلانه است.",
+      "‏اعمال احتمالی این تحریم‌ها می‌تواند فعالیت‌های این صرافی رمزارز را در اروپا به‌شدت محدود کند.",
+      "‏مدیران KuCoin تاکید کرده‌اند که هیچ فرصتی برای گفتگو یا دفاع در اختیار آنها گذاشته نشده است."
+    ],
+    "body_fa": "‏صرافی رمزارز KuCoin به گزارش‌های مربوط به احتمال قرار گرفتن نامش در بسته جدید تحریم‌های اتحادیه اروپا علیه روسیه واکنش نشان داد و این اقدام را گیج‌کننده خواند. مدیران این پلتفرم تاکید کرده‌اند که پیش از طرح چنین موضوعاتی، هیچ نهادی با آنها تماس نگرفته و فرصتی برای توضیح یا دفاع به این شرکت داده نشده است. این صرافی مدعی است که به قوانین بین‌المللی پایبند بوده و تدابیر سخت‌گیرانه‌ای برای انطباق با مقررات و جلوگیری از دور زدن تحریم‌ها به کار می‌گیرد. ورود نام صرافی‌های بزرگ رمزارز به فهرست تحریم‌های رسمی اروپا، نشان‌دهنده تشدید فشارهای ژئوپلیتیک و نظارتی بر صنعت کریپتو است و می‌تواند محدودیت‌های گسترده‌ای برای خدمات‌دهی این شرکت‌ها ایجاد کند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "رگولاسیون و تحریم",
+    "tag": "KuCoin",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+    "clean_url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+    "image": "https://s.yimg.com/bo/a2d006d2-e2fb-5a70-b6b3-7b4de6fda73b_1795070021596.jpg",
+    "timestamp": 1796964044.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "225d028a61",
     "title_fa": "‏اپراتور شبکه تگزاس ۱۸ پروژه مرکز داده را رد کرد",
     "title_en": "Texas grid operator disqualifies 18 data center projects after review",
@@ -154,6 +286,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "61e8673fb4",
+    "title_fa": "‏فدرال‌رزرو ۲۵ نقطه پایه‌ای نرخ بهره را افزایش داد",
+    "title_en": "Federal Reserve Rate Hike: Impact on India, Global Economy, Gold, Rupee and Investments",
+    "summary": [
+      "‏فدرال‌رزرو در ۹ دسامبر ۲۰۲۶ نرخ بهره پایه را ۲۵ نقطه پایه‌ای به ۴٫۲۵٪ ارتقا داد.",
+      "‏این افزایش می‌تواند دلار را تقویت، ارزهای نوظهور از جمله روپیه هند را تضعیف و هزینه‌های واردات را بالا ببرد.",
+      "‏همزمان RBI نرخ ریپو را به ۶٪ ارتقا داد تا تورم را مهار کند."
+    ],
+    "body_fa": "‏فدرال‌رزرو در جلسه FOMC ۹ دسامبر ۲۰۲۶ نرخ بهره هدف خود را ۲۵ نقطه پایه‌ای افزایش داد و محدودهٔ جدید را به ۴ تا ۴٫۲۵ درصد تنظیم کرد. این تصمیم در پی فشارهای مداوم تورمی در آمریکا و نگرانی‌های جهانی دربارهٔ رشد اقتصادی اتخاذ شد. افزایش نرخ بهره می‌تواند سرمایه‌های بین‌المللی را به اوراق قرضهٔ آمریکا جذب کرده و ارزش دلار را تقویت کند، که فشار نزولی بر ارزهای نوظهور از جمله روپیهٔ هند ایجاد می‌کند. برای هند، این به معنای افزایش هزینه‌های واردات، به‌ویژه نفت، و فشار بر تورم وارداتی است، هرچند بخش‌های صادراتی ممکن است از قیمت‌های بالاتر بهره‌مند شوند. بانک مرکزی هند نیز به‌تازگی نرخ ریپو را به ۶٪ ارتقا داده تا اختلاف نرخ بهره را مدیریت کند و تورم را مهار نماید. در بازارهای کالا، قیمت طلا و نقره به دلیل تقویت دلار و نگرانی‌های تورمی احتمالاً افزایش می‌یابد. سرمایه‌گذاران باید در برابر نوسانات ارزی و سهام احتیاط کنند و استراتژی‌های سرمایه‌گذاری منظم را دنبال نمایند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره فدرال‌رزرو",
+    "tag": "FedRateHike",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Tax Guru",
+    "url": "https://taxguru.in/finance/federal-reserve-rate-hike-impact-india-global-economy-gold-rupee-investments.html",
+    "clean_url": "https://taxguru.in/finance/federal-reserve-rate-hike-impact-india-global-economy-gold-rupee-investments.html",
+    "image": "https://taxguru.in/wp-content/uploads/tg-share/1066624-1786042670.jpg",
+    "timestamp": 1796947860.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a075e706fa",
+    "title_fa": "‏قیمت طلا به دلیل دلار قوی و فدرال‌رزرو کاهش یافت",
+    "title_en": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+    "summary": [
+      "‏طلا برای دومین روز متوالی کاهش یافت و در مسیر ضرر هفتگی قرار گرفت؛ قیمت لحظه‌ای 3,648 دلار در هر اونس.",
+      "‏فشار دلار قوی و انتظارات سفت‌تر شدن سیاست پولی فدرال‌رزرو باعث شد طلا برای خریداران خارجی گران‌تر شود.",
+      "‏تحلیل‌گران هشدار دادند نوسان قیمت طلا تا سال 2027 به رشد اقتصادی، تورم و سیاست‌های پولی وابسته است."
+    ],
+    "body_fa": "‏طلا برای دومین روز متوالی کاهش یافت و در مسیر ضرر هفتگی قرار گرفت، به‌طوری‌که قیمت لحظه‌ای آن در ساعت 0244 GMT به 3,648 دلار در هر اونس رسید. این کاهش به دلیل تقویت دلار آمریکا بود که به‌سرعت به بالاترین سطح 21 ماهه نزدیک شد و باعث گران‌تر شدن طلا برای خریداران خارجی شد. علاوه بر این، انتظارات از ادامه سفت‌کردن سیاست‌های پولی فدرال‌رزرو، پس از افزایش یک‌چهارم درصدی نرخ بهره، فشار افزایشی بر طلا ایجاد کرد. تحلیل‌گران اشاره کردند که مسیر طلا تا سال 2027 به تحولات رشد اقتصادی، تورم و سیاست‌های پولی وابسته است و هرگونه تشدید تنش‌های خاورمیانه یا نوسان در بازارهای فناوری می‌تواند تأثیرگذار باشد. در همین حین، نقره، پلاتین و پالادیوم نیز با کاهش‌های مشابه مواجه شدند و برای هفته جاری به ضرر می‌گرایند.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+    "clean_url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108070242-1733186993850-2017-07-23T095149Z_104088800_RC197C0FB0C0_RTRMADP_3_SINGAPORE-GOLD.JPG?v=1796961755&w=1920&h=1080",
+    "timestamp": 1796943420.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "89950a1e47",
     "title_fa": "‏قیمت طلا زیر ۳۷۰۰ دلار سقوط کرد",
     "title_en": "Gold tumbles below $3,700 as Fed raises rates and signals more increases next...",
@@ -173,6 +349,28 @@
     "clean_url": "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320",
     "image": "https://s.yimg.com/bo/393397d9-e970-5d4f-bef1-23eb257d4f34_1795961457406.jpg",
     "timestamp": 1796943201.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c21eab375d",
+    "title_fa": "‏فدرال‌رزرو کنترل منحنی بازده را از دست می‌دهد",
+    "title_en": "Fed may be losing control of the yield curve: Strategist",
+    "summary": [
+      "‏فدرال‌رزرو ممکن است کنترل منحنی بازده بلندمدت را از دست بدهد",
+      "‏دلیلش انتشار زیاد اوراق خزانه‌داری و تقاضای کم برای اوراق بلندمدت است",
+      "‏این وضعیت می‌تواند فشار بر نرخ بهره و بازارهای مالی جهانی ایجاد کند"
+    ],
+    "body_fa": "‏استراتژیست Daniel Gerard از State Street Global Markets هشدار داد که فدرال‌رزرو ممکن است در کنترل منحنی بازده طولانی‌مدت ضعف نشان دهد. او اشاره کرد که انتشار گسترده اوراق قرضه دولتی آمریکا با سررسیدهای بلند، در حالی که تقاضا برای این اوراق ضعیف است، می‌تواند باعث افزایش نرخ بهره بلندمدت شود. این فشار می‌تواند به نوسان در بازارهای سهام و اوراق قرضه منجر شود و سیاست‌گذاران را وادار به بازنگری در استراتژی‌های پولی کند. همچنین، این وضعیت ممکن است تأثیرات فرعی بر نرخ ارزها و هزینه‌های تأمین مالی شرکت‌ها داشته باشد. در مجموع، عدم توانایی فدرال‌رزرو در حفظ شکل منحنی بازده می‌تواند نشانگر تغییر در انتظارات بازار نسبت به سیاست‌های پولی آینده باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار اوراق قرضه",
+    "tag": "بازده",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/video/2026/12/11/fed-may-be-losing-control-of-the-yield-curve-strategist.html",
+    "clean_url": "https://www.cnbc.com/video/2026/12/11/fed-may-be-losing-control-of-the-yield-curve-strategist.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108568819-17969557701796955767-50166300264-1080pnbcnews.jpg?v=1796955769&w=1920&h=1080",
+    "timestamp": 1796942100.0,
     "sent_to_telegram": true
   },
   {
@@ -506,6 +704,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "8e4925f716",
+    "title_fa": "‏بازده ۱۰‑ساله اوراق خزانه آمریکا به ۶٪ می‌رسد",
+    "title_en": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated",
+    "summary": [
+      "‏شاخص قیمت مصرف‌کننده در نوامبر ۳.۷٪ سالانه شد و بازده ۱۰‑ساله خزانه حدود ۴.۹۴٪ معامله شد.",
+      "‏تحلیل‌گران اگر تورم ثابت بماند، پیش‌بینی می‌کنند بازده تا پایان ۲۰۲۷ به ۶٪ برسد.",
+      "‏فدرال رزرو نیز ممکن است دو بار دیگر در سال جدید نرخ بهره را افزایش دهد."
+    ],
+    "body_fa": "‏در ماه نوامبر، شاخص قیمت مصرف‌کننده (CPI) در ایالات متحده ۰.۱٪ ماهانه کاهش یافت اما سالانه ۳.۷٪ باقی ماند که نشانگر تورم بالاتر از هدف ۲٪ فدرال رزرو است. یک روز پس از افزایش نرخ بهره دومین بار در سال ۲۰۲۶، فدرال رزرو در پیش‌بینی‌های اقتصادی خود اعلام کرد ممکن است در سال جدید دو بار دیگر نرخ‌ها را بالا ببرد. بازده اوراق قرضه ۱۰‑ساله خزانه در همان روز حدود ۴.۹۴٪ بود و هنوز به سطح ۶٪ که آخرین بار در سال ۲۰۰۰ دیده شد، نرسیده است. تحلیل‌گران بازار، از جمله اسکایلر ویناند از Regan Capital ، هشدار دادند که اگر فشارهای قیمتی ادامه یابد، امکان دارد بازده تا پایان ۲۰۲۷ به ۶٪ برسد. گلدمن ساکس نیز معتقد است که داده‌های سخت‌افزاری همچنان نشان از فشارهای تورمی دارد و احتمالاً در ژانویه ۲۰۲۷ یک افزایش نرخ دیگر انجام خواهد شد. اگرچه برخی عوامل مانند کاهش قیمت بنزین و خودروهای دست دوم به کاهش هسته‌ای تورم کمک کرده‌اند، اما هزینه مسکن همچنان بالا باقی مانده و بحران هزینه‌های زندگی ادامه دارد. به‌نظر می‌رسد اقتصاد و بازارهای مالی می‌توانند با بازده ۶٪ در سال ۲۰۲۷ سازگار شوند، اما این سطح جدید می‌تواند فشارهای جدیدی بر سرمایه‌گذاران و بدهی‌های دولتی ایجاد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار اوراق قرضه",
+    "tag": "بازده ۱۰‑ساله",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
+    "clean_url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
+    "image": "https://s.yimg.com/bo/270b383e-50c4-5dd9-8c3a-dc8cf95b89b0_1796916306445.jpg",
+    "timestamp": 1796913644.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "1e041cdece",
     "title_fa": "‏تریوِدی گلدمن خطر تکرار مداخله در بازار یِن را هشدار می‌دهد",
     "title_en": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
@@ -547,6 +767,28 @@
     "clean_url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
     "image": "https://s.yimg.com/bo/7d010f52-01b1-54a4-baa3-cbab8b61cfce_1796913462767.jpg",
     "timestamp": 1796912492.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "10a58baea4",
+    "title_fa": "‏فدرال رزرو با فشار ترامپ نرخ بهره را بالا برد",
+    "title_en": "Despite Trump's Best Efforts, the Fed Pushes Ahead With Higher Rates",
+    "summary": [
+      "‏فدرال رزرو روز چهارشنبه تصمیم گرفت نرخ بهره را افزایش دهد.",
+      "‏این پیام نشان می‌دهد که بانک مرکزی برای کنترل تورم حتی با فشار ترامپ حاضر به اقدامات سخت است.",
+      "‏آنها ادعا کردند این افزایش می‌تواند بدون آسیب به بازار کار انجام شود."
+    ],
+    "body_fa": "‏فدرال رزرو روز چهارشنبه تصمیم قطعی برای افزایش نرخ بهره اتخاذ کرد. این اقدام نشان می‌دهد که بانک مرکزی برای مهار تورم حتی در مواجهه با فشارهای سیاسی از سوی رئیس‌جمهور ترامپ آماده است. مسئولان تأکید کردند می‌توانند نرخ‌ها را بالا ببرند بدون اینکه به بازار کار آسیب برسانند. این پیام برای بازارهای مالی جهانی اهمیت دارد و احتمالاً باعث نوسان در سهام و ارزها می‌شود. در عین حال، این تصمیم می‌تواند فشار بر هزینه‌های وام‌گیری برای شرکت‌ها و مصرف‌کنندگان ایجاد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "فدرال رزرو",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+    "clean_url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-fed-flph/10dc-fed-flph-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+    "timestamp": 1796909760.0,
     "sent_to_telegram": true
   },
   {
@@ -6355,248 +6597,6 @@
     "clean_url": "https://www.reuters.com/sustainability/climate-energy/indonesias-danantara-cut-state-companies-1000-70-by-2027-prabowo-says-2026-12-03",
     "image": "https://s.yimg.com/bo/dad0ec7b-3f7e-5166-aecd-36fcb17b107b_1794456867711.jpg",
     "timestamp": 1796274850.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "bba878d6e6",
-    "title_fa": "‏سازندگان مسکن بریتانیا در 2027 حاشیه‌ها را می‌کاهشند",
-    "title_en": "UK homebuilders face another tough year as crisis deepens",
-    "summary": [
-      "‏حاشیه سود سازندگان مسکن در بریتانیا برای سال 2027 به‌دلیل افزایش نرخ وام مسکن و هزینه ساخت کاهش می‌یابد.",
-      "‏این فشار می‌تواند رشد بازار مسکن و سودآوری شرکت‌های ساختمانی را محدود کند.",
-      "‏برخی شرکت‌ها پیش‌بینی می‌کنند حاشیه‌ها زیر 5 ٪ برسد."
-    ],
-    "body_fa": "‏سازندگان مسکن بریتانیا در سال 2027 با کاهش حاشیه‌های سودی مواجه خواهند شد؛ این کاهش ناشی از افزایش نرخ بهره وام‌های مسکونی و هزینه‌های بالای مواد ساختمانی است. بانک مرکزی انگلستان نرخ بهره را در حدود 5.5 ٪ نگه داشته که باعث کاهش تقاضای خریداران خانه شده. شرکت‌های بزرگ مانند Barratt Developments ، Taylor Wimpey و Persimmon پیش‌بینی می‌کنند حاشیه سود خالص خود را از حدود 7 ٪ در سال 2026 به زیر 5 ٪ در 2027 برسانند. این وضعیت می‌تواند فشار بر قیمت‌های مسکن و سرمایه‌گذاری در بخش ساخت و ساز ایجاد کند و باعث کاهش ارزش سهام این شرکت‌ها در بازارهای مالی شود. تحلیل‌گران همچنین هشدار می‌دهند که اگر تورم ساخت ادامه یابد، حاشیه‌ها ممکن است حتی پایین‌تر بروند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار مسکن",
-    "tag": "مسکن",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/uk/uk-homebuilders-face-another-tough-year-crisis-deepens-2026-12-03/",
-    "clean_url": "https://www.reuters.com/world/uk/uk-homebuilders-face-another-tough-year-crisis-deepens-2026-12-03",
-    "image": "https://s.yimg.com/bo/60dc2353-2f22-595d-af93-4f1122bb86ed_1796275223669.jpg",
-    "timestamp": 1796274310.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "95cd431750",
-    "title_fa": "‏GTA 6 بازیکنان را جذب کرد؛ بازی‌های دیگر ۲۵‑۳۸٪ افت داشتند",
-    "title_en": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
-    "summary": [
-      "‏پس از عرضه GTA 6 ، تعداد بازیکنان سایر عناوین 38 ٪ در پلی‌استیشن و 25 ٪ در ایکس‌باکس کاهش یافت.",
-      "‏GTA 6 به‌طور متوسط 27.6 میلیون بازیکن روزانه در پلی‌استیشن و 7.9 میلیون در ایکس‌باکس ثبت کرد، پیشی‌گیرنده فورتنایت و روبلوکس.",
-      "‏شوترها، اکشن و ورزشی به‌طور متوسط 30‑40 ٪ بازیکن از دست دادند."
-    ],
-    "body_fa": "‏Sensor Tower گزارش داد که پس از عرضه Grand Theft Auto 6 ، تعداد بازیکنان روزانه سایر عناوین به‌طور چشمگیری کاهش یافت. به‌طور خاص، بازی‌های دیگر در پلی‌استیشن 38 ٪ و در ایکس‌باکس 25 ٪ بازیکن از دست دادند، در حالی که Call of Duty به ترتیب 56 ٪ و 48 ٪ افت داشت. GTA 6 به‌طور متوسط 27.6 میلیون بازیکن روزانه در پلی‌استیشن و 7.9 میلیون در ایکس‌باکس جذب کرد که از فورتنایت (6.9 M/2.9 M) و روبلوکس (4.1 M/2.6 M) پیشی گرفت. این بازی همچنین باعث کاهش 43 ٪ در شوترز، 42 ٪ در اکشن و 36 ٪ در ورزشی در پلی‌استیشن شد. در ایکس‌باکس، کاهش مشابهی در شوترز (32 ٪)، ورزشی (24 ٪) و اکشن (23 ٪) مشاهده شد. علاوه بر این، عناوین موبایل راکستار مانند Red Dead Redemption 2 و GTA 5 با افزایش بازیکنان 102 ٪ و 71 ٪ مواجه شدند. GTA 6 همچنین بهترین فروش فیزیکی سال 2026 در ایالات متحده را ثبت کرد، بزرگ‌ترین عرضه فیزیکی از زمان The Legend of Zelda: Tears of the Kingdom در 2023.",
-    "category": "گیم",
-    "subcategory": "آمار بازیکنان",
-    "tag": "GTA6",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-    "clean_url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-    "image": "https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1796274300.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "70ace1f040",
-    "title_fa": "‏پیشرفت‌های هوش مصنوعی در رمزنگاری، تهدیدی برای بیت‌کوین",
-    "title_en": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-    "summary": [
-      "‏پژوهشگران هوش مصنوعی توانستند روش‌های جدیدی برای شکستن الگوریتم‌های رمزنگاری کشف کنند.",
-      "‏این پیشرفت‌ها نگرانی‌های جدی درباره امنیت بیت‌کوین و احتمال سقوط ارزش آن ایجاد کرده‌اند.",
-      "‏متخصصان هشدار دادند تا پیش از وقوع خطر، راهکارهای مقاوم‌سازی بررسی شوند."
-    ],
-    "body_fa": "‏اخبار اخیر نشان می‌دهد که هوش مصنوعی به‌سرعت توانسته است تکنیک‌های پیشرفته‌ای برای تجزیه و تحلیل الگوریتم‌های رمزنگاری مانند SHA‑256 و ECDSA ارائه دهد. چند پژوهشگر برجسته در حوزهٔ امنیت سایبری اعلام کرده‌اند که این دستاوردها می‌توانند به‌طور نظری کلیدهای خصوصی بیت‌کوین را در معرض خطر قرار دهند. اگر چنین شکستی عملی شود، امکان دسترسی غیرمجاز به کیف‌پول‌های بیت‌کوین و تخریب اعتماد به این ارز دیجیتال وجود دارد. با این حال، کارشناسان تأکید می‌کنند که هنوز فاصلهٔ زمانی قابل‌توجهی بین کشف نظری و اجرای عملی وجود دارد. به همین دلیل، جامعهٔ بیت‌کوین به‌سرعت در حال بررسی روش‌های مقاوم‌سازی مانند الگوریتم‌های پس‌کووانتم و به‌روزرسانی‌های نرم‌افزاری است. این نگرانی‌ها می‌توانند نوسانات قیمتی را تشدید کرده و سرمایه‌گذاران را به بازنگری استراتژی‌های خود وادارند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "امنیت بیت‌کوین",
-    "tag": "هوش‌مصنوعی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
-    "clean_url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
-    "image": "https://s.yimg.com/bo/626fb941-9fae-574e-8d6b-b9006bf9150d_1796270010622.jpg",
-    "timestamp": 1796266928.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c857002d90",
-    "title_fa": "‏EU بررسی Meta را برای کلاهبرداری هوش مصنوعی تشدید کرد",
-    "title_en": "EU Escalates Meta Probe Over AI Scams on Facebook, Instagram",
-    "summary": [
-      "‏اتحادیه اروپا بررسی متا را درباره کلاهبرداری‌های هوش مصنوعی در Facebook و Instagram تشدید کرد.",
-      "‏این اقدام می‌تواند منجر به جریمه‌های سنگین تحت قوانین Digital Services Act شود و بر سهام و هزینه‌های تطبیق متا تاثیر بگذارد.",
-      "‏پروژه‌ بررسی به تبلیغات فریبنده و محتوای Deepfake تولید شده توسط هوش مصنوعی متمرکز است."
-    ],
-    "body_fa": "‏کمیسیون اروپا رسماً بررسی متا را درباره کلاهبرداری‌های هوش مصنوعی در پلتفرم‌های Facebook و Instagram گسترش داد. این تحقیق به تبلیغات فریبنده، پیام‌های تقلبی و محتوای Deepfake تولید شده توسط هوش مصنوعی می‌پردازد که کاربران را هدف می‌گیرد. مقامات اروپایی اعلام کردند که در صورت تأیید تخلفات، می‌توانند جریمه‌های سنگین تحت چارچوب Digital Services Act اعمال کنند. این اقدام می‌تواند هزینه‌های تطبیق متا را افزایش داده و فشار بر قیمت سهام این شرکت را در بازارهای جهانی افزایش دهد. در عین حال، این گام نشان‌دهنده تقویت نظارت اتحادیه اروپا بر استفاده از هوش مصنوعی در شبکه‌های اجتماعی است.",
-    "category": "تکنولوژی",
-    "subcategory": "نظارت بر فناوری",
-    "tag": "Meta",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796266800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "234e4624c2",
-    "title_fa": "‏هم‌بنیان‌گذار Upbit به دلیل قوانین سخت‌گیرانه در کره‌جنوبی استعفا داد",
-    "title_en": "Upbit co-founder to resign over 'excessive' regulations blocking innovation in South Korea: report",
-    "summary": [
-      "‏هم‌بنیان‌گذار Upbit اعلام کرد که از سمت خود استعفا می‌دهد.",
-      "‏دلیل او قوانین جدید کره‌جنوبی است که محدودیت سهام‌داران عمده را اعمال می‌کند و نوآوری را خفه می‌کند.",
-      "‏این اقدام می‌تواند فشار بر بازار رمزارزهای کره‌جنوبی و تصمیمات دیگر صرافی‌ها را افزایش دهد."
-    ],
-    "body_fa": "‏هم‌بنیان‌گذار صرافی بزرگ کره‌جنوبی Upbit تصمیم به استعفا از سمت خود گرفته است. او این قدم را به دلیل مقررات جدید دولت کره‌جنوبی می‌داند که قصد دارد سهم‌داران عمده صرافی‌های رمزارزی را محدود کند. این محدودیت‌ها به‌نظر او مانع نوآوری و رشد بازار می‌شود. خروج یک شخصیت کلیدی می‌تواند نشانگر فشارهای نظارتی بیشتر بر صنعت رمزارز در این کشور باشد. تحلیل‌گران پیش‌بینی می‌کنند این خبر ممکن است سرمایه‌گذاران را نسبت به صرافی‌های کره‌ای محتاط‌تر کند و به بحث‌های گسترده‌تری درباره تنظیمات جهانی رمزارز منجر شود.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "نظارت و مقررات",
-    "tag": "Upbit",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-    "clean_url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796265900.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0f6e03702a",
-    "title_fa": "‏میانمار: رهبری با دعوت‌های خارجی، هواپیماها بیمارستان‌ها را نابود می‌کنند",
-    "title_en": "Myanmar's ruler is courted abroad. His air force is leveling hospitals at home.",
-    "summary": [
-      "‏رئیس‌جمهور نظامی مینه آونگ هلاینگ در میانمار، با وجود احضار دادگاه جنایات جنگی، دعوت‌های دیپلماتیک از کشورهای خارجی دریافت می‌کند.",
-      "‏در عین حال نیروی هوایی او بیمارستان‌های مدنی را هدف قرار داده و به‌طور گسترده‌ای تخریب می‌کند، که بحران انسانی را تشدید می‌کند.",
-      "‏این وضعیت روابط میانمار با جامعه بین‌المللی و جریان پناهندگان به کشورهای همسایه را تحت فشار قرار می‌دهد."
-    ],
-    "body_fa": "‏مین آونگ هلاینگ، که پس از کودتا در سال ۲۰۲۱ به ریاست نظامی میانمار رسید، با احضار دادگاه کیفری بین‌المللی برای جنایات جنگی مواجه است. با این وجود، مقامات برخی کشورهای آسیایی و خاورمیانه به‌صورت رسمی یا غیررسمی او را ملاقات کرده و روابط تجاری و امنیتی را تقویت کنند. در عین حال، نیروی هوایی ارتش میانمار به‌طور مداوم به مناطق مسکونی و بیمارستان‌های مدنی حملات هوایی انجام می‌دهد. این حملات منجر به تخریب زیرساخت‌های بهداشتی و کشته شدن هزاران غیرنظامی شده است. سازمان ملل و گروه‌های حقوق بشری این اقدامات را نقض جدی قوانین بین‌المللی می‌دانند و خواستار توقف فوری آن‌ها شده‌اند. تشدید درگیری‌ها می‌تواند موج جدیدی از آوارگان را به کشورهای همسایه مانند تایلند و بنگلادش هدایت کند و فشارهای دیپلماتیک بیشتری بر دولت‌های منطقه وارد آورد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "حقوق بشر",
-    "tag": "میانمار",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/asia-pacific/myanmars-ruler-is-courted-abroad-his-air-force-is-leveling-hospitals-home-2026-12-03/",
-    "clean_url": "https://www.reuters.com/world/asia-pacific/myanmars-ruler-is-courted-abroad-his-air-force-is-leveling-hospitals-home-2026-12-03",
-    "image": "https://s.yimg.com/bo/2dbf6a58-9e12-5ac2-a5b8-3e8bd2fc9332_1796267662744.jpg",
-    "timestamp": 1796265370.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0986bfa875",
-    "title_fa": "‏دولت رمزنگاری کوانتومی را تسریع می‌کند؛ بیت‌کوین به ۵۲٬۰۰۰ دلار افت",
-    "title_en": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes ...",
-    "summary": [
-      "‏قیمت بیت‌کوین به ۵۲٬۰۰۰ دلار کاهش یافت پس از اعلام دولت آمریکا نیاز به رمزنگاری مقاوم به کوانتوم",
-      "‏این فشار باعث شد شرکت‌های بزرگ مانند Hunter Beast و Bit Paynet بخشی از BTC خود را بفروشند",
-      "‏قیمت سقوط ۲ درصدی می‌تواند نوسانات بازار رمزارزها را تشدید کند"
-    ],
-    "body_fa": "‏دولت آمریکا درخواست کرد که سازمان‌ها و شرکت‌ها به‌سرعت به رمزنگاری مقاوم به کوانتوم روی آورند. در همان روز، قیمت بیت‌کوین به ۵۲٬۰۰۰ دلار سقوط کرد، که نزولی حدود ۲ درصدی نسبت به روز قبل بود. این افت همراه با اعلام فروش بخشی از بیت‌کوین توسط شرکت‌های شناخته‌شده‌ای چون Hunter Beast و Bit Paynet بود. این اقدام نشان می‌دهد که نگرانان امنیتی به خطرات احتمالی کوانتومی برای رمزارزها واکنش نشان می‌دهند. تحلیل‌گران پیش‌بینی می‌کنند که فشارهای نظارتی و امنیتی می‌تواند نوسانات کوتاه‌مدت بازار رمزارزها را افزایش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قیمت بیت‌کوین",
-    "tag": "bitcoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-    "clean_url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796264820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "005f0eaee4",
-    "title_fa": "‏تورم ایالات متحده از رشد دستمزدها پیشی گرفت",
-    "title_en": "'Inflation has surpassed wage growth' | The Exchange",
-    "summary": [
-      "‏تورم در آمریکا به سرعت بالاتر از رشد دستمزدها شد",
-      "‏این اختلاف باعث می‌شود احساس بهبود اقتصادی در میان آمریکایی‌ها کمتر شود",
-      "‏اقتصاددانان پیش‌بینی می‌کنند داده‌های اشتغال این هفته نشانگر بازار کار قوی خواهد بود"
-    ],
-    "body_fa": "‏آمارهای اخیر نشان می‌دهند که نرخ تورم در ایالات متحده از سرعت رشد دستمزدها پیشی گرفته است. این وضعیت باعث شده است که حتی با وجود گزارش‌های مثبت درباره بازار کار، بسیاری از آمریکایی‌ها احساس بهبود اقتصادی نکنند. اقتصاددانان Gregory Daco از EY Parthenon و Odeta Kushi از First American به این نکته اشاره کردند که اختلاف بین تورم و دستمزدها می‌تواند فشار خرید مصرف‌کنندگان را افزایش دهد. در همین حال، داده‌های اشتغال که قرار است این هفته منتشر شود، انتظار می‌رود نشانگر یک بازار کار سالم باشد، اما تأثیر آن بر فشارهای قیمتی هنوز نامشخص است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تورم و دستمزد",
-    "tag": "inflation",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/video/watch/idRW249201122026RP1/",
-    "clean_url": "https://www.reuters.com/video/watch/idRW249201122026RP1",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796262900.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "00ea0eda6c",
-    "title_fa": "‏FTC خرید 5.5 میلیارد Cintas از UniFirst را مسدود کرد",
-    "title_en": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival...",
-    "summary": [
-      "‏FTC و چند ایالت آمریکا دادخواست کردند تا خرید 5.5 میلیارد دلاری Cintas از UniFirst مسدود شود.",
-      "‏این اقدام برای حفظ رقابت در بازار اجاره یکنواخت و خدمات شستشو، که تنها سه شرکت بزرگ فعال هستند، مهم است.",
-      "‏اگر دادگاه معامله را مسدود کند، Cintas باید 350 میلیون دلار جریمه فسخ بپردازد."
-    ],
-    "body_fa": "‏کمیسیون تجارت فدرال آمریکا (FTC) به همراه ایالت‌های نیویورک، تگزاس و پنج ایالت دیگر به همراه دی‌سی، روز چهارشنبه در دادگاه فدرال بوستون دادخواستی برای مسدود کردن خرید 5.5 میلیارد دلاری Cintas از رقیب کوچکتر UniFirst ثبت کرد. این ادغام می‌توانست دو تا از سه شرکت اصلی خدمات اجاره یکنواخت و شستشو را که برای شرکت‌های بزرگ ملی مهم‌اند، از بین ببرد و رقابت را به شدت کاهش دهد. FTC استدلال می‌کند که پس از این ترکیب، Cintas سهم بازار 39 درصد و UniFirst 12 درصد را در اختیار خواهد داشت، در حالی که تنها رقیب باقی‌مانده Vestis (Aramark) 14 درصد سهم دارد. علاوه بر ایالات متحده، دفتر رقابت‌پذیری کانادا نیز اعلام کرد که قصد دارد این ترکیب را مسدود کند. در صورت عدم پذیرش معامله توسط دادگاه، Cintas ملزم به پرداخت 350 میلیون دلار جریمه فسخ به UniFirst خواهد شد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "Cintas",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-    "clean_url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-    "image": "https://s.yimg.com/bo/d265722d-5346-5451-bb48-e2d16bb7d667_1796259998020.jpg",
-    "timestamp": 1796258170.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d03dbb8290",
-    "title_fa": "‏استیبل‌کوین‌ها در نوامبر 2026 سومین خروجی ماهانه بزرگ را ثبت کردند",
-    "title_en": "Stablecoins Post Third-Largest Monthly Outflow on Record as Supply Falls to...",
-    "summary": [
-      "‏در ماه نوامبر 2026 ، استیبل‌کوین‌ها حدود 13.7 میلیارد دلار خروجی داشتند و موجودی کلی به 285 میلیارد دلار رسید.",
-      "‏این خروجی سومین بزرگ‌ترین جریان ماهانه در تاریخ استیبل‌کوین‌هاست و می‌تواند نقدینگی بازارهای رمزارزی را تحت فشار قرار دهد.",
-      "‏در همین زمان، 679 میلیارد دلار در صرافی‌های متمرکز نگهداری می‌شود."
-    ],
-    "body_fa": "‏داده‌های STAR ماه نوامبر 2026 نشان می‌دهد که کل موجودی استیبل‌کوین‌ها به 285.0 میلیارد دلار کاهش یافت. این کاهش ناشی از خروج حدود 13.7 میلیارد دلار از این دارایی‌هاست که سومین بزرگ‌ترین خروج ماهانه در تاریخ به شمار می‌آید. در عین حال، حجم دارایی‌های نگهداری‌شده در صرافی‌های متمرکز (CEX) به 679 میلیارد دلار رسید. این جریان خروجی می‌تواند فشار بر نقدینگی رمزارزها وارد کند و به نوسانات قیمت‌های دیجیتال منجر شود. تحلیل‌گران هشدار می‌دهند که کاهش عرضه استیبل‌کوین‌ها ممکن است نشانگر نگرانی سرمایه‌گذاران از ریسک‌های نظارتی یا بازار باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "جریان خروجی استیبل‌کوین",
-    "tag": "استیبل‌کوین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/research/stablecoins-and-tokenized-assets-report-november-2026",
-    "clean_url": "https://www.coindesk.com/research/stablecoins-and-tokenized-assets-report-november-2026",
-    "image": "https://s.yimg.com/bo/d4b85ebf-fde5-58d2-bd05-af40687e0657_1796318879921.png.cf.jpg",
-    "timestamp": 1796256273.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a59ce9325e",
-    "title_fa": "‏شرکت‌های انرژی خلیج برای پوشش ریسک جنگ ایران سرمایه‌گذاری می‌کنند",
-    "title_en": "Gulf energy giants head overseas to hedge Iran war risks",
-    "summary": [
-      "‏شرکت‌های نفت و گاز خلیج فارس سرمایه‌گذاری‌های خارجی خود را سرعت دادند و ذخایر استراتژیک ساختند.",
-      "‏این اقدام نشان می‌دهد که آن‌ها انتظار سال‌ها اختلال در تأمین نفت به‌دلیل جنگ آمریکا‑ایران دارند.",
-      "‏این روند می‌تواند فشار بر قیمت جهانی نفت را افزایش دهد."
-    ],
-    "body_fa": "‏شرکت‌های بزرگ نفت و گاز خلیج فارس، از جمله Saudi Aramco و QatarEnergy ، سرمایه‌گذاری‌های خارجی خود را با سرعت بیشتری پیش می‌برند. همزمان با این حرکت، آن‌ها ذخایر استراتژیک نفت و گاز را در سطوح بالاتری نگه می‌دارند. این تصمیم‌ها نشانگر این است که این شرکت‌ها انتظار دارند جنگ بین ایالات متحده و ایران سال‌ها ادامه یابد و تأمین انرژی جهانی را مختل کند. انتظار می‌رود این روند باعث نوسان بیشتر در بازارهای نفتی و افزایش قیمت‌های بین‌المللی شود. در نهایت، این اقدامات می‌تواند نقش مهمی در شکل‌گیری استراتژی‌های تأمین انرژی سایر کشورها ایفا کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "سرمایه‌گذاری خارجی",
-    "tag": "سرمایه‌گذاری",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-energy-giants-head-overseas-hedge-iran-war-risks-2026-12-03/",
-    "clean_url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-energy-giants-head-overseas-hedge-iran-war-risks-2026-12-03",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796256000.0,
     "sent_to_telegram": true
   }
 ]
