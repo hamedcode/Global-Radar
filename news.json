@@ -1,5 +1,27 @@
 [
   {
+    "id": "9645e7404f",
+    "title_fa": "‏Affirm پس از دریافت موافقت‌نامه FDIC ، بانک خود را راه‌اندازی کرد",
+    "title_en": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump...",
+    "summary": [
+      "‏Affirm پس از دریافت تأیید مشروط FDIC ، بانک جدیدی به نام Affirm Bank تأسیس کرد.",
+      "‏این گام نشان‌دهنده گسترش فین‌تک‌ها به حوزه بانکداری و می‌تواند رقابت در خدمات مالی را تقویت کند.",
+      "‏همزمان، فدرال رزرو ۲۵ پایه‌نقطه نرخ بهره را افزایش داد و فشار بر بازارهای کریپتو و کارگزاری‌ها ادامه دارد."
+    ],
+    "body_fa": "‏شرکت فین‌تک آمریکایی Affirm پس از دریافت تأیید مشروط از FDIC ، مجوز تأسیس بانک خود به نام Affirm Bank را کسب کرد. این گام نشان می‌دهد که فین‌تک‌ها به‌سرعت وارد حوزه بانکداری می‌شوند و می‌توانند خدمات اعتباری و پرداختی جدیدی ارائه دهند. در همان هفته، فدرال رزرو نرخ بهره پایه را ۲۵ پایه‌نقطه افزایش داد و احتمال سه افزایش دیگر در سال آینده را پیش‌بینی کرد. افزایش نرخ بهره فشار بیشتری بر کارگزاری‌ها و بازارهای کریپتو وارد کرده و باعث کاهش قیمت‌های رمزارزها شده است. همچنین FDIC قوانین نهایی برای استیبل‌کوین‌ها را تصویب کرد و انتظار می‌رود نهادهای نظارتی دیگر تا ژانویه ۲۰۲۷ مقررات بیشتری ارائه دهند. در کنار این تحولات، Visa و Mastercard به‌دلیل بحث‌های مربوط به سقف نرخ بهره کارت‌های اعتباری فشارهای قیمتی را تجربه کردند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "فین‌تک",
+    "tag": "Affirm",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Stocktwits · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
+    "clean_url": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
+    "image": "https://media.zenfs.com/en/stocktwits_383/d90015ec63cc4f217ed9cd428c5da154.jpg",
+    "timestamp": 1797029460.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "58c4b73026",
     "title_fa": "‏ترامپ با اشاره به هوش مصنوعی، دستور بررسی امنیت سایبری را داد",
     "title_en": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
@@ -132,6 +154,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "c60aa5e939",
+    "title_fa": "‏چین سال 2025 را نقطه اوج تقاضای نفت اعلام کرد",
+    "title_en": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says | OilPrice.com",
+    "summary": [
+      "‏سینوفک اعلام کرد تقاضای نفت چین در سال 2025 به اوج رسیده و از آن پس کاهش خواهد یافت.",
+      "‏این تغییر ساختاری به‌دلیل گسترش خودروهای الکتریکی و قیمت‌های بالای نفت در جنگ ایران، بازار جهانی نفت را تحت تأثیر قرار می‌دهد.",
+      "‏مصرف بنزین 9.8 ٪ و دیزل 11.9 ٪ در 2026 کاهش می‌یابد؛ فقط سوخت جت 1.3 ٪ رشد خواهد کرد."
+    ],
+    "body_fa": "‏سینوفک، بزرگ‌ترین پالایشگر آسیا، اعلام کرد که تقاضای نفت چین در سال 2025 به اوج رسیده و دیگر به‌سرعتی که پیش‌بینی می‌شد، رشد نخواهد کرد. به‌نظر این مؤسسه، مصرف نفت چین در سال 2026 حدود 8 ٪ نسبت به سال قبل کاهش خواهد یافت، که بزرگ‌ترین کاهش سالانه در تاریخ است. این کاهش عمدتاً ناشی از افزایش سریع استفاده از خودروهای الکتریکی است که به‌دلیل قیمت‌های بالای نفت در اثر جنگ ایران تسریع شده است. مصرف بنزین 9.8 ٪ و دیزل 11.9 ٪ در 2026 پیش‌بینی می‌شود، در حالی که تنها سوخت جت با رشد 1.3 ٪ مواجه می‌شود. چین در بهار و اوایل تابستان واردات نفت خام را کاهش داد و صادرات سوخت را موقتاً ممنوع کرد تا بحران تنگه هرمز را مدیریت کند. این تحول ساختاری می‌تواند فشار بر قیمت‌های جهانی نفت را کاهش دهد و بازارهای انرژی را به سمت سوخت‌های پاک‌تر سوق دهد.",
+    "category": "انرژی و کالا",
+    "subcategory": "تقاضای نفت",
+    "tag": "چین",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+    "image": "https://s.yimg.com/bo/5758f095-d204-5c36-9f59-85ed25273bea_1797011055399.jpg",
+    "timestamp": 1797011462.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "0020cf6ef2",
     "title_fa": "‏آمریکا شبکه صادرات نفت ایران را تحریم کرد",
     "title_en": "Iran's Oil Trade Faces a Fresh Wave of U.S. Sanctions",
@@ -151,6 +195,72 @@
     "clean_url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_b8oanfubud.jpg",
     "timestamp": 1797004800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "06ebc6afb1",
+    "title_fa": "‏ترامپ ممکن است معامله هسته‌ای عربستان را به تعویق بیندازد",
+    "title_en": "Trump May Hold Up Saudi Nuclear Deal Over Abraham Accords Pledge",
+    "summary": [
+      "‏ترامپ ممکن است معامله هسته‌ای عربستان را به دلیل تعهداتش در توافقات ابراهیم به تعویق بیندازد",
+      "‏این تصمیم می‌تواند روابط انرژی خاورمیانه و تعادل ژئوپلیتیکی منطقه را تحت فشار قرار دهد",
+      "‏جزئیات دقیق یا زمان‌بندی هنوز مشخص نیست"
+    ],
+    "body_fa": "‏به گزارش بلومبرگ، رئیس‌جمهور پیشین ایالات متحده، دونالد ترامپ ممکن است به دلیل تعهداتش در پیمان‌های ابراهیم، معامله هسته‌ای بین عربستان سعودی و ایالات متحده را به تعویق بیندازد. این اقدام می‌تواند تأثیرات قابل‌توجهی بر روابط انرژی خاورمیانه و پروژه‌های هسته‌ای منطقه داشته باشد. هنوز مشخص نیست چه زمانی این تصمیم نهایی می‌شود یا چه شرایطی می‌تواند باعث ادامه یا لغو معامله شود. این خبر نشان می‌دهد که سیاست‌های ژئوپلیتیک می‌توانند مسیر پروژه‌های بزرگ انرژی را تغییر دهند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "معامله هسته‌ای",
+    "tag": "Saudi nuclear",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-may-hold-up-saudi-nuclear-deal-over-abraham-accords-pledge",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-may-hold-up-saudi-nuclear-deal-over-abraham-accords-pledge",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797004740.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5bd83113c4",
+    "title_fa": "‏آمار مالی OpenAI نشان می‌دهد وابستگی به مدل‌های جدید",
+    "title_en": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+    "summary": [
+      "‏گزارش مالی OpenAI نشان داد که شرکت به شدت به فروش مدل‌های جدید وابسته است",
+      "‏این وابستگی می‌تواند رشد درآمد را تحت تأثیر قرار دهد و بازار هوش مصنوعی را تحت فشار بگذارد",
+      "‏OpenAI امیدوار است با عرضه مدل Astra فروش را دوباره شتاب بدهد"
+    ],
+    "body_fa": "‏گزارش‌های مالی اخیر OpenAI نشان می‌دهد که بخش عمده‌ای از درآمد شرکت به عرضه مدل‌های جدید هوش مصنوعی بستگی دارد. در این گزارش، هزینه‌های تحقیق و توسعه بالا و فشار بر سودآوری به دلیل نیاز به نوآوری مداوم برجسته شد. شرکت به‌ویژه بر مدل جدیدی به نام Astra حساب می‌کند تا رشد فروش را دوباره شتاب دهد. مدیران OpenAI معتقدند که موفقیت این مدل می‌تواند فشار مالی را کاهش دهد و سرمایه‌گذاران را راضی نگه دارد. در صورت عدم موفقیت، شرکت ممکن است با کاهش سرعت رشد درآمد مواجه شود که می‌تواند بر ارزیابی‌های بازار هوش مصنوعی تأثیر بگذارد.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "OpenAI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "clean_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797003000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5b1a21c507",
+    "title_fa": "‏SEC گزارش‌گری فروش کوتاه‌فروش و وام‌دادن اوراق را بازنگری می‌کند",
+    "title_en": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+    "summary": [
+      "‏SEC برنامه‌ریزی کرد تا قوانین گزارش‌گری فروش کوتاه‌فروش و وام‌دادن اوراق را تغییر دهد.",
+      "‏این تغییر می‌تواند شفافیت بازار و نظارت بر موقعیت‌های کوتاه‌فروش را بهبود بخشد.",
+      "‏جزئیات هنوز منتشر نشده اما انتظار می‌رود گزارش‌های روزانه و جزئیات بیشتری طلب شود."
+    ],
+    "body_fa": "‏کمیسیون بورس و اوراق بهادار ایالات متحده (SEC) اعلام کرد که قصد دارد چارچوب گزارش‌گری فروش کوتاه‌فروش و وام‌دادن اوراق را بازنگری کند. هدف این اقدام افزایش شفافیت در بازارهای سرمایه و بهبود نظارت بر موقعیت‌های کوتاه‌فروش است. بر اساس برنامه جدید، شرکت‌های واسطه‌ای ممکن است ملزم به ارائه گزارش‌های دقیق‌تر و با فرکانس بالاتر شوند. این تغییر می‌تواند به سرمایه‌گذاران کمک کند تا ریسک‌های مرتبط با فروش‌های کوتاه‌فروش را بهتر ارزیابی کنند. هنوز زمان‌بندی دقیق اجرای این قوانین مشخص نشده و جزئیات فنی نیز در حال بررسی است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قوانین مالی",
+    "tag": "SEC",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797000840.0,
     "sent_to_telegram": true
   },
   {
@@ -198,6 +308,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "521b925a43",
+    "title_fa": "‏صنعت نوشیدنی کنف پس از ممنوعیت THC به مبارزه می‌پردازد",
+    "title_en": "Hemp beverage industry vows to fight after federal THC ban",
+    "summary": [
+      "‏دولت فدرال آمریکا حداکثر THC در نوشیدنی‌های کنف را به 0.4 میلی‌گرم در هر بسته محدود کرد.",
+      "‏این محدودیت باعث می‌شود نوشیدنی‌های مخدر به بازارهای دولتی کانابیس منتقل شوند و صنعت برای تغییر قانون مبارزه می‌کند.",
+      "‏قانون جدید می‌تواند فروش THC در سطح ملی را به 0.4 میلی‌گرم محدود کند."
+    ],
+    "body_fa": "‏دولت فدرال آمریکا محدودیتی جدید برای محصولات کنف وضع کرد که حداکثر 0.4 میلی‌گرم THC در هر بسته را اجازه می‌دهد. این قانون به‌صورت مستقیم نوشیدنی‌های حاوی THC را از بازارهای عمومی حذف می‌کند و آن‌ها را به حوزه‌های قانونی کانابیس ایالتی می‌برد. صنعت نوشیدنی‌های کنف، که به رشد سریع و سرمایه‌گذاری‌های قابل توجهی دست یافته بود، اعلام کرد قصد دارد با استفاده از لابی و دعاوی قانونی این محدودیت را به چالش بکشد. شرکت‌های فعال در این حوزه نگران کاهش فروش و از دست رفتن سهم بازار هستند، به‌ویژه در ایالاتی که مصرف THC قانونی است. اگر این مبارزه موفق شود، ممکن است چارچوب قانونی برای محصولات ترکیبی کنف‑THC بازنگری شود و فرصت‌های جدیدی برای رشد این بخش ایجاد گردد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "صنعت خوراکی",
+    "tag": "THC",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Axios",
+    "url": "https://www.axios.com/local/chicago/2026/12/11/hemp-thc-beverage-ban-chicago-industry",
+    "clean_url": "https://www.axios.com/local/chicago/2026/12/11/hemp-thc-beverage-ban-chicago-industry",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796995200.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "a834467251",
     "title_fa": "‏فدرال‌رزرو خرید اوراق را برای مدیریت ذخایر بانکی آغاز کرد",
     "title_en": "Fed Restarts Reserve Management Buying With Eye on Year-End",
@@ -242,6 +374,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "741f8e1e08",
+    "title_fa": "‏بیل آکمن فدرال‌رزرو را به اشتباه بزرگ اقتصادی متهم کرد",
+    "title_en": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some...",
+    "summary": [
+      "‏بیل آکمن گفت افزایش نرخ بهره فدرال‌رزرو می‌تواند اقتصاد آمریکا را به رکود بکشاند",
+      "‏پس از اعلام ۲۵ پایه‌نقطه، شاخص S&P 500 بیش از ۴٪ در پنج روز سقوط کرد",
+      "‏ترامپ نیز فدرال‌رزرو را مقصر بازار سقوط می‌داند"
+    ],
+    "body_fa": "‏فدرال‌رزرو این هفته نرخ بهره پایه را ۲۵ پایه‌نقطه افزایش داد و هدف را بین ۴٪ تا ۴.۲۵٪ قرار داد. این تصمیم باعث شد شاخص S&P 500 در پنج روز گذشته بیش از ۴٪ و Nasdaq حدود ۳٪ سقوط کند. بیل آکمن، مدیرعامل Pershing Square ، در توییتی گفت این افزایش نرخ می‌تواند اقتصاد آمریکا را به رکود بکشاند و هزینه سرمایه‌گذاری را به‌ویژه در حوزه هوش مصنوعی کاهش دهد. حتی رئیس‌جمهور پیشین دونالد ترامپ نیز فدرال‌رزرو را مقصر سقوط بازار نامید و خواست نرخ‌ها را کاهش دهد. نمودار «دات‌پلات» نشان می‌دهد اعضای FOMC انتظار دارند نرخ‌ها تا سال ۲۰۲۷ به حدود ۴.۵٪ تا ۴.۷۵٪ برسند. این نگرانی‌ها می‌تواند فشار بر شرایط مالی و سرمایه‌گذاری جهانی را تشدید کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "فدرال‌رزرو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Fortune · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-worried-fed-rate-120619148.html",
+    "clean_url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-worried-fed-rate-120619148.html",
+    "image": "https://media.zenfs.com/en/fortune_175/af056b1663bac09476af9dddd229ab3c.jpg",
+    "timestamp": 1796989860.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "e83a3ef77c",
     "title_fa": "‏طلا پس از سقوط ۴٪ به بالای ۳۷۰۰ دلار رسید",
     "title_en": "Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps...",
@@ -261,6 +415,50 @@
     "clean_url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
     "image": "https://s.yimg.com/bo/73b4c66b-175b-5698-9d97-bacdeee2cc0b_1793381298240.jpg",
     "timestamp": 1796988303.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "61c82ef1be",
+    "title_fa": "‏استرالیا هشدار داد هوش مصنوعی تهدیدهای سایبری را شتاب می‌دهد",
+    "title_en": "Australia says cyber threats 'accelerated' by AI after major hacks",
+    "summary": [
+      "‏هکرها به دیتابیس ۱۴ میلیون مشتری Woolworths دست یافتند و فروش آنلاین این زنجیره را قطع کردند.",
+      "‏دولت استرالیا اعلام کرد هوش مصنوعی باعث تسریع حملات سایبری شده و سازمان‌ها را به قطع دستگاه‌های غیرضروری و گزارش‌دادن حوادث urged کرد.",
+      "‏سایر شرکت‌های بزرگ مانند Bunnings ، Australia Post و National Australia Bank نیز مورد حمله قرار گرفتند."
+    ],
+    "body_fa": "‏استرالیا روز جمعه هشدار داد که هوش مصنوعی در دست گروه‌های جرایمی، تهدیدهای سایبری را شتاب می‌دهد. اخیراً هکرها به دیتابیس حاوی ۱۴ میلیون رکورد مشتری زنجیره سوپرمارکت Woolworths دست یافتند و به‌دلیل این نفوذ، فروش آنلاین این شرکت و شعبه‌های تخفیفی‌اش Big W متوقف شد. شرکت‌های بزرگ دیگری همچون Bunnings ، Australia Post و National Australia Bank نیز گزارش حملات سایبری دادند. مدیر کل Australian Signals Directorate ، Abigail Bradshaw ، سازمان‌ها را به حذف دستگاه‌های غیرضروری از اینترنت و گزارش تمام حوادث دعوت کرد. همچنین وزارت دادگستری کوئینزلند و اداره Attorney‑General به‌تازگی به‌دلیل دسترسی غیرمجاز به داده‌های شخصی در سامانه‌های خود مورد حمله قرار گرفتند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "AI",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Tech Xplore",
+    "url": "https://techxplore.com/news/2026-12-australia-cyber-threats-ai-major.html",
+    "clean_url": "https://techxplore.com/news/2026-12-australia-cyber-threats-ai-major.html",
+    "image": "https://s.yimg.com/bo/30dcdd8c-6da0-5767-910d-cb23716ebe59_1796987370053.jpg",
+    "timestamp": 1796986260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d1d2d2b71a",
+    "title_fa": "‏لیسا کوک از حضور در جلسه سفیدخانه خودداری کرد",
+    "title_en": "Federal Reserve’s Cook says White House hearing is an ‘ambush’ that she won’t attend",
+    "summary": [
+      "‏وکیل‌های گورنر فدرال‌رزرو لیسا کوک می‌گویند جلسه هیئت سفیدخانه درباره اخراج او یک «دام» است.",
+      "‏کوک اعلام کرد در این جلسه شرکت نخواهد کرد، که می‌تواند تنش‌های سیاسی و نگرانی‌های بازار را تشدید کند.",
+      "‏این اقدام ممکن است فشار بر استقلال فدرال‌رزرو را افزایش دهد."
+    ],
+    "body_fa": "‏لیسا کوک، گورنر فدرال‌رزرو که در سال ۲۰۲۲ به عنوان اولین زن سیاه‌پوست در این مقام منصوب شد، با تهدید اخراج مواجه است. وکلای او اعلام کردند جلسه‌ای که روز دوشنبه در کاخ سفید برای بررسی این موضوع برگزار می‌شود، به‌نظر می‌رسد یک «دام» باشد. کوک تصمیم گرفته در این جلسه حضور نیابد و این تصمیم می‌تواند نشانگر افزایش فشارهای سیاسی بر استقلال بانک مرکزی باشد. اگر این تنش‌ها ادامه یابد، ممکن است نوساناتی در بازارهای مالی ایجاد شود، به‌ویژه در بخش اوراق قرضه و ارزهای دیجیتال که به سیاست‌های فدرال‌رزرو حساس هستند. نظارت‌کنندگان و سرمایه‌گذاران به دنبال نشانه‌های واضحی از تأثیر این ماجرا بر سیاست‌های پولی آینده هستند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "Lisa Cook",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/trump-cook-federal-reserve-0b581df281c3cff9ceb78857a88be5a9",
+    "clean_url": "https://apnews.com/article/trump-cook-federal-reserve-0b581df281c3cff9ceb78857a88be5a9",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1796983620.0,
     "sent_to_telegram": true
   },
   {
@@ -437,6 +635,28 @@
     "clean_url": "https://www.reuters.com/world/uk/china-britain-agree-expand-military-cooperation-2026-12-11",
     "image": "https://s.yimg.com/bo/e618434a-4cc5-5b43-bdbf-ef8b2b63949b_1795896090879.jpg",
     "timestamp": 1796974844.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "074853f96e",
+    "title_fa": "‏پلتفرم Women-Led Games برنامهٔ گرنت برای استودیوهای زنانه راه‌اندازی کرد",
+    "title_en": "Women-Led Games platform launches grant program for women-led and majority-women studios",
+    "summary": [
+      "‏پلتفرم Women-Led Games برنامهٔ گرنتی با مبلغ 5,000 تا 20,000 دلار برای استودیوهای زنانه یا با اکثریت زنان راه‌اندازی کرد.",
+      "‏این برنامه با ارائهٔ مشاوره، بازاریابی و امکان دریافت کمک‌های مالی، هدف افزایش حضور زنان در صنعت بازی‌های پر درآمد جهان را دارد.",
+      "‏حمایت مالی از طریق مشارکت با Girls Make Games Scholarship Fund و فروش Humble Bundle از 9 تا 30 دسامبر تأمین می‌شود."
+    ],
+    "body_fa": "‏پلتفرم سالانه Women-Led Games برنامهٔ جدیدی برای اعطای گرنت به استودیوهای بازی‌سازی که توسط زنان رهبری می‌شوند یا اکثریت کارکنانشان زن است، اعلام کرد. این گرنت‌ها بین 5,000 تا 20,000 دلار متغیر بوده و برای پروژه‌ها در هر مرحله‌ای از توسعه قابل استفاده است. هدف اصلی برنامه افزایش نمایندگی زنان در بخش سرگرمی‌های پر درآمد جهان از طریق مشاوره، حمایت بازاریابی و شبکه‌سازی است. برای تأمین مالی این کمک‌ها، سازمان با Girls Make Games Scholarship Fund در ایالات متحده همکاری کرده و امکان دریافت کمک‌های مالی معاف از مالیات را فراهم می‌کند. همچنین از 9 تا 30 دسامبر، یک Humble Bundle شامل عناوین مختلف مانند Spirit City: Lofi Sessions و Drywall Eating Simulator به فروش می‌رسد که عایدات آن به برنامه گرنت اختصاص می‌یابد. این اقدام پس از نمایش بیش از 40 عنوان در نمایشگاه Women-Led Games در مراسم Game Awards انجام شد.",
+    "category": "گیم",
+    "subcategory": "حمایت مالی زنان",
+    "tag": "grant",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "GamesIndustry.biz",
+    "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+    "clean_url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+    "image": "https://assetsio.gnwcdn.com/women-led-games-grant.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "timestamp": 1796972340.0,
     "sent_to_telegram": true
   },
   {
@@ -6377,226 +6597,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d680aad33d",
-    "title_fa": "‏بانک مرکزی هند نرخ بهره را ۵۰ واحد پایه افزایش داد",
-    "title_en": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-    "summary": [
-      "‏بانک مرکزی هند (RBI) نرخ بهره پایه را ۵۰ نقطه پایه به ۶٪ ارتقا داد.",
-      "‏این تصمیم، که پیش‌بینی‌های اقتصاددانان را ۲۵ پایه پشت سر گذاشت، برای خنثی‌سازی فشارهای تورمی و حفظ رشد قوی اقتصاد مهم است.",
-      "‏سهم‌های Nifty 50 و Sensex پس از خبر ۰.۵٪ رشد کردند."
-    ],
-    "body_fa": "‏بانک مرکزی هند در جمعه نرخ بهره پایه را ۵۰ نقطه پایه به ۶٪ ارتقا داد که ۲۵ پایه بالاتر از پیش‌بینی‌های اقتصاددانان بود. سانجی مالهوتر، رئیس RBI ، گفت فشارهای تورمی به‌طور گسترده‌ای مستحکم شده‌اند و عمدتاً به دلیل افزایش قیمت‌های غذا و سوخت است. بانک مرکزی پیش‌بینی‌های خود را بازنگری کرد و انتظار دارد تورم سرعنوان در سه سه‌ماهه آینده نزدیک یا بالای ۶٪ بماند؛ در حالی که تورم خرده‌فروشی برای سال جاری ۵.۳٪ و در سه‌ماهه سوم ۶.۳٪ پیش‌بینی می‌شود. RBI نرخ نهایی ۶.۲۵٪ را هدف دارد و حداقل دو افزایش دیگر را پیش‌بینی می‌کند؛ افزایش ۲۵ پایه بعدی احتمالاً در فوریه خواهد بود. پس از اعلام خبر، شاخص‌های Nifty 50 و Sensex حدود ۰.۵٪ افزایش یافتند و بازده اوراق ۱۰‑ساله به ۷.۳۵۵٪ رسید. اقتصاد هند همچنان رشد قوی دارد؛ در سه‌ماهه دوم ۷.۸٪ و در سه‌ماهه تا سپتامبر ۷.۹٪ رشد ثبت شد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "RBI",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-    "clean_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080",
-    "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "63d3c12e3d",
-    "title_fa": "‏بانک ژاپن خطر افزایش تورم را پیش‌بینی کرد",
-    "title_en": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-    "summary": [
-      "‏بانک ژاپن اعلام کرد که فشارهای قیمتی در سال آینده به دلیل هزینه‌های تولید بالا، تورم غذا و ین ضعیف افزایش می‌یابد.",
-      "‏این پیش‌بینی می‌تواند سیاست‌های پولی و نرخ بهره ژاپن را تحت فشار قرار دهد و بر بازارهای ارز و سهام جهانی اثر بگذارد.",
-      "‏با این حال، بانک ژاپن به وجود حلقه مزد‑قیمت هشدار نداد."
-    ],
-    "body_fa": "‏بانک ژاپن (BOJ) در گزارشی به منابع داخلی اعلام کرد که انتظار دارد فشارهای قیمتی در سال آینده تشدید شود. دلایل اصلی شامل هزینه‌های ثابت تولید که همچنان بالا هستند، تجدید تورم مواد غذایی، ضعف ین نسبت به سایر ارزها و هزینه‌های کلان‌دولتی گسترده می‌شود. با این وجود، بانک ژاپن بر این باور است که هنوز نشانه‌ای از شکل‌گیری حلقه مزد‑قیمت وجود ندارد. این دیدگاه می‌تواند تصمیمات آینده بانک مرکزی در زمینه تنظیم نرخ بهره و برنامه‌های تسهیل پولی را تحت تأثیر قرار دهد. بازارهای مالی، به‌ویژه ارز ین و سهام ژاپن، به این اظهارات واکنش نشان داده و نوسان‌های قابل توجهی را تجربه می‌کنند. تحلیل‌گران هشدار می‌دهند که اگر تورم به سرعت افزایش یابد، بانک ممکن است سیاست‌های سختگیرانه‌تری اتخاذ کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "تورم",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-2026-12-04/",
-    "clean_url": "https://www.reuters.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-2026-12-04",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0eeb477c22",
-    "title_fa": "‏دیتابیس ۱۴ میلیون مشتری Woolworths در استرالیا هک شد",
-    "title_en": "Woolworths Database of 14 Million Australian Customers Hacked",
-    "summary": [
-      "‏دیتابیس حاوی اطلاعات ۱۴ میلیون مشتری Woolworths هک شد",
-      "‏این نفوذ می‌تواند حریم خصوصی و امنیت مالی مشتریان را به خطر اندازد",
-      "‏شرکت در حال بررسی حادثه و اطلاع‌رسانی به مقامات است"
-    ],
-    "body_fa": "‏Woolworths اعلام کرد که دیتابیس حاوی اطلاعات شخصی حدود ۱۴ میلیون مشتری در استرالیا مورد نفوذ سایبری قرار گرفته است. هکرها احتمالاً به نام، آدرس ایمیل، شماره تلفن و جزئیات خرید دسترسی پیدا کرده‌اند. شرکت بلافاصله تیم امنیتی داخلی را فعال کرد و با مقامات نظارتی برای بررسی علل و پیامدهای حادثه همکاری می‌کند. این رخداد می‌تواند فشار قانونی و جریمه‌های سنگین برای Woolworths به همراه داشته باشد و اعتماد مصرف‌کنندگان را تحت تأثیر قرار دهد. تحلیل‌گران پیش‌بینی می‌کنند که این نفوذ ممکن است بر قیمت سهام شرکت و برنامه‌های دیجیتال مارکتینگ آن تأثیر منفی بگذارد.",
-    "category": "تکنولوژی",
-    "subcategory": "نقض داده‌ها",
-    "tag": "Woolworths",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e0735c147d",
-    "title_fa": "‏اندونزی قیمت بالای برق سبز را به سنگاپور پیشنهاد داد",
-    "title_en": "Indonesia Proposes High Price Tag for Green Power to Singapore",
-    "summary": [
-      "‏اندونزی قصد دارد برق سبز خود را به سنگاپور با قیمت بالا عرضه کند.",
-      "‏این پیشنهاد می‌تواند هزینه انرژی سبز در منطقه را افزایش دهد و تجارت انرژی را تحت تأثیر قرار دهد.",
-      "‏جزئیات دقیق قیمت هنوز منتشر نشده است."
-    ],
-    "body_fa": "‏اندونزی اخیراً پیشنهادی برای فروش برق سبز به سنگاپور با قیمت بالاتر از نرخ‌های فعلی ارائه کرده است. این اقدام در پی افزایش تقاضای سنگاپور برای انرژی پاک و تلاش‌های منطقه‌ای برای کاهش انتشار گازهای گلخانه‌ای صورت گرفته. اگر این قیمت‌گذاری پذیرفته شود، ممکن است هزینه تأمین برق سبز برای مصرف‌کنندگان سنگاپور افزایش یابد و فشار بر بازارهای انرژی جنوب شرق آسیا را بالا ببرد. هنوز جزئیات دقیق مبلغ پیشنهادی و زمان اجرای آن مشخص نشده و مذاکرات بین دو کشور ادامه دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "تجارت برق",
-    "tag": "قیمت‌برق‌سبز",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-proposes-high-price-tag-for-green-power-to-singapore",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-proposes-high-price-tag-for-green-power-to-singapore",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9176edd7f2",
-    "title_fa": "‏پراوبو سعی در مهار ناآرامی خونین پاپوا دارد",
-    "title_en": "Indonesia’s Prabowo Seeks to Contain Deadly Unrest in Papua",
-    "summary": [
-      "‏پراوبو سوبیانتو، وزیر دفاع اندونزی، برای مهار ناآرامی‌های مرگبار در پاپوا اقدام می‌کند.",
-      "‏این ناآرامی‌ها می‌توانند ثبات داخلی و روابط منطقه‌ای اندونزی را به خطر اندازند.",
-      "‏پاپوا، سرزمین غنی از معادن، سال‌ها تحت فشار گروه‌های جدایی‌طلب بوده است."
-    ],
-    "body_fa": "‏وزیر دفاع اندونزی، پراوبو سوبیانتو، اعلام کرد که دولت برای مهار ناآرامی‌های خونین در استان پاپوا اقدامات فوری انجام می‌دهد. این ناآرامی‌ها که توسط گروه‌های جدایی‌طلب بومی و نیروهای امنیتی ملی ادامه دارد، منجر به کشته و زخمی شدن تعداد زیادی از مردم شده است. پاپوا به دلیل منابع معدنی غنی و موقعیت جغرافیایی استراتژیک، همواره مورد توجه دولت اندونزی و سرمایه‌گذاران خارجی بوده است. افزایش خشونت می‌تواند به تضعیف ثبات سیاسی داخلی و ایجاد تنش‌های منطقه‌ای منجر شود، به‌ویژه در روابط اندونزی با همسایگان و بازیگران بین‌المللی. دولت اندونزی قصد دارد با ترکیب دیپلماسی و عملیات نظامی، ریشه‌های این درگیری را مهار کند و از گسترش آن جلوگیری نماید.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "ناآرامی داخلی",
-    "tag": "Papua",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796313600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "174ee5cd38",
-    "title_fa": "‏گروه‌های هواپیمایی از کنگره خواستند از تعطیلی سوم دولت جلوگیری",
-    "title_en": "Aviation groups call lawmakers to avoid third partial government shutdown",
-    "summary": [
-      "‏گروه‌های هواپیمایی آمریکا از کنگره خواستند تا از تعطیلی سوم جزئی دولت جلوگیری شود",
-      "‏آنها می‌گویند تعطیلی می‌تواند پروازها، هزینه‌های شرکت‌ها و اقتصاد سفر را به شدت آسیب برساند",
-      "‏این فشارها در حالی است که مذاکرات بودجه هنوز به توافق نرسیده"
-    ],
-    "body_fa": "‏گروه‌های هواپیمایی آمریکا، از جمله انجمن هواپیمایی ایالات متحده (Airlines for America) و اتحادیه‌های کارگری، روز پنجشنبه از کنگره خواستند تا از وقوع تعطیلی سوم جزئی دولت جلوگیری کنند. آنها هشدار دادند که تعطیلی می‌تواند پروازهای داخلی و بین‌المللی را مختل کرده، خدمات کنترل ترافیک هوایی و امنیت فرودگاه‌ها را متوقف سازد. علاوه بر این، بسته شدن نهادهای دولتی می‌تواند به شرکت‌های هواپیمایی خساراتی بالغ بر چند میلیارد دلار وارد کند و بلیط‌های مسافران را تحت فشار قرار دهد. گروه‌ها تأکید کردند مذاکرات بودجه هنوز به توافق نرسیده و زمان برای یافتن راه‌حل محدود است. آنها از قانونگذاران می‌خواهند تا یک قانون موقت یا توافق مالی سریع اتخاذ کنند تا عملیات هواپیمایی بدون وقفه ادامه یابد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "حمل و نقل هوایی",
-    "tag": "shutdown",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/aviation-groups-call-lawmakers-avoid-third-partial-government-shutdown-2026-12-03/",
-    "clean_url": "https://www.reuters.com/world/aviation-groups-call-lawmakers-avoid-third-partial-government-shutdown-2026-12-03",
-    "image": "https://s.yimg.com/bo/8e48a005-84a0-52f7-98c8-f00a25b4a121_1796310635569.jpg",
-    "timestamp": 1796310411.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "223519d6b4",
-    "title_fa": "‏متا Muse Charm را به‌قیمت ۲۹۹ دلار عرضه کرد",
-    "title_en": "Meta starts selling $299 Muse Charm AI device",
-    "summary": [
-      "‏متا روز پنج‌شنبه دستگاه جیب‌پیکری Muse Charm را به قیمت ۲۹۹ دلار به فروش گذاشت.",
-      "‏این دستگاه برای دسترسی سریع به هوش مصنوعی Muse طراحی شده و می‌تواند تعامل صوتی و متنی را در هر مکان فراهم کند.",
-      "‏قیمت‌گذاری در حدود ۳۰۰ دلار نشان‌دهنده هدف متا برای ورود به بازار دستگاه‌های هوش مصنوعی مصرفی است."
-    ],
-    "body_fa": "‏متا پلتفرمز روز پنج‌شنبه اعلام کرد که دستگاه جیب‌پیکری Muse Charm را به قیمت ۲۹۹ دلار به فروش می‌رساند. Muse Charm یک دستگاه کوچک است که به کاربران امکان می‌دهد با هوش مصنوعی Muse به‌صورت صوتی یا متنی در هر زمان و مکانی تعامل داشته باشند. این محصول بخشی از استراتژی مارک زاکربرگ برای گسترش خدمات هوش مصنوعی شرکت و ورود به بازار سخت‌افزارهای مصرفی است. قیمت ۲۹۹ دلار، که نزدیک به ۳۰۰ دلار است، نشان می‌دهد متا می‌خواهد این فناوری را برای مصرف‌کنندگان عادی قابل دسترس کند. انتظار می‌رود Muse Charm رقابت شدیدی با دستگاه‌های مشابه مانند Amazon Astro یا Google Nest داشته باشد و می‌تواند نقش مهمی در پذیرش گسترده‌تر هوش مصنوعی داشته باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "دستگاه هوش مصنوعی",
-    "tag": "Muse",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
-    "clean_url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03",
-    "image": "https://s.yimg.com/bo/b0feb05f-09a4-5824-819e-603cced7d9b3_1796311197177.jpg",
-    "timestamp": 1796310411.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0093cbdb3e",
-    "title_fa": "‏Core & Main برای ۲٫۰۵ میلیارد دلار هارینگتون را خریداری کرد",
-    "title_en": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
-    "summary": [
-      "‏Core & Main اعلام کرد هارینگتون پروسس سولوشنز را به قیمت ۲٫۰۵ میلیارد دلار خریداری می‌کند",
-      "‏این خرید توانمندی‌های شرکت در زیرساخت‌های آب و فاضلاب را گسترش می‌دهد",
-      "‏معامله می‌تواند حضور Core & Main را در بازارهای صنعتی تقویت کند"
-    ],
-    "body_fa": "‏Core & Main شرکت آمریکایی خدمات زیرساخت‌های آب است که برای گسترش دامنه فعالیت‌های خود به‌دنبال خرید Harrington Process Solutions می‌رود. Harrington Process Solutions ارائه‌دهنده راه‌حل‌های پردازش صنعتی و آب است و این معامله با ارزش ۲٫۰۵ میلیارد دلار انجام می‌شود. هدف اصلی این ادغام تقویت توانمندی‌های Core & Main در پوشش زیرساخت‌های داخل ساختمان‌ها و صنایع مختلف است. ترکیب دو شرکت می‌تواند به ارائه خدمات یکپارچه و مقیاس‌پذیر به مشتریان منجر شود و انتظار می‌رود در سال مالی آینده تأثیر مثبت بر درآمد داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "خرید",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c",
-    "clean_url": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c",
-    "image": "https://s.yimg.com/bo/9cec53cb-5c8a-55b8-b9b4-ffb7719710e0_1796309221631.jpg",
-    "timestamp": 1796303211.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "36e2d88e75",
-    "title_fa": "‏سیتی‌گروپ پیش‌بینی می‌کند S&P 500 تا 2027 به 8,300 برسد",
-    "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
-    "summary": [
-      "‏سیتی‌گروپ هدف 8,300 نقطه برای شاخص S&P 500 تا پایان 2027 اعلام کرد",
-      "‏این پیش‌بینی نشان‌دهنده انتظارات رشد اقتصادی و سودآوری شرکت‌هاست و می‌تواند تصمیمات سرمایه‌گذاران را تحت تأثیر قرار دهد",
-      "‏پیش‌بینی بر پایه تحلیل‌های درآمدی و نرخ بهره است"
-    ],
-    "body_fa": "‏سیتی‌گروپ در گزارشی جدید هدفی برابر با 8,300 نقطه برای شاخص S&P 500 تا پایان سال 2027 تعیین کرد. این عدد نسبت به سطح فعلی که حدود 4,500 است، افزایش قابل توجهی است. بانک بر این باور است که رشد سودآوری شرکت‌های بزرگ، بهبود شرایط اقتصادی آمریکا و سیاست‌های پولی مناسب می‌توانند این رشد را پشتیبانی کنند. تحلیل‌گران سیتی‌گروپ همچنین به کاهش نرخ بهره و افزایش سرمایه‌گذاری‌های فناوری به عنوان عوامل کلیدی اشاره کردند. این پیش‌بینی می‌تواند جریان سرمایه‌گذاری‌های بین‌المللی را به سمت بازار سهام آمریکا جذب کند و بر استراتژی‌های پرتفوی سرمایه‌گذاران تأثیر بگذارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "شاخص S&P 500",
-    "tag": "S&P 500",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/citigroup-sees-sp-500-index-hitting-8300-by-end-2027-2026-12-03/",
-    "clean_url": "https://www.reuters.com/business/citigroup-sees-sp-500-index-hitting-8300-by-end-2027-2026-12-03",
-    "image": "https://s.yimg.com/bo/834bb475-a687-5521-b9ef-80f02bd959b1_1795414635678.jpg",
-    "timestamp": 1796298248.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f3146012dc",
-    "title_fa": "‏فدرال‌رزرو هفته آینده نرخ بهره را افزایش می‌دهد",
-    "title_en": "A Fed Rate Hike Is Widely Expected Next Week, Another One In Early 2027 is Also Likely Now, Poll Shows.",
-    "summary": [
-      "‏پول‌سازان آمریکا هفته آینده افزایش نرخ بهره فدرال‌رزرو را پیش‌بینی می‌کنند.",
-      "‏این تصمیم به دلیل تورم پایدار و خطر ادامه هزینه‌های بالای وام برای خانوارها و شرکت‌هاست.",
-      "‏نظرسنجی نشان می‌دهد احتمال افزایش دیگر نرخ بهره در اوایل 2027 نیز بالا است."
-    ],
-    "body_fa": "‏یک نظرسنجی جدید نشان می‌دهد که اقتصاددانان انتظار دارند فدرال‌رزرو در هفته آینده نرخ بهره را افزایش دهد. این پیش‌بینی به دلیل فشارهای مداوم تورمی است که می‌تواند هزینه‌های وام برای خانوارها و شرکت‌های آمریکایی را تا سال 2027 بالا نگه دارد. علاوه بر این، نتایج نظرسنجی احتمال یک افزایش دیگر در اوایل سال 2027 را نیز پیش‌بینی می‌کند. اگر این تصمیمات اجرایی شوند، می‌توانند تأثیر قابل‌توجهی بر بازارهای مالی جهانی، نرخ ارزها و قیمت طلا داشته باشند. سرمایه‌گذاران به‌خصوص در بازارهای سهام و اوراق قرضه ممکن است به‌سرعت واکنش نشان دهند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ بهره فدرال‌رزرو",
-    "tag": "فدرال‌رزرو",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "International Business Times",
-    "url": "https://www.msn.com/en-us/news/other/a-fed-rate-hike-is-widely-expected-next-week-another-one-in-early-2027-is-also-likely-now-poll-shows/ar-AA2iMBa0",
-    "clean_url": "https://www.msn.com/en-us/news/other/a-fed-rate-hike-is-widely-expected-next-week-another-one-in-early-2027-is-also-likely-now-poll-shows/ar-AA2iMBa0",
-    "image": "https://s.yimg.com/lo/mysterio/api/0aa913ea9f3083cde9c9d45f616030e83c2f30bfc174808e33869f18631e25a0/lightyear_networkapi/resizefit_w1200;quality_80;format_webp/https://media.zenfs.com/en/international_business_times_990/cb425205e912e0b775171d01725baad7.jpg",
-    "timestamp": 1796297282.0,
     "sent_to_telegram": true
   }
 ]
