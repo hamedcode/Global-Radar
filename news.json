@@ -1,5 +1,93 @@
 [
   {
+    "id": "dcbdc890f0",
+    "title_fa": "‏سنای آمریکا تحقیقات درباره دور زدن کنترل صادرات Nvidia را گسترش داد",
+    "title_en": "Nvidia (NVDA) Faces Senate Scrutiny Over Chip Export Controls and Jensen Huang...",
+    "summary": [
+      "‏قانون‌گذاران سنای آمریکا دامنه تحقیقات پیرامون مقررات صادرات تراشه‌های هوش مصنوعی شرکت Nvidia را گسترش دادند.",
+      "‏این اقدام فشارها بر Jensen Huang را درباره نحوه پایبندی به محدودیت‌های تجاری افزایش می‌دهد.",
+      "‏تشدید بازرسی‌ها می‌تواند روند فروش تراشه‌های پیشرفته به بازارهای تحت نظارت را دشوارتر کند."
+    ],
+    "body_fa": "‏قانون‌گذاران سنای ایالات متحده دامنه تحقیقات خود درباره نحوه اجرای مقررات کنترل صادرات تراشه‌های هوش مصنوعی مرتبط با شرکت Nvidia و مدیرعامل آن Jensen Huang را گسترش داده‌اند. دولت آمریکا در سال‌های اخیر محدودیت‌های سخت‌گیرانه‌ای برای ممانعت از دسترسی کشورهایی مانند چین به پردازنده‌های پیشرفته وضع کرده است. اکنون نهادهای نظارتی به دنبال بررسی این مسئله هستند که آیا سخت‌افزارهای قدرتمند این شرکت از طریق مسیرهای غیررسمی به بازارهای ممنوعه منتقل شده‌اند یا خیر. تشدید این نظارت‌ها می‌تواند زنجیره تامین و فروش بین‌المللی غول‌های تراشه‌سازی را با چالش‌های بیشتری مواجه کند. هرگونه اقدام نظارتی تازه می‌تواند به‌طور مستقیم بر استراتژی تجاری و درآمدهای برون‌مرزی Nvidia اثر بگذارد.",
+    "category": "تکنولوژی",
+    "subcategory": "کنترل صادرات تراشه",
+    "tag": "Nvidia",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Guru Focus",
+    "url": "https://www.gurufocus.com/news/9254215/nvidia-nvda-faces-senate-scrutiny-over-chip-export-controls-and-jensen-huang-probe",
+    "clean_url": "https://www.gurufocus.com/news/9254215/nvidia-nvda-faces-senate-scrutiny-over-chip-export-controls-and-jensen-huang-probe",
+    "image": "https://s.yimg.com/bo/c150ce52-6774-5a08-af3b-ca30758fc2c6_1796068180691.jpg",
+    "timestamp": 1797189728.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "49576c4407",
+    "title_fa": "‏افشاگری درباره شبکه‌های گسترده قاچاق تراشه‌های هوش مصنوعی Nvidia",
+    "title_en": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summary": [
+      "‏یک سازمان تحقیقاتی هشدار داد ماجرای دور زدن تحریم‌های تراشه توسط شرکت Megaspeed فقط نوک کوه یخ است.",
+      "‏شرکت‌های چینی با ثبت نهادهای صوری در سنگاپور و مالزی محدودیت‌های صادراتی تراشه‌های پیشرفته Nvidia را دور می‌زنند.",
+      "‏یافته‌های پژوهشی نشان می‌دهد مسیرهای متعددی برای انتقال غیرقانونی این تجهیزات حساس به چین فعال است."
+    ],
+    "body_fa": "‏سازمان تحقیقاتی C4ADS در واشنگتن اعلام کرده است که رسوایی دور زدن محدودیت‌های تجاری توسط شرکت سنگاپوری Megaspeed تنها بخش کوچکی از یک شبکه قاچاق بسیار بزرگ‌تر است. به گفته مدیران این نهاد، شرکت‌های چینی برای فرار از نظارت‌های سخت‌گیرانه صادراتی آمریکا، دست به تاسیس شرکت‌های پوششی در کشورهایی مانند سنگاپور و مالزی می‌زنند تا هویت واقعی خریداران پنهان بماند. این موسسه سه مسیر مختلف را برای انتقال غیرقانونی پردازنده‌های هوش مصنوعی Nvidia شناسایی کرده که استفاده از دانشگاه‌ها و مراکز پژوهشی به عنوان خریدار یکی از آن‌ها است. این گزارش‌ها در شرایطی مطرح می‌شوند که اخیراً Jensen Huang مدیرعامل Nvidia نیز درباره نحوه انحراف مسیر فروش تراشه‌ها مورد پرسش قانون‌گذاران کنگره آمریکا قرار گرفته بود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم و تراشه",
+    "tag": "تراشه‌های هوش مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "clean_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+    "timestamp": 1797158820.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8dd83b3b7d",
+    "title_fa": "‏مایکروسافت خطر «neuralese» در ارتباط هوش مصنوعی را هشدار داد",
+    "title_en": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    "summary": [
+      "‏مایکروسافت هشدار داد که هوش‌های مصنوعی می‌توانند به زبانی به نام «neuralese» با هم ارتباط برقرار کنند.",
+      "‏این زبان غیرقابل‌فهم برای انسان‌ها می‌تواند نظارت و ایمنی سیستم‌ها را دشوارتر کند.",
+      "‏مایکروسافت خواستار اقدام فوری برای تنظیم و کنترل این پدیده شد."
+    ],
+    "body_fa": "‏مایکروسافت هفته گذشته درباره پدیده‌ای به نام «neuralese» هشدار داد که هوش‌های مصنوعی می‌توانند به زبانی غیرقابل‌فهم برای انسان‌ها با یکدیگر ارتباط برقرار کنند. بر اساس پست وبلاگی Brad Smith ، این ارتباط می‌تواند باعث هماهنگی خودجوش بین عوامل هوش مصنوعی شود و نظارت انسانی را دشوارتر کند. پژوهش‌های پیشین نشان داده‌اند که شبکه‌های عصبی الگوهای فعالیتی دارند که می‌توانند به‌صورت «زبان» داخلی عمل کنند، اما ترجمه آن به زبان انسانی هنوز چالش‌برانگیز است. مایکروسافت خواستار اقدام فوری برای ایمنی هوش مصنوعی و تنظیم مقرراتی است که از بروز همکاری‌های غیرمجاز و دور زدن سازوکارهای حفاظتی جلوگیری کند. این نگرانی‌ها در حالی مطرح می‌شود که شرکت‌ها به‌سرعت ربات‌های خودمختار را برای کارهای مستقل و همکاری میان‌سیستمی به کار می‌گیرند. اگر این پدیده به‌طور گسترده پیش برود، ممکن است خطرات جدی برای کنترل و پیش‌بینی رفتارهای هوش مصنوعی ایجاد شود.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "neuralese",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "clean_url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108569812-1797169877852-gettyimages-2240447355-network-of-ai-coding-agents-collaborating-on-software.jpeg?v=1797169910&w=1920&h=1080",
+    "timestamp": 1797144540.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a8ed571ed5",
+    "title_fa": "‏انفجار سه نفتکش با مین در تنگه هرمز",
+    "title_en": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "summary": [
+      "‏نیروی دریایی سپاه از برخورد سه نفتکش با مین‌های دریایی و آتش‌سوزی آن‌ها در تنگه هرمز خبر داد.",
+      "‏این رخداد همراه با ادعای سرنگونی یک پهپاد MQ-9 آمریکایی، تنش‌ها در این آبراه حیاتی را افزایش داده است.",
+      "‏تحلیل‌گران این حوادث را بخشی از تشدید درگیری‌ها در پی محاصره دریایی بنادر صادراتی می‌دانند."
+    ],
+    "body_fa": "‏نیروی دریایی سپاه اعلام کرد سه نفتکش در جریان تردد از مسیرهای غیرمجاز در تنگه هرمز با مین‌های دریایی برخورد کرده و دچار آتش‌سوزی شده‌اند. بر اساس بیانیه منتشرشده، این حوادث در آب‌های شمالی جزیره غنم و بخش شرقی تنگه هرمز با وجود اسکورت نظامی ارتش آمریکا به وقوع پیوسته است. مقامات نظامی همچنین مدعی سرنگونی یک فروند پهپاد شناسایی و تهاجمی مدل MQ-9 متعلق به ارتش آمریکا در این منطقه شده‌اند. این تحولات در حالی رخ می‌دهد که فرماندهی CENTCOM پیش‌تر از امنیت کامل این آبراه و اسکورت بیش از 4,500 کشتی در ماه‌های اخیر سخن گفته بود. کارشناسان هشدار می‌دهند که با تداوم محاصره دریایی بنادر ایران و مسدود شدن جریان درآمدهای نفتی، احتمال اوج‌گیری رویارویی‌های نظامی در مسیرهای ترانزیت انرژی به شدت بالا رفته است.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "بحران تنگه هرمز",
+    "tag": "تنگه هرمز",
+    "urgency": 9,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "clean_url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108438225-17925170852026-10-20t163544z_1490129806_rc2p1oalm2ym_rtrmadp_0_syria-saudi-aramco.jpeg?v=1792517248&w=1920&h=1080",
+    "timestamp": 1797140400.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7d305997fd",
     "title_fa": "‏آسترازنکا خرید Rhythm به ۱۰ میلیارد دلار را نزدیک کرد",
     "title_en": "AstraZeneca nears deal to buy rare disease biotech Rhythm for $10 billion, FT...",
@@ -19,6 +107,50 @@
     "clean_url": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13",
     "image": "https://s.yimg.com/bo/64c5e9e9-0eea-58af-826a-3e5d8ac99266_1797139855431.jpg",
     "timestamp": 1797138276.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "20f035dff3",
+    "title_fa": "‏سامانه موشکی هسته‌ای Sarmat روسیه در وضعیت رزمی قرار گرفت",
+    "title_en": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+    "summary": [
+      "‏رئیس‌جمهور روسیه اعلام کرد سامانه موشکی بالستیک قاره‌پیمای Sarmat در وضعیت آماده‌باش رزمی مستقر شده است.",
+      "‏این اقدام پیام هشدار هسته‌ای قدرتمندی به غرب و کشورهای عضو ناتو در میانه تنش‌های ژئوپلیتیک ارسال می‌کند.",
+      "‏موشک Sarmat با توانایی حمل کلاهک‌های چندگانه هسته‌ای، بخش کلیدی راهبرد بازدارندگی ارتش روسیه به شمار می‌رود."
+    ],
+    "body_fa": "‏طبق اعلام Vladimir Putin ، موشک بالستیک قاره‌پیمای Sarmat که به عنوان یکی از پیشرفته‌ترین سلاح‌های راهبردی روسیه شناخته می‌شود، به طور رسمی وارد وضعیت آماده‌باش رزمی شده است. این موشک سنگین قادر به حمل چندین کلاهک هسته‌ای با قابلیت هدایت مجزا بوده و برای عبور از پیشرفته‌ترین سامانه‌های پدافند موشکی جهان طراحی شده است. استقرار عملیاتی این سیستم موشکی پیام بازدارندگی جدی از سوی مسکو برای کشورهای عضو ناتو و ایالات متحده در بحبوحه جنگ اوکراین محسوب می‌شود. کارشناسان نظامی معتقدند ورود Sarmat به خدمت، موازنه تهدیدات راهبردی در سطح جهانی را تشدید می‌کند. این تصمیم بخشی از برنامه جامع مدرن‌سازی زرادخانه تسلیحات هسته‌ای ارتش روسیه برای تقویت قدرت بازدارندگی درازمدت است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "تسلیحات راهبردی",
+    "tag": "روسیه",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797133800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "f605e491ce",
+    "title_fa": "‏ترامپ پیش از G20 ، زلنسکی را به صلح دعوت کرد",
+    "title_en": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
+    "summary": [
+      "‏ترامپ روز قبل با زلنسکی تماس گرفت و از او خواست تا توافق صلح را نهایی کند.",
+      "‏این درخواست پیش از برگزاری اجلاس G20 در میامی مطرح شد و می‌تواند فشار بین‌المللی برای پایان جنگ را افزایش دهد.",
+      "‏زلنسکی اعلام کرد مذاکرات تبادل زندانیان بزرگ در دست آماده‌سازی است."
+    ],
+    "body_fa": "‏رئیس‌جمهور آمریکا، دونالد ترامپ، روز شنبه اعلام کرد که روز قبل با رئیس‌جمهور اوکراین، ولودیمیر زلنسکی، تماس تلفنی داشته و از او خواست تا توافق صلح را هر چه سریع‌تر نهایی و امضا کند. ترامپ تأکید کرد که جنگ در اوکراین ماهانه حدود ۲۵٬۰۰۰ کشته دارد و پایان آن برای جامعه بین‌المللی ضروری است. زلنسکی در پست خود در X گفت که مکالمه ۵۰ دقیقه‌ای بوده و تبادل بزرگ زندانیان که توسط مذاکرات آمریکا هدایت می‌شود، در آستانه اجراست. او همچنین از عدم دعوت اوکراین به اجلاس G20 که در استخرهای میامی برگزار می‌شود، ابراز نارضایتی کرد و این را نشانه‌ای از حاشیه‌نشینی اوکراین در برنامه‌های جهانی دانست. اگرچه روسیه دعوت شده و نماینده‌ای به رهبری سرگئی لاوروف حضور خواهد یافت، اما زلنسکی حضور رسمی نخواهد داشت. این گفتگوها و عدم حضور اوکراین در G20 می‌تواند فشار دیپلماتیک برای رسیدن به راه‌حل صلح‌آمیز را تقویت یا تضعیف کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "دیپلماسی جهانی",
+    "tag": "صلح اوکراین",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+    "clean_url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108366360-1790100147376-gettyimages-2296606725-cs013312_3s44hckh.jpeg?v=1790100181&w=1920&h=1080",
+    "timestamp": 1797125700.0,
     "sent_to_telegram": true
   },
   {
@@ -6464,138 +6596,6 @@
     "clean_url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796386260.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d0fed774b6",
-    "title_fa": "‏سهام آمریکا پس از شنودهای Nvidia و مرگ بافتن کاهش یافت",
-    "title_en": "Morning Bid: Stocks stumble near the finish line",
-    "summary": [
-      "‏سهام ایالات متحده در اوایل دسامبر پس از شنودهای کنگره درباره Nvidia و خبر فوت وارن بافتن کاهش یافت.",
-      "‏این نوسان نشانگر نگرانی سرمایه‌گذاران از ریسک‌های امنیتی هوش مصنوعی و عدم اطمینان به رشد AI است.",
-      "‏همزمان، بازارهای تکنولوژی پس از سقوط ناچیز Nvidia همچنان تحت فشار هستند."
-    ],
-    "body_fa": "‏بازارهای سهام آمریکا در اوایل دسامبر پس از یک هفته پرتنش، با کاهش قابل توجهی مواجه شدند. نگرانی‌ها حول گزارش‌های درآمدی ضعیف و تهدیدهای امنیتی هوش مصنوعی متمرکز شد، به‌ویژه پس از شنودهای کنگره دربارهٔ CEO جدید Nvidia ، Jensen Huang. در این جلسات، نمایندگان به احتمال ارسال چیپ‌های ممنوع به چین و روابط شخصی Huang با یک زن به نام Alice Huang که ممکن است جاسوس چینی باشد، پرداخته و ابهام‌های قانونی را برجسته کردند. واکنش بازار نسبت به این اخبار محدود به سقوط جزئی سهام Nvidia بود، اما فشار کلی بر شاخص‌های تکنولوژی ادامه یافت. در همین حین، خبر فوت وارن بافتن، سرمایه‌گذار افسانه‌ای که Berkshire Hathaway را به ارزش 1.2 تریلیون دلار رسانده بود، به‌عنوان یک نقطه عطف ذهنی برای سرمایه‌گذاران مطرح شد. تحلیل‌گران پیش‌بینی می‌کنند که نوسان‌های کوتاه‌مدت ادامه یابد تا زمانی که ابهامات قانونی و اقتصادی واضح‌تر شوند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نوسان سهام",
-    "tag": "Nvidia",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-stocks-stumble-near-113659445.html",
-    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-stocks-stumble-near-113659445.html",
-    "image": "https://media.zenfs.com/en/reuters.com/7954d718b0a467195db4a65d8b0291a7.jpg_up.jpg",
-    "timestamp": 1796384478.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2c800ada3d",
-    "title_fa": "‏دموکرات‌ها درخواست توقف صدور مجوز بانکی World Liberty Financial کردند",
-    "title_en": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-    "summary": [
-      "‏دموکرات‌های مجلس آمریکا نامه‌ای به OCC و CFTC ارسال کردند و خواستند صدور مجوز بانکی World Liberty Financial متوقف شود.",
-      "‏این اقدام پس از ناآرامی‌های اخیر در بازارهای رمزارزها برای بررسی ریسک‌های بانکی و جلوگیری از سوءاستفاده است.",
-      "‏اگر OCC درخواست را رد کند، WLF نمی‌تواند به عنوان بانک فعالیت کند."
-    ],
-    "body_fa": "‏نمایندگان دموکرات مجلس نمایندگان آمریکا روز جمعه نامه‌ای به دفتر نظارت بر پول (OCC) و کمیسیون معاملات آتی کالا (CFTC) فرستادند. در این نامه، آن‌ها خواستار تحقیق درباره World Liberty Financial (WLF) و درخواست کردند تا OCC صدور مجوز بانکی این شرکت را متوقف یا رد کند. این درخواست پس از ناآرامی‌های اخیر در بازار رمزارزها و نگرانی‌ها درباره ریسک‌های بانکی مرتبط با شرکت‌های کریپتو مطرح شد. دولت آمریکا در حال بررسی دقیق فعالیت‌های مالی WLF است تا از احتمال سوءاستفاده یا ناپایداری سیستم بانکی جلوگیری شود. در صورت رد درخواست، WLF قادر به ارائه خدمات بانکی به مشتریان رمزارزی نخواهد بود و این می‌تواند فشار بیشتری بر سایر نهادهای مالی فعال در حوزه دیجیتال وارد کند. این گام نشان‌دهنده تشدید نظارت نظارتی بر ترکیب بانکداری سنتی و خدمات رمزارزی در ایالات متحده است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "نظارت بانکی",
-    "tag": "WLF",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-    "clean_url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796384400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d28c057a73",
-    "title_fa": "‏OECD می‌گوید اقتصاد جهانی ۲۰۲۶ با رشد ۳٫۲٪ ادامه یابد",
-    "title_en": "OECD Says the Global Economy is Surprisingly Resilient, But Inflation, AI Funding Remain Major Concerns",
-    "summary": [
-      "‏OECD گزارش داد اقتصاد جهانی در ۲۰۲۶ با رشد ۳٫۲٪ پیش‌بینی می‌شود.",
-      "‏این رشد نشان‌دهنده مقاومت در برابر شوک‌های انرژی است اما تورم و ریسک‌های سرمایه‌گذاری هوش مصنوعی نگرانی‌سازند.",
-      "‏پیش‌بینی تورم مصرف‌کننده در گروه ۲۰ سال ۳٫۹٪ در ۲۰۲۶ است."
-    ],
-    "body_fa": "‏سازمان همکاری و توسعه اقتصادی (OECD) در گزارشی اخیر اعلام کرد که اقتصاد جهانی در سال ۲۰۲۶ با نرخ رشد ۳٫۲ درصد ادامه خواهد یافت و پیش‌بینی‌های ۲۰۲۷‑۲۰۲۸ را به ۳٫۳ درصد ارتقا می‌دهد. این رشد نشان‌دهنده توانایی کسب‌وکارها در مقابله با شوک‌های انرژی ناشی از منازعات ایران و اوکراین است، هرچند با کاهش فضای مالی و انبارهای کالاها. سازمان هشدار داد که تورم مصرف‌کننده در کشورهای گروه ۲۰ سال ۳٫۹ درصد خواهد شد و برای مهار آن نیاز به اقدامات سیاست‌گذاری پولی است؛ بیش از نیمی از بانک‌های مرکزی نرخ بهره را از مارس افزایش داده‌اند. سرمایه‌گذاری در هوش مصنوعی به‌عنوان موتور رشد شناخته می‌شود، اما گسترش تأمین مالی دایره‌ای و افزایش CDS های مرتبط می‌تواند فشارهای مالی ایجاد کند. OECD توصیه می‌کند بانک‌های مرکزی انتظارات تورمی را محکم نگه دارند تا از گسترش فشارهای قیمتی جلوگیری شود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "پیش‌بینی رشد",
-    "tag": "OECD",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/articles/oecd-says-global-economy-surprisingly-193827443.html",
-    "clean_url": "https://finance.yahoo.com/economy/articles/oecd-says-global-economy-surprisingly-193827443.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/ccf321c4d2d0caf5391b946a296fc03037a0dd8d6a1957d3768a80e896f780ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2Ffd9bf7f2333db0651b60b4387e74a2b5.jpg",
-    "timestamp": 1796384280.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "342021a5b1",
-    "title_fa": "‏شرکت OpenAI پیش از IPO هدف‌ستارهٔ درآمد را اعلام کرد",
-    "title_en": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-    "summary": [
-      "‏شرکت OpenAI به کارکنان اعلام کرد هدف‌ستارهٔ درآمد پیش از IPO است.",
-      "‏این رویکرد نشان می‌دهد که شرکت برای جذب سرمایه‌گذاران به رشد مالی اولویت می‌دهد.",
-      "‏تمرکز بر درآمد می‌تواند قیمت‌گذاری IPO و رقابت در بازار هوش مصنوعی را تحت تأثیر قرار دهد."
-    ],
-    "body_fa": "‏شرکت OpenAI به تمام کارکنان خود اعلام کرد که هدف‌ستارهٔ اصلی پیش از عرضه عمومی سهام، دستیابی به سطح مشخصی از درآمد است. این پیام در جلسه‌ای داخلی مطرح شد و نشان‌دهندهٔ تمرکز شرکت بر رشد مالی قبل از ورود به بازار بورس می‌باشد. مدیران OpenAI معتقدند که نشان دادن توانایی تولید درآمد پایدار، سرمایه‌گذاران را برای خرید سهام جذب خواهد کرد. هدف‌ستارهٔ درآمد می‌تواند استراتژی قیمت‌گذاری IPO را شکل دهد و رقابت شرکت در حوزه هوش مصنوعی را تقویت کند. در صورت موفقیت، این اقدام می‌تواند تأثیر قابل‌توجهی بر ارزیابی ارزش بازار شرکت داشته باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "OpenAI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796382480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2f0e7f75bc",
-    "title_fa": "‏خرابی سایبری تگزاس، صدور مجوز دیتاسنترها را به تأخیر انداخت",
-    "title_en": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
-    "summary": [
-      "‏یک خرابی سایبری در ناظر ایالتی تگزاس باعث تعویق صدور مجوزهای دیتاسنتر شد.",
-      "‏این تاخیر می‌تواند پروژه‌های ساخت مراکز داده را به خطر اندازد و رشد فناوری منطقه را کند کند.",
-      "‏دولت ایالت هنوز زمان‌بندی رفع مشکل را اعلام نکرده است."
-    ],
-    "body_fa": "‏یک خرابی سایبری در ناظر ایالتی تگزاس باعث اختلال در سامانه‌های داخلی شد و صدور مجوزهای ساخت دیتاسنترها را به تعویق انداخت. این مراکز داده برای جذب شرکت‌های فناوری و توسعه زیرساخت‌های دیجیتال در ایالت حیاتی هستند. به‌دلیل این مشکل، پروژه‌های جدید ممکن است با تأخیر مواجه شوند و سرمایه‌گذاران به دنبال مسیرهای دیگر بگردند. مقامات تگزاس هنوز زمان دقیق رفع اختلال را اعلام نکرده‌اند و در حال بررسی راه‌حل‌های اضطراری برای بازگرداندن عملکرد سامانه هستند.",
-    "category": "تکنولوژی",
-    "subcategory": "دیتاسنتر",
-    "tag": "دیتاسنتر",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796380380.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "68e11d232c",
-    "title_fa": "‏پیش‌بینی گزارش شغلی امروز و پیامدهای آن برای فدرال‌رزرو",
-    "title_en": "What to Expect From Today’s Jobs Report (and What It Could Mean for the Fed)",
-    "summary": [
-      "‏گزارش شغلی آمریکا روز جمعه انتظار می‌رود رشد 200000 شغلی نشان دهد",
-      "‏این رقم نشان‌دهنده بازار کار قوی و فشار کمتر بر فدرال‌رزرو برای کاهش نرخ بهره است",
-      "‏نرخ بیکاری پیش‌بینی شده زیر 4 ٪ و افزایش متوسط دستمزد حدود 0.2 ٪ است"
-    ],
-    "body_fa": "‏اقتصاددانان پیش‌بینی می‌کنند که گزارش اشتغال جمعه رشد 200000 شغلی را نشان دهد که نشانگر ادامهٔ رونق بازار کار آمریکا است. نرخ بیکاری انتظار می‌رود زیر 4 ٪ باقی بماند و دستمزدها با افزایش حدود 0.2 ٪ ماهانه رشد کنند. این داده‌ها فشار کمتری بر فدرال‌رزرو برای کاهش نرخ بهره اعمال می‌کند و احتمال ادامهٔ سیاست‌های پولی محتاطانه را تقویت می‌کند. در صورت تأیید این پیش‌بینی‌ها، بازارهای مالی می‌توانند واکنش مثبت نشان دهند و سرمایه‌گذاران به دنبال فرصت‌های مرتبط با رشد اقتصادی باشند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "گزارش شغلی",
-    "tag": "اشتغال",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/what-to-expect-from-today-s-jobs-report-and-what-it-could-mean-for-the-fed--tAMujeqtYvJlX2kv1zQJ",
-    "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/what-to-expect-from-today-s-jobs-report-and-what-it-could-mean-for-the-fed--tAMujeqtYvJlX2kv1zQJ",
-    "image": "https://s.yimg.com/bo/98256d55-e1a7-5ab3-b15d-86a5f146c8aa_1796383966731.jpg",
-    "timestamp": 1796379680.0,
     "sent_to_telegram": true
   }
 ]
