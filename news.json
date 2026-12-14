@@ -1,5 +1,49 @@
 [
   {
+    "id": "3f75202fb6",
+    "title_fa": "‏بیکر هیوز کسب‌وکار فشار زیرآبی را 3.5 میلیارد دلار می‌فروشد",
+    "title_en": "Baker Hughes to sell pressure systems business to Expro in $3.5 billion deal",
+    "summary": [
+      "‏بیکر هیوز تصمیم به فروش بخش فشار زیرآبی خود به اکسپرو به‌قیمت 3.5 میلیارد دلار گرفت.",
+      "‏این معامله می‌تواند ترکیب بازار تجهیزات نفتی را تغییر داده و نقدینگی شرکت را تقویت کند.",
+      "‏اکسپرو قصد دارد با این خرید حضور خود در بازار فشارهای دریایی را گسترش دهد."
+    ],
+    "body_fa": "‏بیکر هیوز روز یکشنبه اعلام کرد که بخش Subsea & Surface Pressure Systems خود را به شرکت اکسپرو به‌قیمت 3.5 میلیارد دلار می‌فروشد. این بخش شامل سیستم‌های فشار برای عملیات زیرآبی و سطحی است و نقش مهمی در صنایع نفت و گاز دارد. اکسپرو با این خرید قصد دارد توانمندی‌های فنی خود را در زمینه فشارهای دریایی افزایش دهد و حضور خود را در بازار جهانی تقویت کند. بیکر هیوز با این فروش می‌خواهد تمرکز خود را بر خدمات اصلی و فناوری‌های نوین متمرکز کند و بدهی‌های خود را کاهش دهد. معامله انتظار می‌رود تا پایان ماه جاری تکمیل شود و تأثیر قابل‌توجهی بر ترکیب رقابتی در بخش تجهیزات نفتی داشته باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "ادغام و تملک",
+    "tag": "Baker Hughes",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/baker-hughes-sell-pressure-systems-business-expro-35-billion-deal-2026-12-14/",
+    "clean_url": "https://www.reuters.com/business/baker-hughes-sell-pressure-systems-business-expro-35-billion-deal-2026-12-14",
+    "image": "https://s.yimg.com/bo/867ac251-d139-56b9-a7d7-4e00bf5b1b92_1797210395073.jpg",
+    "timestamp": 1797209444.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a5cb761176",
+    "title_fa": "‏جمیسون گریر نگرانی از انتقام چین را رد کرد",
+    "title_en": "Greer waves off concern about China retaliation with export controls",
+    "summary": [
+      "‏جمیسون گریر، نماینده تجاری آمریکا، گفت چین به‌دلیل محدودیت‌های جدید صادراتی واکنشی نشان نخواهد داد.",
+      "‏این بیانیه نشان می‌دهد ایالات متحده قصد دارد کنترل‌های سخت‌گیرانه بر چیپ‌های پیشرفته هوش مصنوعی را ادامه دهد.",
+      "‏تصمیم پس از ممنوعیت‌های جدید بر مراکز داده خارجی و افزودن Megaspeed به فهرست سیاه تجاری اعلام شد."
+    ],
+    "body_fa": "‏نماینده تجاری ایالات متحده، جمیسون گریر، در مصاحبه‌ای با جاناتان کارل در برنامه «این هفته» گفت چین به‌دلیل محدودیت‌های جدید صادراتی در حوزه هوش مصنوعی واکنشی نشان نخواهد داد. او افزود که چین معمولاً به هر اقدامی که مخالف منافعش باشد، انتقام می‌گیرد، اما آمریکا برای حفظ امنیت ملی مجبور به اعمال این قوانین است. این قوانین، که در ماه گذشته توسط دولت ترامپ تصویب شد، شامل صدور مجوز برای چیپ‌های پیشرفته‌ای است که به مراکز داده خارجی در کشورهای محدود مانند چین ارسال می‌شوند. همچنین صادرات این چیپ‌ها به اندونزی، مالزی، سنگاپور، تایلند و برزیل نیز تحت مجوز قرار گرفته است. پس از رسوایی Nvidia و خروج موقت جنسن هوانگ از سمت مدیرعامل، شرکت Megaspeed که میلیاردها دلار چیپ خریداری کرده بود، به فهرست سیاه تجاری وزارت بازرگانی اضافه شد. گرچه چین ممکن است به این اقدامات واکنش نشان دهد، اما آمریکا قصد دارد با حداقل‌سازی انتقام، امنیت فناوری‌های کلیدی خود را حفظ کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "کنترل‌های صادراتی",
+    "tag": "صادرات",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Hill · via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/greer-waves-off-concern-china-214717268.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/greer-waves-off-concern-china-214717268.html",
+    "image": "https://media.zenfs.com/en/the_hill_articles_341/9b0e396c6ce2cf6c1278f4ab95c8aed8.jpg_up.jpg",
+    "timestamp": 1797196842.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "dcbdc890f0",
     "title_fa": "‏سنای آمریکا تحقیقات درباره دور زدن کنترل صادرات Nvidia را گسترش داد",
     "title_en": "Nvidia (NVDA) Faces Senate Scrutiny Over Chip Export Controls and Jensen Huang...",
@@ -19,6 +63,116 @@
     "clean_url": "https://www.gurufocus.com/news/9254215/nvidia-nvda-faces-senate-scrutiny-over-chip-export-controls-and-jensen-huang-probe",
     "image": "https://s.yimg.com/bo/c150ce52-6774-5a08-af3b-ca30758fc2c6_1796068180691.jpg",
     "timestamp": 1797189728.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a8000c5f3a",
+    "title_fa": "‏شرکت BP کسب‌وکار نفت دریای شمال را به Serica فروخت",
+    "title_en": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
+    "summary": [
+      "‏شرکت BP قرارداد فروش کسب‌وکار نفت دریای شمال خود به Serica به ارزش 3.6 میلیارد دلار را تکمیل کرد.",
+      "‏این معامله به BP اجازه می‌دهد تا تمرکز خود را بر پروژه‌های انرژی پاک و کاهش بدهی‌ها بگذارد.",
+      "‏شرکت Serica با این خرید به تقویت حضور خود در بازار نفت شمالی اروپا می‌رسد."
+    ],
+    "body_fa": "‏شرکت BP اعلام کرد که کسب‌وکار نفت دریای شمال خود را به شرکت Serica به قیمت 3.6 میلیارد دلار فروخته است. این بخش شامل میادین نفتی و گازهای موجود در آب‌های اسکاتلند و شمال انگلستان است که سالانه حدود 200000 بشکه نفت تولید می‌کند. فروش این دارایی بخشی از برنامه BP برای بازسازی پرتفوی و تمرکز بر انرژی‌های تجدیدپذیر و کاهش بدهی‌هاست. دریافت مبلغ 3.6 میلیارد دلار به شرکت کمک می‌کند تا سرمایه‌گذاری‌های خود در پروژه‌های هیدروژن و انرژی سبز را تسریع کند. برای Serica ، این خرید فرصتی است تا حضور خود را در بازار نفت شمالی اروپا تقویت کرده و تولید خود را افزایش دهد. معامله می‌تواند تأثیر متوسطی بر قیمت نفت جهانی داشته باشد، اما نشان‌دهنده روند جداسازی دارایی‌های فسیلی توسط شرکت‌های بزرگ انرژی است.",
+    "category": "انرژی و کالا",
+    "subcategory": "فروش دارایی نفت",
+    "tag": "فروش نفت",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/bp-to-sell-north-sea-oil-business-for-3-6-billion-to-serica",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-13/bp-to-sell-north-sea-oil-business-for-3-6-billion-to-serica",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797177540.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "fa53ad035e",
+    "title_fa": "‏پرونده Lisa Cook استقلال فدرال‌رزرو را به چالشی جدی کشید",
+    "title_en": "Fed's Warsh may not be able to avoid the Cook case much longer",
+    "summary": [
+      "‏جلسه استماع کاخ سفید درباره اتهامات Lisa Cook تقابل میان Donald Trump و فدرال‌رزرو را تشدید می‌کند.",
+      "‏اخراج احتمالی این مدیر ارشد، Kevin Warsh را در برابر آزمونی سخت برای دفاع از استقلال بانک مرکزی قرار می‌دهد.",
+      "‏وکلای Cook این اتهامات ملکی را یک پرونده‌سازی ناعادلانه برای ایجاد فشار سیاسی توصیف کرده‌اند."
+    ],
+    "body_fa": "‏برگزاری یک جلسه استماع ویژه در کاخ سفید برای بررسی اتهامات مالی علیه Lisa Cook ، مناقشه پیرامون حفظ استقلال فدرال‌رزرو را بار دیگر زنده کرده است. وزارت دادگستری قصد دارد اتهامات مربوط به اطلاعات نادرست در پرونده‌های وام مسکن را در این جلسه مطرح کند، در حالی که این مقام ارشد فدرال‌رزرو هرگونه تخلف یا قصد فریب را رد کرده و تاکنون به هیچ جرمی متهم نشده است. چنانچه Donald Trump بار دیگر تصمیم به اخراج Cook بگیرد، Kevin Warsh ، رئیس جدید بانک مرکزی، با انتخابی بسیار دشوار میان اجرای فرمان رئیس‌جمهور یا مقاومت در برابر آن روبه‌رو خواهد شد. در رویدادی مشابه در گذشته، Jerome Powell با سرپیچی از دستور اخراج رئیس‌جمهور، به Cook اجازه داده بود تا زمان صدور حکم دادگاه فدرال در سمت خود باقی بماند. اکنون بازارهای مالی این پرونده حقوقی را با حساسیت دنبال می‌کنند تا مشخص شود مدیریت جدید فدرال‌رزرو تا چه اندازه در برابر فشارهای مستقیم کاخ سفید ایستادگی خواهد کرد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بانک مرکزی آمریکا",
+    "tag": "فدرال‌رزرو",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+    "clean_url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080",
+    "timestamp": 1797173220.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8338dc705e",
+    "title_fa": "‏Origin Energy نفوذ سایبری در 1Bill را بررسی می‌کند",
+    "title_en": "Origin Energy Investigates Cyber Breach at 1Bill Subsidiary",
+    "summary": [
+      "‏Origin Energy اعلام کرد که در حال بررسی نفوذ سایبری به شرکت تابعه 1Bill است",
+      "‏این حادثه می‌تواند داده‌های مشتریان و عملیات انرژی را به خطر اندازد و نگرانی‌های امنیتی را افزاش دهد",
+      "‏هنوز جزئیات درباره مقیاس حمله یا زمان وقوع منتشر نشده است"
+    ],
+    "body_fa": "‏شرکت انرژی استرالیایی Origin Energy گزارش داد که در حال بررسی یک نفوذ سایبری به شرکت تابعه‌اش 1Bill است. این حمله می‌تواند اطلاعات حساس مشتریان و سیستم‌های عملیاتی را به خطر بیندازد. Origin Energy اعلام کرد که با تیم‌های داخلی امنیتی و مقامات قانونی برای شناسایی منبع و دامنه آسیب همکاری می‌کند. تا کنون جزئیات دقیق درباره زمان وقوع یا مقیاس حمله منتشر نشده و شرکت در انتظار اطلاعات بیشتر است.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "سرقت‌داده",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797171660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "90075f7ebb",
+    "title_fa": "‏شرکت Exxon سرمایه‌گذاری ۴۵ میلیارد دلاری در پروژه‌های گاز را تصویب می‌کند",
+    "title_en": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+    "summary": [
+      "‏غول نفتی Exxon به‌زودی ساخت دو پروژه بزرگ گاز طبیعی مایع در موزامبیک و پاپوآ گینه نو را با ارزش 45 میلیارد دلار تایید می‌کند.",
+      "‏این تصمیم با هدف تنوع‌بخشی به تولید و جبران آسیب‌های ناشی از اختلال در تاسیسات قطر اتخاذ شده است.",
+      "‏این شرکت قصد دارد حجم فروش سالانه گاز طبیعی مایع خود را تا سال 2030 به 50 میلیون تن برساند."
+    ],
+    "body_fa": "‏شرکت Exxon Mobil قصد دارد ظرف چند هفته آینده مجوز ساخت دو پایانه بزرگ گاز طبیعی مایع را در موزامبیک و پاپوآ گینه نو صادر کند. مجموع سرمایه‌گذاری در این دو پروژه نزدیک به 45 میلیارد دلار برآورد شده که شامل 30 میلیارد دلار در پروژه Rovuma موزامبیک و 14.5 میلیارد دلار در پروژه Papua LNG است. این حرکت استراتژیک پس از آن صورت می‌گیرد که حملات به تاسیسات Ras Laffan در قطر حدود یک‌پنجم از ظرفیت مایع‌سازی جهانی این شرکت را از کار انداخت. به گفته مدیر بخش گاز این غول انرژی، هدف اصلی تبدیل شدن به یک قدرت برتر جهانی در بازار گاز و افزایش حجم فروش سالانه به 50 میلیون تن تا سال 2030 است. این شرکت همچنین روی افزایش تولید پروژه مشترک Golden Pass با شرکت QatarEnergy حساب ویژه‌ای باز کرده است.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و گاز",
+    "tag": "LNG",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/exxon-lng-plants-mozambique-papua-new-guinea.html",
+    "clean_url": "https://www.cnbc.com/2026/12/13/exxon-lng-plants-mozambique-papua-new-guinea.html",
+    "image": "https://s.yimg.com/bo/6f7cb17d-8b2e-515d-afe8-43d5b0c4d274_1797172429600.jpg",
+    "timestamp": 1797171644.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "25c52a1273",
+    "title_fa": "‏نتانیاهو پس از تظاهرات خشونت‌آمیز گفت «ما تازه شروع کردیم»",
+    "title_en": "Netanyahu says 'We've only just begun' after protest ends in violence",
+    "summary": [
+      "‏هزاران معترض راست‌گرا در تل‌آویو علیه دولت جدید اسرائیل تجمع کردند و به خشونت رسید.",
+      "‏نتانیاهو پس از پایان تظاهرات اعلام کرد که مبارزه ادامه دارد و تنش‌های داخلی تشدید می‌شود.",
+      "‏این رویداد می‌تواند تأثیرات منطقه‌ای داشته باشد و نگرانی‌های بین‌المللی را برانگیزد."
+    ],
+    "body_fa": "‏هزاران معترض راست‌گرا در تل‌آویو به خیابان‌ها آمدند تا دولت جدید اسرائیل را نقد کنند. تظاهرات پس از ساعت‌ها به درگیری‌های مسلحانه تبدیل شد و پلیس با استفاده از گاز اشک‌آور و گشت‌نظام‌ها چندین نفر را بازداشت کرد. نتانیاهو، که هنوز نقش سیاسی مهمی در کشور دارد، پس از پایان درگیری‌ها بیانیه‌ای داد و گفت «ما تازه شروع کردیم»؛ این جمله نشان‌دهنده ادامه مبارزه سیاسی اوست. تحلیل‌گران هشدار دادند که این تشدید ناآرامی‌ها می‌تواند به بی‌ثباتی بیشتر در منطقه منجر شود و توجه جامعه بین‌المللی را به وضعیت داخلی اسرائیل جلب کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "ناآرامی سیاسی",
+    "tag": "نتانیاهو",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/",
+    "clean_url": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13",
+    "image": "https://s.yimg.com/bo/cf587592-4123-52cc-b697-9fd194712982_1797162602718.jpg",
+    "timestamp": 1797160844.0,
     "sent_to_telegram": true
   },
   {
@@ -6442,160 +6596,6 @@
     "clean_url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796394240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "146bb66cec",
-    "title_fa": "‏ترامپ در فروش کشتی نفتی مصادره‌شده شکست خورد",
-    "title_en": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-    "summary": [
-      "‏ترامپ نتوانست کشتی نفتی مصادره‌شده را به فروش برساند.",
-      "‏این شکست نشان‌دهنده فشارهای تحریمی جدید و احتمال تأثیر بر بازار نفت است.",
-      "‏معامله قبلی توسط مقامات قبلی مسدود شد."
-    ],
-    "body_fa": "‏در یک اقدام قضایی، دادگاه تصمیم گرفت درخواست ترامپ برای فروش کشتی نفتی که تحت تحریم‌های بین‌المللی مصادره شده بود، رد شود. این تصمیم نشان‌دهنده جدیت اجرای تحریم‌ها علیه افراد و نهادهای مرتبط با تجارت نفت است و می‌تواند فشار بر قیمت‌های جهانی نفت ایجاد کند. پیش از این، مالکیت کشتی به دلیل نقض قوانین تحریمی مورد مناقشه قرار گرفته بود و تلاش برای فروش آن به‌عنوان راهی برای دور زدن تحریم‌ها مطرح شد. رد درخواست فروش، پیام واضحی به سایر فعالان بازار ارسال می‌کند که تحریم‌ها قابل عبور نیستند. کارشناسان پیش‌بینی می‌کنند این رویداد ممکن است باعث افزایش نوسانات در بازارهای انرژی شود.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "تحریم",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796391720.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c0f007a092",
-    "title_fa": "‏Activision اعلام کرد Halo Studios تعطیل نمی‌شود",
-    "title_en": "Halo Studios isn't shutting down, and Activision's Halo plans are starting to...",
-    "summary": [
-      "‏Variety گزارش داد استودیوی Halo Studios تحت مدیریت Activision تعطیل نخواهد شد",
-      "‏این تصمیم به حفظ پشتیبانی از بازی‌های فعلی Halo و تمرکز Methodical Games بر آینده سری کمک می‌کند",
-      "‏شایعه تعطیلی پس از کاهش نیروها در سال 2026 به سرعت رد شد"
-    ],
-    "body_fa": "‏در گزارشی که Variety منتشر کرد، اعلام شد استودیوی Halo Studios پس از شایعات تعطیلی، همچنان زیر نظر Activision فعال خواهد ماند و به پشتیبانی از عناوین جاری Halo می‌پردازد. این خبر همزمان با اعلام خرید Methodical Games توسط Activision بود؛ استودیویی که تیمی از اساتید سابق Call of Duty ، Titanfall ، Gears of War و Fortnite دارد و قرار است رهبری کامل سری Halo را به عهده بگیرد. بر این اساس Halo Studios در نقش پشتیبانی باقی می‌ماند و Methodical Games می‌تواند بر توسعه آینده تمرکز کند. در همین روز، کلیپی کوتاه از Master Chief در زره Halo 3 که در حالت خواب‌سرد نشان داده می‌شد، منتشر شد و نشانگر احتمال ادامه داستان پس از Halo 3 است. این حرکت می‌تواند دورهٔ 343 Industries و Halo Studios را به‌صورت تاریخی بازنویسی کند، هرچند جزئیات دقیق هنوز مشخص نیست.",
-    "category": "گیم",
-    "subcategory": "استودیوهای بازی",
-    "tag": "Halo",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Windows Central · via Yahoo Tech",
-    "url": "https://tech.yahoo.com/gaming/articles/halo-studios-isnt-shutting-down-130000089.html",
-    "clean_url": "https://tech.yahoo.com/gaming/articles/halo-studios-isnt-shutting-down-130000089.html",
-    "image": "https://media.zenfs.com/en/windows_central_293/512df361ebfd4630ec860183141b2703.jpg",
-    "timestamp": 1796390479.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "18f378dcb5",
-    "title_fa": "‏ریچارد فیشر: فدرال‌رزرو باید 25 نقطه پایه افزایش دهد",
-    "title_en": "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
-    "summary": [
-      "‏ریچارد فیشر، رئیس پیشین فدرال‌رزرو دالاس، گفت باید 25 نقطه پایه نرخ بهره افزایشی شود",
-      "‏این اظهارات می‌تواند انتظارات بازار را برای افزایش نرخ در جلسه بعدی فدرال‌رزرو تقویت کند",
-      "‏او این نظر را پس از انتشار آخرین گزارش اشتغال بیان کرد"
-    ],
-    "body_fa": "‏ریچارد فیشر، رئیس پیشین فدرال‌رزرو دالاس، در برنامه «Closing Bell» گفت فدرال‌رزرو باید ۲۵ نقطه پایه (0.25 درصد) نرخ بهره را افزایش دهد. او این اظهارات را پس از انتشار آخرین گزارش اشتغال که نشان‌دهنده فشارهای قیمتی ادامه‌دار بود، مطرح کرد. فیشر معتقد است که برای مهار تورم و حفظ اعتبار سیاست پولی، افزایش نرخ بهره ضروری است. اگرچه او دیگر در داخل فدرال‌رزرو نیست، اما نظراتش می‌تواند بر انتظارات سرمایه‌گذاران و تصمیم‌گیری‌های آینده فدرال‌رزرو تأثیر بگذارد. بازارهای مالی به این نکته توجه کرده و احتمالاً در روزهای آتی نوساناتی در اوراق قرضه و ارزها مشاهده خواهند شد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "rate hike",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/video/2026/12/04/fed-should-still-hike-25-basis-points-says-fmr-dallas-fed-president-richard-fisher.html",
-    "clean_url": "https://www.cnbc.com/video/2026/12/04/fed-should-still-hike-25-basis-points-says-fmr-dallas-fed-president-richard-fisher.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108565008-1796418737237-1796418501-50040378663-hd.jpg?v=1796418738&w=1920&h=1080",
-    "timestamp": 1796390280.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "bb3d0f48e7",
-    "title_fa": "‏گزارش‌ها از حمله سایبری چین با هوش مصنوعی به آژانس‌های دولتی آمریکا خبر دادند",
-    "title_en": "Stocks Close Lower, Report: China Used AI to Hack US Agencies",
-    "summary": [
-      "‏گزارش‌های جدید حاکی از استفاده چین از ابزارهای هوش مصنوعی برای نفوذ به سازمان‌های دولتی آمریکا است.",
-      "‏این موضوع نگرانی‌ها پیرامون کاربردهای تهاجمی هوش مصنوعی و تشدید تنش‌های سایبری را افزایش داده است.",
-      "‏هم‌زمان با انتشار این گزارش، بازارهای سهام نیز با افت به کار خود پایان دادند."
-    ],
-    "body_fa": "‏بر اساس گزارش‌های جدید، ادعاهایی مطرح شده مبنی بر اینکه چین برای نفوذ به سامانه‌های آژانس‌های دولتی در ایالات متحده از ابزارهای هوش مصنوعی بهره برده است. این موضوع نشان‌دهنده ورود رقابت فناورانه و ژئوپلیتیک دو کشور به مرحله‌ای تازه از جنگ‌های سایبری هوشمند است. کارشناسان امنیتی معتقدند به‌کارگیری هوش مصنوعی در حملات سایبری می‌تواند سرعت، دقت و پیچیدگی نفوذها را به‌شدت افزایش دهد و شناسایی آن‌ها را سخت‌تر کند. هم‌زمان با بازتاب این خبر، بازارهای سهام نیز تحت تأثیر فضای احتیاطی قرار گرفته و معاملات خود را در محدوده منفی به پایان رساندند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری و هوش مصنوعی",
-    "tag": "امنیت سایبری",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/audio/2026-12-04/stocks-close-lower-report-china-used-ai-to-hack-us-agencies",
-    "clean_url": "https://www.bloomberg.com/news/audio/2026-12-04/stocks-close-lower-report-china-used-ai-to-hack-us-agencies",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796390100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8b1cae8be3",
-    "title_fa": "‏هکرهای چین چندین شبکه حساس CIA و FBI را نفوذ کردند",
-    "title_en": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
-    "summary": [
-      "‏هکرهای مرتبط با چین به چندین سامانه حساس دولت آمریکا از جمله CIA و FBI نفوذ کردند",
-      "‏این نفوذ با استفاده از ابزار پیشرفته هوش مصنوعی انجام شد و نگرانی‌های امنیتی جدی را برانگیخت",
-      "‏نیویورک تایمز گزارش داد که این حمله احتمالاً توسط گروهی تحت حمایت چین انجام شده"
-    ],
-    "body_fa": "‏بر اساس گزارش نیویورک تایمز که توسط Reuters نقل شد، هکرهای مرتبط با چین به چندین سامانه حساس دولت ایالات متحده از جمله شبکه‌های CIA و FBI دسترسی پیدا کردند. این نفوذها با استفاده از یک ابزار پیشرفته هک مبتنی بر هوش مصنوعی انجام شده و نشان‌دهنده پیشرفت تکنیک‌های سایبری دشمنان است. منابع آمریکایی اعلام کردند که اطلاعات محرمانه و عملیات‌های اطلاعاتی ممکن است تحت تهدید قرار گرفته باشد. این اولین بار نیست که گروه‌های چینی به‌صورت سازمان‌یافته به زیرساخت‌های دولتی آمریکا حمله می‌کنند، اما به‌کارگیری هوش مصنوعی سطح جدیدی از خطر را اضافه می‌کند. دولت آمریکا در حال بررسی جزئیات حمله و تقویت تدابیر دفاعی سایبری خود است. تحلیل‌گران هشدار می‌دهند که این نوع حملات می‌تواند به رقابت فناوری و امنیتی بین چین و آمریکا فشار بیشتری وارد کند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
-    "clean_url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796388120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "12753979b8",
-    "title_fa": "‏فیدلیتی برای ETF های NEAR و Hyperliquid درخواست ثبت کرد",
-    "title_en": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-    "summary": [
-      "‏فیدلیتی، غول وال‌استریت، برای ETF های NEAR و Hyperliquid ثبت‌نام کرد",
-      "‏این اقدام در زمان نوسان بازار کریپتو و نگرانی‌های پساکوانتومی اهمیت دارد",
-      "‏ممکن است تقاضا برای دارایی‌های دیجیتال را تقویت کند"
-    ],
-    "body_fa": "‏فیدلیتی روز جمعه اظهارنامه‌های ثبت‌نام برای دو صندوق قابل معامله در بورس (ETF) که به ترتیب دارایی‌های دیجیتال NEAR Protocol و Hyperliquid را دنبال می‌کنند، ارائه داد. این اقدام در میانهٔ نوسانات شدید بازار کریپتو و نگرانی‌های مربوط به رمزنگاری پساکوانتومی صورت گرفت. ورود یک موسسهٔ مالی بزرگ به حوزه ETF های رمزارز می‌تواند نشانگر پذیرش گسترده‌تر سرمایه‌گذاران نهادی باشد و به افزایش نقدینگی و اعتبار این دارایی‌ها کمک کند. در عین حال، عدم اطمینان دربارهٔ تأثیر فناوری‌های پساکوانتومی بر امنیت دارایی‌های دیجیتال ممکن است مانع جذب سرمایه‌گذاران جدید شود. نظارت‌کنندگان هنوز تصمیم نهایی دربارهٔ تصویب این صندوق‌ها نگرفته‌اند، اما این پرونده می‌تواند مسیر توسعهٔ محصولات مالی مبتنی بر بلاکچین را تحت تأثیر قرار دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "ETFهای کریپتو",
-    "tag": "Fidelity",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-    "clean_url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796387820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "57e29c1cad",
-    "title_fa": "‏هکرهای چین با هوش مصنوعی به سامانه‌های آمریکا نفوذ کردند",
-    "title_en": "China-linked hackers used AI to breach US agencies, NYT reports",
-    "summary": [
-      "‏هکرهای وابسته به چین با استفاده از هوش مصنوعی به چندین آژانس دولتی آمریکا نفوذ کردند.",
-      "‏این نفوذ نشان‌دهنده آسیب‌پذیری مدل‌های پیشرفته Anthropic و OpenAI در برابر حملات دولت‌های خارجی است و نگرانی‌های امنیتی را تشدید می‌کند.",
-      "‏گزارش‌ها اشاره می‌کند که این حملات از طریق ابزارهای هوش مصنوعی تولید محتوا و خودکارسازی کد انجام شده‌اند."
-    ],
-    "body_fa": "‏روز جمعه، Financial Times گزارش داد که هکرهای مرتبط با چین از مدل‌های پیشرفته هوش مصنوعی برای نفوذ به سامانه‌های چندین آژانس فدرال ایالات متحده استفاده کرده‌اند. این حملات، که توسط روزنامه New York Times نیز تأیید شد، نشان می‌دهد که حتی پلتفرم‌های پیشرفته Anthropic و OpenAI نیز در برابر تهدیدات دولت‌های خارجی آسیب‌پذیر هستند. بر اساس بررسی‌های امنیتی، هکرها از ابزارهای تولید متن و کد مبتنی بر هوش مصنوعی برای خودکارسازی فرآیندهای هک و دور زدن مکانیزم‌های دفاعی بهره بردند. این نفوذ می‌تواند به دسترسی به اطلاعات حساس و داده‌های طبقه‌بندی‌شده منجر شود و نگرانی‌های جدی درباره امنیت سایبری ملی آمریکا را برانگیزد. مقامات امنیتی آمریکا در حال بررسی دامنهٔ حمله و تقویت دفاع‌های مبتنی بر هوش مصنوعی هستند. این رویداد نشان می‌دهد که رقابت تکنولوژیک بین ایالات متحده و چین به عرصهٔ سایبری و هوش مصنوعی گسترش یافته و نیاز به سیاست‌های سختگیرانه‌تر در زمینهٔ امنیت دیجیتال دارد.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/",
-    "clean_url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796386260.0,
     "sent_to_telegram": true
   }
 ]
