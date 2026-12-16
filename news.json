@@ -1,5 +1,27 @@
 [
   {
+    "id": "4c934eefd0",
+    "title_fa": "‏مشارکت دو بانک بزرگ آمریکا در تامین مالی کارخانه‌های تراشه",
+    "title_en": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+    "summary": [
+      "‏دو غول بانکی JPMorgan Chase و Bank of America در تامین مالی دو کارخانه تولید نیمه‌رسانا در ایالت New York مشارکت می‌کنند.",
+      "‏این اقدام در راستای تلاش‌های آمریکا برای تقویت زنجیره تامین داخلی و احیای صنعت تراشه‌سازی صورت می‌گیرد.",
+      "‏این پروژه‌ها با هدف کاهش وابستگی فناورانه به تولیدکنندگان خارجی اجرا می‌شوند."
+    ],
+    "body_fa": "‏بر اساس گزارش رسانه Nikkei ، دو غول بزرگ بانکی ایالات متحده یعنی JPMorgan Chase و Bank of America قصد دارند منابع مالی مورد نیاز برای ساخت دو کارخانه نیمه‌رسانا در ایالت New York را تامین کنند. این پروژه‌ها بخشی از استراتژی کلان ایالات متحده برای بازگرداندن ظرفیت تولید تراشه‌های پیشرفته به داخل خاک این کشور و کاهش وابستگی به آسیا به شمار می‌روند. ساخت چنین کارخانه‌هایی مستلزم سرمایه‌گذاری‌های سنگین ده‌ها میلیارد دلاری است که علاوه بر یارانه‌های دولتی، نیازمند همراهی نهادهای بزرگ اعتباری است. مشارکت این دو موسسه مالی برجسته نشان‌دهنده تعهد جدی‌تر بخش خصوصی و وال‌استریت به توسعه زیرساخت‌های فناوری و امنیت زنجیره تامین تراشه‌ها است.",
+    "category": "تکنولوژی",
+    "subcategory": "صنعت نیمه‌رسانا",
+    "tag": "تراشه",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/finance/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-2026-12-16/",
+    "clean_url": "https://www.reuters.com/business/finance/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-2026-12-16",
+    "image": "https://s.yimg.com/bo/f6395df2-0bdf-594f-ae5a-6cd0c8c4e669_1796896484504.jpg",
+    "timestamp": 1797442711.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4c538d1947",
     "title_fa": "‏Coinbase توکن‌های ۱۱ ETF iShares بلک‌راک را عرضه کرد",
     "title_en": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors",
@@ -6573,28 +6595,6 @@
     "clean_url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
     "image": "https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
     "timestamp": 1796705700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3c6cebe8dd",
-    "title_fa": "‏براد اسمیت مایکروسافت خواستار قانون‌گذاری ایمنی هوش مصنوعی شد",
-    "title_en": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "summary": [
-      "‏براد اسمیت، رئیس مایکروسافت، در بلاگی خواستار تصویب قوانین ایمنی هوش مصنوعی تا نیمه اول 2027 شد.",
-      "‏او هشدار داد هوش مصنوعی در حال فراتر رفتن از کنترل است و خطر نفوذ به سامانه‌های بانکی، آب و برق را دارد.",
-      "‏او پیشنهاد کرد مدل‌های پیشرفته باید تحت نظارت دولتی یا در آزمایشگاه‌های ملی نگهداری شوند."
-    ],
-    "body_fa": "‏براد اسمیت، رئیس مایکروسافت و معاون رئیس‌جمهور شرکت، در یک پست وبلاگی اعلام کرد که هوش مصنوعی به سرعت از کنترل انسان‌ها خارج می‌شود. او از کنگره می‌خواهد تا نیمه اول سال 2027 قوانین ایمنی سخت‌تری برای توسعه و استفاده از مدل‌های پیشرفته هوش مصنوعی تصویب شود. اسمیت به افزایش حملات سایبری، نفوذ به داده‌ها و خطرات ناشی از شکستن رمزنگاری اشاره کرد و گفت اگر این فناوری‌ها به‌درستی کنترل نشوند، حساب‌های بانکی، شبکه آب و برق جهانی در خطر خواهند بود. به‌نظر او، دولت باید توانایی متوقف کردن یا به‌تاخیر انداختن انتشار مدل‌های خطرناک را داشته باشد و پیش‌نیازهای ایمنی بیشتری را قبل از انتشار عمومی اعمال کند. اسمیت همچنین پیشنهاد داد که مدل‌های پیشرفته شاید بهتر است در آزمایشگاه‌های ملی یا مراکز تحقیقاتی تحت نظارت قرار گیرند، مشابه مقررات صنایع هسته‌ای و بیولوژیکی. این درخواست مایکروسافت در حالی مطرح می‌شود که آژانس امنیت ملی نیز شرکت‌ها را به ارتقاء فوری سیستم‌های دیجیتال برای مقابله با ریسک‌های نوظهور هوش مصنوعی فراخوانده است. اگر این قوانین تصویب شوند، می‌توانند مسیر توسعه هوش مصنوعی را به‌طور قابل‌توجهی تغییر دهند و تأثیر گسترده‌ای بر بازارهای فناوری و زیرساخت‌های دیجیتال داشته باشند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "هوش‌مصنوعی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-    "clean_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108566379-1796738524716-gettyimages-2308306938-AFP_D9UV939.jpeg?v=1796738546&w=1920&h=1080",
-    "timestamp": 1796702400.0,
     "sent_to_telegram": true
   }
 ]
