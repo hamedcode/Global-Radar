@@ -1,5 +1,71 @@
 [
   {
+    "id": "13beb959c3",
+    "title_fa": "‏تصمیمات سه بانک مرکزی امروز بازار ارز را تکان نداد",
+    "title_en": "Major central bank decisions are failing to move the FX market | FXStreet",
+    "summary": [
+      "‏سه تصمیم کلان بانک مرکزی امروز، از جمله تصمیم BoJ که هنوز اعلام نشده، تأثیری بر بازار ارز نداشت.",
+      "‏این عدم واکنش نشان‌دهندهٔ بی‌تحرکی یا انتظارات قبلی بازار است.",
+      "‏تحلیل‌گران پیش‌بینی می‌کنند نوسان کم در جفت‌ارزهای اصلی ادامه یابد."
+    ],
+    "body_fa": "‏امروز سه تصمیم مهم بانک‌های مرکزی، شامل اعلام نرخ بهرهٔ فدرال رزرو، تصمیمات بانک مرکزی اروپا و بانک انگلستان، منتشر شد؛ تصمیم بانک ژاپن (BoJ) هنوز در انتظار است. با این حال، جفت‌ارزهای اصلی در بازار فارکس تغییر قابل‌توجهی نشان ندادند و نوسان‌ها در محدودهٔ قبلی باقی ماند. تحلیل‌گران این عدم واکنش را به دلیل انتظارات پیشین بازار از سیاست‌های پولی و کمبود اخبار جدید نسبت به دوره‌های قبلی نسبت می‌دهند. آنها هشدار دادند که اگر داده‌های اقتصادی جدیدی ظاهر نشود، نوسان کم ممکن است تا زمان اعلام BoJ ادامه یابد. این وضعیت نشان می‌دهد که بازار ارز در حال حاضر به سیاست‌های پولی اخیر حساسیت کمتری نشان می‌دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار ارز",
+    "tag": "central bank",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/analysis/major-central-bank-decisions-are-failing-to-move-the-fx-market-202612171341",
+    "clean_url": "https://www.fxstreet.com/analysis/major-central-bank-decisions-are-failing-to-move-the-fx-market-202612171341",
+    "image": "https://s.yimg.com/bo/050187fe-8078-528a-b1ea-9b337d1c9f5a_1796100062294.png.cf.jpg",
+    "timestamp": 1797516169.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "18def4ca4d",
+    "title_fa": "‏بانک مرکزی اروپا نرخ بهره را ۲۵ پایه افزایش داد",
+    "title_en": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+    "summary": [
+      "‏ECB نرخ بهره را ۲۵ پایه افزایش داد",
+      "‏هدف مهار تورم است که پس از جنگ ایران و افزایش قیمت انرژی تشدید شد",
+      "‏این تصمیم می‌تواند فشار بر بازارهای مالی و اقتصاد منطقه‌ای را افزایش دهد"
+    ],
+    "body_fa": "‏بانک مرکزی اروپا (ECB) روز پنجشنبه نرخ بهره مرجع خود را یک‌چهارم درصد، یعنی ۲۵ پایه، افزایش داد. این اقدام برای خنک کردن تورمی است که پس از جنگ در ایران و افزایش شدید قیمت‌های انرژی تشدید شده بود. جنگ ایران باعث شد قیمت نفت و گاز به سرعت بالا رود و فشار بر هزینه‌های زندگی در منطقهٔ یورو افزایش یابد. افزایش نرخ بهره هزینهٔ استقراض برای بانک‌ها و شرکت‌ها را بالا می‌برد و می‌تواند رشد اقتصادی را کمی کند. بازارهای مالی اروپا واکنش نشان دادند و اوراق قرضه دولتی تحت فشار قرار گرفتند. تصمیم ECB نشان می‌دهد که سیاست‌گذاران آماده‌اند با ابزارهای پولی به مقابله با فشارهای ناشی از تحولات ژئوپلیتیک بپردازند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "ECB",
+    "urgency": 8,
+    "iran_relevant": true,
+    "source": "Associated Press News",
+    "url": "https://www.msn.com/en-us/money/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/ar-AA2jMkCe",
+    "clean_url": "https://www.msn.com/en-us/money/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/ar-AA2jMkCe",
+    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jMKrq.img?w=768&amp;h=512&amp;m=6",
+    "timestamp": 1797513439.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "316c0e0b0a",
+    "title_fa": "‏قیمت طلا با انتظار تصمیمات فدرال رزرو تثبیت شد",
+    "title_en": "Gold prices consolidate as markets assess Fed rate hike prospects | FXStreet",
+    "summary": [
+      "‏قیمت طلا پس از چند هفته رشد، در محدوده‌ای ثابت شد",
+      "‏بازارها به چشم‌انداز افزایش نرخ بهره فدرال رزرو نگاه می‌کنند که می‌تواند تقاضای طلا را تحت تأثیر قرار دهد",
+      "‏نوسان اخیر نشان می‌دهد سرمایه‌گذاران بین ریسک‌پذیری و پناهگاه امن تعادل می‌جویند"
+    ],
+    "body_fa": "‏طلا (XAU/USD) در هفته‌های اخیر نتوانست سودهای قبلی خود را حفظ کند و به‌جای ادامه صعود، در محدوده‌ای بین ۱۹۵۰ تا ۱۹۷۰ دلار تثبیت شد. این تثبیت در حالی رخ داد که سرمایه‌گذاران به تصمیمات احتمالی فدرال رزرو درباره افزایش نرخ بهره توجه دارند؛ هرچه احتمال افزایش بیشتر باشد، دلار قوی‌تر می‌شود و فشار بر طلا افزایش می‌یابد. با این حال، نگرانی‌های تورمی و عدم قطعیت اقتصادی همچنان تقاضای طلا را به عنوان دارایی امن حمایت می‌کند. تحلیل‌گران بر این باورند که اگر فدرال رزرو در جلسه آینده نرخ بهره را بالا ببرد، طلا ممکن است دوباره فشار فروش ببیند، اما هر گونه تردید درباره رشد اقتصادی می‌تواند به بازگشت سرمایه‌گذاران به طلا منجر شود. به‌طور کلی، بازار طلا در انتظار سیگنال‌های واضح از سیاست پولی آمریکا در حالت تعادل باقی مانده است.",
+    "category": "انرژی و کالا",
+    "subcategory": "طلا",
+    "tag": "قیمت طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/analysis/gold-prices-consolidate-as-markets-assess-fed-rate-hike-prospects-202612171236",
+    "clean_url": "https://www.fxstreet.com/analysis/gold-prices-consolidate-as-markets-assess-fed-rate-hike-prospects-202612171236",
+    "image": "https://s.yimg.com/bo/22f74303-7670-5a32-9994-72c61c6f31a8_1795958715053.jpg",
+    "timestamp": 1797512569.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ca86e2bb99",
     "title_fa": "‏تعلیق فعالیت تاکسی‌های خودران Tesla در تگزاس پس از تصادف",
     "title_en": "Tesla Cybercabs suspended in Round Rock, Texas, following highway crash.",
@@ -19,6 +85,138 @@
     "clean_url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash",
     "image": "https://s.yimg.com/bo/86d1a589-5f0f-5265-83fb-6d39ac7340ec_1796643830668.png.cf.jpg",
     "timestamp": 1797497715.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "242a8f39b1",
+    "title_fa": "‏لوتنیک تأخیر قانون صادرات چیپ به چین را رد کرد",
+    "title_en": "Lutnick denies delaying China chips export control rule for financial gain",
+    "summary": [
+      "‏لوتنیک، رئیس Nvidia ، گفت شرکت برای سود مالی قانون صادرات چیپ به چین را به تعویق ننداخته است.",
+      "‏این ادعا پس از تهدید کمیته بانکداری سنا برای احضار اعضای هیئت‌مدیره Nvidia به شهادت مطرح شد.",
+      "‏سنا قصد دارد فشار بیشتری برای شفاف‌سازی صادرات فناوری به چین اعمال کند."
+    ],
+    "body_fa": "‏هاروی لوتنیک، رئیس هیئت‌مدیره Nvidia ، به رسانه‌ها اعلام کرد که شرکت برای کسب سود مالی قانون جدید محدودیت صادرات چیپ به چین را به تعویق ننداخته است. این اظهارات پس از آن منتشر شد که رهبران کمیته بانکداری سنا قصد دارند اعضای هیئت‌مدیره Nvidia را مجبور به شهادت درباره صادرات فناوری به چین کنند. قانون جدید که توسط دولت آمریکا در حال تدوین است، می‌تواند دسترسی چین به پردازنده‌های پیشرفته را محدود کند. اگرچه Nvidia در گذشته با محدودیت‌های مشابه مواجه شده بود، این بار فشار سیاسی به‌ویژه از سوی سنا افزایش یافته است. تصمیمات نهایی این کمیته می‌تواند تأثیر قابل‌توجهی بر درآمد Nvidia و زنجیره تأمین فناوری جهانی داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین صادرات",
+    "tag": "Nvidia",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW632017122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW632017122026RP1",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797492660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "74f3b958d0",
+    "title_fa": "‏صورت‌حساب گاز خانوارهای اتحادیه اروپا در 2027 به رکورد می‌رسد",
+    "title_en": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+    "summary": [
+      "‏گزارش IEEFA پیش‌بینی می‌کند که صورتحساب گاز سالانه خانوارهای اتحادیه اروپا در سال 2027 به حدود 1,417 دلار برسد.",
+      "‏این افزایش ناشی از دو برابر شدن قیمت‌های عمده‌فروشی گاز در نوامبر 2026 و انتقال هزینه‌ها به مصرف‌کنندگان است.",
+      "‏کاهش مصرف گاز به عنوان راه‌حل اصلی برای محدود کردن این فشار مالی پیشنهاد شد."
+    ],
+    "body_fa": "‏موسسهٔ Institute for Energy Economics and Financial Analysis (IEEFA) در گزارشی اعلام کرد که صورتحساب گاز سالانهٔ خانوارهای اتحادیه اروپا ممکن است در سال 2027 به رکوردی نزدیک 1,417 دلار (1,324 یورو) برسد. این پیش‌بینی بر پایهٔ قیمت متوسط روزانهٔ گاز در بازار TTF هلند است که در نوامبر 2026 به 95.18 دلار/مگاوات‌ساعت رسیده و تقریباً دو برابر سطح ژوئن همان سال است. اگر تأثیر این قیمت‌ها به‌صورت نصفی به صورتحساب‌ها منتقل شود، یک خانوار با مصرف 10,000 کیلووات‌ساعت در سال، هزینهٔ اضافی حدود 236 دلار خواهد داشت. IEEFA اشاره می‌کند که بین 2022 تا 2025 قیمت عمده‌فروشی گاز 71 ٪ کاهش یافت، اما هزینهٔ خانوارها 24 ٪ افزایش یافت، عمدتاً به دلیل مالیات‌ها و عوارض. با توجه به وابستگی اروپا به واردات گاز و ذخایر کم در زمستان، کاهش مصرف گاز به‌عنوان مؤثرترین راه برای محدود کردن فشارهای قیمتی توصیه می‌شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت گاز",
+    "tag": "گاز",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_zkexcvty5h.jpg",
+    "timestamp": 1797489000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d396713651",
+    "title_fa": "‏هک Woolworths قفسه‌ها خالی؛ دولت خرید اضطراری را نهی کرد",
+    "title_en": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
+    "summary": [
+      "‏هک سایبری Woolworths باعث عدم توانایی در تکمیل سفارشات آنلاین و خالی شدن قفسه‌ها شد.",
+      "‏دولت از خرید اضطراری هشدار داد تا از تشدید کمبودها در دورهٔ شلوغ خریدهای کریسمس جلوگیری شود.",
+      "‏مدیرعامل شرکت اعلام کرد سیستم‌ها تا سال نو باز نخواهند گشت و ممکن است جلسهٔ پارلمانی برگزار شود."
+    ],
+    "body_fa": "‏هک سایبری به سامانه‌های آنلاین بزرگ‌ترین فروشگاه زنجیره‌ای استرالیا، Woolworths ، وارد شد و بیش از یک هفته توانایی تکمیل سفارشات آنلاین را از دست داد؛ این حمله داده‌های بیش از نیمی از جمعیت کشور را در معرض خطر قرار داد و در زمان اوج خریدهای کریسمس، قفسه‌ها را خالی کرد. وزیر امنیت سایبری، Tony Burke ، از مردم خواست تا از خرید اضطراری خودداری کنند تا از تکرار کمبودهای مشابه دوران همه‌گیری جلوگیری شود. مدیرعامل Woolworths ، Amanda Bardwell ، گفت بازگرداندن سیستم‌ها تا قبل از سال نو امکان‌پذیر نیست و مشتریان همچنان با خالی بودن برخی قفسه‌ها مواجه خواهند شد. سناتور James Paterson نیز اعلام کرد که احتمال حضور مدیران Woolworths در جلسهٔ پارلمانی برای بررسی این حمله وجود دارد. این رویداد نشان‌دهندهٔ آسیب‌پذیری زیرساخت‌های حیاتی تجاری در برابر تهدیدات سایبری است.",
+    "category": "تکنولوژی",
+    "subcategory": "هک سایبری",
+    "tag": "Woolworths",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo News",
+    "url": "https://www.yahoo.com/news/articles/australias-opposition-plans-summon-woolworths-013228211.html",
+    "clean_url": "https://www.yahoo.com/news/articles/australias-opposition-plans-summon-woolworths-013228211.html",
+    "image": "https://media.zenfs.com/en/reuters.com/ea870ee7989be26106bcc6e8ff29141f.jpg_up.jpg",
+    "timestamp": 1797487370.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "850f638420",
+    "title_fa": "‏لوتنیک در سنا درباره کنترل صادرات چیپ پاسخ می‌دهد",
+    "title_en": "Commerce Secretary Howard Lutnick is set to answer to the Senate about chip export controls.",
+    "summary": [
+      "‏لوتنیک، مسئول نظارت بر صادرات چیپ، امروز در جلسه سنا شهادت می‌دهد.",
+      "‏این جلسه به بررسی اتهامات قاچاق چیپ‌های Nvidia و سیاست‌های صادرات می‌پردازد.",
+      "‏نظارت سنا می‌تواند قوانین سخت‌تری برای صادرات فناوری‌های پیشرفته اعمال کند."
+    ],
+    "body_fa": "‏در ساعت ۹ صبح امروز، لوتنیک که مسئول نظارت بر صادرات چیپ در وزارت تجارت است، در جلسه کمیته بانکی سنا مورد سؤال قرار می‌گیرد. این جلسه پس از رسوایی امنیتی مدیرعامل Nvidia ، جنسن هوانگ، برگزار شده و هدف بررسی کنترل‌های صادراتی و احتمال قاچاق چیپ‌های پیشرفته است. نمایندگان سنا به دنبال فهم اینکه آیا نظارت فعلی کافی بوده یا نیاز به تقویت دارد، سؤال می‌کنند. لوتنیک به جزئیات فرآیندهای صدور مجوز و اقدامات پیشگیرانه اشاره می‌کند. نتایج این جلسه می‌تواند به تغییرات قانونی در صادرات فناوری‌های حساس منجر شود.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین فناوری",
+    "tag": "صادرات_چیپ",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls",
+    "clean_url": "https://www.theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+    "timestamp": 1797486480.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "40abaead7f",
+    "title_fa": "‏حفره امنیتی روشنایی هوشمند Govee آدرس منزل را فاش می‌کند",
+    "title_en": "Your Govee smart Christmas lights could have given a hacker your home address",
+    "summary": [
+      "‏هکر با استفاده از ضعف در لامپ‌های هوشمند Govee توانست دستگاه‌های 15 میلیون کاربر را کنترل کند.",
+      "‏این امکان دسترسی به روشنایی، کتری و حتی موقعیت جغرافیایی کاربران را فراهم کرد، که خطر حریم‌خصوصی و ایمنی را بالا می‌برد.",
+      "‏کلید رمز ساده‌ای به نام GoveeHome بود که به راحتی قابل حدس بود."
+    ],
+    "body_fa": "‏در اکتبر 2025 یک هکر از بارسلونا موفق شد با استفاده از یک کلید ساده به نام GoveeHome به حساب‌های ابری Govee دسترسی پیدا کند و تقریباً 15 میلیون دستگاه هوشمند این شرکت را از راه دور کنترل کند. او توانست چراغ‌های خارجی، کتری الکتریکی و حتی تایمر آب را روشن یا خاموش کند و با مشاهده مختصات جغرافیایی کاربران، آدرس دقیق منزل آن‌ها را استخراج کند. این ضعف به دلیل استفاده از یک کلید متقارن پیش‌بینی‌پذیر در برنامه GoveeHome بود که حتی یک نوجوان می‌توانست آن را پیدا کند. Govee که یکی از بزرگ‌ترین تولیدکنندگان روشنایی هوشمند با فروش نیم میلیارد دلار در آمریکا است، هنوز اطلاعیه‌ای رسمی درباره رفع مشکل منتشر نکرده و ممکن است تحت فشار نظارتی قرار گیرد. کارشناسان امنیتی هشدار دادند که کاربران باید کلیدهای پیش‌فرض را تغییر دهند و دسترسی‌های ابری را بررسی کنند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "Govee",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+    "clean_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "timestamp": 1797483600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "f87dde3e56",
+    "title_fa": "‏شرکت اسرائیلی با هوش مصنوعی کاربران WeChat را هک کرد",
+    "title_en": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+    "summary": [
+      "‏یک شرکت فناوری اطلاعات اسرائیلی با استفاده از هوش مصنوعی به هک کاربران برنامه WeChat پرداخت.",
+      "‏این حمله نشان‌دهنده خطرات جدید سایبری و تأثیر آن بر حریم خصوصی کاربران در چین و جهان است.",
+      "‏گزارش بلومبرگ می‌گوید این ابزار می‌تواند به‌صورت خودکار پیام‌ها و داده‌ها را استخراج کند."
+    ],
+    "body_fa": "‏بلومبرگ گزارش داد که یک شرکت فناوری اطلاعات اسرائیلی از تکنیک‌های هوش مصنوعی برای نفوذ به حساب‌های کاربری برنامه پیام‌رسان چینی WeChat استفاده کرده است. این ابزار هوشمند قادر است به‌صورت خودکار پیام‌ها، تصاویر و داده‌های شخصی را استخراج کند و به سرورهای خارجی منتقل نماید. کارشناسان امنیت سایبری این رویداد را نشانه‌ای از پیشرفت ابزارهای جاسوسی دیجیتال می‌دانند که می‌تواند تهدیدی جدی برای حریم خصوصی کاربران در سراسر جهان باشد. چین هنوز واکنش رسمی نشان نداده، اما انتظار می‌رود مقامات سایبری خود را برای مقابله با این نوع تهدیدات تقویت کنند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "WeChat",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797480060.0,
     "sent_to_telegram": true
   },
   {
@@ -198,6 +396,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "932e4d6e56",
+    "title_fa": "‏بانک‌های مرکزی اروپا و انگلستان نرخ بهره را بالا می‌برند",
+    "title_en": "Europe's major central banks poised to follow the Fed with year-end rate hikes",
+    "summary": [
+      "‏بانک انگلستان و بانک مرکزی اروپا در پنج‌شنبه تصمیم به افزایش 25 پایه نرخ بهره می‌گیرند.",
+      "‏این اقدام به دلیل فشارهای انرژی و تورم بالای منطقه، بازارهای مالی جهانی را تحت تأثیر قرار می‌دهد.",
+      "‏پیش‌بینی‌ها نشان می‌دهد این افزایش ممکن است آخرین بار در این دوره باشد."
+    ],
+    "body_fa": "‏بانک انگلستان و بانک مرکزی اروپا (ECB) در روز پنج‌شنبه تصمیم‌گیری نهایی درباره نرخ بهرهٔ سال را انجام می‌دهند. بازارها 80% احتمال می‌دهند که بانک انگلستان نرخ کلیدی خود را 25 پایه به 4.25% ارتقاء دهد، که دومین افزایش سالانه است. در عین حال، 97.3% احتمال می‌رود که ECB نیز نرخ بهرهٔ خود را 25 پایه به 2.75% افزایش دهد، سومین بار در سال جاری. این تصمیم‌ها تحت فشار تورم ناشی از هزینه‌های انرژی است؛ قیمت انرژی در ناحیهٔ یورو 18.1% نسبت به سال گذشته افزایش یافته است. اگرچه تورم سرسری در نوامبر به 3.7% کاهش یافت، اما نرخ‌های هسته‌ای هنوز بالاتر از هدف 2% مرکزی هستند. تحلیل‌گران معتقدند این افزایش ممکن است آخرین گام در دورهٔ فعلی افزایش نرخ باشد، هرچند احتمال ادامهٔ سیاست‌های سختگیرانه در اوایل 2027 وجود دارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سیاست پولی",
+    "tag": "نرخ بهره",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "clean_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108568063-17969005251796900522-50152892464-1080pnbcnews.jpg?v=1796900524&w=750&h=422&vtcrop=y",
+    "timestamp": 1797465720.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3e2a4a1957",
+    "title_fa": "‏قیمت طلا به نزدیک ۳۶۵۰ دلار سقوط کرد",
+    "title_en": "Gold tumbles to near $3,650 as hawkish Fed bets pressure bullion | FXStreet",
+    "summary": [
+      "‏قیمت طلا (XAU/USD) در اوایل بازار آسیا به حدود ۳۶۵۰ دلار رسید، نزدیک به کمترین سطح دو هفته‌ای.",
+      "‏این کاهش ناشی از انتظارات بازار برای سیاست‌های سخت‌گیرانه فدرال‌رزرو است که فشار بر طلا را افزایش می‌دهد.",
+      "‏نوسان طلا می‌تواند بر سبدهای سرمایه‌گذاری و ارزهای نوظهور تاثیر بگذارد."
+    ],
+    "body_fa": "‏قیمت طلا در اوایل جلسهٔ آسیا به حدود ۳۶۵۰ دلار رسید که نزدیک به کمترین سطح دو هفته‌ای آن است. این افت نشان‌دهندهٔ فشار فروش است که پس از انتشار انتظارات بازار برای سیاست‌های سخت‌گیرانه فدرال‌رزرو شکل گرفته است. معامله‌گران به این باور رسیده‌اند که فدرال‌رزرو احتمالاً نرخ بهره را افزایش خواهد داد و این امر طلا را به عنوان دارایی بدون بهره کمتر جذاب می‌کند. کاهش قیمت طلا می‌تواند به نفع ارزهای با بهره بالا باشد و فشار بر سبدهای سرمایه‌گذاری شامل طلا را افزایش دهد. تحلیل‌گران پیش‌بینی می‌کنند که تا پایان هفته، اگر انتظارات دربارهٔ سیاست‌های پولی ثابت بماند، قیمت طلا ممکن است در محدودهٔ ۳۶۰۰ تا ۳۷۰۰ دلار نوسان کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
+    "clean_url": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
+    "image": "https://s.yimg.com/bo/89d1b570-534a-5b38-900b-359f701a86a9_1795963529067.jpg",
+    "timestamp": 1797462169.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c0b6874f69",
     "title_fa": "‏گوگل مدل امنیتی جدید Titanium را معرفی کرد",
     "title_en": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
@@ -239,6 +481,28 @@
     "clean_url": "https://www.yahoo.com/news/articles/un-security-council-meets-last-153757696.html",
     "image": "https://media.zenfs.com/en/reuters.com/3538e447e590b03acdb5e5cedee15f34.jpg_up.jpg",
     "timestamp": 1797458115.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9f17808689",
+    "title_fa": "‏چین پخش GTA 6 را در پلتفرم‌های استریمینگ ممنوع کرد",
+    "title_en": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+    "summary": [
+      "‏چین انتشار بازی GTA 6 را در سایت‌های استریمینگ مثل Bilibili و Douyin از 12 دسامبر ممنوع کرد.",
+      "‏این اقدام نشان‌دهنده تشدید سانسور دیجیتال در چین است و می‌تواند دسترسی و فروش بازی را تحت‌تاثیر قرار دهد.",
+      "‏بازیکنان با پوشاندن صحنه‌های حساس یا استفاده از عبارات کدگذاری‌شده همچنان به پخش ادامه می‌دهند."
+    ],
+    "body_fa": "‏در تاریخ 12 دسامبر چین به‌طور کامل پخش بازی Grand Theft Auto 6 را در سرویس‌های استریمینگ مانند Bilibili و Douyin ممنوع کرد. دلیل رسمی اعلام نشده بود، اما همزمان با کشف پرچم تایوان در بازی که چین آن را به رسمیت نمی‌شناسد، این تصمیم اتخاذ شد. بازیکنان چینی با روش‌های مختلفی چون پوشاندن بخش‌های حساس صفحه یا تغییر زاویه دوربین سعی می‌کنند محدودیت‌ها را دور بزنند؛ برخی نیز با جستجوی عبارت «Gei Ta Ai 6» (به‌معنی «Give Him Love 6») به استریم‌های مخفی دست می‌یابند. با وجود عدم توزیع رسمی، GTA 6 تا کنون 1.6 میلیون نسخه در چین فروخته و بازیکنان از فروشگاه Xbox هنگ‌کنگ و کافه‌های اینترنتی برای دسترسی به بازی استفاده می‌کنند. انتظار می‌رود با عرضه نسخه PC ، این ممنوعیت نتواند فروش را به‌طور چشمگیری محدود کند. همچنین عراق در اوایل ماه جاری به‌طور کامل GTA 6 را ممنوع کرده و آن را محتوای دیجیتال مضر اعلام کرده است.",
+    "category": "گیم",
+    "subcategory": "قوانین استریم",
+    "tag": "GTA6",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "pk.ign",
+    "url": "https://pk.ign.com/grand-theft-auto-vi-rumored-title/265521/china-outright-bans-gta-6-from-livestreaming-sites-but-players-are-still-finding-workarounds",
+    "clean_url": "https://pk.ign.com/grand-theft-auto-vi-rumored-title/265521/china-outright-bans-gta-6-from-livestreaming-sites-but-players-are-still-finding-workarounds",
+    "image": "https://sm.ign.com/t/ign_pk/news/c/china-outr/china-outright-bans-gta-6-from-livestreaming-sites-but-playe_scyj.1200.jpg",
+    "timestamp": 1797457560.0,
     "sent_to_telegram": true
   },
   {
@@ -6331,270 +6595,6 @@
     "clean_url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
     "image": "https://s.yimg.com/bo/23034cd0-8e19-56e4-860b-51f22c9f9743_1796758375348.jpg",
     "timestamp": 1796757723.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7e5bc96c28",
-    "title_fa": "‏فدرال رزرو این هفته نرخ بهره را افزایش می‌دهد",
-    "title_en": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-    "summary": [
-      "‏فدرال رزرو این هفته نرخ بهره کلیدی خود را افزایش می‌دهد",
-      "‏این اقدام برای مهار تورم سرسخت و پیش‌بینی افزایش یک بار دیگر در سال آینده است",
-      "‏انتظار می‌رود این تصمیم بازارهای جهانی را تحت فشار قرار دهد"
-    ],
-    "body_fa": "‏فدرال رزرو تقریباً قطعی اعلام کرده که در جلسه این هفته نرخ بهره کلیدی خود را بالا می‌برد. این افزایش برای مقابله با تورم سرسخت که به‌نظر می‌رسد تشدید می‌شود، انجام می‌شود. علاوه بر این، بانک مرکزی احتمالاً سیگنال خواهد داد که حداقل یک بار دیگر در سال آینده نرخ بهره را افزایش خواهد داد. تصمیم پیش‌بینی‌شده نشان می‌دهد که سیاست‌گذاران هنوز نگران فشارهای قیمتی هستند و تمایل دارند سیاست پولی را سفت‌تر کنند. این اقدام می‌تواند نوسانات بازارهای سهام و ارز را تشدید کند و بر قیمت طلا و نفت نیز تأثیر بگذارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "نرخ بهره",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
-    "clean_url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77",
-    "image": "https://dims.apnews.com/dims4/default/d846965/2147483647/strip/true/crop/2075x3112+0+0/resize/142x213!/quality/90/?url=https://assets.apnews.com/3c/2b/491ed835896d1c8683df5f0d5df7/41317a5bc44d4def805d6631cfea9507",
-    "timestamp": 1796751780.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cb8be6f44b",
-    "title_fa": "‏مایکروسافت هشدار داد هوش مصنوعی می‌تواند رمزنگاری را بشکند",
-    "title_en": "Microsoft (MSFT) warns AI could crack encryption ahead of quantum computers,...",
-    "summary": [
-      "‏مایکروسافت اعلام کرد هوش مصنوعی ممکن است رمزنگاری را زودتر از کامپیوترهای کوانتومی بشکند.",
-      "‏این موضوع می‌تواند امنیت داده‌ها، تراکنش‌های مالی و زیرساخت‌های دیجیتال را به خطر اندازد.",
-      "‏مایکروسافت خواستار تسریع توسعه استانداردهای رمزنگاری پس‌کوآنتومی شد."
-    ],
-    "body_fa": "‏مایکروسافت در بیانیه‌ای هشدار داد که پیشرفت‌های اخیر هوش مصنوعی می‌تواند توانایی شکستن الگوریتم‌های رمزنگاری فعلی را داشته باشد، حتی پیش از ظهور کامپیوترهای کوانتومی. این ادعا بر پایه توان محاسباتی بالای مدل‌های بزرگ زبانی و شبکه‌های عصبی است که می‌توانند به‌سرعت کلیدهای رمزنگاری را تجزیه و تحلیل کنند. شرکت تأکید کرد که این خطر جدید می‌تواند امنیت داده‌های حساس، تراکنش‌های مالی و زیرساخت‌های حیاتی را به‌چالش بکشد. به‌همین دلیل مایکروسافت از نهادهای استانداردسازی خواستار تسریع در پذیرش الگوریتم‌های رمزنگاری پس‌کوآنتومی شد. این هشدار ممکن است فشار بر دولت‌ها و شرکت‌ها برای بازنگری در سیاست‌های امنیتی و سرمایه‌گذاری در فناوری‌های حفاظتی جدید ایجاد کند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "رمزنگاری",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-    "clean_url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-    "image": "https://s.yimg.com/bo/44d905fb-b80f-5b93-abe0-debebbf827d9_1796748310433.jpg",
-    "timestamp": 1796747645.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b84a1dd690",
-    "title_fa": "‏یک مدیر چینی به تلاش برای قاچاق تراشه‌های Nvidia متهم شد",
-    "title_en": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-    "summary": [
-      "‏وزارت دادگستری آمریکا یک مدیر چینی را به تبانی برای انتقال غیرقانونی سرورهای مجهز به تراشه‌های Nvidia به چین متهم کرد.",
-      "‏این پرونده نخستین اقدام قضایی رسمی آمریکا علیه دور زدن تحریم‌های صادراتی تراشه‌های هوش‌مصنوعی محسوب می‌شود.",
-      "‏متهمان از یک شرکت سنگاپوری به‌عنوان پوشش برای رساندن این سخت‌افزارها به نهادهای نظامی چین استفاده کرده‌اند."
-    ],
-    "body_fa": "‏وزارت دادگستری آمریکا اعلام کرد سه نفر، از جمله مدیر یک شرکت تولیدکننده قطعات موشکی و راداری در چین، به تبانی برای دور زدن قوانین کنترل صادرات و قاچاق سرورهای مجهز به فناوری‌های Nvidia به این کشور متهم شده‌اند. طبق کیفرخواست ارائه‌شده، فردی به نام Shuwei Shao با همکاری شرکت سنگاپوری Megaspeed اقدام به تأمین مالی و ارسال این پردازنده‌ها به مشتریانی در چین کرده است که ارتباط نزدیکی با ارتش این کشور دارند. این پرونده کیفری که در دادگاه فدرال نیویورک به جریان افتاده، نخستین پیگرد قانونی رسمی علیه دور زدن تحریم‌های تراشه‌های پیشرفته Nvidia به مقصد چین به شمار می‌رود. شرکت Megaspeed پیش‌تر نیز به دلیل ارتباطات حاشیه‌ساز با Jensen Huang ، مدیرعامل Nvidia ، توجه تحقیقات کنگره آمریکا درباره خطرات احتمالی علیه امنیت ملی را به خود جلب کرده بود. متهمان این پرونده اکنون با اتهاماتی جدی مانند نقض قوانین صادراتی و تلاش برای فریب دولت آمریکا روبه‌رو هستند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های تراشه و نیمه‌هادی",
-    "tag": "Nvidia",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "clean_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "image": "https://s.yimg.com/bo/8562192c-018d-5b8c-ba75-473a68bedbff_1796748735226.jpg",
-    "timestamp": 1796747298.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5213742928",
-    "title_fa": "‏فدرال‌رزرو نرخ را بالا می‌برد؛ صداهای صلح‌طلبانه برای اوراق",
-    "title_en": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next...",
-    "summary": [
-      "‏بازار تقریباً مطمئن است که فدرال‌رزرو نرخ بهره را ۲۵ پایه افزایش می‌دهد.",
-      "‏اگر رئیس فدرال، لحن ملایم‌تری داشته باشد، ممکن است تقاضا برای اوراق قرضه افزایش یابد.",
-      "‏کارشناسان به بازده واقعی ۵٪ برای اوراق ۵ تا ۱۰ ساله اشاره کردند."
-    ],
-    "body_fa": "‏بازارهای مالی تقریباً قطعی پیش‌بینی می‌کنند که فدرال‌رزرو در روز چهارشنبه نرخ بهره را یک ربع درصد (۲۵ پایه) افزایش خواهد داد. این افزایش قبلاً در قیمت‌ها لحاظ شده و برای بسیاری از سرمایه‌گذاران خبری غیرمنتظره نیست. اما تحلیل‌گران مانند استیفنیا راث از Wolfe Research به این نکته توجه دارند که لحن رئیس فدرال، کیوین وارش، اگر نسبت به گذشته ملایم‌تر باشد، می‌تواند تقاضا برای اوراق قرضه را تقویت کند. راث معتقد است که چنین سیگنالی می‌تواند موجی از خرید اوراق دولتی و سایر دارایی‌های ثابت‌درآمدی را به‌وجود آورد. جروم شنوایدر از Pimco نیز افزود که با بازده واقعی حدود ۵٪ برای اوراق ۵ تا ۱۰ ساله، این زمان مناسب برای سرمایه‌گذاری در اوراق با کیفیت بالا است. او تاکید کرد که عوامل طولانی‌مدت مانند هزینه‌های مالی دولت و بدهی عمومی همچنان فشار بر نرخ‌ها را حفظ می‌کند، اما ریسک دارایی‌های پرنوسان فعلی، جذابیت اوراق قرضه را افزایش می‌دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "فدرال‌رزرو",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-    "clean_url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-    "image": "https://s.yimg.com/bo/508dbfbe-3346-5008-9e69-63f2d15b7f1d_1794566261155.jpg",
-    "timestamp": 1796746923.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0d880d0ae0",
-    "title_fa": "‏هزینه‌های حمل نفت به‌سختی سود پالایش‌گران آسیایی را می‌گیرد",
-    "title_en": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
-    "summary": [
-      "‏هزینه حمل نفت از خلیج فارس به آسیا به بیش از ۲۹ دلار در بشکه رسید",
-      "‏این افزایش باعث شد حاشیه سود پالایش‌گران آسیایی به منفی تبدیل شود",
-      "‏حمل‌ونقل با هزینه ۱.۴ میلیون دلار در روز به رکورد تاریخی رسید"
-    ],
-    "body_fa": "‏جنگ اخیر در خاورمیانه باعث شد هزینه حمل نفت از خلیج فارس به آسیا به ۲۹ دلار در بشکه برای نفت Arab Light برسد، در حالی که پیش از جنگ این رقم بین ۳ تا ۵ دلار بود. حمل‌ونقل با کشتی‌های بزرگ نیز به ۱.۴ میلیون دلار در روز رسید که شش برابر هزینه‌های قبلی شد. این افزایش هزینه‌ها حاشیه سود پالایش‌گران سنگین‌نقشی در سنگاپور را به منفی‌بودن ۴٫۳۸ دلار در بشکه در پایان نوامبر کشاند، اگرچه در اواخر ماه به ۲٫۵۴ دلار بهبود یافت. با این حال، هزینه‌های سنگین حمل‌ونقل باعث شد بسیاری از پالایش‌گران آسیایی حتی با ورود رکوردی ۲۸٫۴۰ میلیون بشکه نفت روزانه، نتوانند سودآوری داشته باشند. این وضعیت می‌تواند تأثیر قابل‌توجهی بر قیمت‌های جهانی نفت و تصمیمات سرمایه‌گذاری در بخش انرژی داشته باشد.",
-    "category": "انرژی و کالا",
-    "subcategory": "هزینه حمل نفت",
-    "tag": "نقلیه‌نفت",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
-    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_duxyy2m0iz.jpg",
-    "timestamp": 1796745660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "093cb01b1c",
-    "title_fa": "‏بازی گروگان‌گیری تعطیلی کمک‌های اوکراین و ایران در واشنگتن",
-    "title_en": "The Ukraine-Iran Shutdown Hostage Game",
-    "summary": [
-      "‏دو تهدید متقابل در واشنگتن برای قطع بودجه جنگ اوکراین و تحریم ایران مطرح شد.",
-      "‏این رقابت می‌تواند به دشمنان آمریکا فرصت بدهد و تأثیرات ژئوپلیتیک مهمی داشته باشد.",
-      "‏تصمیم‌گیری‌ها مسیر حمایت‌های نظامی و دیپلماتیک را می‌تواند تغییر دهد."
-    ],
-    "body_fa": "‏در کنگرهٔ ایالات متحده دو لایهٔ تهدید به یکدیگر وارد شده است: یکی فشار برای قطع بودجه نظامی اوکراین و دیگری اصرار بر رفع یا تسهیل تحریم‌های ایران. این دو مسأله به‌عنوان ابزارهای سیاسی برای فشار بر یکدیگر استفاده می‌شوند و هر کدام می‌توانند به دشمنان آمریکا، از جمله روسیه و گروه‌های حامی ایران، فرصت بدهند. اگر بودجه اوکراین متوقف شود، توان نظامی کیفری مسلحانهٔ روسیه در جنگ افزایش می‌یابد؛ در عین حال، تسهیل تحریم‌های ایران می‌تواند توان مالی و نظامی موشک‌های این کشور را تقویت کند. این بازی گروگان‌گیری سیاسی نه تنها روابط دو کشور را تحت فشار می‌گذارد، بلکه می‌تواند مسیر سیاست خارجی آمریکا را در دو جبههٔ مهم تغییر دهد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "سیاست خارجی",
-    "tag": "بودجه‌جنگ",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a",
-    "clean_url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796740860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b091b275dd",
-    "title_fa": "‏تتر استیبل‌کوین و طلا توکنیزه را در دیفای گسترش می‌دهد",
-    "title_en": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with...",
-    "summary": [
-      "‏تتر برنامه دارد استیبل‌کوین USDT و توکن طلا را به پلتفرم‌های دیفای اضافه کند",
-      "‏این حرکت می‌تواند نقدینگی دیفای را افزایش داده و نقش تتر را در بازارهای قرض‌دهی تقویت کند",
-      "‏تتر قصد دارد از طریق پروتکل‌های جدید و مشارکت با صرافی‌های غیرمتمرکز این هدف را دنبال کند"
-    ],
-    "body_fa": "‏تتر، بزرگ‌ترین صادرکننده استیبل‌کوین جهان، اعلام کرد که قصد دارد استیبل‌کوین USDT و توکن طلا را به اکوسیستم دیفای گسترش دهد. این برنامه شامل ارائه توکن‌های طلا توکنیزه بر بسترهای مختلف بلاکچین و همکاری با پلتفرم‌های قرض‌دهی و صرافی‌های غیرمتمرکز است. تتر می‌خواهد با افزودن این دارایی‌ها به بازارهای قرض‌دهی، نقدینگی و حجم تراکنش‌های دیفای را ارتقا دهد. این گسترش می‌تواند نقش تتر را به عنوان منبع اصلی نقدینگی در دیفای تقویت کند و رقابت با سایر استیبل‌کوین‌ها را تشدید نماید. در عین حال، توکن طلا می‌تواند گزینه‌ای کم‌نوسان برای سرمایه‌گذاران دیفای فراهم کند. تحلیل‌گران پیش‌بینی می‌کنند این حرکت ممکن است جذب سرمایه‌گذاری‌های جدید به دیفای را تسریع کند، هرچند ریسک‌های نظارتی همچنان باقی است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استیبل‌کوین",
-    "tag": "Tether",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-    "clean_url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-    "image": "https://s.yimg.com/bo/31a52361-de76-57f0-84ad-ea5345b07509_1796663260057.jpg",
-    "timestamp": 1796736845.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "da747770fa",
-    "title_fa": "‏Anthropic استفاده از Claude را برای شکستن رمزنگاری مسدود کرد",
-    "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "summary": [
-      "‏Anthropic اعلام کرد Claude دیگر نمی‌تواند روش‌های جدید شکستن رمزنگاری را کشف کند.",
-      "‏این تصمیم پس از کشف ضعف‌های رمزنگاری توسط مدل‌های هوش مصنوعی شرکت اتخاذ شد.",
-      "‏سیاست جدید بر Claude Opus 5.5 ، Fable 5.2 و Mythos 5.2 اعمال می‌شود."
-    ],
-    "body_fa": "‏Anthropic اعلام کرد که به‌روزرسانی سیاست استفاده از هوش مصنوعی خود را انجام داده و Claude را از تحقیق در زمینهٔ شکستن رمزنگاری منع می‌کند. این محدودیت‌ها شامل جستجوی روش‌های جدید برای حمله به الگوریتم‌های استاندارد، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن می‌شود. محدودیت‌ها برای مدل‌های Claude Opus 5.5 ، Fable 5.2 و Mythos 5.2 اعمال می‌شود. شرکت می‌گوید این اقدام پس از اینکه مدل‌های خود و OpenAI ضعف‌هایی در سیستم‌های رمزنگاری فعلی کشف کردند، اما تهدید فوری برای عموم نیست. Anthropic تأکید کرد که استفاده از Claude برای افزودن رمزنگاری به برنامه‌ها یا یافتن باگ‌های کدهای رمزنگاری مسدود نخواهد شد، اما ممکن است برخی کارهای غیرمخالف مانند طراحی رمزنگاری جدید محدود شود. شرکت قصد دارد با دریافت بازخورد، این محافظت‌ها را بهبود بخشد.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "cryptography",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "clean_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "timestamp": 1796736600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "31506a6d4f",
-    "title_fa": "‏آمریکا شبکه حمل‌ونقل نفت ایران را تحریم کرد",
-    "title_en": "U.S. sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-    "summary": [
-      "‏وزیر خزانه‌داری آمریکا شبکه‌ای بین‌المللی حمل‌ونقل نفت ایران را هدف تحریم قرار داد",
-      "‏این گام فشار اقتصادی جدید بر تهران را تقویت می‌کند و دسترسی به درآمدهای نفتی را محدود می‌سازد",
-      "‏ویکتور بارانسکی، کارآفرین اوکراینی-روسی، به‌عنوان سرپرست شبکه متهم شد"
-    ],
-    "body_fa": "‏وزیر خزانه‌داری آمریکا، اسکات بسنت، روز دوشنبه اعلام کرد که یک شبکه جهانی از واسطه‌های حمل‌ونقل غیرقانونی نفت ایران تحت تحریم قرار گرفته است. این شبکه که به رهبری ویکتور بارانسکی، نماینده پیشین اوکراین که اکنون شهروند روسیه است، اداره می‌شود، به نقل از وزارت خزانه‌داری، صدها میلیون دلار ارزش نفت ایران را جابجا کرده بود. هدف این اقدام، ادامه تعهد ترامپ به «دی‌دی اقتصادی» در برابر تهران و فشار بر اقتصاد خسته‌سخت ایران است که با تورم رکوردی و سقوط ارز مواجه است. بسنت افزود که همکاران مالیاتی در ترکیه، پاکستان، اروپا و آسیای مرکزی با هم‌پیمانان خود برای مسدود کردن دسترسی ایران به دارایی‌های خارج از کشور همکاری می‌کنند. با این حال، برخی کشورها مانند روسیه، چین و هند هنوز از همکاری مستقیم خودداری کرده‌اند تا از واکنش‌های اقتصادی گسترده جلوگیری کنند. تحریم‌های جدید می‌تواند توان مالی ایران برای فروش نفت را محدود کند و فشار بر بازارهای انرژی جهانی را افزایش دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های اقتصادی",
-    "tag": "تحریم",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "The Philadelphia Inquirer",
-    "url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html",
-    "clean_url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html",
-    "image": "https://www.inquirer.com/resizer/v2/C45DIEANYIHCBL7VKVAIWWJRAM.jpg?auth=e5867e3629fe09100cb458b8b07b9f7a990664d584f24fbe5ea59f2d68a22ff8&width=760&height=507&smart=true",
-    "timestamp": 1796736240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fb77e8c5d5",
-    "title_fa": "‏مدیرعامل Oracle برش 13 ٪ نیروی کار و نقش‌های AI",
-    "title_en": "Oracle CEO on Layoffs and the Roles AI Is Creating",
-    "summary": [
-      "‏Oracle پس از اخراج‌های سال جاری، نیروی کار خود را حدود 13 ٪ کاهش داد.",
-      "‏مدیرعامل Mike Sicilia اعلام کرد که شرکت مهندسانی می‌خواهد جذب کند که مستقیماً با هوش مصنوعی کار کنند.",
-      "‏این استراتژی نشان‌دهنده تمرکز Oracle بر رشد فناوری AI در بازار نرم‌افزار است."
-    ],
-    "body_fa": "‏Oracle در اوایل سال جاری برنامه‌ای برای کاهش نیروی کار اجرا کرد که منجر به کاهش حدود 13 ٪ پرسنل شد. این تصمیم پس از ارزیابی نقش‌ها و هزینه‌ها توسط تیم مدیریت اتخاذ شد. مدیرعامل Mike Sicilia توضیح داد که هدف شرکت این است که پس از برش، مهندسانی جذب کند که توانایی کار مستقیم با فناوری‌های هوش مصنوعی را داشته باشند. Oracle قصد دارد تیم‌های فنی خود را برای توسعه و یکپارچه‌سازی راه‌حل‌های مبتنی بر AI تقویت کند. این تغییر استراتژیک نشان می‌دهد که شرکت به دنبال حفظ رقابت‌پذیری در بازار نرم‌افزارهای ابری و دیتابیس با تمرکز بر AI است. اگرچه این اخراج‌ها ممکن است به کوتاه‌مدت نگرانی‌های بازار کار فناوری ایجاد کند، اما سرمایه‌گذاری در مهندسان AI می‌تواند رشد بلندمدت Oracle را تسریع کند.",
-    "category": "تکنولوژی",
-    "subcategory": "استخدام و برش نیرو",
-    "tag": "Oracle",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/video/oracle-ceo-on-layoffs-and-the-roles-ai-is-creating/55DB5003-1B48-41A4-B088-310E9A0446A2",
-    "clean_url": "https://www.wsj.com/video/oracle-ceo-on-layoffs-and-the-roles-ai-is-creating/55DB5003-1B48-41A4-B088-310E9A0446A2",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796732700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "48c062c212",
-    "title_fa": "‏قیمت بیت‌کوین ۱٪ افزایش یافت؛ ورود سرمایه‌گذاری‌های ETF بازگشت",
-    "title_en": "Bitcoin holds steady as ETF inflows return and options show lingering fear",
-    "summary": [
-      "‏بیت‌کوین امروز ۱٪ رشد کرد و پس از نیمه‌شب UTC به حدود ۲۷,۰۰۰ دلار نزدیک شد",
-      "‏این افزایش با بازگشت جریان‌های ورودی به ETF های بیت‌کوین و نگرانی‌های باقی‌مانده در بازار گزینه‌ها همراه است",
-      "‏معامله‌گران به تصمیم فدرال‌رزرو در روز چهارشنبه توجه دارند"
-    ],
-    "body_fa": "‏بیت‌کوین (BTC) از نیمه‌شب به وقت UTC حدود ۱٪ افزایش یافت و قیمت آن به نزدیک ۲۷,۰۰۰ دلار رسید. داده‌های جدید نشان می‌دهد که جریان‌های ورودی به صندوق‌های تبادل‌قابل‌فروش (ETF) بیت‌کوین پس از دوره‌ای کاهش، دوباره شروع شده‌اند. در عین حال، بازار گزینه‌های بیت‌کوین هنوز نشان‌دهندهٔ سطح بالایی از نوسان‌پذیری است که ترس سرمایه‌گذاران را بازتاب می‌دهد. معامله‌گران این تحرک را در چارچوب تصمیم‌گیری فدرال‌رزرو دربارهٔ نرخ بهره در روز چهارشنبه می‌نگرند. اگر فدرال‌رزرو سیاست‌های پولی سختگیرانه‌ای اتخاذ کند، ممکن است فشار بر قیمت‌های دیجیتال ادامه یابد؛ در غیر این صورت، امکان ادامهٔ جذب سرمایه به ETF ها وجود دارد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قیمت بیت‌کوین",
-    "tag": "Bitcoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-    "clean_url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-    "image": "https://s.yimg.com/bo/9ed5931f-4db0-5718-acbe-c3378543c508_1796730546632.png.cf.jpg",
-    "timestamp": 1796729645.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3861994eeb",
-    "title_fa": "‏GTA 6 روی تلویزیون‌های سامسونگ و Xbox Cloud Gaming اجرا شد",
-    "title_en": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
-    "summary": [
-      "‏GTA 6 می‌تواند بدون کنسول روی تلویزیون‌های هوشمند سامسونگ و سرویس Xbox Cloud Gaming بازی شود.",
-      "‏این دسترسی جدید می‌تواند بازار بازی‌های ابری و فروش تلویزیون‌های هوشمند را تقویت کند.",
-      "‏بازی از طریق اشتراک Xbox Game Pass Ultimate در دسترس است."
-    ],
-    "body_fa": "‏Rockstar Games اعلام کرد که بازیکنان می‌توانند GTA 6 را بدون نیاز به کنسول، مستقیماً از طریق تلویزیون‌های هوشمند سامسونگ و سرویس Xbox Cloud Gaming تجربه کنند. این امکان از طریق اشتراک Xbox Game Pass Ultimate فراهم می‌شود و نیازی به خرید دستگاه‌های گیمینگ جداگانه نیست. اجرای بازی در ابر، به کاربران اجازه می‌دهد تا با کیفیت بالا و بدون تاخیر قابل توجه بازی کنند. این گام می‌تواند تقاضا برای تلویزیون‌های هوشمند پیشرفته و سرویس‌های ابری را افزایش دهد و رقابت بین پلتفرم‌های ابری را تشدید کند. در عین حال، انتظار می‌رود که این دسترسی اولیه به بازی، فشار بیشتری بر کنسول‌های سنتی وارد کند.",
-    "category": "گیم",
-    "subcategory": "بازی‌های ویدئویی",
-    "tag": "GTA6",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
-    "clean_url": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
-    "image": "https://assets-prd.ignimgs.com/2026/12/08/jason-duval-12-1796755704254.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "timestamp": 1796728260.0,
     "sent_to_telegram": true
   }
 ]
