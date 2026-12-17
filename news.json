@@ -1,5 +1,115 @@
 [
   {
+    "id": "2158a7fe2e",
+    "title_fa": "‏S&P هشدار داد جمعیت پیر بدهی‌های دولتی را جُنک می‌کند",
+    "title_en": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
+    "summary": [
+      "‏سازمان رتبه‌بندی S&P پیش‌بینی کرد بیش از ۷۵٪ بدهی‌های دولتی جهان به رتبه جُنک سقوط خواهد کرد.",
+      "‏این خطر ناشی از پیر شدن جمعیت‌هاست که فشار مالی و هزینه‌های بازنشستگی را افزایش می‌دهد.",
+      "‏اگر این روند ادامه یابد، بازارهای اوراق قرضه و نرخ بهره جهانی تحت فشار خواهند بود."
+    ],
+    "body_fa": "‏سازمان رتبه‌بندی S&P Global هشدار داد که پیر شدن جمعیت‌ها می‌تواند بیش از ۷۵٪ بدهی‌های دولتی جهان را به دسته جُنک براند. این پیش‌بینی بر پایه افزایش هزینه‌های بازنشستگی و بهداشت و کاهش پایه مالیاتی در کشورهای با نسبت وابستگی سنین بالا است. S&P بر این باور است که تا سال ۲۰۵۰، بسیاری از دولت‌ها نتوانند بدهی‌های خود را به‌صورت پایدار مدیریت کنند و در نتیجه رتبه‌های اعتباری‌شان کاهش می‌یابد. این وضعیت می‌تواند منجر به افزایش هزینه‌های استقراض، فشار بر بازارهای اوراق قرضه و نوسان نرخ بهره جهانی شود. سرمایه‌گذاران ممکن است برای جبران ریسک‌های بالاتر، پرمیوم‌های بهره‌ای بالاتر طلب کنند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "رتبه‌بندی اعتبار",
+    "tag": "جُنک",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/ageing-populations-could-push-75-sovereigns-into-junk-territory-sp-warns-2026-12-17/",
+    "clean_url": "https://www.reuters.com/world/china/ageing-populations-could-push-75-sovereigns-into-junk-territory-sp-warns-2026-12-17",
+    "image": "https://s.yimg.com/bo/7705f9d7-0f96-59b4-93b3-f1ddf19227f1_1797530664360.jpg",
+    "timestamp": 1797529829.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3fffde1e17",
+    "title_fa": "‏لوتنیک تیم تجاری ترامپ را مقصر لغو فهرست‌سیاه چین کرد",
+    "title_en": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms",
+    "summary": [
+      "‏لوتنیک، وزیر تجارت آمریکا، گفت برنامه فهرست‌سیاه شرکت‌های چینی توسط تیم تجاری ترامپ متوقف شد.",
+      "‏این نشان می‌دهد فشار تجاری آمریکا بر چین در دوره قبلی کاهش یافته و می‌تواند روابط اقتصادی دو کشور را تحت تأثیر قرار دهد.",
+      "‏او به سناتورها افزود تصمیم‌گیری‌ها به دلایل داخلی تیم تجاری بوده است."
+    ],
+    "body_fa": "‏در جلسه‌ای با سناتورها، لوتنیک، وزیر تجارت ایالات متحده، اعلام کرد که طرح فهرست‌سیاه شرکت‌های چینی که پیش از این برنامه‌ریزی شده بود، توسط تیم تجاری دوران ترامپ متوقف شد. او خاطرنشان کرد این تصمیم به دلایل داخلی و عدم توافق تیم تجاری بوده و نه به فشارهای خارجی. این اظهارات نشان می‌دهد که سیاست تجاری آمریکا نسبت به چین در دوره پیشین تضعیف شده و ممکن است تأثیراتی بر روابط اقتصادی دو کشور داشته باشد. لوتنیک تأکید کرد که بازنگری در این سیاست‌ها می‌تواند مسیر جدیدی برای تعاملات تجاری آمریکا و چین باز کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست تجاری",
+    "tag": "چین",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/lutnick-blames-trumps-trade-team-shelving-blacklisting-chinese-firms-2026-12-17/",
+    "clean_url": "https://www.reuters.com/world/china/lutnick-blames-trumps-trade-team-shelving-blacklisting-chinese-firms-2026-12-17",
+    "image": "https://s.yimg.com/bo/c8b0942c-c467-502c-9715-9d07cb471b7d_1797527724949.jpg",
+    "timestamp": 1797525627.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0d0a9a4962",
+    "title_fa": "‏اتحادیه اروپا رمزارزهای قیرقیزستان را در تحریم روسیه مسدود کرد",
+    "title_en": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+    "summary": [
+      "‏اتحادیه اروپا تمام فعالیت‌های رمزارزی قیرقیزستان را در چارچوب تحریم‌های جدید علیه روسیه مسدود کرد",
+      "‏این اقدام می‌تواند دسترسی به صرافی‌های بین‌المللی مثل KuCoin را محدود کرده و فشار اقتصادی بر کاربران رمزارزی را افزایش دهد",
+      "‏KuCoin رد کرد که نقشی در نقض تحریم‌ها داشته باشد"
+    ],
+    "body_fa": "‏اتحادیه اروپا در آخرین بسته تحریم‌های خود علیه روسیه، بخش رمزارزی قیرقیزستان را به فهرست ممنوعیت‌ها اضافه کرد. هدف این اقدام محدود کردن مسیرهای مالی که ممکن است به تقویت اقتصاد روسیه کمک کنند، است. صرافی‌های بین‌المللی به‌ویژه KuCoin که در این فهرست آمده‌اند، مجبور به قطع خدمات به کاربران قیرقیزستان می‌شوند. KuCoin اعلام کرد که هیچ‌گونه تخلفی در خصوص تحریم‌های اروپایی نداشته و این ادعاها را رد می‌کند. این تحریم می‌تواند جریان‌های سرمایه‌گذاری رمزارزی به این کشور را کاهش داده و فشار بیشتری بر بازارهای منطقه‌ای وارد کند. در درازمدت، صرافی‌های دیگر نیز ممکن است برای جلوگیری از خطرهای قانونی، روابط مشابهی را قطع کنند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "تحریم‌های رمزارزی",
+    "tag": "KuCoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+    "clean_url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+    "image": "https://s.yimg.com/bo/36493907-bf0f-5f34-be75-31f9a4615be3_1796771742599.jpg",
+    "timestamp": 1797522029.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "184c114b0f",
+    "title_fa": "‏کنگره آمریکا واردات خودروهای چینی را برای 15 سال ممنوع کرد",
+    "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "summary": [
+      "‏کنگره آمریکا لایحه‌ای را برای ممنوعیت ورود خودروهای چینی به مدت حداقل 15 سال تصویب کرد.",
+      "‏این اقدام حمایتی بزرگ به دلیل نگرانی‌های امنیتی تصویب شد و اکنون برای امضا در اختیار Donald Trump قرار دارد.",
+      "‏محدودیت‌های این مصوبه علاوه بر چین، شامل خودروهای ساخت روسیه، ایران و کره شمالی نیز می‌شود."
+    ],
+    "body_fa": "‏کنگره آمریکا با تصویب نهایی طرح امنیت خودروهای متصل، فروش و واردات خودروهای ساخت چین را حداقل تا سال 2042 ممنوع کرد و این مصوبه را برای تبدیل شدن به قانون به Donald Trump سپرد. قانون‌گذاران آمریکایی این تدابیر حفاظتی گسترده را به دلیل نگرانی از امنیت سامانه‌های ارتباطی خودروها و همچنین روش‌های ناعادلانه تجاری خودروسازان چینی ضروری دانسته‌اند. بر اساس این قانون، علاوه بر چین، خودروهای طراحی یا ساخته‌شده در روسیه، ایران و کره شمالی نیز مشمول این ممنوعیت خواهند شد. در صورت امضای نهایی، ممنوعیت ورود کل خودروها از ابتدای ماه ژانویه اجرا می‌شود و محدودیت‌های نرم‌افزارهای رانندگی خودکار نیز به صورت مرحله‌ای اعمال خواهند شد. این تصمیم واکنش شدید چین را به همراه داشته است که در حال حاضر به عنوان بزرگ‌ترین صادرکننده خودرو در جهان شناخته می‌شود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت بین‌الملل",
+    "tag": "خودروهای چینی",
+    "urgency": 8,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "clean_url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "image": "https://s.yimg.com/bo/7a34ef26-0dde-5bdf-bd36-d4225d9b2940_1797524735467.jpg",
+    "timestamp": 1797522029.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e426372f2b",
+    "title_fa": "‏ایران در ۲۴ ساعت هشت تانکر نفتی را هدف قرار داد",
+    "title_en": "Iran hits at least eight oil tankers in a day, sources say",
+    "summary": [
+      "‏ایران در طول ۲۴ ساعت گذشته حداقل هشت تانکر نفتی را در خاورمیانه هدف گرفت.",
+      "‏این حملات می‌تواند فشار بر مسیرهای حمل‌ونقل نفت و نوسان قیمت جهانی را افزایش دهد.",
+      "‏برخی کشتی‌ها خسارت جزئی داشتند و به بنادر امن بازگشتند."
+    ],
+    "body_fa": "‏منابع خبری اعلام کردند که در طول یک روز، ایران به حداقل هشت تانکر نفتی که در خاورمیانه در حال عبور بودند، حمله کرد. این حوادث در سواحل خلیج فارس و دریای عرب اتفاق افتاد و برخی از کشتی‌ها آسیب جزئی دیدند. حملات به ناوگان حمل‌ونقل نفت می‌تواند مسیرهای بحرانی را مختل کرده و نوسان قیمت نفت را تشدید کند. بازارهای جهانی نفت به سرعت واکنش نشان دادند و قیمت نفت برنت در ساعات بعدی افزایش یافت. مقامات بین‌المللی نگرانی‌های خود را نسبت به امنیت مسیرهای دریایی ابراز کردند و خواستار بررسی دقیق این حوادث شدند.",
+    "category": "انرژی و کالا",
+    "subcategory": "حملات دریایی نفتی",
+    "tag": "نفت",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+    "clean_url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17",
+    "image": "https://s.yimg.com/bo/ab8aef6c-251d-59bb-8a57-9417e92738ff_1797520320756.jpg",
+    "timestamp": 1797518429.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "13beb959c3",
     "title_fa": "‏تصمیمات سه بانک مرکزی امروز بازار ارز را تکان نداد",
     "title_en": "Major central bank decisions are failing to move the FX market | FXStreet",
@@ -19,6 +129,28 @@
     "clean_url": "https://www.fxstreet.com/analysis/major-central-bank-decisions-are-failing-to-move-the-fx-market-202612171341",
     "image": "https://s.yimg.com/bo/050187fe-8078-528a-b1ea-9b337d1c9f5a_1796100062294.png.cf.jpg",
     "timestamp": 1797516169.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "091d6ad082",
+    "title_fa": "‏کنگره جمهوری‌خواه با رأی 415‑5 واگذاری ویتو را لغو کرد",
+    "title_en": "In extraordinary act of defiance, Republican Congress moves quickly to override...",
+    "summary": [
+      "‏کنگره ایالات متحده با رأی 415‑5 واگذاری ویتو رئیس‌جمهور را لغو کرد",
+      "‏این اقدام تاریخی نشان‌دهنده مخالفت شدید کنگره با سیاست‌های اجرایی است",
+      "‏لغو ویتو می‌تواند بودجه فدرال و برنامه‌های کلان اقتصادی را تحت تأثیر قرار دهد"
+    ],
+    "body_fa": "‏کنگره ایالات متحده در یک جلسه اضطراری رأی 415‑5 به‌دست آورد و به‌راحتی آستانه دو‑سوم لازم برای لغو ویتو رئیس‌جمهور را پشت سر گذاشت. این واگذاری ویتو، که برای اولین بار در بیش از دو دهه رخ داد، نشان‌دهنده مخالفت گسترده کنگره با تصمیم اجرایی رئیس‌جمهور در خصوص قانون پیشنهادی بود. قانون مورد نظر، که شامل هزینه‌های کلان فدرال و برنامه‌های اقتصادی بود، اکنون بدون مانع اجرایی می‌تواند به‌سرعت به‌کار گرفته شود. تحلیل‌گران بر این باورند این حرکت می‌تواند تنش‌های بین قوه مقننه و اجرایی را تشدید کند و بر انتظارات بازارهای مالی اثر بگذارد. برخی نمایندگان گفتند این تصمیم برای حفظ ثبات مالی کشور ضروری است.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "واگذاری ویتو کنگره",
+    "tag": "override",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+    "clean_url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17",
+    "image": "https://s.yimg.com/bo/812ed0b7-eb2a-50e1-9705-d70fffe3d566_1797528534868.jpg",
+    "timestamp": 1797514829.0,
     "sent_to_telegram": true
   },
   {
@@ -66,6 +198,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5b0141176c",
+    "title_fa": "‏شرکت Payward پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی معرفی کرد",
+    "title_en": "Kraken parent Payward debuts xPO platform for tokenized private shares, pre-IPO...",
+    "summary": [
+      "‏Payward ، شرکت مادر Kraken ، پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی و پیش‌عرضه IPO راه‌اندازی کرد.",
+      "‏این سرویس امکان خرید توکن‌های سهام سه شرکت نوپا را برای سرمایه‌گذاران فراهم می‌کند و می‌تواند بازار سرمایه‌گذاری را دیجیتال‌تر کند.",
+      "‏شرکت‌های اولیه شامل سه استارتاپ فناوری هستند که به‌زودی پیش‌IPO می‌شوند."
+    ],
+    "body_fa": "‏Payward ، شرکت مادر صرافی Kraken ، پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی و پیش‌عرضه اولیه (pre‑IPO) راه‌اندازی کرد. این پلتفرم به سرمایه‌گذاران اجازه می‌دهد تا توکن‌های نمایندهٔ سهام شرکت‌های نوپا را به‌صورت جزئی خریداری کنند. در ابتدا سه شرکت فناوری منتخب به‌عنوان اولین انتشارکنندگان در xPO حضور دارند. Payward ادعا می‌کند که با رعایت چارچوب‌های قانونی، فرآیند خرید و فروش توکن‌های سهام را سریع، شفاف و بدون واسطه می‌سازد. این گام می‌تواند مسیر جدیدی برای ترکیب فناوری بلاکچین با بازارهای سرمایه‌گذاری سنتی باز کند و نقش مهمی در گسترش بازارهای توکنیزه داشته باشد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "توکنیزه‌سازی سهام",
+    "tag": "xPO",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+    "clean_url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+    "image": "https://s.yimg.com/bo/3c5198bc-5c9a-5683-b249-24565eb3a856_1796688232578.jpg",
+    "timestamp": 1797511229.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "cece8d46bb",
+    "title_fa": "‏بیت‌کوین پس از ضعف دلار دوباره رشد کرد",
+    "title_en": "Live updates: bitcoin rebounds as dollar strength fades ahead of central bank...",
+    "summary": [
+      "‏بیت‌کوین پس از کاهش ارزش دلار، حدود ۲٪ افزایش یافت و به سطح ۲۹٬۰۰۰ دلار رسید.",
+      "‏این بازگشت نشان می‌دهد که نوسانات ارزهای سنتی و تصمیمات بانک‌های مرکزی بر بازار رمزارزها تأثیر مستقیم دارد.",
+      "‏همزمان، سهام زیرساخت‌های هوش مصنوعی مانند Anthropic به رکوردهای جدید رسیدند."
+    ],
+    "body_fa": "‏قیمت بیت‌کوین در روزهای اخیر پس از کاهش ارزش دلار، حدود دو درصد افزایش یافت و به سطح ۲۹٬۰۰۰ دلار نزدیک شد. این حرکت در حالی رخ داد که بازارهای جهانی منتظر تصمیمات بانک مرکزی انگلستان و بانک مرکزی اروپا بودند و نوسان دلار به عنوان عامل اصلی شناخته شد. سرمایه‌گذاران رمزارزی به‌دلیل کاهش جذابیت دلار به بیت‌کوین روی آوردند و حجم معاملات افزایش یافت. در همین زمان، سهام شرکت‌های زیرساخت هوش مصنوعی مانند Anthropic نیز به‌سرعت رشد کرده و به سطوح تاریخی خود رسیدند، که نشان‌دهنده ترکیب مثبت بین فناوری‌های نوظهور و بازارهای مالی است.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قیمت بیت‌کوین",
+    "tag": "bitcoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Coindesk",
+    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+    "clean_url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+    "image": "https://s.yimg.com/bo/5cda66a5-7d66-59ae-b556-afc5c6a3752f_1797506509107.png.cf.jpg",
+    "timestamp": 1797504029.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "faea01dea9",
+    "title_fa": "‏شرکت Anthropic ویژگی‌های صوتی جدیدی برای Claude معرفی کرد",
+    "title_en": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "summary": [
+      "‏شرکت Anthropic قابلیت «quick write» را به Claude افزود که با فشار کلید می‌توان با گفتن متن را وارد کرد",
+      "‏این ویژگی‌ها رقیب اصلی OpenAI را در رقابت برای بازارهای سازمانی تحت فشار می‌گذارند",
+      "‏مدل Claude حالا می‌تواند در ۵۰ زبان به‌صورت صوتی کارها را انجام دهد"
+    ],
+    "body_fa": "‏شرکت Anthropic روز پنجشنبه ویژگی‌های صوتی جدیدی برای مدل Claude معرفی کرد. این شرکت «quick write» را به‌صورت بتا عرضه کرد؛ کاربر با کلیک روی محل نوشتن و نگه داشتن یک کلید ترکیبی، گفتار خود را به متن تبدیل می‌کند. به‌علاوه حالت صوتی که پیش‌تر فقط برای مکالمه استفاده می‌شد، حالا می‌تواند دستورات برای ساخت ارائه، به‌روزرسانی جدول‌محور یا نوشتن اسناد را دریافت کند و در ۵۰ زبان مختلف پشتیبانی می‌شود، که نسبت به ۱۵ زبان پیشین افزایش چشمگیری است. این تحولات دقیقاً چند روز پس از معرفی «Skydive» توسط رقیب اصلی Anthropic ، OpenAI ، رخ داد؛ گریک بروکمن، رئیس OpenAI ، پیش‌تر گفت صدا «رابط کاربری آینده» است. این رقابت نشان می‌دهد هر دو شرکت برای جذب مشتریان سازمانی و افزایش درآمدهای خود به سرعت ویژگی‌های نوآورانه عرضه می‌کنند. قابلیت جدید برای کاربران رایگان و مشترکین Pro ، Max و Ultra در دسترس است، در حالی که کاربران تیم و سازمانی هنوز دسترسی ندارند.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "صدا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "clean_url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
+    "timestamp": 1797501540.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ca86e2bb99",
     "title_fa": "‏تعلیق فعالیت تاکسی‌های خودران Tesla در تگزاس پس از تصادف",
     "title_en": "Tesla Cybercabs suspended in Round Rock, Texas, following highway crash.",
@@ -88,6 +286,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "1ba587361c",
+    "title_fa": "‏سنای آمریکا مدیران Nvidia را برای ادای شهادت احضار می‌کند",
+    "title_en": "Lutnick says Nvidia CEO hated export control licensing",
+    "summary": [
+      "‏کمیته بانکی سنای آمریکا مدیران Nvidia را برای پاسخ‌گویی درباره صادرات تراشه به چین احضار می‌کند.",
+      "‏این اقدام فشار واشنگتن بر روند صادرات تراشه‌های پیشرفته هوش مصنوعی به بازار چین را تشدید می‌کند.",
+      "‏هم‌زمان گزارش‌هایی از نارضایتی مدیرعامل Nvidia از مقررات سخت‌گیرانه مجوزهای صادراتی مطرح شده است."
+    ],
+    "body_fa": "‏رهبران کمیته بانکی سنای ایالات متحده اعلام کردند که قصد دارند اعضای ارشد هیئت‌مدیره شرکت Nvidia را برای ادای شهادت درباره نظارت بر صادرات تراشه‌ها به چین احضار کنند. قانون‌گذاران آمریکایی نگران دور زدن محدودیت‌های صادراتی و دستیابی شرکت‌های چینی به پردازنده‌های قدرتمند هوش مصنوعی هستند. هم‌زمان Howard Lutnick اشاره کرده است که Jensen Huang ، مدیرعامل Nvidia ، همواره از پیچیدگی‌ها و محدودیت‌های فرآیند اعطای مجوز صادرات ناراضی بوده است. این تحقیقات تازه می‌تواند فروش تراشه‌های هوش مصنوعی این شرکت آمریکایی را در بازار چین با چالش‌ها و نظارت‌های بسیار سخت‌گیرانه‌تری روبه‌رو کند. واشنگتن جلوگیری از دسترسی پکن به فناوری‌های کلیدی نیمه‌رسانا را یکی از مهم‌ترین اولویت‌های امنیت ملی خود می‌داند.",
+    "category": "تکنولوژی",
+    "subcategory": "صادرات تراشه و نیمه‌رسانا",
+    "tag": "Nvidia",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW633517122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW633517122026RP1",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797494520.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1e213b0760",
+    "title_fa": "‏بانک انگلستان نرخ را ۴٪ نگه داشت؛ افزایش فوریه محتمل",
+    "title_en": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+    "summary": [
+      "‏بانک انگلستان امروز نرخ بهره را ۴٪ ثابت نگه داشت.",
+      "‏این تصمیم به دلیل شواهد محدود اثرات انرژی ناشی از جنگ ایران است و امکان افزایش در فوریه را باز می‌گذارد.",
+      "‏چهار عضو برای افزایش به ۴.۲۵٪ رأی دادند."
+    ],
+    "body_fa": "‏بانک انگلستان امروز نرخ بهره را در سطح ۴٪ ثابت نگه داشت، اگرچه پنج عضو کمیته این تصمیم را حمایت کردند و چهار عضو برای افزایش به ۴.۲۵٪ رأی دادند. گورنر اندرو بیلی گفت شواهد موجود برای یک افزایش پی‌درپی کافی نیست و به کاهش قیمت انرژی و فشارهای محدود بر تورم خدمات اشاره کرد. آمارهای دفتر آمار ملی نشان داد که تورم در نوامبر ثابت مانده و در سطح ۳.۶٪ و تورم خدمات ۳.۷٪ است. کمیته پیش‌بینی می‌کند که تورم تا میانهٔ سال آینده به ۴٪ برسد، اما این رقم کمتر از اوج پیش‌بینی‌شده در نوامبر است. اعضای کمیته اشاره کردند که اثرات جانبی قیمت‌های انرژی هنوز محدود است، اما برخی، از جمله کاترین مان، به عدم اطمینان دربارهٔ مسیر قیمت انرژی و نیاز به سیاست پولی سختگیرانه‌تر هشدار دادند. اقتصاددان ارشد بانک، هوو پیل، نگه داشتن نرخ را «فرصتی از دست رفته» توصیف کرد و گفت شواهد بیشتری دربارهٔ اثرات دومین دور تورمی در فوریه مورد نیاز است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "نرخ بهره",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+    "clean_url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_5ehiv429hc.jpg",
+    "timestamp": 1797494400.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "242a8f39b1",
     "title_fa": "‏لوتنیک تأخیر قانون صادرات چیپ به چین را رد کرد",
     "title_en": "Lutnick denies delaying China chips export control rule for financial gain",
@@ -107,6 +349,50 @@
     "clean_url": "https://www.reuters.com/video/watch/idRW632017122026RP1",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797492660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c6b7b78492",
+    "title_fa": "‏پس ۱۲ روز، GTA 6 صدر جدول درآمد کنسول نوئزو شد",
+    "title_en": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+    "summary": [
+      "‏بازی Grand Theft Auto 6 پس از ۱۲ روز فروش، در نوئزو صدر جدول درآمد کنسول‌های نوامبر شد.",
+      "‏این رکورد بزرگ‌ترین راه‌اندازی بازی در تاریخ ایالات متحده را نشان می‌دهد و نشانگر قدرت فروش GTA 6 برای بازارهای جهانی است.",
+      "‏در عین حال Fortnite با همکاری One Piece صدر جدول MAU و درآمد PC را به دست آورد."
+    ],
+    "body_fa": "‏پس از تنها ۱۲ روز عرضه، Grand Theft Auto 6 در جدول‌های درآمد کنسول و تعداد کاربران فعال ماهانه (MAU) نوئزو برای نوامبر صدر مقام را به خود اختصاص داد. این بازی، که بزرگ‌ترین راه‌اندازی بازی در تاریخ ایالات متحده محسوب می‌شود، در رتبه‌بندی‌های نوئزو از ژانویه تا نوامبر بیشترین درآمد جدید را به دست آورد. در عین حال Fortnite پس از همکاری با انیمه One Piece ، در جدول‌های MAU و درآمد PC پیشتاز شد و با مینی‌سیزن Treasure Hunters جوایز ویژه‌ای ارائه داد. این مینی‌سیزن باعث شد بازیکنان بتوانند تمام آیتم‌های V‑Bucks را به‌صورت رایگان به مدت دو هفته در سال ۲۰۲۶ دریافت کنند. به‌علاوه، عناوین دیگری مانند The Legend of Zelda: Ocarina of Time remake ، Bodycam و Euro Truck Simulator 2 با به‌روزرسانی‌ها و DLC های جدید جایگاه‌های خود را در جدول‌ها ارتقا دادند. نوئزو این نتایج را نشان داد که بازی‌های جدید و محتواهای افزوده می‌توانند بازیکنان موجود را به بازی بازگردانند و زمان بازی را افزایش دهند.",
+    "category": "گیم",
+    "subcategory": "آمار فروش بازی",
+    "tag": "GTA6",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "GamesIndustry.biz",
+    "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+    "clean_url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+    "image": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "timestamp": 1797490920.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a332d140ae",
+    "title_fa": "‏جی‌پی مورگان پلتفرم هوش مصنوعی برای مشاوران ثروتمند راه‌اندازد",
+    "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "summary": [
+      "‏جی‌پی مورگان به 11,000 مشاور ثروتمند خود بیش از 25 ربات هوش مصنوعی اختصاص داد",
+      "‏این ابزارها کارهای زمان‌بر را خودکار می‌کنند و به مشاوران زمان بیشتری برای خدمات به مشتری می‌دهند",
+      "‏پلتفرم با یک هماهنگ‌کننده هوش مصنوعی تصمیم می‌گیرد کدام عامل برای هر کار استفاده شود"
+    ],
+    "body_fa": "‏جی‌پی مورگان چیس یک پلتفرم هوش مصنوعی جدید برای مشاوران ثروتمند خود معرفی کرد که به هر یک از حدود 11,000 مشاور بیش از 25 عامل تخصصی اختصاص می‌دهد. این عوامل می‌توانند در زمینه‌های مختلفی از جمله ارزیابی وام، تحلیل پرتفوی، مدیریت تراست و استراتژی‌های مالیاتی کمک کنند. در مرکز این سیستم یک هماهنگ‌کننده هوش مصنوعی قرار دارد که بسته به پیچیدگی وظیفه، مدل‌های پیشرفته یا سبک را انتخاب می‌کند. بانک انتظار دارد این ابزارها زمان صرف شده برای کارهای اداری را کاهش داده و مشاوران را قادر سازند تا بیشتر بر ارتباط با مشتریان و رشد دارایی‌هایشان تمرکز کنند. با این اقدام، جی‌پی مورگان سعی دارد توانمندی مشاوران خود را به سطح بهترین مشاوران خود ارتقا دهد و تجربه خدمات مالی را برای مشتریان ثروتمند بهبود بخشد.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی بانکی",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "clean_url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
+    "timestamp": 1797489000.0,
     "sent_to_telegram": true
   },
   {
@@ -415,6 +701,28 @@
     "clean_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108568063-17969005251796900522-50152892464-1080pnbcnews.jpg?v=1796900524&w=750&h=422&vtcrop=y",
     "timestamp": 1797465720.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0a2629069f",
+    "title_fa": "‏نزدک به دلیل بازگشت سرمایه‌گذاران به سهام هوش مصنوعی صعود کرد",
+    "title_en": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+    "summary": [
+      "‏شاخص نزدک پس از سقوط قبلی، با افزایش قابل‌توجهی در سهام هوش مصنوعی به سمت اوج رفت.",
+      "‏این بازگشت نشان‌دهنده تمایل معامله‌گران به سرمایه‌گذاری در فناوری‌های نوین و می‌تواند فشار خرید بر بازار را تقویت کند.",
+      "‏روند صعودی ممکن است تا پایان سال ادامه یابد و شاخص‌های دیگر را نیز تحت تأثیر قرار دهد."
+    ],
+    "body_fa": "‏در اوایل ماه دسامبر، شاخص نزدک پس از دوره‌ای از فشار فروش، با افزایش قابل‌توجهی در سهام مرتبط با هوش مصنوعی به سطوح جدیدی رسید. سرمایه‌گذاران با توجه به انتظارات رشد درآمد شرکت‌های فناوری‌محور، به‌سرعت به این سهام بازگشتند. این حرکت باعث شد تا نزدک به‌طور قابل‌ملاحظه‌ای صعود کند. تحلیل‌گران بر این باورند که این روند می‌تواند تا پایان سال ادامه یابد و فشار خرید را بر بازارهای دیگر نیز افزایش دهد. همچنین، این بازگشت نشانگر اعتماد مجدد به فناوری‌های هوش مصنوعی پس از دوره‌ای از نوسان است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "Nasdaq",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+    "clean_url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797465120.0,
     "sent_to_telegram": true
   },
   {
@@ -6287,314 +6595,6 @@
     "clean_url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108221250-17622779972025-10-03t153344z_424829923_rc2f4hao0mgx_rtrmadp_0_usa-shutdown.jpeg?v=1796838833&w=1920&h=1080",
     "timestamp": 1796810100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d9579b1dc3",
-    "title_fa": "‏متا هوش مصنوعی Muse را به Messenger گسترش داد",
-    "title_en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "summary": [
-      "‏متا هوش مصنوعی Muse را به Messenger اضافه کرد",
-      "‏این کار کاربران را به یک دستیار هوشمند در اپ پیام‌رسان می‌رساند و هدف کسب‌وکار از طریق خرید آنلاین است",
-      "‏Meta می‌گوید می‌خواهد هزینه پردازش را تا ده برابر کاهش دهد"
-    ],
-    "body_fa": "‏متا اعلام کرد هوش مصنوعی Muse حالا در برنامه مستقل Messenger و در فیس‌بوک در دسترس است، پس از معرفی آن در Instagram DMs. این گسترش باعث می‌شود که بیش از 10 میلیون کاربر فعلی Muse ، که تا کنون بیشتر برای خرید آنلاین استفاده می‌کردند، به راحتی از طریق یک اپ پیام‌رسان به آن دسترسی داشته باشند. شرکت می‌گوید هدفش سرویس به بیش از یک میلیارد نفر در چند سال آینده است و برای این منظور هزینه پردازش را تا ده برابر در سال آینده کاهش خواهد داد. Meta همچنین اشاره کرد که Muse با رقبایی چون Instinct ، Google minis ، Duet و Dots در حال رقابت است. این گسترش می‌تواند نقش مهمی در استراتژی درآمدزایی از طریق تجارت الکترونیک برای متا ایفا کند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "Muse",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "clean_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-    "timestamp": 1796809800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "63bb4093d6",
-    "title_fa": "‏استیبل‌کوین‌ها در 2027 با تقاضای وال‌استریت و هوش مصنوعی رشد می‌کنند",
-    "title_en": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-    "summary": [
-      "‏استیبل‌کوین‌ها در سال 2026 با نوسان شدید مواجه شدند.",
-      "‏تحلیل‌گران می‌گویند تقاضای وال‌استریت برای معاملات ۲۴ ساعته و پرداخت‌های هوش مصنوعی می‌تواند رشدشان را در 2027 تسریع کند.",
-      "‏اجرای این روند توسط شرکت‌های Circle ، BlackRock و JPMorgan می‌تواند بازار را تغییر دهد."
-    ],
-    "body_fa": "‏سال 2026 برای استیبل‌کوین‌ها سالی پر نوسان بود؛ بسیاری از پروژه‌ها با کاهش نقدینگی و فشارهای نظارتی مواجه شدند. اما متخصصان از شرکت‌های Circle ، BlackRock ، Google Cloud ، B2C2 و JPMorgan Asset Management بر این باورند که تقاضای وال‌استریت برای معاملات بی‌وقفه و مدیریت نقدینگی شرکت‌ها می‌تواند استفاده از استیبل‌کوین‌ها را افزایش دهد. علاوه بر این، هوش مصنوعی و ربات‌های پرداختی که توسط پلتفرم‌های مالی پیشرفته توسعه می‌یابند، نیاز به توکن‌های پایدار با سرعت بالا و هزینه کم را تقویت می‌کنند. این عوامل ممکن است در سال 2027 باعث رشد قابل توجه حجم تراکنش‌های استیبل‌کوین‌ها و پذیرش گسترده‌تر آنها در خدمات مالی شود. در عین حال، ریسک‌های نظارتی و نوسانات بازار همچنان چالش‌برانگیز باقی می‌مانند و شرکت‌ها باید زیرساخت‌های امن و سازگار با قوانین را تقویت کنند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استیبل‌کوین‌ها",
-    "tag": "stablecoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-    "clean_url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796807700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b8b7ccea43",
-    "title_fa": "‏درآمد شرکت Broadcom با جهش تراشه‌های هوش مصنوعی رکورد زد",
-    "title_en": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "summary": [
-      "‏شرکت Broadcom با جهش 245 درصدی در فروش تراشه‌های هوش مصنوعی، وال‌استریت را غافلگیر کرد.",
-      "‏درآمد کل این شرکت با رشد 97 درصدی به 35.44 میلیارد دلار رسید و برنامه بازخرید 20 میلیارد دلاری سهام معرفی شد.",
-      "‏پیش‌بینی درآمد بخش هوش مصنوعی این غول فناوری برای سال‌های پیش رو به 125 میلیارد دلار ارتقا یافت."
-    ],
-    "body_fa": "‏شرکت سازنده تراشه Broadcom نتایج مالی فراتر از انتظاراتی را برای سه‌ماهه چهارم مالی منتشر کرد و پیش‌بینی بسیار قدرتمندی برای دوره آینده ارائه داد. درآمد کل این غول سخت‌افزاری با رشدی 97 درصدی نسبت به سال گذشته به 35.44 میلیارد دلار رسید که از ارزیابی‌های تحلیل‌گران وال‌استریت بالاتر بود. نیروی محرکه اصلی این جهش، انفجار تقاضا برای سخت‌افزارهای پردازش داده بود که فروش تراشه‌های هوش مصنوعی این شرکت را با رشد 245 درصدی به 22.3 میلیارد دلار رساند. در پی انتشار این آمار، ارزش سهام Broadcom در معاملات پس از ساعت اداری حدود 4 درصد افزایش یافت. همچنین هیئت‌مدیره این شرکت مجوز بازخرید سهام به ارزش 20 میلیارد دلار را تا پایان سال 2027 به تصویب رساند. مدیرعامل این شرکت، Hock Tan ، با تاکید بر ثبات و استحکام بنیادین کسب‌وکار هوش مصنوعی، پیش‌بینی درآمد این بخش را تا 125 میلیارد دلار افزایش داد.",
-    "category": "تکنولوژی",
-    "subcategory": "سخت‌افزار و تراشه",
-    "tag": "Broadcom",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "clean_url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
-    "timestamp": 1796807400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "647157031a",
-    "title_fa": "‏استانداردهای جدید استیبل‌کوین توسط OCC و خزانه تکمیل شد",
-    "title_en": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "summary": [
-      "‏استانداردهای جدید استیبل‌کوین توسط OCC و وزارت خزانه‌داری تکمیل شد",
-      "‏قانون GENIUS Act برای کنترل مالی‌غیرقانونی به مهلت قانونی 18 ژانویه رسیده است",
-      "‏این قوانین بر رعایت قوانین ضدپولشویی برای توکن‌های ثابت تأثیر خواهد گذاشت"
-    ],
-    "body_fa": "‏جاناتان گولد، رئیس OCC ، اعلام کرد که این سازمان به همراه وزارت خزانه‌داری مهلت قانونی 18 ژانویه را برای تکمیل بخش مربوط به قانون بانکی مخفی (Bank Secrecy Act) در چارچوب قانون GENIUS Act رعایت کرده‌اند. این مقررات جدید برای استیبل‌کوین‌ها تدوین شده و هدفشان جلوگیری از استفاده از این توکن‌ها در فعالیت‌های مالی غیرقانونی است. با اتمام این بخش، صادرکنندگان استیبل‌کوین ملزم به پیروی از الزامات گزارش‌گری و شناخت مشتری (KYC) خواهند شد. انتظار می‌رود این قوانین فشار بیشتری بر صرافی‌ها و پلتفرم‌های رمزارز برای پیاده‌سازی سامانه‌های نظارتی قوی ایجاد کند. در نهایت، این اقدام می‌تواند شفافیت بیشتری در بازار استیبل‌کوین‌ها به ارمغان آورد و ریسک‌های مرتبط با پولشویی را کاهش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قوانین استیبل‌کوین",
-    "tag": "stablecoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-    "clean_url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796806860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e724be526a",
-    "title_fa": "‏قیمت بیت‌کوین از گزارش ضعف رمزنگاری به ۴۰٬۰۰۰ دلار رسید",
-    "title_en": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-    "summary": [
-      "‏بیت‌کوین از نزدیک ۶۰٬۰۰۰ دلار به بیش از ۴۰٬۰۰۰ دلار در پنج روز سقوط کرد",
-      "‏سقوط ناشی از گزارش‌های یافتن ضعف در رمزنگاری بیت‌کوین و اتریوم توسط مدل‌های هوش مصنوعی بود",
-      "‏این نگرانی امنیتی باعث تغییر استراتژی‌های طولانی و کوتاه‌مدت سرمایه‌گذاران شد"
-    ],
-    "body_fa": "‏گزارش‌هایی مبنی بر اینکه مدل‌های هوش مصنوعی توانستند ضعف‌های احتمالی در الگوریتم‌های رمزنگاری بیت‌کوین و اتریوم را شناسایی کنند، باعث نگرانی در بازار شد. در پی این اخبار، قیمت بیت‌کوین از نزدیک ۶۰٬۰۰۰ دلار به بیش از ۴۰٬۰۰۰ دلار در عرض پنج روز افت کرد. دیوید لاوانت از Anchorage اشاره کرد که این نوع هشدارها می‌توانند رفتارهای معاملاتی کوتاه‌مدت را تحت تأثیر قرار دهند و سرمایه‌گذاران را به تنظیم موقعیت‌های طولانی و کوتاه‌مدت وادار کنند. اگرچه هنوز هیچ نقص عملیاتی تأیید نشده است، اما این رویداد نشان داد که امنیت رمزنگاری می‌تواند به سرعت بر قیمت‌های دیجیتال تأثیر بگذارد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "امنیت و قیمت",
-    "tag": "Bitcoin",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-    "clean_url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796805240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cbb54bcc4f",
-    "title_fa": "‏سرمایه‌گذاران ترس از هوش مصنوعی، سهام امنیت سایبری خریدند",
-    "title_en": "AI hacking fears lead Wall Street rush into cybersecurity stocks. It's a risky trade",
-    "summary": [
-      "‏سرمایه‌گذاران به دلیل ترس از هک هوش مصنوعی، خرید سهام شرکت‌های امنیت سایبری را افزایش دادند.",
-      "‏این روند نشان می‌دهد شرکت‌ها برای مقابله با آسیب‌پذیری‌های AI و رمزنگاری پساکوانتومی هزینه‌های امنیتی بیشتری می‌پردازند.",
-      "‏ETF های امنیت سایبری در ماه گذشته 23 تا 34 درصد رشد کردند."
-    ],
-    "body_fa": "‏تقاضا برای سهام شرکت‌های امنیت سایبری پس از اعلام نگرانی‌ها درباره توانایی هوش مصنوعی در شکستن رمزنگاری‌ها به شدت افزایش یافت. تحلیل‌گران معتقدند این سرمایه‌گذاری‌ها می‌تواند به شکل یک بازار صعودی جدید برای هزینه‌های امنیتی شرکت‌ها تبدیل شود، اما به‌عنوان پوشش در برابر نوسان فناوری‌های دیگر عمل نخواهد کرد. گارتنر اشاره کرد که هوش مصنوعی نه تنها آسیب‌پذیری‌های جدیدی ایجاد می‌کند، بلکه نیاز به ارتقاء به رمزنگاری پساکوانتومی را نیز تسریع می‌کند. در هفته‌های اخیر، گزینه‌های فروش برای شرکت‌های Palo Alto Networks ، CrowdStrike ، Cloudflare و Okta از حالت نزولی به صعودی تغییر یافت. ETF های First Trust Nasdaq Cybersecurity (CIBR) و Global X Cybersecurity (BUG) به ترتیب 23 ٪ و 34 ٪ در یک ماه گذشته رشد کردند. با این حال، کارشناسان هشدار دادند که این روند ممکن است ریسک‌های کوتاه‌مدت داشته باشد و سرمایه‌گذاران باید با دقت موقعیت‌های خود را تنظیم کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "cybersecurity",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html",
-    "clean_url": "https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108567119-1796819431242-gettyimages-2303890873-US_STOCKS.jpeg?v=1796819447&w=1920&h=1080",
-    "timestamp": 1796799900.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9ec24a86ad",
-    "title_fa": "‏گوگل دستیارهای هوشمند «مینیز» را در Gemini معرفی کرد",
-    "title_en": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "summary": [
-      "‏گوگل نسخه جدیدی از دستیارهای هوشمند Gemini به نام «مینیز» را در Workspace راه‌اندازی کرد.",
-      "‏این مینی‌ها می‌توانند کارهای روزانه را با ایمیل و درایو اختصاصی برای هر کاربر انجام دهند.",
-      "‏قابلیت شخصی و تیمی و ادغام با برنامه‌های دیگر مثل Slack از ویژگی‌های کلیدی هستند."
-    ],
-    "body_fa": "‏گوگل روز چهارشنبه به‌روزرسانی بزرگی برای سرویس Gemini ارائه داد و دستیارهای کوچک و رنگارنگی به نام «مینیز» را معرفی کرد. این مینی‌ها می‌توانند به‌صورت شخصی یا تیمی عمل کنند و برای هر کاربر یک آدرس ایمیل و حساب Google Drive اختصاص می‌یابد تا بتوانند مانند یک همکار واقعی وظایف را بر عهده بگیرند. کاربران می‌توانند با یک دستور ساده در برنامه‌های Workspace کارهای روزانه را به مینی‌ها واگذار کنند و از قابلیت‌های همگام‌سازی با ابزارهای خارجی مانند Slack بهره‌مند شوند. Gemini همچنین امکان انتخاب مدل هوش مصنوعی مناسب برای هر مرحله از کار را فراهم می‌کند و می‌تواند با داده‌های داخلی شرکت کار کند، سیاست‌ها و محدودیت‌های داده‌ای را رعایت کند. این گسترش هدف دارد تا هوش مصنوعی را به‌صورت عملی و قابل‌اعتماد در محیط‌های کاری ادغام کند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "Google Gemini",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "clean_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
-    "timestamp": 1796797800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e3bb2f1b7e",
-    "title_fa": "‏سرمایه‌گذاری یک میلیارد دلاری Polymarket متوقف شد؛ Kalshi پیشتاز شد",
-    "title_en": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
-    "summary": [
-      "‏Polymarket برای جمع‌آوری 1 میلیارد دلار متوقف شد.",
-      "‏Kalshi حجم معاملات نوامبر را به 124.6 میلیارد دلار رساند و پیشی Polymarket را گرفت.",
-      "‏این اختلاف نشان‌دهنده ریسک‌های نظارتی برای پلتفرم‌های پیش‌بینی است."
-    ],
-    "body_fa": "‏Polymarket در تلاش برای جذب سرمایه یک میلیارد دلاری بود اما پس از چند ماه نتوانست این هدف را محقق کند. در همین مدت، پلتفرم رقیب Kalshi در ماه نوامبر حجم معاملات 124.6 میلیارد دلاری را ثبت کرد که تقریباً شش برابر حجم 21.9 میلیارد دلاری Polymarket بود. Kalshi در اکتبر پس از جذب سرمایه با ارزش‌گذاری 40 میلیارد دلاری، جایگاه خود را به‌عنوان پیشرو در بازارهای پیش‌بینی تقویت کرد. این اختلاف نشان می‌دهد که سرمایه‌گذاران به سمت پلتفرم‌های با حجم بالا و ساختارهای کمتر در معرض ریسک‌های نظارتی تمایل دارند. با افزایش نظارت‌های قانونی بر بازارهای پیش‌بینی مبتنی بر بلاکچین، هر دو شرکت ممکن است با چالش‌های بیشتری مواجه شوند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "بازار پیش‌بینی",
-    "tag": "Polymarket",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
-    "clean_url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796790240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "97c4ed2c46",
-    "title_fa": "‏بیت‌کوین نزدیک ۴۸,۴۰۰ دلار می‌ماند؛ برای چشم‌انداز ۲۰۲۷ فدرال‌رزرو آماده‌اند",
-    "title_en": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-    "summary": [
-      "‏بیت‌کوین نزدیک ۴۸,۴۰۰ دلار می‌ماند پس از بزرگ‌ترین کاهش هفتگی از ژوئن ۲۰۲۲.",
-      "‏این نشان می‌دهد بازارهای رمزارز برای پیش‌بینی نرخ بهره فدرال‌رزرو در ۲۰۲۷ آماده‌اند.",
-      "‏نگرانی‌ها درباره رمزنگاری کوانتومی نیز به فشار بر قیمت افزوده است."
-    ],
-    "body_fa": "‏قیمت بیت‌کوین امروز نزدیک ۴۸,۴۰۰ دلار است، پس از آنکه در هفته گذشته بزرگ‌ترین کاهش را از ژوئن ۲۰۲۲ تجربه کرد. این افت به دلیل نگرانی‌های تازه درباره امنیت رمزنگاری کوانتومی رخ داد. در عین حال، سرمایه‌گذاران رمزارز انتظار دارند که افزایش نرخ بهره در ایالات متحده قبلاً در قیمت‌گذاری شده باشد. بازارها اکنون چشم‌انداز فدرال‌رزرو برای سال ۲۰۲۷ را بررسی می‌کنند تا تأثیرات احتمالی بر نرخ‌های بهره و نقدینگی را ارزیابی کنند. این تحولات می‌تواند رفتار سرمایه‌گذاران در رمزارزها را در ماه‌های آینده شکل دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قیمت بیت‌کوین",
-    "tag": "Bitcoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-    "clean_url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796788380.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a2ed4c965a",
-    "title_fa": "‏Kinder Morgan سود 2027 را کاهش می‌دهد؛ پروژه 14.4 میلیارد",
-    "title_en": "Kinder Morgan Bets on $14.4 Billion Project Backlog as Earnings Growth Slows |...",
-    "summary": [
-      "‏Kinder Morgan اعلام کرد سود هر سهم تنظیم‌شده در سال 2027 حدود 1.50 دلار خواهد بود و 4 ٪ کاهش خواهد داشت.",
-      "‏اگرچه سود کوتاه‌مدت کاهش می‌یابد، پروژه‌های با ارزش 14.4 میلیارد دلار که تا 2029 تکمیل می‌شوند، می‌توانند EBITDA سالانه 2.5 میلیارد دلاری تولید کنند.",
-      "‏شرکت همچنین قصد دارد سود تقسیمی را به 1.21 دلار در سال افزایش دهد."
-    ],
-    "body_fa": "‏شرکت زیرساخت انرژی ایالات متحده، Kinder Morgan ، پیش‌بینی کرده که سود هر سهم تنظیم‌شده در سال 2027 به 1.50 دلار کاهش یابد که نسبت به سال قبل 4 ٪ کمتر است. این کاهش در حالی رخ می‌دهد که شرکت انتظار دارد EBITDA تنظیم‌شده در همان سال نزدیک به 9.2 میلیارد دلار باشد، که فقط 1 ٪ نسبت به پیش‌بینی 2026 افزایش دارد. مهم‌ترین عامل رشد آینده، پروژه‌های با مجموع هزینه 14.4 میلیارد دلار است که عمدتاً شامل خطوط لوله گاز طبیعی طولانی‌برد و تأسیسات ذخیره‌سازی می‌شود و تا نیمه اول 2029 به بهره‌برداری می‌رسند و می‌توانند حدود 2.5 میلیارد دلار EBITDA سالانه تولید کنند. Kinder Morgan برای سال 2027 حدود 4.4 میلیارد دلار هزینه سرمایه اختیاری برنامه‌ریزی کرده و بیشتر آن را از جریان نقدی داخلی تأمین می‌کند. علاوه بر این، شرکت قصد دارد سود تقسیمی سالانه را به 1.21 دلار ارتقا دهد، که دهمین سال پیاپی افزایش است، و نسبت بدهی به EBITDA تنظیم‌شده را در حدود 3.7 برابر حفظ می‌کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "زیرساخت گاز",
-    "tag": "KinderMorgan",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Company-News/Kinder-Morgan-Bets-on-144-Billion-Project-Backlog-as-Earnings-Growth-Slows.html",
-    "clean_url": "https://oilprice.com/Company-News/Kinder-Morgan-Bets-on-144-Billion-Project-Backlog-as-Earnings-Growth-Slows.html",
-    "image": "https://s.yimg.com/bo/4dfd474b-d035-578d-97ed-62e4c6575dde_1796782696298.jpg",
-    "timestamp": 1796783205.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "087fbc7d24",
-    "title_fa": "‏سامسونگ برای 14.5 میلیارد دلار مودکسوس را خریداری می‌کند",
-    "title_en": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-    "summary": [
-      "‏سامسونگ اعلام کرد که مودکسوس سولوشنز را به‌قیمت حدود 14.5 میلیارد دلار خریداری می‌کند",
-      "‏این خرید سامسونگ را در بازار خنک‌سازی دیتاسنترهای هوش مصنوعی تقویت می‌کند و می‌تواند رشد این بخش را تسریع کند",
-      "‏معامله پس از تأیید هیئت‌مدیره‌ها در نیمهٔ دوم 2027 تکمیل خواهد شد"
-    ],
-    "body_fa": "‏سامسونگ الکترونیک روز چهارشنبه اعلام کرد که تصمیم دارد شرکت آمریکایی Modexus Solutions را به‌قیمت حدود 14.5 میلیارد دلار خریداری کند. این خرید، که توسط هیئت‌مدیره‌های هر دو شرکت به‌صورت یک‌نواخت تصویب شد، به سامسونگ امکان دسترسی به فناوری‌های خنک‌سازی هوای و مایع و پایگاه مشتریان بزرگ دیتاسنترهای آمریکایی می‌دهد. هدف سامسونگ، تقویت حضور در بازار رو به رشد خنک‌سازی مراکز داده هوش مصنوعی است که برای پردازش‌های سنگین نیاز به سیستم‌های خنک‌کننده پیشرفته دارد. این اقدام پس از خرید FläktGroup در اروپا، بخشی از برنامه گسترده سامسونگ برای تنوع‌سازی به حوزه‌های خنک‌سازی، رباتیک و فناوری پزشکی است. پس از اعلام خبر، سهام Modexus در معاملات پس از ساعت 23.18% افزایش یافت، در حالی که سهام سامسونگ 2.14% کاهش یافت. تکمیل معامله انتظار می‌رود در اواسط سال 2027 پس از دریافت تأییدات سهامداران و نظارتی انجام شود.",
-    "category": "تکنولوژی",
-    "subcategory": "ادغام و تملک",
-    "tag": "Samsung",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-    "clean_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-    "image": "https://s.yimg.com/bo/957e725f-43cf-5049-807e-23477028ca6f_1795865105040.jpg",
-    "timestamp": 1796772243.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "11a1868df9",
-    "title_fa": "‏بازارها پیش از تصمیم فدرال‌رزرو نوسان می‌کنند",
-    "title_en": "Markets Waver As Fed Decision Looms",
-    "summary": [
-      "‏بازارهای سهام پیش از تصمیم فدرال‌رزرو نوسان کردند؛ SpaceX بهبود یافت و AutoZone با مشکل مواجه شد",
-      "‏این نوسان نشان‌دهنده عدم قطعیت سرمایه‌گذاران نسبت به سیاست‌های پولی آینده است",
-      "‏تحولات SpaceX و AutoZone می‌توانند اثر محدود بر شاخص‌ها داشته باشند"
-    ],
-    "body_fa": "‏بازارهای سهام امروز در برابر تصمیم‌گیری نزدیک فدرال‌رزرو نوسان نشان دادند. سرمایه‌گذاران با تردید نسبت به جهت‌گیری نرخ بهره آینده، به‌خصوص پس از داده‌های اخیر، واکنش متقابلی نشان دادند. در همین حین، سهام SpaceX پس از سقوط قبلی بهبود یافت و قیمت آن به سطوح قبلی بازگشت. اما AutoZone با کاهش فروش و پیش‌بینی‌های ضعیف، فشار منفی دریافت کرد. این تحولات نشان می‌دهد که انتظارات نرخ بهره می‌تواند نوسان کلی بازار را تقویت کند، در حالی که عملکرد شرکت‌های خاص می‌تواند به‌صورت موقت جهت‌گیری سرمایه‌گذاران را تغییر دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازارهای مالی",
-    "tag": "فدرال‌رزرو",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913",
-    "clean_url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913",
-    "image": "https://s.yimg.com/bo/4c31b5c0-ad61-5677-ad00-6a51c4cccc19_1796768764084.jpg",
-    "timestamp": 1796764923.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b3fca242cd",
-    "title_fa": "‏Netflix بازی Vampire Survivors را به لیست تلویزیونی‌اش افزود",
-    "title_en": "Vampire Survivors is joining Netflix’s TV games lineup",
-    "summary": [
-      "‏Netflix بازی Vampire Survivors را به سرویس بازی‌های تلویزیونی‌اش اضافه کرد.",
-      "‏کاربران می‌توانند با اشتراک Netflix و استفاده از گوشی به‌عنوان کنترلر، این بازی را به‌صورت ابری بازی کنند.",
-      "‏نسخه جدید شامل سه افزونه Legacy of the Moonspell ، Tides of Foscari و Legacy of the Bloodmoon و امکان چندنفره تا چهار بازیکن است."
-    ],
-    "body_fa": "‏Netflix اعلام کرد که بازی محبوب Vampire Survivors را به سرویس بازی‌های تلویزیونی‌اش اضافه کرده است. کاربران می‌توانند با داشتن اشتراک Netflix و استفاده از گوشی هوشمند به‌عنوان کنترلر، این بازی را به‌صورت ابری بر روی تلویزیون یا دستگاه‌های دیگر اجرا کنند. نسخه Netflix Edition شامل سه افزونه Legacy of the Moonspell ، Tides of Foscari و Legacy of the Bloodmoon است. این به‌روزرسانی امکان بازی چندنفره تا چهار بازیکن را فراهم می‌کند. این حرکت Netflix را از تمرکز صرف بر بازی‌های پارتی مانند Boggle و Overcooked به سمت عناوین تک‌نفره و اکشن گسترش می‌دهد. پیش از این، Netflix بازی‌های دیگری مانند Unhinged را آزمایش کرده بود که پس از دو ماه بسته شد. Vampire Survivors قبلاً در سرویس‌های Xbox Game Pass و Apple Arcade نیز در دسترس بود.",
-    "category": "گیم",
-    "subcategory": "بازی‌های استریم",
-    "tag": "Vampire Survivors",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-    "clean_url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-    "image": "https://s.yimg.com/bo/47e8034a-39ad-5579-bf30-b81440eeec18_1796758962994.jpg",
-    "timestamp": 1796758443.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c5bba686ec",
-    "title_fa": "‏جمهوری‌خواهان از پایان دوره، قانون ممنوعیت معامله سهام را می‌گذرانند",
-    "title_en": "Congressional Republicans race to pass stock trading ban before Democrats take...",
-    "summary": [
-      "‏جمهوری‌خواهان پیش از پایان دوره مجلس، دو لایحه محدود کردن خرید و فروش سهام توسط مقامات فدرال را به رای می‌رسانند.",
-      "‏این اقدام، پس از نظرسنجی که فساد را در اولویت‌های رأی‌دهندگان می‌گذارد، به هدف جلوگیری از منافع شخصی قانونگذاران هدف دارد.",
-      "‏دموکرات‌ها نیز پس از به دست گرفتن مجلس، لایحه‌ای مشابه را برنامه‌ریزی کرده‌اند."
-    ],
-    "body_fa": "‏جمهوری‌خواهان در آخرین هفته‌های دورهٔ ۱۱۹ کنگره، سعی دارند دو لایحهٔ پیشنهادی برای محدود کردن توانایی مقامات فدرال در خرید و فروش سهام فردی را به تصویب برسانند. این لایحه‌ها، که توسط نمایندگان Anna Paulina Luna ، Brian Fitzpatrick و Tim Burchett معرفی شده‌اند، اجازه نگهداری سهام موجود را می‌دهند اما برای خرید یا فروش جدید، نیاز به دریافت معافیت اخلاقی و اعلام عمومی دارند. لایحهٔ جمهوری‌خواهان می‌تواند با روش تسریع‌سازی مجلس که برای قوانین غیر بحث‌برانگیز به کار می‌رود، مورد رأی قرار گیرد و برای عبور نیاز به دو‑سوم آراء دارد. در عین حال، دموکرات‌ها پس از به دست گرفتن مجلس، برنامه‌ای برای تصویب قانون مشابه در ماه آینده دارند. دفتر اخلاق دولت (OGE) نیز نسبت به جزئیات پوشش دارایی‌ها و تاریخ اجرای لایحه‌ها نگرانی‌های فنی ابراز کرده است. این مباحث نشان می‌دهد که فشار عمومی برای مقابله با فساد و منافع شخصی قانونگذاران در حال افزایش است و می‌تواند تأثیراتی بر رفتار سرمایه‌گذاران و شفافیت بازارهای مالی داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "قوانین تجارت سهام",
-    "tag": "محدودیت‌معاملات",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-    "clean_url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-    "image": "https://s.yimg.com/bo/23034cd0-8e19-56e4-860b-51f22c9f9743_1796758375348.jpg",
-    "timestamp": 1796757723.0,
     "sent_to_telegram": true
   }
 ]
