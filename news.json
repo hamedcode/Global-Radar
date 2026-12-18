@@ -1,5 +1,27 @@
 [
   {
+    "id": "030b569c37",
+    "title_fa": "‏ایالات متحده تحریم‌های جدید بر نفت و پتروشیمی ایران",
+    "title_en": "US issues Iran-related sanctions targeting petroleum and petrochemical products...",
+    "summary": [
+      "‏ایالات متحده جمعه تحریم‌های جدیدی علیه شرکت‌ها و کشتی‌های مرتبط با صادرات نفت و پتروشیمی ایران اعمال کرد.",
+      "‏این اقدام فشار بر اقتصاد ایران را افزایش می‌دهد و می‌تواند تأثیراتی بر بازار نفت جهانی داشته باشد.",
+      "‏تحریم‌ها شامل ممنوعیت دسترسی به سیستم مالی بین‌المللی برای شرکت‌های هدف می‌شود."
+    ],
+    "body_fa": "‏ایالات متحده جمعه تحریم‌های جدیدی علیه ایران صادر کرد که هدفشان شرکت‌ها و کشتی‌های مرتبط با صادرات نفت و پتروشیمی است. این تحریم‌ها بر پایه قوانین OFAC و به‌منظور محدود کردن دسترسی تهران به بازارهای مالی و تجاری بین‌المللی اعمال شد. افراد و نهادهای هدف شامل چندین شرکت پتروشیمی، بنادر و ناوگان حمل‌ونقل دریایی هستند که قبلاً در معاملات نفتی با ایران مشارکت داشته‌اند. وزارت خزانه‌داری آمریکا اعلام کرد که این اقدامات می‌تواند جریان‌های نفتی ایران به خصوص به چین و دیگر کشورهای آسیایی را مختل کند. تحلیل‌گران پیش‌بینی می‌کنند این تحریم‌ها فشار اقتصادی بر ایران را افزایش داده و ممکن است قیمت نفت جهانی را کمی بالا ببرند. ایران هنوز پاسخی رسمی به این تحریم‌ها نداده و احتمالاً به‌سرعت راه‌های جایگزین برای صادرات انرژی خود جستجو خواهد کرد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم‌های اقتصادی",
+    "tag": "تحریم",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18/",
+    "clean_url": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18",
+    "image": "https://s.yimg.com/bo/4933c8b9-4c70-546b-9f25-53a803d33217_1793970209947.jpg",
+    "timestamp": 1797617064.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aedf56d8a1",
     "title_fa": "‏جان ویلیامز رزرو: تورم تقاضا‑محور نیاز به سیاست سختگیرانه دارد",
     "title_en": "Fed's Williams says demand-driven inflation calls for tighter monetary policy -...",
@@ -88,6 +110,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "a5574eed5a",
+    "title_fa": "‏هکرها با تظاهر به استخدام‌کننده به شرکت‌های فناوری نفوذ می‌کنند",
+    "title_en": "Hackers are posing as recruiters to get inside tech companies",
+    "summary": [
+      "‏هکرها با تظاهر به مصاحبه‌کننده شغلی، توکن GitHub و کد مخرب را از کارمندان 1Password و Binance به‌دست آوردند",
+      "‏این روش باعث سرقت منبع کد و داده‌های حساس شد و خطرات جدیدی برای امنیت DevOps ایجاد می‌کند",
+      "‏FBI هشدار داد که گروه TraderTraitor از شرکت جعلی Cita Labs برای جذب مهندسان استفاده می‌کند"
+    ],
+    "body_fa": "‏هکرها اخیراً با تظاهر به استخدام‌کننده‌های واقعی، مصاحبه‌های شغلی تقلبی برگزار می‌کنند تا به سیستم‌های داخلی شرکت‌های فناوری نفوذ کنند. در مورد 1Password ، یک بازیگر مخرب توکن OAuth GitHub را که از یک مخزن شخصی کارمند استخراج شده بود، به‌دست آورد و با استفاده از آن کد مخرب را به یک سرویس پشتیبان بارگذاری کرد. این حمله از طریق دانلود مخزن کد در یک چالش کدنویسی زنده توسط کارمند انجام شد و دستگاه لینوکسی او که ابزارهای امنیتی جزئی داشت، مورد هدف قرار گرفت. مشابه این روش، Binance نیز گزارش داد که هکرهای گروه TraderTraitor با استفاده از شرکت جعلی Cita Labs ، مهندسی DevOps را فریب داده و کد مخرب را بر روی کامپیوتر کاری او نصب کردند. فدراسیون FBI هشدار داد که این کمپین اجتماعی مهندسان DevOps در حوزه بلاکچین و فناوری‌های مالی را هدف قرار می‌دهد. این نوع فیشینگ پیشرفته نشان می‌دهد که پیشرفت‌های هوش مصنوعی می‌تواند ابزارهای مهندسی اجتماعی را قدرتمندتر کند و شرکت‌ها باید امنیت دستگاه‌های شخصی و فرآیندهای استخدام را تقویت کنند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "هک",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
+    "clean_url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
+    "image": "https://i.insider.com/6b25640455deaf2aeb0a8919?width=1200&format=jpeg",
+    "timestamp": 1797586920.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "dd3ead6ea7",
     "title_fa": "‏انل تا 3 میلیارد یورو اوراق هیبریدی صادر می‌کند",
     "title_en": "Enel Approves Up to €3 Billion in Hybrid Bond Issuances | OilPrice.com",
@@ -107,6 +151,72 @@
     "clean_url": "https://oilprice.com/Company-News/Enel-Approves-Up-to-3-Billion-in-Hybrid-Bond-Issuances.html",
     "image": "https://s.yimg.com/bo/f7195881-9eba-50cd-b352-b4c60080986f_1797583961058.jpg",
     "timestamp": 1797584204.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "09dfb0c685",
+    "title_fa": "‏یارانه‌های سوخت روسیه به رکورد ۲۴ میلیارد دلار رسید",
+    "title_en": "Russia’s Subsidies for Fuel Producers Double to Record High",
+    "summary": [
+      "‏پرداخت یارانه سوخت در روسیه به رکورد بی‌سابقه ۲۴.۶ میلیارد دلار افزایش یافت.",
+      "‏حملات پهپادی به پالایشگاه‌ها و گرانی جهانی سوخت، فشار مالی بر بودجه مسکو را تشدید کرده است.",
+      "‏تعطیلی حدود ۱۰ پالایشگاه بزرگ باعث کمبود و جیره‌بندی بنزین و گازوئیل در سراسر کشور شده است."
+    ],
+    "body_fa": "‏دولت روسیه برای مهار قیمت سوخت در بازار داخلی، در ۱۱ ماه نخست سال جاری بیش از ۲۴.۶ میلیارد دلار یارانه به پالایشگاه‌های نفت پرداخت کرده است. این رقم که تحت سازوکار حمایتی دولتی موسوم به دمپر پرداخت می‌شود، بیش از دو برابر کل یارانه‌های پرداختی در سال ۲۰۲۵ است و بار مالی سنگینی بر بودجه درگیر جنگ این کشور تحمیل می‌کند. هم‌زمان، حملات مداوم پهپادی اوکراین ضربات شدیدی به زیرساخت‌های انرژی روسیه وارد کرده و حدود ۱۰ پالایشگاه بزرگ از ۳۵ پالایشگاه اصلی این کشور را به‌طور کامل از مدار تولید خارج ساخته است. در حال حاضر پالایشگاه‌های روسیه با حدود نیمی از ظرفیت اسمی خود فعالیت می‌کنند که این امر به کمبود گسترده گازوئیل و بنزین دامن زده است. شرکت‌های بزرگ نفتی شامل Rosneft و Gazprom Neft و Tatneft ناچار به اعمال محدودیت بر فروش بنزین در جایگاه‌ها شده‌اند. این بحران گسترده موجب شده یکی از بزرگ‌ترین تولیدکنندگان نفت جهان به شکل بی‌سابقه‌ای برای تامین نیازهای خود به واردات سوخت نیازمند شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "بازار نفت و سوخت",
+    "tag": "یارانه سوخت روسیه",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_rcmzpuqt0i.jpg",
+    "timestamp": 1797582600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b32f2e074b",
+    "title_fa": "‏هشدار FBI: شرکت بلاکچین تقلبی شمال‌کره‌ای برای سرقت ارزهای دیجیتال",
+    "title_en": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
+    "summary": [
+      "‏هکرهای شمال‌کره‌ای با ایجاد شرکت تقلبی CITA Lab و مصاحبه‌های شغلی جعلی، به کارکنان شرکت‌های کریپتو نفوذ کردند.",
+      "‏این روش منجر به سرقت دارایی‌های دیجیتال به ارزش چند میلیارد دلار شد و خطر امنیتی بزرگ برای صنعت کریپتو ایجاد کرد.",
+      "‏FBI این کمپین را به گروه TraderTraitor نسبت داد، همان گروهی که هک Binance را در اکتبر انجام داد."
+    ],
+    "body_fa": "‏فدراسیون تحقیقات فدرال (FBI) روز پنجشنبه هشدار داد که هکرهای شمال‌کره‌ای یک شرکت بلاکچین جعلی به نام CITA Lab راه‌اندازی کرده‌اند تا از طریق مصاحبه‌های شغلی تقلبی به کارکنان شرکت‌های کریپتو نفوذ کنند. این افراد با ارسال تکالیف برنامه‌نویسی مخفی حاوی کدهای مخرب، پس از اجرا توسط هدف، دسترسی به سیستم‌ها و اعتبارنامه‌های داخلی را به دست می‌آورند. این روش منجر به سرقت دارایی‌های دیجیتال به ارزش حدود ۷ میلیارد دلار در سال ۲۰۲۶ شده است که ۷۳٪ از کل خسارات امنیتی صنعت را تشکیل می‌دهد. گروه هکری TraderTraitor که پیشتر به سرقت ۶.۳ میلیارد دلاری Binance در اکتبر نسبت داده شد، مسئول این کمپین شناخته شده است. زیرساخت‌های CITA Lab در اکتبر خاموش شد و FBI به شرکت‌های متاثر هشدار داد تا از نفوذهای احتمالی آگاه شوند. این هشدار نشان می‌دهد که تهدیدات سایبری در حوزه رمزارزها همچنان در حال تشدید است و شرکت‌ها باید فرآیندهای استخدام و تست فنی خود را بازنگری کنند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "امنیت سایبری",
+    "tag": "هک",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Bitcoin.com News",
+    "url": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds/",
+    "clean_url": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds",
+    "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/fbi.jpg",
+    "timestamp": 1797581700.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ed1a1d3700",
+    "title_fa": "‏شرکت Google مدل هوش مصنوعی Gemini Helium را معرفی کرد",
+    "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
+    "summary": [
+      "‏شرکت Google مدل هوش مصنوعی جدید Gemini Helium را برای کاهش 20 تا 30 درصدی هزینه‌های کدنویسی عرضه کرد.",
+      "‏این مدل با سرعت دو برابری نسبت به نسل قبل و قیمت 25 درصد ارزان‌تر از رقبا، برای رقابت با OpenAI و Anthropic طراحی شده است.",
+      "‏این هوش مصنوعی علاوه بر رفع باگ‌های برنامه‌نویسی، وظایف اداری مانند بررسی اسناد طولانی را نیز انجام می‌دهد."
+    ],
+    "body_fa": "‏شرکت Google از مدل جدید هوش مصنوعی خود با نام Gemini Helium رونمایی کرد که طبق ادعای این شرکت می‌تواند هزینه‌های برخی وظایف کدنویسی را بین 20 تا 30 درصد کاهش دهد. این مدل به طور ویژه برای کارهای سنگین و پرتکرار مانند رفع اشکالات نرم‌افزاری، بررسی کدها و انجام کارهای اداری چندمرحله‌ای ساخته شده است. بررسی‌های داخلی نشان می‌دهد که سرعت این سیستم تا دو برابر بیشتر از مدل Gemini Hydrogen است و برنامه‌نویسان 40 درصد کمتر از گذشته ویرایش‌های آن را لغو کرده‌اند. همچنین تعرفه این مدل حدود 25 درصد ارزان‌تر از مدل‌های مشابه شرکت‌های رقیب یعنی OpenAI و Anthropic تعیین شده است. عرضه این ابزار گام جدیدی در رقابت فشرده پایان سال میان غول‌های فناوری برای جذب توسعه‌دهندگان به شمار می‌رود.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "هوش مصنوعی",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "clean_url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+    "timestamp": 1797580800.0,
     "sent_to_telegram": true
   },
   {
@@ -6485,116 +6595,6 @@
     "clean_url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10",
     "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
     "timestamp": 1796882896.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "42de45bbcd",
-    "title_fa": "‏۳۵۰٬۰۰۰ کاربر PS4 پس از GTA 6 به PS5 ارتقا یافتند",
-    "title_en": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-    "summary": [
-      "‏در ۱۲ روز پس از عرضه GTA 6 ، بیش از ۳۵۰٬۰۰۰ مالک PS4 به PS5 ارتقا کردند.",
-      "‏این ارتقا نشان‌دهنده قدرت جذب بازی GTA 6 است و فروش سخت‌افزار کنسول را به‌طور چشمگیری افزایش داد.",
-      "‏در همین دوره، بازی‌های دیگر مانند Call of Duty با کاهش ۵۶٪ بازیکنان فعال مواجه شدند."
-    ],
-    "body_fa": "‏Ampere Analysis گزارش داد که در دوره ۱۲ روزهٔ عرضهٔ Grand Theft Auto 6 ، بیش از ۳۵۰٬۰۰۰ مالک PlayStation 4 به PlayStation 5 ارتقا یافتند. این عدد نسبت به دورهٔ مشابه در سال‌های ۲۰۲۴ و ۲۰۲۵، ۷۰٪ افزایش داشته و حتی با افزایش قیمت کنسول‌ها هم‌راستا بوده است. در مجموع، بیش از ۲٫۱ میلیون بازیکن GTA 6 در طول یک سال گذشته از PS4 به PS5 منتقل شدند. بازی‌سازان اشاره کردند که ۴۰٪ از بازیکنان که یک سال پیش PS4 خود را کنار گذاشته بودند، پس از GTA 6 دوباره به بازی برگشتند و ۶۳٪ تا پیش از آگوست ۲۰۲۶ بازی نکرده بودند. GTA 6 در این دوره دو‑سوم زمان بازی کل را به خود اختصاص داد و ۹۰٪ بازیکنان هفتهٔ اول، در هفتهٔ بعدی نیز ادامه دادند. در مقایسه، عناوین دیگر مانند Call of Duty با کاهش ۵۶٪ بازیکنان فعال مواجه شدند. این نتایج نشان می‌دهد که یک عنوان می‌تواند به‌طور چشمگیری فروش سخت‌افزار کنسول و بازگشت بازیکنان غیرفعال را تحریک کند.",
-    "category": "گیم",
-    "subcategory": "بازی‌های ویدئویی",
-    "tag": "GTA6",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-    "clean_url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-    "image": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1796882580.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d631b7821d",
-    "title_fa": "‏با افت قیمت سوخت، تورم ماه نوامبر آمریکا ۰٫۱٪ کاهش یافت",
-    "title_en": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
-    "summary": [
-      "‏CPI ماه نوامبر آمریکا احتمالاً ۰٫۱٪ از اکتبر کاهش یافت؛ دلیل اصلی کاهش قیمت بنزین و دیزل.",
-      "‏این کاهش فشار تورمی را کمی کم کرد اما نرخ سالانه هنوز ۳٫۷٪ و بالاتر از هدف فدرال‌رزرو است.",
-      "‏قیمت دیزل به زیر ۵٫۵ دلار گالن رسید و پیش‌بینی می‌شود تا کریسمس زیر ۵ دلار شود."
-    ],
-    "body_fa": "‏یک نظرسنجی Reuters نشان می‌دهد شاخص قیمت مصرف‌کننده (CPI) ایالات متحده در نوامبر احتمالاً ۰٫۱٪ از اکتبر کاهش یافته است؛ پیش‌بینی‌ها بین کاهش ۰٫۳٪ تا افزایش ۰٫۱٪ متغیر بود. با این حال، نرخ سالانه CPI انتظار می‌رود ۳٫۷٪ باشد که به‌مراتب بالاتر از هدف ۲٪ فدرال‌رزرو است. فدرال‌رزرو روز چهارشنبه نرخ بهره کلیدی را ۰٫۵ درصد افزایش داد و اشاره کرد که افزایش‌های بیشتری در سال ۲۰۲۷ ممکن است. کاهش قیمت بنزین و دیزل فشار تورمی انرژی را کاهش داد، اما این اثر موقت است و افزایش قیمت مواد غذایی اثر خود را نشان می‌دهد. قیمت خرده‌فروشی دیزل در آخرین هفته به ۵٫۴۱ دلار گالن افتاد، اولین بار زیر ۵٫۵ دلار از اوت گذشته، و تحلیل‌گران پیش‌بینی می‌کنند تا کریسمس ممکن است به زیر ۵ دلار برسد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تورم و سوخت",
-    "tag": "CPI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_itm0btrls2.jpg",
-    "timestamp": 1796877060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9587e03c3a",
-    "title_fa": "‏Tencent سرمایه‌گذاری ۴۴۸ میلیون یورویی در Ubisoft و Vantage Studios",
-    "title_en": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
-    "summary": [
-      "‏Tencent مبلغ ۴۴۸ میلیون یورویی به‌علاوه ۳۵۰ میلیون یورویی در Vantage Studios Ubisoft سرمایه‌گذاری کرد.",
-      "‏این سرمایه‌گذاری به Ubisoft کمک می‌کند تا بدهی‌ها را پوشش دهد و تا سال ۲۰۲۷‑۲۸ به جریان نقدی آزاد برسد.",
-      "‏Tencent پس از سرمایه‌گذاری اولیه ۱.۱۶ میلیارد یورویی، سهام خود را به ۲۹٫۵۶٪ در Vantage Studios ارتقا می‌دهد."
-    ],
-    "body_fa": "‏Tencent امروز اعلام کرد که مبلغ ۴۴۸ میلیون یورویی به‌صورت سه قسط به Ubisoft و زیرمجموعه‌اش Vantage Studios سرمایه‌گذاری می‌کند. از این مبلغ، ۳۵۰ میلیون یورو به افزایش سرمایه Vantage Studios اختصاص دارد که پس از اتمام، Tencent ۲۹٫۵۶٪ سهام و حق رای این استودیو را به‌دست می‌آورد. دو قسط دیگر شامل اوراق قابل تبدیل به سهام به ارزش ۱۷۵ میلیون یورو برای Vantage Studios و ۹۸ میلیون یورو برای Ubisoft است که در صورت تبدیل، سهم Tencent تا ۳۲٫۵۳٪ افزایش می‌یابد. این سرمایه‌گذاری به Ubisoft امکان می‌دهد تا بدهی‌های نزدیک به سررسید را پوشش دهد و ساختار مالی میان‌مدت کارآمدی ایجاد کند. شرکت هدف دارد تا از سال مالی ۲۰۲۷‑۲۸ به تولید جریان نقدی آزاد بازگردد و برنامه‌های بزرگ محتوا برای عناوین Assassin's Creed ، Far Cry و Rainbow Six را پیش ببرد. این گام نشان‌دهنده اعتماد Tencent به پتانسیل بلندمدت برندهای Ubisoft و برنامه تحول‌گرایانه گروه است.",
-    "category": "گیم",
-    "subcategory": "سرمایه‌گذاری در بازی",
-    "tag": "Tencent",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-    "clean_url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-    "image": "https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1796871780.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9a22f2901c",
-    "title_fa": "‏بانک مرکزی هنگ‌کنگ نرخ بهره پایه را افزایش داد",
-    "title_en": "Hong Kong Monetary Authority raises interest rate, tracking Fed move",
-    "summary": [
-      "‏بانک مرکزی هنگ‌کنگ (HKMA) نرخ بهره پایه را 0.125 درصد افزایش داد.",
-      "‏این تصمیم برای همگام‌سازی با آخرین افزایش نرخ فدرال رزرو آمریکا اتخاذ شد.",
-      "‏افزایش نرخ می‌تواند هزینه وام‌ها و فشار بر بازار مسکن در هنگ‌کنگ را بالا ببرد."
-    ],
-    "body_fa": "‏در روز پنج‌شنبه، بانک مرکزی هنگ‌کنگ (HKMA) نرخ بهره پایه خود را 0.125 درصد افزایش داد و آن را به 5.75 درصد رساند. این اقدام پس از افزایش 0.25 درصدی نرخ بهره فدرال رزرو آمریکا صورت گرفت و نشان‌دهنده ادامه سیاست پیروی هنگ‌کنگ از تغییرات پولی ایالات متحده است. بانک مرکزی تاکید کرد که این تغییر برای حفظ ثبات نرخ تبدیل دلار هنگ‌کنگ به دلار آمریکا ضروری است. انتظار می‌رود این افزایش هزینه‌های وام مسکن و تجاری را در شهر مالی آسیا افزایش دهد و ممکن است فشار بر بازار مسکن را تقویت کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ بهره",
-    "tag": "HKMA",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10/",
-    "clean_url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10",
-    "image": "https://s.yimg.com/bo/77108ad3-6737-55f5-9fd5-a1ee09e2f7b4_1796872348216.jpg",
-    "timestamp": 1796870467.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d5298844a6",
-    "title_fa": "‏ریزش همزمان قیمت Bitcoin و سقوط ۳ درصدی سهام آمریکا",
-    "title_en": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
-    "summary": [
-      "‏قیمت Bitcoin پس از افت ۳ درصدی بازارهای سهام آمریکا، رشد اخیر خود به بالای 50,000 دلار را از دست داد.",
-      "‏تصمیم فدرال‌رزرو برای افزایش نرخ بهره و تداوم انقباض پولی، فشار فروش شدیدی بر دارایی‌های پرریسک وارد کرد.",
-      "‏معامله‌گران آپشن در پلتفرم Derive در حال بازنگری پیش‌بینی‌های خود برای قیمت پایانی رمزارزها در سال جاری هستند."
-    ],
-    "body_fa": "‏بازار ارزهای دیجیتال همگام با سقوط سنگین شاخص‌های وال‌استریت وارد فاز اصلاحی شد و قیمت Bitcoin برتری موقت خود در بالای سطح 50,000 دلار را واگذار کرد. همزمان شاخص‌های اصلی بازار سهام ایالات متحده افتی نزدیک به ۳ درصد را ثبت کردند که نشان‌دهنده خروج گسترده سرمایه از دارایی‌های پرریسک است. این موج فروش پس از آن شکل گرفت که فدرال‌رزرو با تصمیم به افزایش نرخ بهره، بر ادامه سیاست‌های انقباضی و احتمال تداوم آن تاکید کرد. با وجود فشار فروش اخیر در بازار، داده‌های پلتفرم معاملاتی Derive نشان می‌دهد که معامله‌گران بازار آپشن شانس سقوط قیمت تا زیر 40,000 دلار را تا پایان سال کاهش داده‌اند. کارشناسان معتقدند سرنوشت کوتاه‌مدت رمزارزها کماکان همبستگی مستقیمی با تصمیمات کلان اقتصادی و چشم‌انداز تورمی آمریکا خواهد داشت.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "بازار بیت‌کوین و سهام",
-    "tag": "Bitcoin",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-    "clean_url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796867520.0,
     "sent_to_telegram": true
   }
 ]
