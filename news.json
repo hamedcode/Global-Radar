@@ -22,6 +22,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "84dfa0c74b",
+    "title_fa": "‏پنج ملت بومی آمریکا با Kalshi پلتفرم پیش‌بینی راه‌اندازی کردند",
+    "title_en": "Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform",
+    "summary": [
+      "‏پنج ملت بومی آمریکا با همکاری Kalshi پلتفرم پیش‌بینی بازار راه‌اندازی کردند",
+      "‏این پلتفرم به دلیل استفاده از حاکمیت قبیله‌ای می‌تواند محدودیت‌های فدرال‌رزرو را دور بزند و بازارهای شرط‌بندی پیش‌بینی را گسترش دهد",
+      "‏اولین همکاری چند قبیله با یک شرکت فناوری مالی برای ارائه چنین خدماتی است"
+    ],
+    "body_fa": "‏پنج ملت بومی ایالات متحده تصمیم گرفتند با همکاری شرکت فناوری مالی Kalshi یک پلتفرم پیش‌بینی بازار راه‌اندازی کنند. این پلتفرم تحت نظارت CFTC عمل می‌کند اما به دلیل حاکمیت قبیله‌ای می‌تواند از برخی محدودیت‌های فدرال‌رزرو در ایالات متحده فرار کند. کاربران می‌توانند بر روی نتایج رویدادهای سیاسی، اقتصادی و ورزشی شرط‌بندی کنند و به این ترتیب فرصت‌های جدیدی برای سرمایه‌گذاری و کسب درآمد برای قبایل فراهم می‌شود. این گام می‌تواند به تغییرات در چارچوب نظارتی آمریکا منجر شود و بازارهای پیش‌بینی را به صورت گسترده‌تری در دسترس عموم قرار دهد. همچنین این همکاری نشان‌دهنده تمایل قبایل بومی به استفاده از فناوری‌های نوین برای تقویت اقتصاد خود است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازارهای پیش‌بینی",
+    "tag": "پیش‌بینی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/business/five-native-american-tribal-nations-kalshi-launch-prediction-markets-platform-8bd3c36d",
+    "clean_url": "https://www.wsj.com/business/five-native-american-tribal-nations-kalshi-launch-prediction-markets-platform-8bd3c36d",
+    "image": "https://s.yimg.com/bo/31443670-90f9-594c-9dc6-a6079a59d52b_1797627160617.jpg",
+    "timestamp": 1797614337.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aedf56d8a1",
     "title_fa": "‏جان ویلیامز رزرو: تورم تقاضا‑محور نیاز به سیاست سختگیرانه دارد",
     "title_en": "Fed's Williams says demand-driven inflation calls for tighter monetary policy -...",
@@ -66,6 +88,160 @@
     "sent_to_telegram": true
   },
   {
+    "id": "682b3d904b",
+    "title_fa": "‏بازده 10 ساله اوراق خزانه آمریکا زیر 4 ٪ می‌شود",
+    "title_en": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
+    "summary": [
+      "‏بازده اوراق 10 ساله خزانه آمریکا قرار است به زودی زیر 4 ٪ برسد.",
+      "‏کاهش نرخ بهره می‌تواند فشار بر بازارهای سهام و ارزها را کاهش دهد.",
+      "‏این پیش‌بینی بر پایه حجم بالای معاملات محبوب Treasury انجام شده است."
+    ],
+    "body_fa": "‏بازده اوراق 10 ساله خزانه ایالات متحده به زودی زیر 4 ٪ پیش‌بینی می‌شود. این انتظار بر پایه حجم بالای معاملات محبوب Treasury و تحلیل‌های اخیر بازار شکل گرفته است. کاهش نرخ بهره می‌تواند هزینه‌های استقراض را برای شرکت‌ها و دولت‌ها کاهش دهد و فشار بر بازارهای سهام و ارزها را کم کند. سرمایه‌گذاران ممکن است به سمت دارایی‌های با ریسک کمتر گرایش پیدا کنند. این تغییر می‌تواند نشانگر انتظارات کاهش تورم و سیاست‌های پولی نرم‌تر فدرال رزرو باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار اوراق قرضه",
+    "tag": "بازده 10 ساله",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797598020.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "32313cef65",
+    "title_fa": "‏پاسکوارئلو: سومین افزایش نرخ بهره فدرال در ژانویه خواهد بود",
+    "title_en": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January",
+    "summary": [
+      "‏تونی پاسکوارئلو از گلدمن ساکس پیش‌بینی کرد فدرال در ژانویه سومین و آخرین افزایش نرخ بهره را انجام می‌دهد.",
+      "‏این پیش‌بینی می‌تواند بازارهای مالی را برای یک دوره کوتاه‌مدت تثبیت یا نوسان آماده کند.",
+      "‏او همچنین به نقش هوش مصنوعی در تجارت اشاره کرد."
+    ],
+    "body_fa": "‏تونی پاسکوارئلو، سرپرست جهانی پوشش صندوق‌های پوشش ریسک در گلدمن ساکس، در برنامه «Closing Bell» گفت فدرال رزرو احتمالاً سومین و آخرین افزایش نرخ بهره را در ژانویه اجرا خواهد کرد. او افزود این افزایش می‌تواند آخرین گام در چرخهٔ فعلی باشد و پس از آن فدرال ممکن است سیاست‌های خود را ثابت نگه دارد. پاسکوارئلو همچنین به نقش هوش مصنوعی در بازارهای مالی و تأثیر آن بر تجارت اشاره کرد. این پیش‌بینی باعث شده سرمایه‌گذاران برای تثبیت یا نوسان کوتاه‌مدت در اوراق قرضه و سهام برنامه‌ریزی کنند. تحلیل‌گران این دیدگاه را با داده‌های اخیر تورمی مقایسه کرده و انتظار دارند بازارها به تدریج به این سناریو عادت کنند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "فدرال",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/video/2026/12/18/goldmans-tony-pasquariello-on-the-fed-the-third-and-final-rate-hike-will-be-in-january.html",
+    "clean_url": "https://www.cnbc.com/video/2026/12/18/goldmans-tony-pasquariello-on-the-fed-the-third-and-final-rate-hike-will-be-in-january.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108574934-17976250791797625077-50326770303-1080pnbcnews.jpg?v=1797625078&w=1920&h=1080",
+    "timestamp": 1797596640.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c890ac135a",
+    "title_fa": "‏دیتلویت، بزرگ‌ترین شرکت حسابداری آمریکا، توسط هک‌سایت هدف قرار گرفت",
+    "title_en": "Deloitte, America’s largest accounting firm, hit by major hack",
+    "summary": [
+      "‏هکرها داده‌های حقوقی نزدیک به 390,000 کارمند دیتلویت را سرقت کردند.",
+      "‏این اطلاعات شامل نام، شماره‌تأمین اجتماعی و جزئیات حقوقی است که خطر سرقت هویت را افزایش می‌دهد.",
+      "‏دیتلویت به کارکنان دو سال نظارت رایگان Experian IdentityWorks ارائه داد."
+    ],
+    "body_fa": "‏دیتلویت، بزرگ‌ترین شرکت حسابداری آمریکا با درآمد سالانه ۳۶ میلیارد دلار، اعلام کرد که در سپتامبر ۲۰۲۶ هکرها به داده‌های حقوقی حدود ۳۹۰,۰۰۰ کارمند دست یافتند. اطلاعات سرقت‌شده شامل نام، شماره تأمین اجتماعی، تاریخ تولد، حقوق و شماره حساب‌های بانکی و کارت‌های اعتباری بود، هرچند تاریخ انقضا و کدهای امنیتی کارت‌ها در دسترس نبود. شرکت گفت تا کنون داده‌ها به‌صورت عمومی منتشر یا سوءاستفاده نشده‌اند و بلافاصله پس از کشف نفوذ، دسترسی غیرمجاز را مسدود کرد و با کارشناسان امنیتی خارجی و مقامات قانونی همکاری کرد. دیتلویت به ۳۸۹,۴۵۰ کارمند، از جمله ۳۷,۲۹۶ ساکن تگزاس، اطلاع‌رسانی کرد و دو سال نظارت رایگان Experian IdentityWorks را برای محافظت از هویت ارائه داد. این حادثه نشان‌دهنده خطرات امنیت سایبری برای شرکت‌های خدمات حرفه‌ای است و ممکن است نظارت‌های قانونی سخت‌تری را در پی داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "دیتلویت",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "NEWSWEEK · via Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/deloitte-america-largest-accounting-firm-124233831.html",
+    "clean_url": "https://www.yahoo.com/news/us/articles/deloitte-america-largest-accounting-firm-124233831.html",
+    "image": "https://media.zenfs.com/en/newsweek_sports_200/139985a9dfc474e4f86146a1613a791d.jpg",
+    "timestamp": 1797596336.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "223e79a465",
+    "title_fa": "‏آمریکا بازپرداخت تعرفه‌های ترامپ را به واردکنندگان کوچک اعطا کرد",
+    "title_en": "US agrees to extend Trump tariff refunds for smaller importers",
+    "summary": [
+      "‏آمریکا تصمیم گرفت بازپرداخت تعرفه‌های ترامپ را برای واردکنندگان کوچک آغاز کند",
+      "‏این اقدام می‌تواند میلیاردها دلار به این شرکت‌ها بازگرداند و فشار مالی آن‌ها را کم کند",
+      "‏پیش از این فقط واردکنندگان بزرگ از بازپرداخت بهره‌مند بودند"
+    ],
+    "body_fa": "‏وزارت خزانه‌داری ایالات متحده اعلام کرد که برنامه بازپرداخت تعرفه‌های اعمال‌شده در دوره ترامپ برای واردکنندگان کوچک نیز آغاز می‌شود. این بازپرداخت‌ها که پیش از این محدود به شرکت‌های بزرگ بود، می‌تواند به میلیاردها دلار برای این کسب‌وکارها برسد. وزارت بازرگانی گفت پردازش درخواست‌ها در هفته‌های آینده آغاز خواهد شد و معیارهای جدیدی برای شناسایی واردکنندگان کوچک تعریف شده است. این تصمیم به کاهش هزینه‌های وارداتی و تقویت رقابت‌پذیری شرکت‌های کوچک کمک می‌کند. کارشناسان پیش‌بینی می‌کنند که این اقدام می‌تواند فشار مالی بر بخش‌های تولیدی و توزیعی را کاهش دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست تجاری",
+    "tag": "بازپرداخت تعرفه",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/",
+    "clean_url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797595980.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1c27360fd4",
+    "title_fa": "‏بندر لوس آنجلس با آشتی آمریکا‑چین رکورد بار را می‌شکند",
+    "title_en": "Los Angeles container port set to break volume record after US-China trade truce",
+    "summary": [
+      "‏بندر لوس آنجلس در سال 2026 حجم کامل سال خود را می‌شکند",
+      "‏این افزایش به دلیل آشتی تجاری آمریکا و چین و تقاضای داخلی است",
+      "‏رئیس بندر گفت این رکورد نشان‌دهنده بهبود زنجیره تأمین است"
+    ],
+    "body_fa": "‏بندر لوس آنجلس، شلوغ‌ترین بندر کانتینری ایالات متحده، پیش‌بینی می‌کند در سال 2026 حجم کل محموله‌های خود را به رکوردی جدید برساند. این رشد به‌دست آمده پس از آشتی تجاری میان آمریکا و چین است که محدودیت‌های تعرفه‌ای را کاهش داده و جریان کالاها را تسهیل کرده است. رئیس اداره بندر اعلام کرد تقاضای داخلی از سوی مصرف‌کنندگان و تولیدکنندگان به‌ویژه در بخش‌های الکترونیک و خودرو، نقش کلیدی در این افزایش داشته است. به‌دست آوردهای قبلی که به‌دلیل تنش‌های تجاری و اختلالات زنجیره تأمین کاهش یافتند، این رکورد نشانگر بهبود قابل‌توجهی در تجارت بین‌المللی است. تحلیل‌گران پیش‌بینی می‌کنند این روند می‌تواند فشار مثبت بر اقتصاد آمریکا وارد کند و نشانگر ادامه همکاری‌های تجاری بین دو قدرت بزرگ باشد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت بین‌المللی",
+    "tag": "آشتی آمریکا‑چین",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18/",
+    "clean_url": "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797595980.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3ea2c5f8d9",
+    "title_fa": "‏دادگاه عالی برزیل معامله جداسازی دارایی‌های BRB را تصویب کرد",
+    "title_en": "Brazil Supreme Court Approves Deal to Separate BRB’s Assets",
+    "summary": [
+      "‏دادگاه عالی برزیل معامله‌ای برای جداسازی دارایی‌های بانک BRB را تأیید کرد.",
+      "‏این تصمیم می‌تواند ساختار مالی بانک را تغییر داده و بر بازارهای بانکی و سرمایه‌گذاری در برزیل تأثیر بگذارد.",
+      "‏جزییات شامل تقسیم بخش‌های خرده‌فروشی و سرمایه‌گذاری است."
+    ],
+    "body_fa": "‏دادگاه عالی برزیل به‌طور رسمی معامله‌ای برای جداسازی دارایی‌های بانک BRB را تصویب کرد. این اقدام به منظور بهبود کارایی و شفافیت ساختار مالی بانک انجام می‌شود. بر اساس برنامه، بخش‌های خرده‌فروشی و سرمایه‌گذاری به‌صورت مستقل مدیریت خواهند شد. انتظار می‌رود این تغییرات باعث جذب سرمایه‌گذاران جدید و بهبود ارزیابی‌های اعتباری بانک شود. بازارهای مالی برزیل نیز ممکن است واکنش مثبت نشان دهند و ارزش سهام BRB را تحت فشار مثبت قرار دهند. در عین حال، نظارت‌گران مالی به پیگیری اجرای دقیق شرایط معامله می‌پردازند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بانک‌ها و مالی",
+    "tag": "BRB",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-supreme-court-approves-deal-to-separate-brb-s-assets-mxtfbrji",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-supreme-court-approves-deal-to-separate-brb-s-assets-mxtfbrji",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797595860.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "481165d865",
+    "title_fa": "‏نایک استخدام و سفر را برای کاهش هزینه محدود می‌کند",
+    "title_en": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+    "summary": [
+      "‏نایک استخدام نیمه دوم سال مالی 2027 را متوقف و سفرهای کاری را کاهش می‌دهد.",
+      "‏این اقدام برای جبران کاهش فروش و بهبود سودآوری شرکت است.",
+      "‏نایک پیش‌بینی می‌کند که هزینه‌ها تا 2027 کاهش یابد."
+    ],
+    "body_fa": "‏شرکت نایک تصمیم گرفته است برای نیمه دوم سال مالی 2027 استخدام جدید را متوقف کند و هزینه‌های سفرهای کاری را کاهش دهد. این اقدام پس از گزارش فروشی ضعیف در سه ماهه اخیر انجام می‌شود که فشار بر حاشیه سود شرکت ایجاد کرده است. نایک قصد دارد با این سیاست‌های صرفه‌جویی، هزینه‌های عملیاتی را بهبود بخشد و سودآوری را حفظ کند. این تصمیم می‌تواند بر انتظارات سرمایه‌گذاران و قیمت سهام نایک تأثیر بگذارد. همچنین، کاهش استخدام ممکن است بر زنجیره تأمین و فروشندگان مرتبط اثر داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "کاهش هزینه",
+    "tag": "Nike",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/",
+    "clean_url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797594120.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b5ad39d600",
     "title_fa": "‏طلا به‌دلیل چشم‌انداز فدرال رزرو، برای دومین هفته کاهش یافت",
     "title_en": "Gold heads for second straight weekly loss amid hawkish Fed outlook | FXStreet",
@@ -85,6 +261,50 @@
     "clean_url": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107",
     "image": "https://s.yimg.com/bo/d0f96220-57c5-5e1a-8407-9b997236e640_1795955258154.png.cf.jpg",
     "timestamp": 1797591400.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2692926c68",
+    "title_fa": "‏Cato Networks هدف IPO در سال 2027 را اعلام کرد",
+    "title_en": "Cybersecurity startup Cato Networks is aiming for a 2027 IPO",
+    "summary": [
+      "‏شرکت اسرائیلی Cato Networks قصد دارد تا نیمه اول 2027 در آمریکا به‌صورت IPO عرضه شود.",
+      "‏هدف ارزش‌گذاری 8 تا 9 میلیارد دلار است که دو برابر ارزیابی قبلی خواهد بود.",
+      "‏این اقدام نشانگر تقاضای وال‌استریت برای شرکت‌های امنیت سایبری در مقابل تهدیدات هوش مصنوعی است."
+    ],
+    "body_fa": "‏Cato Networks ، شرکت اسرائیلی امنیت سایبری که توسط شلومو کرامر بنیان‌گذاری شده، برنامه‌ریزی می‌کند تا در اولین نیمهٔ سال 2027 در بازارهای آمریکا به‌صورت IPO حضور پیدا کند. هدف این عرضه عمومی، رسیدن به ارزش‌گذاری بین 8 تا 9 میلیارد دلار است که تقریباً دو برابر ارزیابی 4.8 میلیارد دلاری در دورهٔ تأمین مالی خصوصی سال گذشته می‌باشد. این شرکت به‌خصوص به‌دلیل توانایی‌اش در اتصال امن دفاتر و کارمندان از راه دور به برنامه‌های تجاری، مشتریانی چون Americor ، Ulta Beauty و Moonpay را جذب کرده است. تصمیم برای عرضه در زمان حاضر نشانگر تمایل وال‌استریت به سرمایه‌گذاری در حوزهٔ امنیت سایبری است، به‌ویژه با افزایش تهدیدات مبتنی بر هوش مصنوعی. Cato Networks با حمایت سرمایه‌گذاران بزرگی همچون Lightspeed Venture Partners و Greylock ، چندین سال است که برای این IPO آماده می‌شود و انتظار می‌رود در اولین یا دومین سه‌ماههٔ 2027 به بازار برسد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "IPO",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/cybersecurity-giant-cato-networks-is-aiming-for-a-2027-ipo-2026-12",
+    "clean_url": "https://www.businessinsider.com/cybersecurity-giant-cato-networks-is-aiming-for-a-2027-ipo-2026-12",
+    "image": "https://i.insider.com/6b25797f55deaf2aeb0a89be?width=1200&format=jpeg",
+    "timestamp": 1797590340.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a1d769622d",
+    "title_fa": "‏TRON و Axiym ائتلاف پرداختی برای تسویه USDT راه‌اندازی کردند",
+    "title_en": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
+    "summary": [
+      "‏TRON DAO و Axiym ائتلاف پرداختی TRON را برای تسویه USDT (TRC‑20) بین بانک‌ها و ارائه‌دهندگان پرداخت راه‌اندازی کردند.",
+      "‏این امکان 24 ساعته باعث تسهیل تراکنش‌های ثابت‌کوین برای نهادهای مالی و افزایش کارایی زیرساخت‌های پرداخت می‌شود.",
+      "‏تسویه از طریق شبکه‌های بانکی موجود انجام می‌شود."
+    ],
+    "body_fa": "‏TRON DAO و شرکت Axiym امروز ائتلاف پرداختی جدیدی به نام TRON Payment Alliance را اعلام کردند. این ائتلاف به بانک‌ها و ارائه‌دهندگان خدمات پرداخت امکان می‌دهد تا توکن USDT بر بستر TRC‑20 را به صورت 24 ساعته و از طریق زیرساخت‌های بانکی موجود تسویه کنند. با استفاده از این سامانه، تراکنش‌های ثابت‌کوین برای نهادهای مالی سریع‌تر و با هزینه کمتر انجام می‌شود. پروژه هدف دارد تا پذیرش استیبل‌کوین‌ها در سیستم‌های پرداخت سنتی را گسترش دهد و نقش TRON را به عنوان یک زنجیره مقیاس‌پذیر تقویت کند. اگرچه جزئیات فنی کامل هنوز منتشر نشده، این گام می‌تواند رقابت‌پذیری TRON را در مقابل سایر بلاکچین‌های مقیاس‌پذیر مانند Solana و Avalanche افزایش دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "استیبل‌کوین سازمانی",
+    "tag": "TRON",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Block",
+    "url": "https://www.theblock.co/sponsored/2026-12-18-tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement-456177",
+    "clean_url": "https://www.theblock.co/sponsored/2026-12-18-tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement-456177",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797588360.0,
     "sent_to_telegram": true
   },
   {
@@ -129,6 +349,28 @@
     "clean_url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
     "image": "https://i.insider.com/6b25640455deaf2aeb0a8919?width=1200&format=jpeg",
     "timestamp": 1797586920.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4a06688cce",
+    "title_fa": "‏قابلیت Bridgy ورود حساب فدیوِرس به AT Protocol را می‌دهد",
+    "title_en": "Login with Bridgy will connect fediverse accounts directly to the AT Protocol ecosystem.",
+    "summary": [
+      "‏ویژگی جدید Bridgy به زودی امکان ورود با حساب فدیوِرس به اکوسیستم AT Protocol را فراهم می‌کند.",
+      "‏این قابلیت دوطرفه می‌تواند تعامل بین Atmosphere و فدیوِرس را تقویت کند و کاربران را به سرویس‌های جدید هدایت کند.",
+      "‏اما ورود به Bluesky هنوز به دلیل عدم پشتیبانی از OAuth امکان‌پذیر نیست."
+    ],
+    "body_fa": "‏پروژه Bridgy به زودی قابلیت ورود مستقیم حساب‌های فدیوِرس را به اکوسیستم AT Protocol فراهم می‌کند. با این ویژگی کاربران می‌توانند با حساب فدیوِرس خود به Atmosphere وارد شوند یا بالعکس، یعنی با حساب Atmosphere به سرویس‌های فدیوِرس دسترسی پیدا کنند. این دوطرفه‌سازی تعامل بین دو بستر اجتماعی باز را گسترش می‌دهد و امکان تبادل محتوا و دنبال‌کردن نویسندگان را ساده‌تر می‌کند. به گفته Anuj Ahooja از A New Social ، این قابلیت در اوایل سال آینده راه‌اندازی می‌شود. در عین حال، ورود به Bluesky هنوز به دلیل عدم پشتیبانی از پروتکل OAuth امکان‌پذیر نیست.",
+    "category": "تکنولوژی",
+    "subcategory": "پروتکل‌های وب",
+    "tag": "Bridgy",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1056189/bridgy-is-connecting-fediverse-accounts-directly-to-the-at-protocol-ecosystem",
+    "clean_url": "https://www.theverge.com/tech/1056189/bridgy-is-connecting-fediverse-accounts-directly-to-the-at-protocol-ecosystem",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+    "timestamp": 1797584400.0,
     "sent_to_telegram": true
   },
   {
@@ -349,6 +591,28 @@
     "clean_url": "https://www.msn.com/en-gb/money/economy/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRgdf",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797569045.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0c4ec1e3f0",
+    "title_fa": "‏بانک Citi به‌دلیل فریب کارکنان، مشتری بانک تحریمی را پذیرفت",
+    "title_en": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+    "summary": [
+      "‏بانک Citi توسط کارکنان خود فریب داده شد و مشتری متعلق به بانک تحریمی را پذیرفت",
+      "‏این موضوع می‌تواند منجر به جریمه‌های سنگین و نگرانی‌های نظارتی در بازارهای مالی شود",
+      "‏ماجرا نشان‌دهنده ضعف در فرایندهای بررسی تحریم‌های بانکی است"
+    ],
+    "body_fa": "‏طبق اظهارات مقامات آمریکایی، کارکنان داخلی بانک Citi به‌طور عمدی اطلاعاتی را مخفی کردند تا بانک بتواند مشتریی را بپذیرد که متعلق به یک بانک تحت تحریم است. این ادعا نشان می‌دهد نظارت داخلی Citi در شناسایی و جلوگیری از روابط با نهادهای تحریمی ناکافی بوده است. مقامات نظارتی ممکن است به بررسی‌های عمیق‌تری بپردازند و جریمه‌های سنگینی برای بانک اعمال کنند. این رویداد می‌تواند اعتماد سرمایه‌گذاران به سیستم بانکی را تحت فشار قرار دهد و فشارهای بیشتری برای بهبود فرآیندهای تطبیق با تحریم‌ها ایجاد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "تحریم‌های مالی",
+    "tag": "Citi",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+    "clean_url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797567000.0,
     "sent_to_telegram": true
   },
   {
@@ -6331,270 +6595,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
     "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796905440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4e79a4039a",
-    "title_fa": "‏حمله سایبری به FBI اطلاعات کارکنان کاخ سفید و قضات را فاش کرد",
-    "title_en": "FBI Hack Exposed Data on Agents, Judges, White House Staff",
-    "summary": [
-      "‏نفوذ سایبری به FBI اطلاعات حساس ماموران فدرال، قضات و کارکنان کاخ سفید را افشا کرد.",
-      "‏این حادثه یکی از رخنه‌های امنیتی جدی در ساختار نهادهای اطلاعاتی آمریکا محسوب می‌شود.",
-      "‏ابعاد دسترسی هکرها به داده‌های پرسنلی و امنیتی مقامات دولتی در حال بررسی است."
-    ],
-    "body_fa": "‏بر اساس گزارش‌های منتشرشده، یک رخنه امنیتی گسترده در سیستم‌های FBI منجر به افشای اطلاعات حساس ماموران فدرال، قضات و کارکنان کاخ سفید شده است. این نفوذ سایبری به داده‌های هویتی و سوابق پرسنلی مقامات عالی‌رتبه دولتی و مجریان قانون دسترسی غیرمجاز پیدا کرده است. این رخنه نگرانی‌های عمیقی را درباره سطح امنیت زیرساخت‌های سایبری فدرال و احتمال سوءاستفاده از اطلاعات پرسنل امنیتی برانگیخته است. نهادهای امنیتی ایالات متحده بررسی‌های فنی را برای شناسایی عوامل نفوذ و ارزیابی میزان خسارت وارده آغاز کرده‌اند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796898420.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e1a38106f6",
-    "title_fa": "‏Dow پس از تورم نوامبر 800 نقطه سقوط کرد",
-    "title_en": "Stock Market Today: Dow Drops 800 Points After November Inflation Remains High, ...",
-    "summary": [
-      "‏Dow حدود 800 نقطه پس از انتشار CPI نوامبر که تورم سالانه 3.7% بود، سقوط کرد",
-      "‏این سقوط نشان‌دهنده نگرانی سرمایه‌گذاران از فشارهای قیمتی مداوم است",
-      "‏سایر شاخص‌ها نیز به‌طور مشابه کاهش یافتند"
-    ],
-    "body_fa": "‏گزارش CPI ماه نوامبر نشان داد که نرخ تورم سالانه 3.7 درصد باقی مانده است. این رقم نسبت به پیش‌بینی‌های اقتصاددانان کمی بالاتر بود و نگرانی‌ها درباره فشارهای قیمتی را تشدید کرد. در واکنش به این داده‌ها، شاخص Dow Jones حدود 800 نقطه یا تقریباً 2.3 درصد کاهش یافت. سایر شاخص‌های اصلی مانند S&P 500 و Nasdaq هم به‌طور مشابه به‌نزول رفتند. معامله‌گران به احتمال ادامه سیاست‌های سختگیرانه Federal Reserve در ماه‌های آینده دقت بیشتری نشان دادند. این افت می‌تواند تأثیر کوتاه‌مدتی بر سبدهای سرمایه‌گذاری داشته باشد، اما همچنان بازار به داده‌های اقتصادی آینده وابسته است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام",
-    "tag": "Dow",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026",
-    "clean_url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026",
-    "image": "https://s.yimg.com/bo/916b8359-31be-5dd0-8814-f7863ace4fbd_1796685176172.jpg",
-    "timestamp": 1796898092.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "df413bb963",
-    "title_fa": "‏بورس آمریکا با تشدید نگرانی‌های بهره‌ای و هوش‌مصنوعی سقوط کرد",
-    "title_en": "Fresh AI financing fears and Fed woes send stocks plummeting",
-    "summary": [
-      "‏شاخص‌های اصلی بازار سهام آمریکا افتی حدود ۳ درصدی ثبت کردند و شاخص Dow Jones بیش از 1500 واحد فرو ریخت.",
-      "‏افزایش دوباره نرخ بهره توسط فدرال‌رزرو و توقف یک مگاپروژه هوش‌مصنوعی به موج سنگین فروش در وال‌استریت دامن زدند.",
-      "‏توقف پروژه دیتاسنتر 45 میلیارد دلاری شرکت Anthropic نگرانی‌ها از بحران تأمین مالی زیرساخت‌های پردازشی را تشدید کرد."
-    ],
-    "body_fa": "‏بازارهای سهام آمریکا روز پنجشنبه با موج سنگین فروش روبه‌رو شدند و هر سه شاخص اصلی وال‌استریت افتی نزدیک به ۳ درصد را ثبت کردند. این افت شدید پس از آن شدت گرفت که فدرال‌رزرو نرخ بهره را 25 واحد پایه افزایش داد و با توجه به ثبات تورم در سطح 3.7 درصد، دورنمای انقباضی‌تری را برای سال‌های آینده ترسیم کرد. هم‌زمان، شرکت ابری Nscale اعلام کرد ساخت دیتاسنتر 45 میلیارد دلاری برای شرکت هوش مصنوعی Anthropic را به دلیل چالش‌های مالی متوقف کرده است. این تأخیر زنگ خطر را درباره ساختار پیچیده و پرریسک تأمین مالی زیرساخت‌های پردازشی و افزایش هزینه‌های وام‌گیری به صدا درآورد. کارشناسان وال‌استریت توقف این پروژه بزرگ را هشداری جدی از سوی بازار بدهی نسبت به هزینه‌کردهای سرسام‌آور شرکت‌ها در حوزه هوش‌مصنوعی ارزیابی می‌کنند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام آمریکا",
-    "tag": "سقوط بورس",
-    "urgency": 9,
-    "iran_relevant": false,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/ai-stock-sell-off-data-centers-higher-rates-nscale-fed-2026-12",
-    "clean_url": "https://www.businessinsider.com/ai-stock-sell-off-data-centers-higher-rates-nscale-fed-2026-12",
-    "image": "https://i.insider.com/6b1ad671cc2b68f64e732585?width=1200&format=jpeg",
-    "timestamp": 1796895840.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "816cd28c00",
-    "title_fa": "‏احتمال تعطیلی دولت آمریکا با تعلیق اختلافات بودجه‌ای کاهش یافت",
-    "title_en": "US Shutdown Odds Shrink as Senate Shelves Iran War Funds Dispute",
-    "summary": [
-      "‏مجلس سنای آمریکا با کنار گذاشتن اختلافات مربوط به بودجه درگیری با ایران، خطر تعطیلی دولت را کاهش داد.",
-      "‏این اقدام مانع از بروز بن‌بست در تخصیص بودجه و توقف فعالیت نهادهای فدرال می‌شود.",
-      "‏توافق موقت قانون‌گذاران می‌تواند نگرانی بازارهای مالی از بی‌ثباتی مالی دولت را برطرف کند."
-    ],
-    "body_fa": "‏مجلس سنای آمریکا با به تعویق انداختن مناقشات پیرامون تامین مالی اقدامات نظامی مرتبط با ایران، مسیر را برای جلوگیری از تعطیلی دولت هموار کرد. قانون‌گذاران برای جلوگیری از بن‌بست مالی، تصمیم گرفتند بندهای بحث‌برانگیز را از لایحه بودجه موقت جدا کنند تا تصویب آن با مانع مواجه نشود. پیش از این، اختلافات شدید میان احزاب بر سر اختیارات جنگی و هزینه‌های دفاعی، خطر توقف فعالیت بخش‌های کلیدی دولت فدرال را بالا برده بود. با رفع این مانع بزرگ، لایحه تمدید بودجه شانس بالایی برای تصویب سریع در کنگره خواهد داشت. کارشناسان معتقدند اجتناب از تعطیلی دولت مانع از شوک منفی به بازارهای مالی و اختلال در فعالیت‌های اقتصادی می‌شود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بودجه آمریکا",
-    "tag": "تعطیلی دولت",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/senate-to-vote-on-house-shutdown-stopgap-gop-leader-thune-says",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796893320.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fe2efc33e6",
-    "title_fa": "‏برندن کار، رئیس FCC ، اعلام کرد ممنوعیت‌های جدید فناوری چین",
-    "title_en": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-    "summary": [
-      "‏رئیس FCC برندن کار گفت ایالات متحده قراره وارد فهرست ممنوعیت‌های بیشتری برای محصولات چینی شود",
-      "‏این تصمیم می‌تواند عرضه تکنولوژی را محدود کند، قیمت‌ها را بالا ببرد و زنجیره تأمین آمریکا را تغییر دهد",
-      "‏کار همچنین هدف پایان وابستگی به قطعات چینی را در ده سال آینده اعلام کرد"
-    ],
-    "body_fa": "‏در یک نشست مؤسسه American Enterprise Institute ، برندن کار، رئیس کمیسیون ارتباطات فدرال (FCC)، اعلام کرد که فهرست ممنوعیت‌های فناوری آمریکا برای محصولات چینی و سایر کشورهای «دشمن» گسترش خواهد یافت. او گفت که در سال‌های آینده، FCC برنامه دارد تا واردات درایون‌های جدید، روتورهای خارجی، روبات‌های خانگی و اینورترهای برق را که به عنوان خطر امنیتی شناخته می‌شوند، مسدود کند. کار افزود که هدف نهایی این سیاست، پایان دادن به وابستگی آمریکا به قطعات الکترونیکی تولید شده در چین در طی ده سال آینده است. این اقدامات می‌تواند گزینه‌های مصرف‌کنندگان را محدود کرده و قیمت‌های دستگاه‌های الکترونیکی را افزایش دهد. در عین حال، این تصمیم نشانگر تشدید رقابت ژئوپلیتیک بین ایالات متحده و چین در حوزه فناوری است و ممکن است زنجیره تأمین جهانی را تحت فشار قرار دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های فناوری",
-    "tag": "محدودیت‌چین",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-    "clean_url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2268143806.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-    "timestamp": 1796893320.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "08aa52973b",
-    "title_fa": "‏سازمان FDIC مقررات حاکم بر ناشران استیبل‌کوین را تصویب کرد",
-    "title_en": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-    "summary": [
-      "‏نهاد FDIC قانون نهایی برای نظارت بر ناشران استیبل‌کوین را تحت قانون GENIUS تصویب کرد.",
-      "‏این اقدام هماهنگی نهادهای نظارتی آمریکا برای چارچوب‌بخشی به استیبل‌کوین‌ها را کامل‌تر می‌کند.",
-      "‏با پیوستن FDIC به OCC ، اکنون بازار در انتظار تصمیم نهایی فدرال‌رزرو است."
-    ],
-    "body_fa": "‏سازمان بیمه سپرده‌های فدرال آمریکا موسوم به FDIC با رای مثبت خود، مقررات نهایی ناظر بر فعالیت ناشران استیبل‌کوین را ذیل قانون GENIUS به تصویب رساند. این مصوبه نشان‌دهنده آماده‌شدن اکثر نهادهای مالی اصلی ایالات متحده برای پذیرش و نظارت رسمی بر دارایی‌های باثبات دیجیتال است. با این تصمیم، نهاد FDIC به اداره بازرس ارز یا همان OCC پیوسته و اکنون تمامی نگاه‌ها به رای نهایی فدرال‌رزرو دوخته شده است. کارشناسان معتقدند ایجاد این چارچوب مشترک نظارتی، مسیر فعالیت قانونی شرکت‌های مالی سنتی و فین‌تک‌ها را در بازار استیبل‌کوین‌ها به‌شدت تسهیل خواهد کرد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قانون‌گذاری استیبل‌کوین",
-    "tag": "استیبل‌کوین",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-    "clean_url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796891100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "fcb2de962a",
-    "title_fa": "‏شرکت Amazon بیش از 70 پرتاب ماهواره‌ای را به Relativity Space سفارش داد",
-    "title_en": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-    "summary": [
-      "‏شرکت Amazon برای ارسال ماهواره‌های اینترنتی Leo قراردادی چندمیلیارد دلاری برای بیش از 70 پرتاب با Relativity Space بست.",
-      "‏این پرتاب‌ها از سال 2028 آغاز می‌شوند و هدف آن رقابت با شبکه Starlink شرکت SpaceX است.",
-      "‏شرکت Amazon قصد دارد در نهایت شبکه‌ای با بیش از 7,000 ماهواره در مدار پایین زمین مستقر کند."
-    ],
-    "body_fa": "‏شرکت Amazon روز پنج‌شنبه اعلام کرد قراردادی چندمیلیارد دلاری با استارتاپ فضایی Relativity Space برای انجام بیش از 70 پرتاب موشکی امضا کرده است. این مأموریت‌ها که از سال 2028 آغاز خواهند شد، نسل کنونی و آینده ماهواره‌های اینترنتی پروژه Leo را به فضا ارسال می‌کنند. شرکت Amazon برای جبران عقب‌ماندگی از سرویس Starlink متعلق به SpaceX و غلبه بر کمبود ظرفیت پرتاب موشک در صنعت فضایی، قراردادهای متعددی با ارائه‌دهندگان مختلف به ثبت رسانده است. هدف نهایی این شرکت راه‌اندازی شبکه‌ای متشکل از بیش از 7,000 ماهواره در مدار پایین زمین برای ارائه اینترنت پرسرعت ماهواره‌ای است. استارتاپ Relativity Space که با حمایت Eric Schmidt فعالیت می‌کند، در حال توسعه موشک‌های ارزان‌قیمت با قابلیت استفاده مجدد برای رقابت با غول‌های این حوزه است.",
-    "category": "تکنولوژی",
-    "subcategory": "فناوری فضایی و مخابرات",
-    "tag": "Amazon",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-    "clean_url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/107223649-1681259827876-TERRAN_R_LAUNCH.png?v=1681308002&w=1920&h=1080",
-    "timestamp": 1796885940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "96e3cc365a",
-    "title_fa": "‏Munich Re سود ۶٫۴ میلیارد یورویی ۲۰۲۷ را اعلام کرد",
-    "title_en": "Munich Re expects net profit of €6.4 billion in 2027",
-    "summary": [
-      "‏Munich Re هدف سود ۶٫۴ میلیارد یورویی برای سال ۲۰۲۷ را اعلام کرد.",
-      "‏این هدف نسبت به پیش‌بینی‌های قبلی کاهش دارد و نشانگر فشارهای بازار بیمه و نرخ‌های پایین‌تر است.",
-      "‏Munich Re پیش‌بینی می‌کند سود ۲۰۲۶ کمتر از این رقم خواهد بود."
-    ],
-    "body_fa": "‏شرکت بیمه‌پشت‌کار آلمانی Munich Re هدف سود خالص ۶٫۴ میلیارد یورویی برای سال مالی ۲۰۲۷ را تعیین کرد. این رقم نسبت به پیش‌بینی‌های اولیه برای سال ۲۰۲۶ که بالاتر بود، کاهش یافته است. کاهش هدف نشان‌دهنده فشارهای جاری در بازار بیمه‌پوشش، به‌ویژه در بخش‌های خسارات طبیعی و نرخ‌های بهره پایین است. مدیر مالی شرکت گفت انتظار دارد عوامل اقتصادی نامطمئن و تغییرات در الگوهای آب و هوایی بر نتایج آینده تأثیر بگذارد. این پیش‌بینی می‌تواند تصمیمات سرمایه‌گذاران در بازارهای سهام و اوراق قرضه بیمه‌گری را تحت تأثیر قرار دهد. در عین حال، Munich Re به استراتژی‌های تنوع‌پذیری و سرمایه‌گذاری در فناوری‌های نوین برای مقابله با این چالش‌ها ادامه می‌دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بیمه",
-    "tag": "Munich Re",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/munich-re-expects-net-profit-64-billion-2027-2026-12-10/",
-    "clean_url": "https://www.reuters.com/world/munich-re-expects-net-profit-64-billion-2027-2026-12-10",
-    "image": "https://s.yimg.com/bo/c72119f2-501a-537e-970b-6b5e8c8b1e0d_1788460446361.jpg",
-    "timestamp": 1796885416.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d9a4a442ed",
-    "title_fa": "‏رند آفریقای جنوبی تحت فشار به‌دلیل نرخ بهره فدرال رزرو",
-    "title_en": "South African rand under pressure on Fed rate outlook",
-    "summary": [
-      "‏رند در معاملات صبح‌گاهی به 19.55 دلار/رند سقوط کرد.",
-      "‏بازارها انتظارات سخت‌گیرانه فدرال رزرو و عدم کاهش نرخ بهره را می‌پذیرند.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند رند تا پایان هفته ممکن است به 20 رند/دلار برسد."
-    ],
-    "body_fa": "‏رند آفریقای جنوبی در آغاز روز پنجشنبه تحت فشار شد و به 19.55 رند برای هر دلار رسید. این حرکت ناشی از انتظارات بازارها از سیاست‌های سخت‌گیرانه فدرال رزرو است که احتمالاً در سال جاری نرخ بهره را کاهش نخواهد داد. کاهش ارزش رند باعث افزایش هزینه‌های واردات و فشار بر تورم در کشور می‌شود. بانک مرکزی آفریقای جنوبی نیز به‌نظر می‌رسد که برای تثبیت نرخ ارز، سیاست‌های پولی خود را محتاطانه ادامه دهد. تحلیل‌گران پیش‌بینی می‌کنند اگر انتظارات دربارهٔ نرخ بهره تغییر نکند، رند ممکن است تا 20 رند/دلار در هفته جاری برسد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار ارز",
-    "tag": "رند",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/africa/south-african-rand-under-pressure-fed-rate-outlook-2026-12-10/",
-    "clean_url": "https://www.reuters.com/world/africa/south-african-rand-under-pressure-fed-rate-outlook-2026-12-10",
-    "image": "https://s.yimg.com/bo/79b8fe88-e194-5bfd-adf9-74fccb9a06a8_1784880997460.jpg",
-    "timestamp": 1796885056.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ed9f0aae20",
-    "title_fa": "‏واحد Hengda اورگرند چین، طلبکاران ۱۸۰ میلیارد دلاری را دریافت کرد",
-    "title_en": "China Evergrande unit Hengda receives $180 billion creditor claims, document...",
-    "summary": [
-      "‏واحد اصلی اورگرند چین، Hengda ، ادعای طلبکاران به‌ارزش ۱۸۰ میلیارد دلار دریافت کرد.",
-      "‏این حجم عظیم بدهی می‌تواند فشار بیشتری بر بازار مسکن چین و نوسانات جهانی ایجاد کند.",
-      "‏دولت چین و بانک مرکزی ممکن است برای جلوگیری از بحران مالی مداخله کنند."
-    ],
-    "body_fa": "‏Hengda Real Estate ، واحد اصلی گروه China Evergrande در سرزمین اصلی، ادعای طلبکاران به‌ارزش ۱۸۰ میلیارد دلار دریافت کرد. این ادعا نشان‌دهنده بدهی‌های عظیم این شرکت است که پس از بحران سال‌های گذشته همچنان در حال تشدید است. فشار مالی بر Hengda می‌تواند به‌سرعت به بازار مسکن چین سرایت کند و نوسانات در بورس‌های جهانی را تشدید نماید. مقامات چینی احتمالاً برای جلوگیری از گسترش بحران، اقدامات حمایتی یا تنظیمی جدیدی اتخاذ خواهند کرد. این رویداد نشان می‌دهد که ریسک‌های مرتبط با بدهی‌های املاک چین هنوز به‌طور کامل رفع نشده‌اند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "املاک و مستغلات",
-    "tag": "Evergrande",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/markets/asia/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-2026-12-10/",
-    "clean_url": "https://www.reuters.com/markets/asia/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-2026-12-10",
-    "image": "https://s.yimg.com/bo/df190ad1-5a57-58be-8931-6bed6955d7d3_1796884144938.jpg",
-    "timestamp": 1796883196.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "dbfde0e88e",
-    "title_fa": "‏شرکت Kennametal ایالات متحده خرید تنگستن از اوگاندا را آغاز کرد",
-    "title_en": "US toolmaker Kennametal to buy tungsten from Uganda",
-    "summary": [
-      "‏Kennametal تصمیم گرفت تنگستن غلیظ از اوگاندا خریداری کند.",
-      "‏این اقدام زنجیره تامین آمریکا برای فلزات بحرانی را تقویت می‌کند.",
-      "‏شرکت با واحدی از Kerilee Investments برای استخراج این ماده همکاری می‌کند."
-    ],
-    "body_fa": "‏شرکت ابزارآلات صنعتی آمریکایی Kennametal پس از امضای توافق‌نامه‌ای با یک واحد از شرکت معدن‌کاری بریتانیایی Kerilee Investments Limited ، خرید تنگستن غلیظ از معادن اوگاندا را آغاز کرده است. این خرید به‌ویژه برای تامین نیازهای صنایع دفاعی، هوافضا و ابزارهای برش که به تنگستن خالص نیاز دارند، مهم است. همکاری جدید نشان می‌دهد که آمریکا در پی تنوع‌بخشی به منابع فلزات بحرانی و کاهش وابستگی به عرضه‌های چینی است. اوگاندا به‌عنوان یکی از بزرگ‌ترین تولیدکنندگان تنگستن در آفریقا، می‌تواند نقش کلیدی در این زنجیره تأمین ایفا کند. این معامله می‌تواند به رشد اقتصادی اوگاندا و توسعه زیرساخت‌های استخراج آن کمک کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "فلزات اساسی",
-    "tag": "tungsten",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/africa/us-toolmaker-kennametal-buy-tungsten-uganda-2026-12-10/",
-    "clean_url": "https://www.reuters.com/world/africa/us-toolmaker-kennametal-buy-tungsten-uganda-2026-12-10",
-    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
-    "timestamp": 1796883136.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "aac27840f8",
-    "title_fa": "‏ناشران کره‌جنوبی پلتفرمی برای مذاکره با هوش مصنوعی راه‌اندازی می‌کنند",
-    "title_en": "Worried by AI data collectors, South Korean publishers team up to negotiate book...",
-    "summary": [
-      "‏انجمن بزرگ ناشران کره‌جنوبی پلتفرمی برای مذاکره درباره استفاده از داده‌های کتاب‌ها توسط هوش مصنوعی راه‌اندازی کرد.",
-      "‏این اقدام برای محافظت از حق نشر و دریافت حق‌الزحمه از شرکت‌های AI مهم است.",
-      "‏پلتفرم به ناشران امکان می‌دهد به‌صورت جمعی شرایط استفاده از محتوا را تعیین کنند."
-    ],
-    "body_fa": "‏انجمن ناشران بزرگ کره‌جنوبی اعلام کرد پلتفرمی مشترک برای مذاکره با شرکت‌های هوش مصنوعی ایجاد می‌کند تا استفاده از کتاب‌های چاپی و دیجیتال در آموزش مدل‌های زبانی تنظیم شود. این حرکت در واکنش به نگرانی‌های ناشران درباره جمع‌آوری داده‌های کتاب‌ها بدون مجوز توسط سامانه‌های AI صورت گرفته است. پلتفرم به‌صورت جمعی به ناشران اجازه می‌دهد حق‌الزحمه‌ای منصفانه برای استفاده از محتوا دریافت کنند و قوانین استفاده را شفاف‌سازی کند. انتظار می‌رود این ابتکار باعث ایجاد چارچوبی قانونی برای تعامل بین صنعت نشر و فناوری‌های هوش مصنوعی شود و پیش‌نمونه‌ای برای سایر کشورها باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10/",
-    "clean_url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10",
-    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
-    "timestamp": 1796882896.0,
     "sent_to_telegram": true
   }
 ]
