@@ -44,6 +44,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5280a31b33",
+    "title_fa": "‏S&P 500 سال 2026 را با رکورد به پایان می‌برد",
+    "title_en": "The resilient S&P 500 is about to pull off a feat this year that it's never done...",
+    "summary": [
+      "‏شاخص S&P 500 سال 2026 پس از 8 ماه منفی، تا کنون 6.7 ٪ رشد دارد",
+      "‏این اولین بار از زمان جنگ جهانی دوم است که شاخص با بازده مثبت سالانه، در اکثر ماه‌ها منفی بوده",
+      "‏تحلیل‌گر جو ترانووا این پایداری را نشانه‌ای از تثبیت بازار غیرعادی می‌داند"
+    ],
+    "body_fa": "‏بر اساس گفته جو ترانووا، مدیر ارشد Virtus Investment Partners ، شاخص S&P 500 تا کنون 6.7 ٪ در سال جاری رشد داشته و با این حال در هشت ماه از دوازده ماه سال بازده منفی ثبت کرده است. اگر ماه دسامبر نیز منفی بماند اما سالانه مثبت بماند، این اولین بار است که از زمان جنگ جهانی دوم چنین وضعیتی رخ می‌دهد. ترانووا این پایداری را نشانه‌ای از تثبیت در بازاری غیرعادی می‌داند و به بهبود سودهای شرکت‌های بزرگ مانند Broadcom ، Oracle و Micron اشاره کرد. او افزوده است که کاهش اهرم‌گذاری سرمایه‌گذاران بزرگ به اتمام رسیده و انتظار دارد بازار در هفته‌های پایانی سال قوی‌تر شود. این تحلیل بر پایه عملکرد ETF JOET که سالانه 8.8 ٪ رشد داشته، ارائه شد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "S&P 500",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+    "clean_url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+    "image": "https://s.yimg.com/bo/95d5cbfe-0d4b-522f-a5d9-3f43c1870866_1797691644726.jpg",
+    "timestamp": 1797690878.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "6024121a62",
     "title_fa": "‏سوریه و نپال درخواست تحقیق ملل درباره حمله اسرائیلی کردند",
     "title_en": "Syria, Nepal push for independent UN probe of Israeli fire that killed four...",
@@ -63,6 +85,28 @@
     "clean_url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19",
     "image": "https://s.yimg.com/bo/a3fde90c-13a7-5276-8c0b-e7bcef88b268_1797688387825.jpg",
     "timestamp": 1797688596.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "cc9aa086b7",
+    "title_fa": "‏حوثی‌ها بنادر سعودی در دریای سرخ را تهدید کردند",
+    "title_en": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+    "summary": [
+      "‏حوثی‌های یمن پس از عملیات سعودی در راس عیسی، تهدید به حمله به بنادر سعودی در دریای سرخ کردند.",
+      "‏این تهدید می‌تواند مسیرهای حمل و نقل نفت و کالا در یکی از مهم‌ترین مسیرهای تجاری جهان را مختل کند.",
+      "‏سعودی‌ها اعلام کردند که برای دفاع از بنادر خود اقدامات لازم را اتخاذ خواهند کرد."
+    ],
+    "body_fa": "‏روز شنبه، نیروهای تحت رهبری عربستان سعودی به بندر یمنی راس عیسی حمله کردند. در واکنش، حوثی‌های هم‌پیمان ایران تهدید کردند که بنادر سعودی در دریای سرخ را هدف قرار دهند. این بنادر شامل جده، دمام و سایر بنادر مهم تجاری هستند که نقش کلیدی در عبور نفت و کالاهای بین‌المللی دارند. تهدید حوثی‌ها می‌تواند مسیرهای حمل‌ونقل دریایی در یکی از شلوغ‌ترین مسیرهای جهان را مختل کند و فشار بر قیمت نفت جهانی وارد آورد. سعودی‌ها گفتند برای دفاع از بنادر خود اقدامات لازم را به‌سرعت انجام خواهند داد. این تنش جدید نشان‌دهنده افزایش فشار ژئوپلیتیک در خلیج فارس و دریای سرخ است و احتمالاً نظارت بین‌المللی بر امنیت ناوگان‌های تجاری را تشدید می‌کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تنش خلیج‌فارس",
+    "tag": "حوثی",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+    "clean_url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797682140.0,
     "sent_to_telegram": true
   },
   {
@@ -88,6 +132,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "6694de26a6",
+    "title_fa": "‏بازار سهام آمریکا پس از سقوط یک هفته به‌سرعت بازگشت",
+    "title_en": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "summary": [
+      "‏سهام آمریکا در هفته گذشته پس از سقوط، 5.5 ٪ نازداک و 3.3 ٪ S&P 500 را ثبت کردند.",
+      "‏رالی ناشی از خرید سهام فناوری، بهبود انتظارات صادرات چیپ به چین و کاهش نگرانی‌های نرخ بهره بود.",
+      "‏سایبرسکیوریتی‌ها مانند CrowdStrike و Palo Alto Networks نیز حدود 5‑6 ٪ رشد کردند."
+    ],
+    "body_fa": "‏پس از یک هفتهٔ نزولی شدید، بازار سهام آمریکا در پایان هفته با رشد قابل توجهی بهبود یافت. نزدیک به 5.5 ٪ نازداک و 3.3 ٪ شاخص S&P 500 صعود کردند، که بزرگ‌ترین پیشرفت دو روزهٔ این شاخص‌ها از آوریل 2025 بود. عوامل اصلی این رالی شامل خرید مجدد سهام فناوری پس از فشارهای ناشی از هزینه‌های زیرساخت هوش مصنوعی، بهبود انتظارات صادرات چیپ به چین و کاهش نگرانی‌ها دربارهٔ افزایش نرخ بهره فدرال رزرو بود. سرمایه‌گذاران همچنین به سمت سهام مصرف‌کننده‌ای مانند Constellation Brands و بانک‌های بزرگ مانند Bank of New York و Goldman Sachs متمایل شدند. سایبرسکیوریتی‌ها به‌ویژه CrowdStrike و Palo Alto Networks حدود 5 تا 6 درصد افزایش یافتند و AMD نیز بهترین عملکرد را در پرتفوی نشان داد. با این حال، پس از گزارش سود Micron ، برخی سهام نیمه‌رسانا تحت فشار باقی ماندند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "رالی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+    "clean_url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080",
+    "timestamp": 1797675540.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4496931389",
     "title_fa": "‏جوانان نگران از دست رفتن شغل‌ها به‌دست هوش مصنوعی هستند",
     "title_en": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
@@ -110,6 +176,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "4ff7e12bfc",
+    "title_fa": "‏انفجار معدن زغال‌سنگ ۵۰ کارگر کشته شد؛ قرارداد بررسی می‌شود",
+    "title_en": "India coal mine disaster prompts review of private mining contract, safety audits",
+    "summary": [
+      "‏در معدن شرقی زغال‌سنگ هند، انفجار ۵۰ کارگر را کشته و خسارات جدی به همراه داشته است.",
+      "‏شرکت Eastern Coalfields Ltd درخواست تعلیق قرارداد شرکت خصوصی بهره‌بردار و بازنگری در پروتکل‌های ایمنی را کرده است.",
+      "‏این رویداد می‌تواند تأثیراتی بر عرضه زغال‌سنگ هند و قوانین ایمنی معدن داشته باشد."
+    ],
+    "body_fa": "‏انفجار در یک معدن زغال‌سنگ متعلق به Eastern Coalfields Ltd در منطقه شرقی هند، ۵۰ کارگر را به قتل رساند. این حادثه باعث شد مقامات شرکت درخواست تعلیق قرارداد شرکت خصوصی که عملیات استخراج را بر عهده داشته، کنند. Eastern Coalfields اعلام کرد تمام قراردادهای مشابه را بازنگری کرده و بازرسی‌های ایمنی را تقویت خواهد کرد. دولت هندی نیز قول داده است که ممیزی‌های جامع بر روی تمام معادن خصوصی انجام دهد. این رویداد می‌تواند تأثیر قابل توجهی بر عرضه زغال‌سنگ کشور داشته و فشار بر قیمت‌های انرژی داخلی را افزایش دهد.",
+    "category": "انرژی و کالا",
+    "subcategory": "حوادث معدن",
+    "tag": "انفجار",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/",
+    "clean_url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797666660.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "1519768425",
     "title_fa": "‏سنا آمریکا بررسی می‌کند ترامپ چگونه به جنگ ایران رفت",
     "title_en": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
@@ -129,6 +217,50 @@
     "clean_url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797666660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "f217729103",
+    "title_fa": "‏آتش‌سوزی بزرگ گاز NIPCO در نیجریه ضبط شد",
+    "title_en": "Witness video captures huge fireball in suspected gas blast in Nigeria",
+    "summary": [
+      "‏ویدئوی شاهدان حریق عظیم در تاسیسات گاز NIPCO در نیجریه را ضبط کرد.",
+      "‏این حادثه می‌تواند تأمین گاز داخلی را مختل کرده و نگرانی‌های بازار انرژی را افزایش دهد.",
+      "‏شعله‌ها به ارتفاع چند صد متر رسیدند و آتش‌سوزی به مدت ساعت‌ها ادامه یافت."
+    ],
+    "body_fa": "‏یک شاهد ویدئویی حریق عظیمی را در تاسیسات گاز NIPCO در نیجریه به تصویر کشید. طبق گزارش‌ها، شعله‌ها به ارتفاع چند صد متر ارتقا یافت و آتش‌سوزی به مدت چند ساعت ادامه داشت. مقامات محلی اعلام کردند که احتمالاً انفجار گاز منجر به این حریق شده است و عملیات خاموش‌سازی در حال انجام است. این حادثه می‌تواند تأمین گاز داخلی را مختل کرده و نگرانی‌های بازار انرژی را برانگیزد، به‌ویژه در کشوری که به گاز طبیعی برای تولید برق وابسته است. شرکت NIPCO هنوز جزئیات دقیق علت را منتشر نکرده و بررسی‌های فنی در حال انجام است.",
+    "category": "انرژی و کالا",
+    "subcategory": "حوادث گاز",
+    "tag": "NIPCO",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW668319122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW668319122026RP1",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797665880.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0169296a25",
+    "title_fa": "‏حمله به توکن hyloSOL باعث خسارت 9.9 میلیون دلاری شد",
+    "title_en": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "summary": [
+      "‏هکری با فلش‌لون توکن hyloSOL را دستکاری کرد و 9.9 میلیون دلار به سپرده‌گذاران Hylo از دست رفت",
+      "‏این حمله نشان می‌دهد که نقص قیمت‌گذاری می‌تواند به سرعت منجر به زیان‌های بزرگ در پروتکل‌های DeFi شود",
+      "‏بازرس امنیتی این نقص را پنج ماه پیش شناسایی کرده بود اما به‌سرعت اصلاح نشد"
+    ],
+    "body_fa": "‏یک هکر با بهره‌گیری از فلش‌لون، توکن hyloSOL را مستقیماً انتقال داد و اختلاف قیمت‌های ذخیره‌شده را سوءاستفاده کرد. این روش باعث شد تا 9.9 میلیون دلار از سپرده‌گذاران پلتفرم Hylo به سرقت برود. بازرس امنیتی پیش از این، پنج ماه پیش یک نقص در الگوریتم قیمت‌گذاری این توکن را شناسایی کرده بود. اما اصلاح سریع این مشکل انجام نشد و فرصت برای حمله فراهم شد. این حادثه نشان می‌دهد که حتی نقص‌های فنی کوچک می‌توانند در اکوسیستم DeFi خسارات سنگینی ایجاد کنند. سرمایه‌گذاران و توسعه‌دهندگان اکنون خواستار ارتقای نظارت و به‌روزرسانی‌های سریع‌تر امنیتی هستند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "هک و امنیت",
+    "tag": "هک",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "clean_url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797663600.0,
     "sent_to_telegram": true
   },
   {
@@ -6463,138 +6595,6 @@
     "clean_url": "https://taxguru.in/finance/federal-reserve-rate-hike-impact-india-global-economy-gold-rupee-investments.html",
     "image": "https://taxguru.in/wp-content/uploads/tg-share/1066624-1786042670.jpg",
     "timestamp": 1796947860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a075e706fa",
-    "title_fa": "‏قیمت طلا به دلیل دلار قوی و فدرال‌رزرو کاهش یافت",
-    "title_en": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-    "summary": [
-      "‏طلا برای دومین روز متوالی کاهش یافت و در مسیر ضرر هفتگی قرار گرفت؛ قیمت لحظه‌ای 3,648 دلار در هر اونس.",
-      "‏فشار دلار قوی و انتظارات سفت‌تر شدن سیاست پولی فدرال‌رزرو باعث شد طلا برای خریداران خارجی گران‌تر شود.",
-      "‏تحلیل‌گران هشدار دادند نوسان قیمت طلا تا سال 2027 به رشد اقتصادی، تورم و سیاست‌های پولی وابسته است."
-    ],
-    "body_fa": "‏طلا برای دومین روز متوالی کاهش یافت و در مسیر ضرر هفتگی قرار گرفت، به‌طوری‌که قیمت لحظه‌ای آن در ساعت 0244 GMT به 3,648 دلار در هر اونس رسید. این کاهش به دلیل تقویت دلار آمریکا بود که به‌سرعت به بالاترین سطح 21 ماهه نزدیک شد و باعث گران‌تر شدن طلا برای خریداران خارجی شد. علاوه بر این، انتظارات از ادامه سفت‌کردن سیاست‌های پولی فدرال‌رزرو، پس از افزایش یک‌چهارم درصدی نرخ بهره، فشار افزایشی بر طلا ایجاد کرد. تحلیل‌گران اشاره کردند که مسیر طلا تا سال 2027 به تحولات رشد اقتصادی، تورم و سیاست‌های پولی وابسته است و هرگونه تشدید تنش‌های خاورمیانه یا نوسان در بازارهای فناوری می‌تواند تأثیرگذار باشد. در همین حین، نقره، پلاتین و پالادیوم نیز با کاهش‌های مشابه مواجه شدند و برای هفته جاری به ضرر می‌گرایند.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت طلا",
-    "tag": "طلا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
-    "clean_url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108070242-1733186993850-2017-07-23T095149Z_104088800_RC197C0FB0C0_RTRMADP_3_SINGAPORE-GOLD.JPG?v=1796961755&w=1920&h=1080",
-    "timestamp": 1796943420.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "89950a1e47",
-    "title_fa": "‏قیمت طلا زیر ۳۷۰۰ دلار سقوط کرد",
-    "title_en": "Gold tumbles below $3,700 as Fed raises rates and signals more increases next...",
-    "summary": [
-      "‏قیمت طلا در سشن آسیایی به حدود ۳۶۹۰ دلار رسید.",
-      "‏این سقوط پس از افزایش ۲۵ پایه‌ای نرخ بهره فدرال‌رزرو و اشاره به ادامهٔ افزایش‌ها رخ داد.",
-      "‏کاهش طلا می‌تواند تقاضای سرمایه‌گذاران برای دارایی‌های امن را تحت فشار قرار دهد."
-    ],
-    "body_fa": "‏فدرال‌رزرو امروز نرخ بهرهٔ پایه را ۲۵ پایه افزایش داد و اعلام کرد که احتمال ادامهٔ افزایش‌ها وجود دارد. در واکنش به این خبر، طلا در سشن آسیایی به حدود ۳۶۹۰ دلار سقوط کرد و برای اولین بار زیر سطح ۳۷۰۰ دلار قرار گرفت. این حرکت نشان می‌دهد که سرمایه‌گذاران به‌سرعت به دنبال دارایی‌های با بازدهی بالاتر می‌گردند و تمایل به طلا به عنوان پناهگاه امن کاهش یافته است. تحلیل‌گران پیش‌بینی می‌کنند که اگر سیاست پولی سفت‌تر ادامه یابد، قیمت طلا ممکن است فشار بیشتری ببیند. در عین حال، نوسانات اخیر می‌تواند بر تصمیم‌گیری‌های سرمایه‌گذاری در بازارهای دیگر نیز تأثیر بگذارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "طلا و فلزات گرانبها",
-    "tag": "قیمت طلا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320",
-    "clean_url": "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320",
-    "image": "https://s.yimg.com/bo/393397d9-e970-5d4f-bef1-23eb257d4f34_1795961457406.jpg",
-    "timestamp": 1796943201.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c21eab375d",
-    "title_fa": "‏فدرال‌رزرو کنترل منحنی بازده را از دست می‌دهد",
-    "title_en": "Fed may be losing control of the yield curve: Strategist",
-    "summary": [
-      "‏فدرال‌رزرو ممکن است کنترل منحنی بازده بلندمدت را از دست بدهد",
-      "‏دلیلش انتشار زیاد اوراق خزانه‌داری و تقاضای کم برای اوراق بلندمدت است",
-      "‏این وضعیت می‌تواند فشار بر نرخ بهره و بازارهای مالی جهانی ایجاد کند"
-    ],
-    "body_fa": "‏استراتژیست Daniel Gerard از State Street Global Markets هشدار داد که فدرال‌رزرو ممکن است در کنترل منحنی بازده طولانی‌مدت ضعف نشان دهد. او اشاره کرد که انتشار گسترده اوراق قرضه دولتی آمریکا با سررسیدهای بلند، در حالی که تقاضا برای این اوراق ضعیف است، می‌تواند باعث افزایش نرخ بهره بلندمدت شود. این فشار می‌تواند به نوسان در بازارهای سهام و اوراق قرضه منجر شود و سیاست‌گذاران را وادار به بازنگری در استراتژی‌های پولی کند. همچنین، این وضعیت ممکن است تأثیرات فرعی بر نرخ ارزها و هزینه‌های تأمین مالی شرکت‌ها داشته باشد. در مجموع، عدم توانایی فدرال‌رزرو در حفظ شکل منحنی بازده می‌تواند نشانگر تغییر در انتظارات بازار نسبت به سیاست‌های پولی آینده باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار اوراق قرضه",
-    "tag": "بازده",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/video/2026/12/11/fed-may-be-losing-control-of-the-yield-curve-strategist.html",
-    "clean_url": "https://www.cnbc.com/video/2026/12/11/fed-may-be-losing-control-of-the-yield-curve-strategist.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108568819-17969557701796955767-50166300264-1080pnbcnews.jpg?v=1796955769&w=1920&h=1080",
-    "timestamp": 1796942100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2eae5c57ab",
-    "title_fa": "‏گلدمن ETF درآمد بیت‌کوین را پیش از راه‌اندازی لغو کرد",
-    "title_en": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-    "summary": [
-      "‏گلدمن ETF درآمد بیت‌کوین خود را پیش از راه‌اندازی لغو کرد",
-      "‏این تصمیم باعث کاهش انتظارات سرمایه‌گذاران و ممکن است فشار بر قیمت بیت‌کوین وارد کند",
-      "‏لغو پس از اتمام معامله 2.25 میلیارد دلاری برای خرید NEOS صورت گرفت"
-    ],
-    "body_fa": "‏Goldman Sachs در یک پرونده Form AW اعلام کرد که Bitcoin Premium Income ETF را پیش از راه‌اندازی لغو می‌کند. این محصول قرار بود بازدهی مبتنی بر گزینه‌های بیت‌کوین به سرمایه‌گذاران ارائه دهد. لغو تنها چند روز پس از اتمام معامله 2.25 میلیارد دلاری برای خرید شرکت NEOS ، فعال در زمینه ETF های گزینه‌ای، صورت گرفت. تصمیم گلدمن نشان می‌دهد که حتی بانک‌های بزرگ به دلیل نگرانی‌های نظارتی یا بازار، تمایلی به ادامه پروژه‌های مرتبط با بیت‌کوین ندارند. این خبر می‌تواند انتظارات سرمایه‌گذاران را در بازارهای کریپتو کاهش داده و فشار نزولی بر قیمت بیت‌کوین ایجاد کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "ETF بیت‌کوین",
-    "tag": "Goldman",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-    "clean_url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796940360.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6cdd30cae3",
-    "title_fa": "‏نرخ ماهانه تورم آمریکا با کاهش بهای سوخت منفی شد",
-    "title_en": "Here's the inflation breakdown for November 2026 — in one chart",
-    "summary": [
-      "‏شاخص قیمت مصرف‌کننده در آمریکا طی ماه نوامبر با افت قیمت انرژی و بنزین، 0.1% کاهش یافت.",
-      "‏این نخستین کاهش ماهانه تورم از ماه ژوئن است که نشانه‌هایی از مهار تدریجی فشارهای تورمی را نشان می‌دهد.",
-      "‏با وجود این افت ماهانه، نرخ سالانه تورم روی رقم 3.7% ثابت ماند و قیمت اقلام خوراکی همچنان روندی صعودی دارد."
-    ],
-    "body_fa": "‏گزارش جدید Bureau of Labor Statistics نشان می‌دهد که شاخص قیمت مصرف‌کننده در آمریکا طی ماه نوامبر 0.1% نسبت به ماه قبل کاهش یافته که نخستین افت ماهانه از ژوئن گذشته محسوب می‌شود. کاهش قیمت جهانی انرژی و بنزین عامل اصلی این افت بوده است، در حالی که نرخ تورم ماهانه در ماه‌های سپتامبر و اکتبر به ترتیب 0.6% و 0.4% ثبت شده بود. با این حال، نرخ سالانه تورم در سطح 3.7% بدون تغییر نسبت به سپتامبر باقی مانده و چالش هزینه‌های معیشتی همچنان ادامه دارد. اقتصاددانانی مانند Mark Zandi از موسسه Moody's معتقدند هرچند مسیر کلی اقتصاد رو به بهبود است، اما گران ماندن اقلام اساسی نظیر خواربار همچنان فشار مالی بر خانواده‌ها را حفظ خواهد کرد. طبق داده‌های آماری، قیمت مواد غذایی با جهش ماهانه 0.6% بیشترین افزایش را از آوریل گذشته تجربه کرده است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تورم و شاخص‌های کلان",
-    "tag": "تورم آمریکا",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-    "clean_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-    "image": "https://s.yimg.com/bo/1f2ea642-dc27-548a-a61c-a61862bf0ca0_1796922037929.jpg",
-    "timestamp": 1796919692.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "782ea5f764",
-    "title_fa": "‏نوواتک برای جبران ممنوعیت LNG اروپا با چین مذاکره می‌کند",
-    "title_en": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
-    "summary": [
-      "‏نوواتک، بزرگ‌ترین تولیدکننده LNG روسیه، به دنبال قرارداد جدید با چین است.",
-      "‏این مذاکرات در پیش‌روی ممنوعیت اروپا برای واردات LNG روسیه اهمیت دارد.",
-      "‏موفقیت می‌تواند چین را به تأمین‌کننده اصلی انرژی روسیه تبدیل کند."
-    ],
-    "body_fa": "‏نوواتک، شرکت پیشرو در تولید گاز مایع (LNG) روسیه، پس از اعلام برنامهٔ اروپا برای ممنوعیت واردات LNG روسیه، به دنبال یافتن خریدار جدید در چین است. مذاکرات بین دو طرف در حال پیشرفت است و چین به عنوان بزرگ‌ترین مصرف‌کنندهٔ LNG جهان می‌تواند تقاضای قابل‌توجهی برای محصول روسیه داشته باشد. اگر توافق حاصل شود، چین می‌تواند نقش مهمی در جبران کمبود عرضهٔ LNG به بازارهای اروپایی ایفا کند. این تغییر می‌تواند فشار بر قیمت‌های جهانی LNG را افزایش دهد و ساختار تجاری انرژی بین روسیه، چین و اروپا را بازنگری کند. همچنین، این تحولات نشان‌دهندهٔ تأثیر تحریم‌های انرژی غرب بر روابط تجاری روسیه با شرکای آسیایی است.",
-    "category": "انرژی و کالا",
-    "subcategory": "گاز مایع روسیه",
-    "tag": "Novatek",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/novatek-in-talks-with-china-as-europe-s-russian-lng-ban-looms",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-11/novatek-in-talks-with-china-as-europe-s-russian-lng-ban-looms",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796918400.0,
     "sent_to_telegram": true
   }
 ]
