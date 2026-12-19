@@ -1,5 +1,115 @@
 [
   {
+    "id": "029ed1454f",
+    "title_fa": "‏سازمان FDA آزمایش خون جدید غربالگری سرطان را تایید کرد",
+    "title_en": "What to Know About a Newly Approved Blood Test that Screens for Cancer",
+    "summary": [
+      "‏سازمان FDA آزمایش خون Galleri را برای شناسایی ردپای ده‌ها نوع سرطان تایید کرد.",
+      "‏این آزمایش به تشخیص زودهنگام بیماری کمک می‌کند اما نجات‌بخش بودن قطعی آن هنوز اثبات نشده است.",
+      "‏پزشکان امیدوارند این فناوری آغازگر تحولی بزرگ در شیوه غربالگری تومورها باشد."
+    ],
+    "body_fa": "‏سازمان FDA آزمایش خون نوآورانه Galleri را تایید کرده است که توانایی شناسایی سیگنال‌های مربوط به ده‌ها نوع سرطان مختلف را از طریق یک نمونه‌گیری ساده دارد. این فناوری با ردیابی تکه‌های دی‌ان‌ای آزادشده از تومورها در جریان خون کار می‌کند و امکان تشخیص زودهنگام بیماری را پیش از بروز علائم بالینی فراهم می‌سازد. با این حال، هنوز شواهد قطعی و کافی وجود ندارد که نشان دهد استفاده از این آزمایش به شکل موثری به نجات جان بیماران و کاهش نرخ مرگ‌ومیر منجر می‌شود. جامعه پزشکی در عین استقبال از این نوآوری، بر لزوم انجام کارآزمایی‌های بالینی گسترده‌تر برای ارزیابی خطرات ناشی از نتایج مثبت کاذب تاکید دارند. کارشناسان معتقدند این دستاورد می‌تواند نحوه مدیریت و غربالگری بیماری‌های سرطانی را در سال‌های آینده به‌طور اساسی تغییر دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "فناوری زیستی و پزشکی",
+    "tag": "سرطان",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562",
+    "clean_url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797647400.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "118007c195",
+    "title_fa": "‏قطعات سلاح نیروهای Houthi از طریق جیبوتی تامین می‌شود",
+    "title_en": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep",
+    "summary": [
+      "‏گزارش‌ها نشان می‌دهد نیروهای Houthi قطعات تسلیحاتی خود را از طریق جیبوتی دریافت می‌کنند.",
+      "‏این مسیر تدارکاتی دقیقاً در نزدیکی پایگاه اصلی ارتش آمریکا در شاخ آفریقا فعال است.",
+      "‏استفاده از این مسیر چالش‌های کنترل بحران و امنیت کشتیرانی در دریای سرخ را بیشتر می‌کند."
+    ],
+    "body_fa": "‏بر اساس گزارش‌های جدید، نیروهای Houthi در یمن موفق شده‌اند قطعات و تجهیزات نظامی مورد نیاز خود را از طریق کشور جیبوتی وارد کنند. نکته کلیدی این گزارش آن است که این مسیر تدارکاتی دقیقاً در نزدیکی پایگاه اصلی نظامی آمریکا در جیبوتی فعالیت می‌کند. جیبوتی به دلیل موقعیت جغرافیایی ویژه در دهانه تنگه باب‌المندب، نقطه‌ای بسیار حساس برای نظارت بر ترددهای نظامی و تجاری به شمار می‌رود. کارشناسان معتقدند فعال بودن چنین شبکه‌ای در مجاورت نیروهای آمریکایی، پیچیدگی و دشواری مقابله با توان تسلیحاتی Houthi را به تصویر می‌کشد. این تحول همچنین می‌تواند فشارهای امنیتی بر خطوط حیاتی کشتیرانی در دریای سرخ را بیش از پیش افزایش دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "امنیت دریای سرخ",
+    "tag": "Houthi",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/features/2026-12-19/houthis-get-weapon-parts-via-djibouti-on-us-military-s-doorstep",
+    "clean_url": "https://www.bloomberg.com/news/features/2026-12-19/houthis-get-weapon-parts-via-djibouti-on-us-military-s-doorstep",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797645660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4beed9f683",
+    "title_fa": "‏اجرای غیررسمی GTA VI روی کامپیوتر با کمک هوش مصنوعی ممکن شد",
+    "title_en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "summary": [
+      "‏گروهی از هواداران با ابزارهای هوش مصنوعی نسخه فاش‌شده کنسولی GTA VI را روی کامپیوتر اجرا کردند.",
+      "‏شرکت Take-Two با ارسال اخطاریه‌های کپی‌رایت برای GitHub خواستار حذف این پروژه‌های غیرقانونی شد.",
+      "‏کارشناسان معتقدند این نسخه‌های غیررسمی تاثیری روی فروش نهایی بازی نخواهند گذاشت."
+    ],
+    "body_fa": "‏تنها دو هفته پس از عرضه بازی GTA VI روی کنسول‌های PlayStation و Xbox ، گروهی از بازیکنان موفق شدند با استفاده از نسخه توسعه‌دهندگان فاش‌شده از Xbox و کمک ابزارهای کدنویسی هوش مصنوعی، این عنوان را روی کامپیوتر اجرا کنند. این نسخه غیررسمی روی سیستمی مجهز به کارت گرافیک Nvidia GeForce RTX 4070 Super و پردازنده AMD Ryzen 7 7800X3D با عملکردی نزدیک به 30 فریم بر ثانیه به نمایش درآمد. در واکنش به این اقدام، شرکت Take-Two به عنوان مالک Rockstar Games درخواست‌های حذف نقض حق نشر متعددی را به پلتفرم GitHub ارسال کرد تا کدهای این پروژه‌ها مسدود شوند. با وجود اشتیاق کاربران برای تجربه زودهنگام بازی، کارشناسان صنعت معتقدند این پورت‌های ناقص تاثیری بر فروش رسمی آینده نسخه کامپیوتر نخواهند داشت، چرا که دسترسی به بخش چندنفره آنلاین همچنان نیازمند نسخه قانونی است.",
+    "category": "گیم",
+    "subcategory": "پورت غیررسمی بازی",
+    "tag": "GTA VI",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "clean_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
+    "timestamp": 1797644760.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e5454ec073",
+    "title_fa": "‏سنای آمریکا فروش سالانه بنزین E15 را تصویب کرد",
+    "title_en": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
+    "summary": [
+      "‏سنای آمریکا فروش سالانه بنزین با ۱۵٪ اتیلن (E15) را تصویب کرد",
+      "‏این تصمیم تقاضای ذرت برای بیوفیول را افزایش و بازار سوخت‌های تجدیدپذیر را تقویت می‌کند",
+      "‏قوانین پیشین فقط در فصل تابستان اجازه استفاده از E15 را می‌دادند"
+    ],
+    "body_fa": "‏سنای ایالات متحده در هفته جاری لایحه کشاورزی را تصویب کرد که فروش بنزین با ترکیب ۱۵ درصد اتیلن (E15) را در تمام طول سال مجاز می‌سازد. این تغییر پس از سال‌ها فشار گروه‌های ذرت‌دار و تولیدکنندگان بیوفیول به قانونگذاران انجام شد. قوانین قبلی فقط در ماه‌های گرم سال اجازه استفاده از E15 را می‌دادند و در فصول سرد محدود به بنزین معمولی بود. گسترش فروش سالانه E15 می‌تواند تقاضای ذرت برای تولید اتیلن را به میزان قابل توجهی افزایش دهد و سودآوری کشاورزان ذرت آمریکایی را ارتقا دهد. علاوه بر این، استفاده گسترده‌تر از سوخت‌های با اتیلن بالاتر می‌تواند به کاهش انتشار گازهای گلخانه‌ای کمک کند، هرچند اثرات دقیق بر قیمت بنزین هنوز نامشخص است.",
+    "category": "انرژی و کالا",
+    "subcategory": "بیوفیول",
+    "tag": "E15",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/energy/us-biofuels-industry-scores-major-win-senate-passes-farm-bill-with-year-round-2026-12-18/",
+    "clean_url": "https://www.reuters.com/business/energy/us-biofuels-industry-scores-major-win-senate-passes-farm-bill-with-year-round-2026-12-18",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797629580.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "da6aa7e1fb",
+    "title_fa": "‏کمارِت پس از نفوذ سایبری به داده‌های مشتریان عذرخواهی کرد",
+    "title_en": "Australian retailers Kmart, Aldi disclose cyberattacks",
+    "summary": [
+      "‏کمارِت استرالیا اعلام کرد هکرها به نام و ایمیل مشتریان دست یافتند",
+      "‏این نفوذ خطرات امنیتی پلتفرم‌های بازاریابی آنلاین را برای خرده‌فروشان نشان می‌دهد",
+      "‏داده‌ها توسط سرویس Yotpo ذخیره می‌شد"
+    ],
+    "body_fa": "‏کمارِت استرالیا روز شنبه از وقوع یک حمله سایبری به پلتفرم بازاریابی الکترونیکی Yotpo عذرخواهی کرد. هکرها توانستند به اطلاعات شخصی مشتریان شامل نام و آدرس ایمیل دسترسی پیدا کنند. این نفوذ به بخش فروشگاه‌های تخفیفی این شرکت آسیب زد و نگرانی‌های امنیتی را برای خرده‌فروشان آنلاین تشدید کرد. در همین زمان، زنجیره سوپرمارکتی آل‌دی نیز اعلام کرد که تحت حمله مشابهی قرار گرفته و داده‌های مشتریان خود را بررسی می‌کند. مقامات مربوطه در حال بررسی علت نفوذ و اقدامات پیشگیرانه برای جلوگیری از تکرار چنین حوادثی هستند.",
+    "category": "تکنولوژی",
+    "subcategory": "حملات سایبری",
+    "tag": "Kmart",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
+    "clean_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797620820.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "030b569c37",
     "title_fa": "‏ایالات متحده تحریم‌های جدید بر نفت و پتروشیمی ایران",
     "title_en": "US issues Iran-related sanctions targeting petroleum and petrochemical products...",
@@ -44,6 +154,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "0ec5df429c",
+    "title_fa": "‏ناظر وال استریت قانون Trade‑Through سهام را لغو کرد",
+    "title_en": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+    "summary": [
+      "‏کمیسیون بورس آمریکا (SEC) قانون Trade‑Through برای معاملات سهام را حذف کرد.",
+      "‏حذف این قاعده می‌تواند ساختار بازار و هزینه‌های اجرای سفارش‌ها را تغییر دهد.",
+      "‏بازارهای دیگر ممکن است برای هماهنگی قوانین مشابه واکنش نشان دهند."
+    ],
+    "body_fa": "‏کمیسیون بورس و اوراق بهادار ایالات متحده (SEC) تصمیم گرفت قانون Trade‑Through را که برای جلوگیری از عبور قیمت‌های بهتر در معاملات سهام اعمال می‌شد، لغو کند. این تغییر باعث می‌شود کارگزاران بتوانند سفارش‌های خود را حتی اگر قیمت بهتری در کتاب سفارش‌ها موجود باشد، اجرا کنند. انتظار می‌رود این اقدام به کاهش هزینه‌های تراکنش برای برخی سرمایه‌گذاران منجر شود، اما ممکن است نقدینگی و شفافیت بازار را تحت فشار قرار دهد. برخی تحلیل‌گران پیش‌بینی می‌کنند که بازارهای دیگر ممکن است برای حفظ رقابت‌پذیری، قوانین مشابهی را بازنگری کنند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قوانین بازار",
+    "tag": "Trade-Through",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797611820.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "84d71b0675",
+    "title_fa": "‏سرگردان ارتش به دلیل تقلب در Polymarket محکوم شد",
+    "title_en": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+    "summary": [
+      "‏سرگردان ارتش Gannon Ken Van Dyke به جرم تقلب در Polymarket 400,000 دلار به‌دست آورد",
+      "‏قضیه نشان‌دهنده ریسک قانونی معاملات پیش‌بینی سیاسی در بازارهای رمزارزی است",
+      "‏او به پنج اتهام از جمله سرقت اطلاعات غیرعمومی و تقلب در کالاها محکوم شد"
+    ],
+    "body_fa": "‏سرگردان ارتش Gannon Ken Van Dyke به دلیل تقلب در Polymarket که 400,000 دلار سود از شرط‌بندی بر سر ماندن نیکولاس مادورو در قدرت کسب کرده بود، محکوم شد. دادگاه او را به پنج اتهام از جمله سرقت اطلاعات غیرعمومی دولت و تقلب در کالاها محکوم کرد و حکم حبس و جریمه صادر کرد. Polymarket یک بازار پیش‌بینی مبتنی بر رمزارز است که به کاربران امکان شرط‌بندی بر رویدادهای سیاسی می‌دهد. این پرونده نشان می‌دهد که مقامات قانونی می‌توانند معاملات پیش‌بینی سیاسی را تحت قوانین تقلب الکترونیکی تعقیب کنند. خبر می‌تواند نگرانی‌های نظارتی درباره استفاده از پلتفرم‌های رمزارزی برای شرط‌بندی‌های سیاسی را تقویت کند و اثراتی بر پذیرش و نظارت بر چنین بازارهایی داشته باشد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قوانین و جرایم",
+    "tag": "Polymarket",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "clean_url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797608520.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aedf56d8a1",
     "title_fa": "‏جان ویلیامز رزرو: تورم تقاضا‑محور نیاز به سیاست سختگیرانه دارد",
     "title_en": "Fed's Williams says demand-driven inflation calls for tighter monetary policy -...",
@@ -63,6 +217,28 @@
     "clean_url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18",
     "image": "https://s.yimg.com/bo/9a9a5495-c75d-5a49-bf67-394981903f85_1795468929200.jpg",
     "timestamp": 1797607183.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b5cd476cef",
+    "title_fa": "‏خط لوله گاز دیتاسنتر Oracle‑OpenAI سه ماه به تعویق افتاد",
+    "title_en": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+    "summary": [
+      "‏پروژه خط لوله گاز دیتاسنتر مشترک Oracle و OpenAI به‌دلیل مشکلات فنی سه ماه به تعویق افتاد",
+      "‏این تأخیر می‌تواند راه‌اندازی سرویس‌های هوش مصنوعی و پردازش ابری را به‌تاخیر بیندازد",
+      "‏شرکت‌ها هنوز تاریخ جدید راه‌اندازی را اعلام نکرده‌اند"
+    ],
+    "body_fa": "‏Oracle و OpenAI برنامه‌ریزی کرده بودند تا با استفاده از یک خط لوله گاز برای تأمین انرژی دیتاسنتر جدید خود، سرویس‌های هوش مصنوعی پیشرفته را به‌سرعت راه‌اندازی کنند. اما به‌دلیل مشکلات فنی در ساخت این زیرساخت، پروژه به‌مدت سه ماه به تعویق افتاد. این تاخیر می‌تواند زمان راه‌اندازی برخی از محصولات و خدمات ابری مبتنی بر هوش مصنوعی را به‌تاخیر بیندازد و برنامه‌های توسعه‌ای هر دو شرکت را تحت فشار قرار دهد. هنوز تاریخ دقیق تکمیل پروژه اعلام نشده است.",
+    "category": "تکنولوژی",
+    "subcategory": "زیرساخت داده",
+    "tag": "Oracle-OpenAI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797606300.0,
     "sent_to_telegram": true
   },
   {
@@ -6419,182 +6595,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796915880.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ba96ae5e22",
-    "title_fa": "‏تعطیلی ادارات و مدارس ایران به دلیل تشدید بحران انرژی",
-    "title_en": "Iran Shuts Down Public Institutions as Energy Crisis Deepens | OilPrice.com",
-    "summary": [
-      "‏دولت ایران به دلیل کمبود شدید سوخت، ادارات، دانشگاه‌ها و مدارس را تعطیل کرد.",
-      "‏تشدید تنش‌ها و آسیب به زیرساخت‌ها، ناترازی گاز کشور را به مرحله بحرانی رسانده است.",
-      "‏مسئولان شرکت ملی گاز خواستار کاهش فوری 10 درصدی مصرف گاز در سراسر کشور شدند."
-    ],
-    "body_fa": "‏دولت ایران در پی تشدید بحران ناترازی سوخت، تمامی ادارات دولتی، دانشگاه‌ها و مدارس را در چندین بخش تعطیل اعلام کرد. مقام‌های رسمی تأکید کرده‌اند که فشارهای اقتصادی و آسیب‌های ناشی از درگیری‌های نظامی، وضعیت تأمین گاز در فصل سرما را بحرانی‌تر کرده است. هم‌زمان با بحران سوخت، اماکن ورزشی نیز به دلیل کمبود انرژی و شیوع بیماری تعطیل شده‌اند. به گفته مقامات شرکت ملی گاز، با وجود بازسازی بخشی از ظرفیت‌های آسیب‌دیده، تأمین پایدار شبکه بدون کاهش حداقل 10 درصدی مصرف ممکن نیست. این ناترازی شدید در شرایطی رخ می‌دهد که سقوط ارزش ریال نیز روند واردات اقلام حیاتی و تجهیزات لازم را با چالش جدی مواجه کرده است.",
-    "category": "انرژی و کالا",
-    "subcategory": "بحران گاز و انرژی",
-    "tag": "بحران گاز ایران",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
-    "image": "https://s.yimg.com/bo/db7f93db-6bba-5576-9edb-08b5f3fdcafb_1796916425373.jpg",
-    "timestamp": 1796914404.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8e4925f716",
-    "title_fa": "‏بازده ۱۰‑ساله اوراق خزانه آمریکا به ۶٪ می‌رسد",
-    "title_en": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated",
-    "summary": [
-      "‏شاخص قیمت مصرف‌کننده در نوامبر ۳.۷٪ سالانه شد و بازده ۱۰‑ساله خزانه حدود ۴.۹۴٪ معامله شد.",
-      "‏تحلیل‌گران اگر تورم ثابت بماند، پیش‌بینی می‌کنند بازده تا پایان ۲۰۲۷ به ۶٪ برسد.",
-      "‏فدرال رزرو نیز ممکن است دو بار دیگر در سال جدید نرخ بهره را افزایش دهد."
-    ],
-    "body_fa": "‏در ماه نوامبر، شاخص قیمت مصرف‌کننده (CPI) در ایالات متحده ۰.۱٪ ماهانه کاهش یافت اما سالانه ۳.۷٪ باقی ماند که نشانگر تورم بالاتر از هدف ۲٪ فدرال رزرو است. یک روز پس از افزایش نرخ بهره دومین بار در سال ۲۰۲۶، فدرال رزرو در پیش‌بینی‌های اقتصادی خود اعلام کرد ممکن است در سال جدید دو بار دیگر نرخ‌ها را بالا ببرد. بازده اوراق قرضه ۱۰‑ساله خزانه در همان روز حدود ۴.۹۴٪ بود و هنوز به سطح ۶٪ که آخرین بار در سال ۲۰۰۰ دیده شد، نرسیده است. تحلیل‌گران بازار، از جمله اسکایلر ویناند از Regan Capital ، هشدار دادند که اگر فشارهای قیمتی ادامه یابد، امکان دارد بازده تا پایان ۲۰۲۷ به ۶٪ برسد. گلدمن ساکس نیز معتقد است که داده‌های سخت‌افزاری همچنان نشان از فشارهای تورمی دارد و احتمالاً در ژانویه ۲۰۲۷ یک افزایش نرخ دیگر انجام خواهد شد. اگرچه برخی عوامل مانند کاهش قیمت بنزین و خودروهای دست دوم به کاهش هسته‌ای تورم کمک کرده‌اند، اما هزینه مسکن همچنان بالا باقی مانده و بحران هزینه‌های زندگی ادامه دارد. به‌نظر می‌رسد اقتصاد و بازارهای مالی می‌توانند با بازده ۶٪ در سال ۲۰۲۷ سازگار شوند، اما این سطح جدید می‌تواند فشارهای جدیدی بر سرمایه‌گذاران و بدهی‌های دولتی ایجاد کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار اوراق قرضه",
-    "tag": "بازده ۱۰‑ساله",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
-    "clean_url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
-    "image": "https://s.yimg.com/bo/270b383e-50c4-5dd9-8c3a-dc8cf95b89b0_1796916306445.jpg",
-    "timestamp": 1796913644.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1e041cdece",
-    "title_fa": "‏تریوِدی گلدمن خطر تکرار مداخله در بازار یِن را هشدار می‌دهد",
-    "title_en": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
-    "summary": [
-      "‏تریوِدی از گلدمن خطر افزایش مداخله مکرر در بازار یِن را اعلام کرد",
-      "‏این هشدار می‌تواند نوسانات ارز و سیاست‌های پولی را تحت تأثیر قرار دهد",
-      "‏بازارهای آسیایی به این نکته توجه ویژه‌ای خواهند کرد"
-    ],
-    "body_fa": "‏تحلیل‌گر گلدمن ساکس، آقای Trivedi ، خطر تکرار مداخله در بازار یِن را افزایش یافته می‌داند. او اشاره می‌کند که ضعف اخیر یِن و سیاست‌های سست بانک ژاپن می‌تواند باعث اقدام مجدد مقامات به مداخله شود. چنین مداخله‌ای می‌تواند نوسانات شدید در جفت‌ارزهای مرتبط ایجاد کند و تصمیمات سرمایه‌گذاران در بازارهای جهانی را تحت تأثیر قرار دهد. در نتیجه، معامله‌گران و بانک‌ها باید به این احتمال توجه ویژه‌ای داشته باشند و استراتژی‌های خود را تنظیم کنند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ ارز",
-    "tag": "ین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796912760.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2cf2d43af1",
-    "title_fa": "‏انتقاد Donald Trump از رئیس فدرال‌رزرو پس از افزایش نرخ بهره",
-    "title_en": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "summary": [
-      "‏رئیس‌جمهور Donald Trump از افزایش مجدد نرخ بهره توسط فدرال‌رزرو ابراز ناامیدی کرد.",
-      "‏این اظهارات نشان‌دهنده افزایش فشارهای سیاسی کاخ سفید بر استقلال سیاست‌های پولی بانک مرکزی آمریکا است.",
-      "‏به گفته Donald Trump ، رئیس فدرال‌رزرو Kevin Warsh تمایلی به مقابله مستقیم با اعضای هیئت‌مدیره این نهاد ندارد."
-    ],
-    "body_fa": "‏بر اساس گزارش CNBC ، رئیس‌جمهور Donald Trump با انتقاد از اقدام اخیر فدرال‌رزرو در افزایش نرخ بهره، اعلام کرد که از تصمیمات اتخاذشده ناامید شده است. او با اشاره به اینکه Kevin Warsh فرد مناسبی است، تأکید کرد که رئیس بانک مرکزی تمایلی به درافتادن با اعضای هیئت‌مدیره ندارد و باید برای کاهش نرخ‌ها شجاعت بیشتری نشان دهد. بانک مرکزی آمریکا اخیراً در راستای مهار تورم و رساندن آن به هدف 2 درصدی، نرخ بهره را 0.25 درصد افزایش داده است. گزارش‌ها حاکی از آن است که فشارهای کاخ سفید بر سیاست‌گذاران فدرال‌رزرو برای کاهش نرخ بهره افزایش یافته، هرچند اعضای این نهاد بر تداوم استقلال تصمیم‌گیری‌های پولی خود پافشاری می‌کنند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی آمریکا",
-    "tag": "فدرال‌رزرو",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-    "clean_url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-    "image": "https://s.yimg.com/bo/7d010f52-01b1-54a4-baa3-cbab8b61cfce_1796913462767.jpg",
-    "timestamp": 1796912492.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "10a58baea4",
-    "title_fa": "‏فدرال رزرو با فشار ترامپ نرخ بهره را بالا برد",
-    "title_en": "Despite Trump's Best Efforts, the Fed Pushes Ahead With Higher Rates",
-    "summary": [
-      "‏فدرال رزرو روز چهارشنبه تصمیم گرفت نرخ بهره را افزایش دهد.",
-      "‏این پیام نشان می‌دهد که بانک مرکزی برای کنترل تورم حتی با فشار ترامپ حاضر به اقدامات سخت است.",
-      "‏آنها ادعا کردند این افزایش می‌تواند بدون آسیب به بازار کار انجام شود."
-    ],
-    "body_fa": "‏فدرال رزرو روز چهارشنبه تصمیم قطعی برای افزایش نرخ بهره اتخاذ کرد. این اقدام نشان می‌دهد که بانک مرکزی برای مهار تورم حتی در مواجهه با فشارهای سیاسی از سوی رئیس‌جمهور ترامپ آماده است. مسئولان تأکید کردند می‌توانند نرخ‌ها را بالا ببرند بدون اینکه به بازار کار آسیب برسانند. این پیام برای بازارهای مالی جهانی اهمیت دارد و احتمالاً باعث نوسان در سهام و ارزها می‌شود. در عین حال، این تصمیم می‌تواند فشار بر هزینه‌های وام‌گیری برای شرکت‌ها و مصرف‌کنندگان ایجاد کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "فدرال رزرو",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
-    "clean_url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-fed-flph/10dc-fed-flph-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
-    "timestamp": 1796909760.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f232981b48",
-    "title_fa": "‏کارشناسان انتظار دو مرحله افزایش نرخ بهره در ژاپن را دارند",
-    "title_en": "BOJ Watchers Expect Rate Hikes in Both December and March",
-    "summary": [
-      "‏بر اساس نظرسنجی جدید، تحلیل‌گران انتظار دارند Bank of Japan در هر دو ماه دسامبر و مارس نرخ بهره را افزایش دهد.",
-      "‏این تصمیم می‌تواند روند عادی‌سازی سیاست پولی ژاپن را تسریع کند و بر ارزش ین و بازارهای جهانی اثر بگذارد.",
-      "‏افزایش احتمالی نرخ بهره پس از سال‌ها سیاست انبساطی شدید، جذابیت دارایی‌های ژاپنی را بالا می‌برد."
-    ],
-    "body_fa": "‏بر اساس ارزیابی ناظران بازار و تحلیل‌گران، احتمال زیادی وجود دارد که Bank of Japan در نشست‌های دسامبر و مارس نرخ بهره را افزایش دهد. بازگشت تورم پایدار و رشد دستمزدها در ژاپن، زمینه را برای خروج تدریجی از دهه‌ها سیاست پولی فوق‌انبساطی فراهم کرده است. در صورت تحقق این پیش‌بینی، ارزش ین در برابر ارزهای معتبر جهانی تقویت خواهد شد و ممکن است جریان سرمایه‌گذاری بین‌المللی را دستخوش تغییر کند. با افزایش بازدهی اوراق در داخل ژاپن، سرمایه‌گذاران داخلی تمایل کمتری به نگهداری دارایی‌های پرریسک خارجی نشان خواهند داد. با این حال، تصمیم‌گیرندگان بانک مرکزی اعلام کرده‌اند که گام‌های بعدی کاملاً به داده‌های تورمی و روند رشد اقتصادی وابسته خواهد بود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی ژاپن",
-    "tag": "بانک مرکزی ژاپن",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796907600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1246027946",
-    "title_fa": "‏ژنرال Gadi Eisenkot با برکناری Netanyahu نخست‌وزیر جدید اسرائیل شد",
-    "title_en": "Gadi Eisenkot gana votación para ser primer ministro de Israel y desbanca a Netanyahu",
-    "summary": [
-      "‏ژنرال بازنشسته Gadi Eisenkot با پیروزی در رأی اعتماد پارلمان، نخست‌وزیر جدید اسرائیل شد.",
-      "‏این تصمیم به دوران رهبری Netanyahu پایان می‌دهد و مسیر تشکیل کابینه‌ای تازه را هموار می‌سازد.",
-      "‏جابه‌جایی در رأس قدرت اسرائیل می‌تواند معادلات سیاسی و امنیتی خاورمیانه را به‌طور اساسی تغییر دهد."
-    ],
-    "body_fa": "‏ژنرال بازنشسته ارتش، Gadi Eisenkot ، پس از موفقیت در کسب رأی اعتماد پارلمان برای تشکیل دولت جدید، رسماً به عنوان نخست‌وزیر اسرائیل انتخاب شد. این تحول بزرگ سیاسی به دوران نخست‌وزیری Netanyahu خاتمه داده و آرایش قدرت را در این کشور دگرگون کرده است. پیروزی Eisenkot در کنست پس از ماه‌ها تنش شدید و بن‌بست‌های سیاسی عمیق در ساختار حاکمیت رخ داد. تحلیل‌گران بین‌المللی این تغییر در رهبری تل‌آویو را نقطه عطفی می‌دانند که می‌تواند رویکردهای نظامی، دیپلماتیک و منطقه‌ای اسرائیل را به شکلی جدی بازتعریف کند. دولت جدید با وظیفه سنگین بازگرداندن ثبات سیاسی و مدیریت چالش‌های امنیتی پیش رو کار خود را آغاز خواهد کرد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "تحولات سیاسی اسرائیل",
-    "tag": "اسرائیل",
-    "urgency": 9,
-    "iran_relevant": true,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/israel-gobierno-eisenkoy-primer-ministro-netanyahu-9552295b691281ebcab4f942b3b36054",
-    "clean_url": "https://apnews.com/article/israel-gobierno-eisenkoy-primer-ministro-netanyahu-9552295b691281ebcab4f942b3b36054",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796905620.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6387189dec",
-    "title_fa": "‏مقام ارشد بانک مرکزی اوکراین به دلیل تنش با Zelenskyy استعفا داد",
-    "title_en": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
-    "summary": [
-      "‏یکی از مقامات ارشد بانک مرکزی اوکراین با اشاره به تنش‌ها با رئیس‌جمهور Zelenskyy از سمت خود کناره‌گیری کرد.",
-      "‏این کناره‌گیری می‌تواند استقلال سیاست‌های پولی اوکراین را در میانه جنگ تحت‌الشعاع قرار دهد.",
-      "‏حفظ استقلال بانک مرکزی یکی از شروط اصلی ادامه کمک‌های مالی غرب و صندوق بین‌المللی پول است."
-    ],
-    "body_fa": "‏یکی از مدیران ارشد بانک مرکزی اوکراین به دلیل بالا گرفتن اختلافات و تنش‌ها با دفتر رئیس‌جمهور Zelenskyy رسماً از سمت خود استعفا داد. این استعفا بار دیگر نگرانی‌ها درباره فشارهای سیاسی احتمالی بر تصمیمات پولی و ارزی این نهاد را افزایش داده است. حفظ استقلال نهاد پولی اوکراین یکی از ارکان کلیدی برای جلب اعتماد حامیان مالی غربی و دریافت وام‌های چندمیلیارد دلاری از نهادهایی مانند صندوق بین‌المللی پول به شمار می‌رود. تنش‌های مدیریتی در این سطح می‌تواند ثبات اقتصادی و مالی اوکراین را در بحبوحه فشارهای سنگین ناشی از جنگ به چالش بکشد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "بانکداری مرکزی اوکراین",
-    "tag": "اوکراین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796905440.0,
     "sent_to_telegram": true
   }
 ]
