@@ -1,5 +1,49 @@
 [
   {
+    "id": "ab9aed5963",
+    "title_fa": "‏جمهوری‌خواهان سنا روند تأیید قضات ترامپ را محدود کردند",
+    "title_en": "US Senate Republicans cap judge approvals race with Trump's appeals court...",
+    "summary": [
+      "‏جمهوری‌خواهان سنا تلاش نهایی برای تصویب نامزدهای قضایی ترامپ را به عدد مشخصی محدود کردند",
+      "‏این تصمیم می‌تواند تعداد قضات فدرال منصوب توسط ترامپ را قبل از انتخابات 2024 کاهش دهد",
+      "‏محدودیت جدید به دلیل فشارهای دموکرات‌ها برای جلوگیری از تغییرات ایدئولوژیک در دادگاه‌ها است"
+    ],
+    "body_fa": "‏جمهوری‌خواهان سنا، که کنترل اکثریت را در مجلس بالا دارند، تصمیم گرفتند روند نهایی تأیید نامزدهای قضایی رئیس‌جمهور پیشین دونالد ترامپ را محدود کنند. این محدودیت به‌صورت عددی مشخص شد و تعداد قضات فدرالی که می‌توانند قبل از پایان دوره مجلس تأیید شوند، کاهش یافت. هدف این اقدام جلوگیری از تکمیل کامل ایدئولوژی قضایی ترامپ توسط دموکرات‌هاست که می‌خواهند مانع از نامزدی‌های بیشتر شوند. این تصمیم در میانه‌ی مبارزات انتخاباتی 2024 اتخاذ شد و می‌تواند تعادل قضایی در دادگاه‌های فدرال را برای سال‌های آینده تحت تأثیر قرار دهد. تحلیل‌گران پیش‌بینی می‌کنند این محدودیت ممکن است باعث تاخیر در رسیدگی به پرونده‌های کلیدی و تغییر در ترکیب نظارتی قضایی شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "قضات فدرال",
+    "tag": "قضات",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/us/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee-2026-12-20/",
+    "clean_url": "https://www.reuters.com/world/us/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee-2026-12-20",
+    "image": "https://s.yimg.com/bo/99b6a627-7741-51a8-bee0-12b7d1ac057b_1797776302418.jpg",
+    "timestamp": 1797775066.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0198a196ba",
+    "title_fa": "‏حملات هوایی حوثی به شرکت گاز خازین در جده",
+    "title_en": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "summary": [
+      "‏حوثی‌ها با پهپاد به شرکت گاز خازین در جده حمله کردند.",
+      "‏این حمله خطر قطع تأمین گاز و افزایش نوسان قیمت انرژی در خاورمیانه را تقویت می‌کند.",
+      "‏قبلاً حوثی‌ها هدف‌های انرژی سعودی را هدف قرار داده‌اند و این حمله می‌تواند فشار بر بازارهای نفت را افزایشد."
+    ],
+    "body_fa": "‏ائتلاف سعودی-حامی مشروعیت در یمن اعلام کرد که حوثی‌ها با پهپاد به شرکت گاز خازین در جده، شهر بندری غربی عربستان، حمله کردند. خازین که در ذخیره‌سازی و پر کردن گاز مایع متمرکز است، هنوز پاسخی به این ادعا نداده است. حوثی‌ها در شش ماه گذشته به تکرار هدف قرار دادن تأسیسات انرژی سعودی پرداخته‌اند و این حمله نشان‌دهنده ادامه فشار بر زیرساخت‌های انرژی منطقه است. در واکنش، ائتلاف اعلام کرد که سه کشتی بدون مجوز وارد آب‌های یمنی شد و به آنها اقدام کرد، در حالی که حوثی‌ها تهدید کردند که تمام بنادر سعودی در دریای سرخ هدف خواهند شد. این تحولات در حالی رخ می‌دهد که حملات اخیر ایران به ناوگان نفتی خلیج فارس باعث افزایش 5 ٪ قیمت نفت در هفته گذشته شده و نگرانی‌ها درباره تأمین انرژی جهانی را تشدید می‌کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "حملات هوایی",
+    "tag": "هوتی",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "clean_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "image": "https://s.yimg.com/bo/324f5f93-27e9-5bbd-9fe9-79c4d02d6b70_1797774090654.jpg",
+    "timestamp": 1797771466.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "e178b78d15",
     "title_fa": "‏خط لوله‌های نفت خاورمیانه وابستگی به هرمز را کاهش می‌دهند",
     "title_en": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz...",
@@ -198,6 +242,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "be5e42a519",
+    "title_fa": "‏وام‌دهندگان OpenAI شرایط سخت‌تری اعمال کردند",
+    "title_en": "OpenAI faces harsher demands from lenders, FT reports",
+    "summary": [
+      "‏وام‌دهندگان به دلیل نگرانی‌های اعتبار، معیارهای سخت‌تری برای OpenAI تعیین کردند",
+      "‏این تغییر می‌تواند تأمین مالی توسعه هوش مصنوعی و اعتماد بازار را تحت تأثیر قرار دهد",
+      "‏گزارش Financial Times منبعی از افراد آگاه را نقل کرده است"
+    ],
+    "body_fa": "‏بر اساس گزارشی از Financial Times ، وام‌دهندگان OpenAI پس از افزایش نگرانی‌ها درباره توانایی بازپرداخت، معیارهای سخت‌تری برای اعطای اعتبار به این شرکت اعمال کرده‌اند. این شرایط جدید شامل درخواست سرمایه‌گذاری بیشتر از سوی سرمایه‌گذاران، نرخ بهره بالاتر و محدودیت‌های دقیق‌تر در استفاده از وام‌ها می‌شود. چنین تغییراتی می‌تواند جریان سرمایه به پروژه‌های هوش مصنوعی را کاهش داده و بر رشد سریع فناوری‌های ChatGPT تأثیر بگذارد. همچنین، این اقدام ممکن است نگرانی‌های سرمایه‌گذاران دیگر را درباره ریسک‌های مالی در حوزه هوش مصنوعی تشدید کند. در نهایت، این تحولات می‌تواند بر ارزش سهام شرکت‌های مرتبط و بازارهای فناوری اثرگذار باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سرمایه‌گذاری فناوری",
+    "tag": "OpenAI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+    "clean_url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797747660.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "6b2e6c9645",
     "title_fa": "‏سنای آمریکا طرح کنترل صادرات تراشه را تصویب کرد",
     "title_en": "Senate Passes Chip Export Controls, Sports Bill, Vance Heckled",
@@ -239,6 +305,28 @@
     "clean_url": "https://www.bloomberg.com/news/features/2026-12-20/heating-oil-is-latest-war-driven-squeeze-on-american-budgets",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797742800.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8c9f58ec05",
+    "title_fa": "‏بوئینگ برنامه 777X را برای 2027 اعلام کرد اما نامشخص",
+    "title_en": "Boeing Enters 2027 With 777X Jet Debut Clouded in Uncertainty",
+    "summary": [
+      "‏بوئینگ قصد دارد هواپیمای 777X را در سال 2027 به بازار عرضه کند.",
+      "‏اما برنامه‌ریزی با عدم قطعیت‌های فنی و تولیدی مواجه است.",
+      "‏این تاخیر می‌تواند رقابت در بازار جت‌های دو‌موتوره‌ای را تحت تأثیر قرار دهد."
+    ],
+    "body_fa": "‏شرکت بوئینگ برنامه‌ریزی کرده است تا هواپیمای جت‌برد 777X را در سال 2027 به بازار معرفی کند. با این حال، مسیر توسعه این مدل با ابهامات فنی، مشکلات زنجیره تأمین و تاخیرهای احتمالی در اخذ گواهی‌نامه مواجه است. این عدم قطعیت‌ها می‌تواند زمان ورود محصول به بازار را به تعویق بیندازد و فشار رقابتی بر بوئینگ در مقابل مدل‌های مشابه از شرکت‌های رقیب، به‌ویژه Airbus A350 ، را افزایش دهد. در صورت ادامه این مشکلات، ممکن است تأثیر منفی بر درآمدهای آینده بوئینگ و سهم بازار آن در بخش جت‌های دو‌موتوره‌ای داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "صنعت هواپیمایی",
+    "tag": "Boeing",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/boeing-enters-2027-with-777x-jet-debut-clouded-in-uncertainty",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-20/boeing-enters-2027-with-777x-jet-debut-clouded-in-uncertainty",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797742560.0,
     "sent_to_telegram": true
   },
   {
@@ -6507,94 +6595,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1796992440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d057b8ae0d",
-    "title_fa": "‏پیش‌بینی ثابت ماندن PPI نوامبر و تردید در بازار سهام",
-    "title_en": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-    "summary": [
-      "‏داده‌های تولیدکنندگان نوامبر (PPI) انتظار می‌رود فشارهای قیمتی را ثابت نگه دارد.",
-      "‏این پیش‌بینی به همراه سیاست سخت‌گیرانه فدرال رزرو، امید به رشد پایان سال را در بازار سهام کاهش می‌دهد.",
-      "‏در همین حین، گزارش‌های سود Oracle و Micron که به‌زودی منتشر می‌شوند، می‌توانند نوسان بیشتری ایجاد کنند."
-    ],
-    "body_fa": "‏هفته آینده داده‌های تولیدکنندگان (PPI) برای ماه نوامبر منتشر می‌شود که انتظار می‌رود قیمت‌ها را ثابت نشان دهد. در گزارش قبلی، PPI ماه قبل 0.3% افزایش یافت و رشد سالانه 6.52% بود. این پیش‌بینی پس از انتشار نمودار نقطه‌نقطه (dot plot) تند فدرال رزرو که احتمال افزایش نرخ بهره را دو یا سه بار دیگر نشان می‌دهد، برای سرمایه‌گذاران فشار بیشتری ایجاد می‌کند. به همین دلیل حتی گزارش‌های مطابق با انتظار می‌تواند توسط بازار سرزنش شود، همان‌طور که واکنش به CPI این هفته نشان داد. علاوه بر این، گزارش سود شرکت‌های هوش مصنوعی Oracle و Micron که در روزهای دوشنبه و پنجشنبه منتشر می‌شوند، می‌توانند جهت‌گیری کوتاه‌مدت بازار را تحت تأثیر قرار دهند. تحلیل‌گران همچنان نسبت به این سهام مثبت‌اند، اما خطر روایت منفی ناشی از تورم بالا می‌تواند عملکرد آن‌ها را محدود کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "داده‌های تورم",
-    "tag": "PPI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-    "clean_url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080",
-    "timestamp": 1796990220.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "741f8e1e08",
-    "title_fa": "‏بیل آکمن فدرال‌رزرو را به اشتباه بزرگ اقتصادی متهم کرد",
-    "title_en": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some...",
-    "summary": [
-      "‏بیل آکمن گفت افزایش نرخ بهره فدرال‌رزرو می‌تواند اقتصاد آمریکا را به رکود بکشاند",
-      "‏پس از اعلام ۲۵ پایه‌نقطه، شاخص S&P 500 بیش از ۴٪ در پنج روز سقوط کرد",
-      "‏ترامپ نیز فدرال‌رزرو را مقصر بازار سقوط می‌داند"
-    ],
-    "body_fa": "‏فدرال‌رزرو این هفته نرخ بهره پایه را ۲۵ پایه‌نقطه افزایش داد و هدف را بین ۴٪ تا ۴.۲۵٪ قرار داد. این تصمیم باعث شد شاخص S&P 500 در پنج روز گذشته بیش از ۴٪ و Nasdaq حدود ۳٪ سقوط کند. بیل آکمن، مدیرعامل Pershing Square ، در توییتی گفت این افزایش نرخ می‌تواند اقتصاد آمریکا را به رکود بکشاند و هزینه سرمایه‌گذاری را به‌ویژه در حوزه هوش مصنوعی کاهش دهد. حتی رئیس‌جمهور پیشین دونالد ترامپ نیز فدرال‌رزرو را مقصر سقوط بازار نامید و خواست نرخ‌ها را کاهش دهد. نمودار «دات‌پلات» نشان می‌دهد اعضای FOMC انتظار دارند نرخ‌ها تا سال ۲۰۲۷ به حدود ۴.۵٪ تا ۴.۷۵٪ برسند. این نگرانی‌ها می‌تواند فشار بر شرایط مالی و سرمایه‌گذاری جهانی را تشدید کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ بهره",
-    "tag": "فدرال‌رزرو",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Fortune · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-worried-fed-rate-120619148.html",
-    "clean_url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-worried-fed-rate-120619148.html",
-    "image": "https://media.zenfs.com/en/fortune_175/af056b1663bac09476af9dddd229ab3c.jpg",
-    "timestamp": 1796989860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e83a3ef77c",
-    "title_fa": "‏طلا پس از سقوط ۴٪ به بالای ۳۷۰۰ دلار رسید",
-    "title_en": "Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps...",
-    "summary": [
-      "‏طلا پس از افت ۴٪، دوباره بالای ۳۷۰۰ دلار شد",
-      "‏کاهش ارزش دلار آمریکا و چشم‌انداز سخت‌گیرانه فدرال رزرو باعث این بازگشت شد",
-      "‏سرمایه‌گذاران به‌دلیل ضعف دلار به طلا روی آوردند"
-    ],
-    "body_fa": "‏قیمت طلا در روز جمعه پس از کاهش ۴ درصدی در روز قبل، دوباره به بالای ۳۷۰۰ دلار رسید. این حرکت معکوس به دلیل عقب‌نشینی شاخص دلار آمریکا بود که فشار فروش بر طلا را کاهش داد. در عین حال، چشم‌انداز سخت‌گیرانه فدرال رزرو باعث شد سرمایه‌گذاران از ادامه رشد طلا خودداری کنند. کاهش ارزش دلار باعث جذب سرمایه‌گذاران به دارایی‌های امن مانند طلا شد. تحلیل‌گران انتظار دارند نوسانات کوتاه‌مدت ادامه یابد مگر اینکه تغییرات جدیدی در سیاست پولی آمریکا رخ دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "طلا",
-    "tag": "Gold",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
-    "clean_url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
-    "image": "https://s.yimg.com/bo/73b4c66b-175b-5698-9d97-bacdeee2cc0b_1793381298240.jpg",
-    "timestamp": 1796988303.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "61c82ef1be",
-    "title_fa": "‏استرالیا هشدار داد هوش مصنوعی تهدیدهای سایبری را شتاب می‌دهد",
-    "title_en": "Australia says cyber threats 'accelerated' by AI after major hacks",
-    "summary": [
-      "‏هکرها به دیتابیس ۱۴ میلیون مشتری Woolworths دست یافتند و فروش آنلاین این زنجیره را قطع کردند.",
-      "‏دولت استرالیا اعلام کرد هوش مصنوعی باعث تسریع حملات سایبری شده و سازمان‌ها را به قطع دستگاه‌های غیرضروری و گزارش‌دادن حوادث urged کرد.",
-      "‏سایر شرکت‌های بزرگ مانند Bunnings ، Australia Post و National Australia Bank نیز مورد حمله قرار گرفتند."
-    ],
-    "body_fa": "‏استرالیا روز جمعه هشدار داد که هوش مصنوعی در دست گروه‌های جرایمی، تهدیدهای سایبری را شتاب می‌دهد. اخیراً هکرها به دیتابیس حاوی ۱۴ میلیون رکورد مشتری زنجیره سوپرمارکت Woolworths دست یافتند و به‌دلیل این نفوذ، فروش آنلاین این شرکت و شعبه‌های تخفیفی‌اش Big W متوقف شد. شرکت‌های بزرگ دیگری همچون Bunnings ، Australia Post و National Australia Bank نیز گزارش حملات سایبری دادند. مدیر کل Australian Signals Directorate ، Abigail Bradshaw ، سازمان‌ها را به حذف دستگاه‌های غیرضروری از اینترنت و گزارش تمام حوادث دعوت کرد. همچنین وزارت دادگستری کوئینزلند و اداره Attorney‑General به‌تازگی به‌دلیل دسترسی غیرمجاز به داده‌های شخصی در سامانه‌های خود مورد حمله قرار گرفتند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "AI",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Tech Xplore",
-    "url": "https://techxplore.com/news/2026-12-australia-cyber-threats-ai-major.html",
-    "clean_url": "https://techxplore.com/news/2026-12-australia-cyber-threats-ai-major.html",
-    "image": "https://s.yimg.com/bo/30dcdd8c-6da0-5767-910d-cb23716ebe59_1796987370053.jpg",
-    "timestamp": 1796986260.0,
     "sent_to_telegram": true
   }
 ]
