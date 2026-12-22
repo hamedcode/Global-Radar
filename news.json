@@ -1,5 +1,71 @@
 [
   {
+    "id": "d96c36962a",
+    "title_fa": "‏قیمت بیت‌کوین ۶٪ افزایش یافت و به ۴۷,۵۸۰ دلار رسید",
+    "title_en": "Bitcoin rises 6% to $47,580",
+    "summary": [
+      "‏بیت‌کوین ۶٪ رشد کرد و به ۴۷,۵۸۰.۸۰ دلار رسید.",
+      "‏این افزایش نشان‌دهنده تقاضای تازه در بازار رمزارزهاست.",
+      "‏قیمت در روزهای اخیر نوسان شدیدی داشته است."
+    ],
+    "body_fa": "‏بیت‌کوین، بزرگ‌ترین رمزارز جهان، در روز سه‌شنبه ۶٪ افزایش یافت و به ۴۷,۵۸۰.۸۰ دلار رسید. این رشد پس از کاهش قبلی در هفته گذشته رخ داد و نشانگر بازگشت خریداران به بازار است. حجم معاملات نیز در این بازه به‌طور قابل‌توجهی افزایش یافت. تحلیل‌گران می‌گویند این حرکت می‌تواند به‌دلیل اخبار مثبت درباره پذیرش رمزارزها در برخی کشورها باشد. با این حال، نوسانات قیمتی همچنان بالا باقی مانده و سرمایه‌گذاران باید مراقب باشند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قیمت بیت‌کوین",
+    "tag": "Bitcoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
+    "clean_url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22",
+    "image": "https://s.yimg.com/bo/4e0ed24f-bba0-5fa5-8d6a-ab6a18ab92b7_1797975899268.jpg",
+    "timestamp": 1797975013.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e9c9f25f0e",
+    "title_fa": "‏جنگ ایران OPEC را از کنترل بازار نفت بازداشت",
+    "title_en": "OPEC Loses Its Grip on Oil Markets After Iran War",
+    "summary": [
+      "‏OPEC پس از شروع جنگ ایران و بسته شدن تنگه هرمز، توان مدیریت تولید نفت را از دست داد.",
+      "‏این تحولات باعث کاهش نقش کارتنل در تعیین قیمت‌ها و ایجاد نوسان شدید در بازار جهانی انرژی شد.",
+      "‏امارات متحده عربی نیز از OPEC خارج شد تا تولید خود را بدون محدودیت افزایش دهد."
+    ],
+    "body_fa": "‏اوپک و اوپک+ در اوایل 2026 با هدف حفظ تعادل عرضه‑تقاضا، تولید نفت را محدود می‌کردند تا از سقوط قیمت‌ها جلوگیری کنند. اما پس از آغاز جنگ ایران در اواخر فوریه و بسته شدن چندین ماهه تنگه هرمز، مسیر اصلی صادرات نفت خلیج فارس قطع شد و توانایی کارتنل در تنظیم عرضه به کلی از بین رفت. در همین دوره امارات متحده عربی، که دومین صادرکننده بزرگ خلیج بود، به‌صورت ناگهانی از اوپک خارج شد تا بدون محدودیت‌های کارتنل، ظرفیت تولید خود را افزایش دهد. خروج امارات، به‌همراه کاهش تولید اعضای خلیج به دلیل عدم دسترسی به بازار، اوپک را در یکی از ضعیف‌ترین دوره‌های تاریخ خود قرار داد. عراق نیز در اولین بررسی مستقل خود، خواستار ارزیابی بالاتر ظرفیت تولیدی شد که تنش‌های داخلی کارتنل را تشدید کرد. در نتیجه، صادرکنندگان خلیج برای حفظ سهم بازار آسیایی تخفیف‌های عمیق و انتقال‌های کشتی‑به‑کشتی در سواحل صحرای عمان و فجیره ارائه دادند، در حالی که بازار نفت جهانی با نوسانات شدید مواجه شد.",
+    "category": "انرژی و کالا",
+    "subcategory": "بازار نفت",
+    "tag": "OPEC",
+    "urgency": 8,
+    "iran_relevant": true,
+    "source": "Oilprice.com · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
+    "clean_url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
+    "image": "https://media.zenfs.com/en/oilprice.com/68163c29d1fb6253a73af9642d308216.jpg",
+    "timestamp": 1797971411.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6205f56d7b",
+    "title_fa": "‏سرکوب قاچاق نفت، سرنوشت نخست‌وزیر عراق را می‌سازد",
+    "title_en": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister | OilPrice...",
+    "summary": [
+      "‏نخست‌وزیر عراق، علی الزیادی، عملیات گسترده‌ای برای متوقف کردن شبکه قاچاق نفت در جرف السخر آغاز کرد.",
+      "‏این اقدام برای بازگرداندن درآمدهای دولتی، تضعیف شبه‌نظام‌های حامی ایران و تثبیت اقتدار بغداد مهم است.",
+      "‏قواهای نظامی ایران برای حل مناقشه به عراق فرستاده شدند."
+    ],
+    "body_fa": "‏نخست‌وزیر عراق، علی الزیادی، در اواخر نوامبر 2026 حمله‌ای نظامی و اداری علیه شبکه قاچاق نفت در جرف‌السخر، استان بابل، آغاز کرد. این شبکه که توسط شبه‌نظامی‌های کاتائب حشاشه اداره می‌شود، از طریق خطوط لوله‌کشی مخفی، پمپ‌ها و مخازن غیرقانونی، سالانه صدها میلیون دلار به این گروه‌ها می‌فرستد. الزیادی با برکناری مقامات ارشد امنیتی، نفتی و اداری، از جمله رئیس مرزها و مدیران شرکت‌های نفتی، و ارجاع متهمان به دادگاه، سعی در بازگرداندن این درآمدها به خزانه دولت دارد. توافقی در 19 نوامبر به نیروهای فدرال اجازه داد تا به تدریج در جرف‌السخر مستقر شوند و مرکز عملیات مشترک ایجاد کنند، در حالی که کاتائب حشاشه ملزم به خروج از منطقه شد. حضور بریگادیر ژنرال اسماعیل قانی، فرمانده نیروی قدس ایران، برای کاهش تنش نشان می‌دهد که تهران هنوز توان واسطه‌گری در مناقشات عراقی را دارد. موفقیت این کمپین می‌تواند توان مالی شبه‌نظام‌ها را کاهش دهد، روابط بغداد‑کرگ را تحت فشار قرار دهد و سرنوشت سیاسی الزیادی را تعیین کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "مبارزه با قاچاق نفت",
+    "tag": "آل-زیدی",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+    "clean_url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+    "image": "https://s.yimg.com/bo/002fa13e-f93f-5bd6-b5c5-c6ee8eff8d72_1797970491006.jpg",
+    "timestamp": 1797967814.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "9cdbd8204b",
     "title_fa": "‏قوانین جدید چیپ‌به‌چین، سهام Nvidia و Marvell سقوط کردند",
     "title_en": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China...",
@@ -88,6 +154,94 @@
     "sent_to_telegram": true
   },
   {
+    "id": "62b10e7859",
+    "title_fa": "‏التریا برای خرید Imperial Brands ریسک‌های جهانی را می‌پذیرد",
+    "title_en": "Altria's Imperial Brands gamble offers global reach, but not without risks",
+    "summary": [
+      "‏التریا قصد دارد Imperial Brands را خریداری کند تا به بازار جهانی تنباکو دست یابد.",
+      "‏این معامله می‌تواند درآمدهای شرکت را تنوع بخشد اما با ریسک‌های نظارتی و مالی همراه است.",
+      "‏تحلیل‌گران پیش‌بینی می‌کنند ارزش معامله تا ۲۲ میلیارد دلار برسد."
+    ],
+    "body_fa": "‏التریا، سازنده سیگار مارلبورو در ایالات متحده، در حال بررسی خرید شرکت بریتانیایی Imperial Brands است. این اقدام می‌تواند به التریا امکان دسترسی به بازارهای اروپایی، آسیایی و آفریقایی را بدهد و حضور جهانی‌اش را گسترش دهد. ارزش پیشنهادی برای خرید تقریباً ۲۲ میلیارد دلار است که شامل بدهی‌های موجود Imperial Brands می‌شود. با این حال، معامله با ریسک‌های نظارتی در ایالات متحده و اتحادیه اروپا، به‌علاوه فشارهای مالی ناشی از بدهی‌های سنگین، مواجه است. تحلیل‌گران بازار سهام پیش‌بینی می‌کنند که تکمیل این ادغام می‌تواند سهام التریا را در کوتاه‌مدت تحت فشار قرار دهد، اما در درازمدت سودآوری را ارتقا دهد. در صورت موفقیت، این خرید بزرگ‌ترین گسترش جغرافیایی التریا در تاریخ اخیر خواهد بود.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "ادغام و تملک",
+    "tag": "Altria",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/",
+    "clean_url": "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22",
+    "image": "https://s.yimg.com/bo/d11f5024-2b00-5d3d-857d-fedf7a25416d_1797953203660.jpg",
+    "timestamp": 1797953413.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9a529e9e87",
+    "title_fa": "‏IMF ۱.۶ میلیارد دلار به اوکراین اعطا کرد",
+    "title_en": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+    "summary": [
+      "‏IMF حدود ۱.۶ میلیارد دلار کمک جدید به اوکراین تصویب کرد.",
+      "‏این کمک در زمان تشدید حملات روسیه به زیرساخت‌های اوکراین برای حمایت از اقتصاد کشور حیاتی است.",
+      "‏تأمین مالی می‌تواند به حفظ نقدینگی و پرداخت بدهی‌های بین‌المللی اوکراین کمک کند."
+    ],
+    "body_fa": "‏صندوق بین‌المللی پول (IMF) روز سه‌شنبه حدود ۱.۶ میلیارد دلار کمک تازه به اوکراین تصویب کرد. این مبلغ در چارچوب برنامه‌های مالی پیشین به‌صورت قسطی به کشور ارائه می‌شود تا فشارهای ناشی از حملات روسیه به زیرساخت‌های حیاتی را کم کند. هدف اصلی این کمک، حفظ ثبات مالی، تأمین نقدینگی لازم برای پرداخت بدهی‌های خارجی و جلوگیری از بحران ارزی است. با این سرمایه‌گذاری، اوکراین می‌تواند هزینه‌های اضطراری ناشی از تخریب شبکه‌های انرژی و حمل و نقل را پوشش دهد و به تدریج مسیر بازسازی اقتصادی را ادامه دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "پشتیبانی مالی",
+    "tag": "IMF",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/",
+    "clean_url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797948000.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9f83a1c4b3",
+    "title_fa": "‏Shell سهام Silicon Ranch را به‌قیمت 1.46 میلیارد دلار می‌فروشد",
+    "title_en": "Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion",
+    "summary": [
+      "‏شرکت Shell تمام سهام خود در توسعه‌دهندهٔ خورشیدی Silicon Ranch را به Apollo Global به‌قیمت 1.46 میلیارد دلار فروخت.",
+      "‏این معامله نشان‌دهندهٔ خروج Shell از سرمایه‌گذاری‌های خورشیدی و تقویت حضور Apollo در بازار انرژی تجدیدپذیر است.",
+      "‏فروش این سهام می‌تواند به‌سوی تمرکز Shell بر انرژی‌های دیگر مانند گاز مایع هدایت شود."
+    ],
+    "body_fa": "‏شرکت انرژی‌پذیر Shell تصمیم گرفته تمام سهام خود در Silicon Ranch ، یک توسعه‌دهندهٔ پیشرو در زمینهٔ انرژی خورشیدی در ایالات متحده، را به Apollo Global Management بفروشد. قیمت معامله 1.46 میلیارد دلار تعیین شد که نشان‌دهندهٔ ارزش بالای پروژه‌های خورشیدی این شرکت است. این فروش بخشی از استراتژی Shell برای بازنگری در پرتفوی انرژی‌های تجدیدپذیر و تمرکز بر حوزه‌های دیگر مانند گاز مایع و هیدروژن است. Apollo Global با این خرید حضور خود را در بازار انرژی‌های پاک تقویت می‌کند و برنامه‌های توسعهٔ بزرگ‌تری را برای Silicon Ranch دارد. تحلیل‌گران پیش‌بینی می‌کنند این انتقال مالکیت می‌تواند به افزایش سرمایه‌گذاری در پروژه‌های خورشیدی آمریکا منجر شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "سرمایه‌گذاری انرژی تجدیدپذیر",
+    "tag": "Shell",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/energy/shell-sell-silicon-ranch-stake-apollo-global-146-billion-2026-12-22/",
+    "clean_url": "https://www.reuters.com/business/energy/shell-sell-silicon-ranch-stake-apollo-global-146-billion-2026-12-22",
+    "image": "https://s.yimg.com/bo/55c82a93-b43e-5cef-8a82-065ecad201d5_1797491671133.jpg",
+    "timestamp": 1797946213.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d90badd1be",
+    "title_fa": "‏سازمان S&P رتبه اعتباری Nvidia را به AA- کاهش داد",
+    "title_en": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+    "summary": [
+      "‏سازمان S&P رتبه بلندمدت Nvidia را از AA به AA- کاهش داد.",
+      "‏کاهش به دلیل نقص‌های نظارتی و بررسی‌های صادراتی انجام شد.",
+      "‏این تصمیم ممکن است فشار بر سهام شرکت و زنجیره تامین چیپ‌های پیشرفته ایجاد کند."
+    ],
+    "body_fa": "‏سازمان S&P Global Ratings روز سه‌شنبه رتبه اعتباری بلندمدت Nvidia را از AA به AA- کاهش داد. این اقدام به دلیل شکست‌های نظارتی مدیریت شرکت و بررسی‌های جاری درباره صادرات فناوری‌های پیشرفته انجام شد. S&P اشاره کرد که عدم شفافیت در حاکمیت می‌تواند ریسک‌های مالی را افزایش دهد. کاهش رتبه می‌تواند واکنش منفی سرمایه‌گذاران و فشار بر قیمت سهام Nvidia ایجاد کند. همچنین ممکن است اثراتی بر زنجیره تأمین چیپ‌های پیشرفته و برنامه‌های سرمایه‌گذاری در صنعت داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "رتبه اعتباری",
+    "tag": "Nvidia",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+    "clean_url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797946140.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "8d357d2106",
     "title_fa": "‏انتخاب دبیرکل جدید ملل به بن‌بست کشیده شد",
     "title_en": "Troubled UN faces uncertain future after succession crisis",
@@ -151,6 +305,28 @@
     "clean_url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797937260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "bb4f08198f",
+    "title_fa": "‏حمله به پل Dogecoin 5 میلیون دلار خطرناک شد",
+    "title_en": "Is Your Dogecoin Safe? What the Latest US$5M Bridge Exploit Means for DOGE Holders",
+    "summary": [
+      "‏در 20 دسامبر 2026 ، یک هکر پل مستقل doge.gay را هدف قرار داد و حدود 5 میلیون دلار دارایی را به سرقت برد.",
+      "‏این حمله توکن‌های بسته‌بندی‌شده DOGE روی Ethereum و BNB Chain را بدون پشتوانه ایجاد کرد و کاربران را در خطر عدم بازپرداخت گذاشت.",
+      "‏پل ادعا می‌کند می‌تواند کاربران پیش از حمله را چند برابر جبران کند، اما جزئیات دقیق هنوز منتشر نشده است."
+    ],
+    "body_fa": "‏در 20 دسامبر 2026 ، هکری به پل مستقل doge.gay که توکن‌های بسته‌بندی‌شده DOGE را بر روی شبکه‌های Ethereum و BNB Chain صادر می‌کرد، نفوذ کرد و حدود دو سپتیلیون توکن بدون پشتوانه ایجاد کرد. این توکن‌های جعلی به‌صورت مساوی بر روی دو زنجیره توزیع شد و هکر 100 میلیارد توکن را در Ethereum به‌ازای 1,353.18 ETH و یک تریلیون توکن را در BNB Chain به‌ازای 1,846.66 BNB به فروش رساند، که مجموعاً حدود 2.9 میلیون دلار درآمد داشت. علاوه بر این، دو انتقال از کیف پول‌های پل 20 میلیون DOGE واقعی به یک آدرس ارسال شد که ارزش تقریباً 2 میلیون دلار داشت و کل درآمد تخمینی را به 4.9 میلیون دلار رساند. این حمله تأثیری بر عرضهٔ بومی DOGE یا رویهٔ تأیید تراکنش‌های زنجیرهٔ اصلی نداشت، اما کاربران توکن‌های بسته‌بندی‌شده را با خطر عدم توانایی پل برای بازپرداخت مواجه کرد. دو کیف پول اصلی پل حدود 8.8 میلیون DOGE در اختیار دارند که کافی نیست تا تمام ادعاهای مشروع را پوشش دهد؛ اپراتور اعلام کرده می‌تواند کاربران پیش از حمله را چند برابر جبران کند، اما جزئیات دقیق هنوز منتشر نشده است. بنابراین، دارندگان Wrapped DOGE باید پیش از هر معامله‌ای، شبکهٔ مورد استفاده در کیف پول خود را بررسی کرده و از ریسک‌های انتقال میان زنجیره‌ای آگاه باشند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "حمله به پل",
+    "tag": "Dogecoin",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Analytics Insight",
+    "url": "https://www.analyticsinsight.net/dogecoin/is-your-dogecoin-safe-what-the-latest-us5m-bridge-exploit-means-for-doge-holders",
+    "clean_url": "https://www.analyticsinsight.net/dogecoin/is-your-dogecoin-safe-what-the-latest-us5m-bridge-exploit-means-for-doge-holders",
+    "image": "https://media.assettype.com/analyticsinsight%2F2026-12-22%2Fdlaw2ha2%2FIs-Your-Dogecoin-Safe-What-the-Latest-5-Million-Bridge-Exploit-Means-for-DOGE-Holders.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "timestamp": 1797934020.0,
     "sent_to_telegram": true
   },
   {
@@ -458,6 +634,28 @@
     "clean_url": "https://www.yahoo.com/news/world/articles/gas-tanker-hit-projectile-near-104844761.html",
     "image": "https://s.yimg.com/lo/mysterio/api/7769634befdf0c722238fa6f2dc409fa5330b1876b25492dfdd0df83af8001f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fefc645f8feb7fd62e758deb34478d66a.jpg",
     "timestamp": 1797907680.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "09ab8dd91b",
+    "title_fa": "‏قیمت طلا به پایین‌ترین سطح سه هفته‌ای رسید",
+    "title_en": "Gold hits more than three-week low as oil-driven inflation fears lift yields",
+    "summary": [
+      "‏قیمت طلا ۰٫۷٪ افت کرد و به ۳۵۹۲٫۸۵ دلار اونس رسید، پایین‌ترین سطح سه هفته‌ای.",
+      "‏افزایش قیمت نفت و نگرانی‌های تورمی باعث بالا رفتن بازدهی اوراق و فشار بر طلا شد.",
+      "‏سرمایه‌گذاران منتظر انتشار شاخص قیمت مصرف شخصی (PCE) در روز چهارشنبه هستند."
+    ],
+    "body_fa": "‏قیمت طلا برای سومین روز متوالی کاهش یافت و به ۳٫۵۹۲٫۸۵ دلار اونس رسید، پس از اینکه در ساعاتی پیش به ۳٫۵۶۷٫۷۱ دلار، پایین‌ترین سطح از ۲۷ نوامبر، سقوط کرد. این افت به دلیل افزایش بیش از ۳٪ قیمت نفت بود که پس از حملات مستمر به کشتی‌ها در تنگه هرمز رخ داد. بازدهی اوراق قرضه ۱۰ ساله آمریکا نیز نزدیک به بالاترین سطح دو هفته‌ای خود باقی مانده و هزینه فرصت نگهداری طلا را افزایش می‌دهد. تحلیل‌گران انتظار دارند داده‌های شاخص قیمت مصرف شخصی (PCE) که روز چهارشنبه منتشر می‌شود، مسیر نرخ بهره فدرال رزرو را روشن کند. اگر این داده‌ها نشانگر تورم بالاتر از انتظارات باشد، احتمال ادامه سیاست‌های سختگیرانه فدرال رزرو و فشار بیشتر بر طلا وجود دارد.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+    "clean_url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/107343522-1701808821203-2017-07-23T095037Z_689744127_RC1ABD281160_RTRMADP_3_SINGAPORE-GOLD.JPG?v=1797906349&w=1920&h=1080",
+    "timestamp": 1797907440.0,
     "sent_to_telegram": true
   },
   {
@@ -6396,204 +6594,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-15/us-satellite-navigation-firm-china-military-link-taiwan-claims-geospatial-security",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797264000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "392220e7a0",
-    "title_fa": "‏هند جلوگیری از کمبود روغن خوراکی کشتی‌ها را اسیر کرد",
-    "title_en": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
-    "summary": [
-      "‏هند برای رفع کمبود روغن خوراکی، سفارشات اضطراری واردات را سرعت داد و کشتی‌های حامل را به بنادر فرستاد.",
-      "‏این اقدام ناگهانی باعث ترافیک و اسیر شدن کشتی‌ها شد و عرضه داخلی را تحت فشار قرار داد.",
-      "‏قیمت روغن در بازارهای داخلی ممکن است به سرعت افزایش یابد."
-    ],
-    "body_fa": "‏هند با مواجهه با کمبود شدید روغن خوراکی، به‌سرعت سفارشات وارداتی را افزایش داد و کشتی‌های حامل را به بنادر مختلف اعزام کرد. اما عدم هماهنگی در بنادر باعث ترافیک سنگین و اسیر شدن این کشتی‌ها شد. این وقفه در زنجیره تأمین می‌تواند عرضه داخلی روغن را محدود کند و فشار بر قیمت‌ها وارد آورد. دولت برای رفع بحران، محدودیت‌های صادراتی را کاهش داده و برنامه‌های توزیع اضطراری را اجرا می‌کند. کارشناسان هشدار می‌دهند که اگر مشکل حل نشود، قیمت‌های خرده‌فروشی ممکن است به‌سرعت بالا برود.",
-    "category": "انرژی و کالا",
-    "subcategory": "روغن خوراکی",
-    "tag": "oil shortage",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797264000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6ffbe38bae",
-    "title_fa": "‏جک اوهارا از اینفینیتی‌ورد درباره Call of Duty زنده گفت",
-    "title_en": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
-    "summary": [
-      "‏جک اوهارا، معاون استودیو اینفینیتی‌ورد، درباره استراتژی سرویس زنده و ریمسترهای Call of Duty گفت",
-      "‏این توضیحات نشان می‌دهد چگونه بازی سالانه با محتواهای رایگان و به‌روزرسانی‌ها بازیکنان را تا انتشار نسخه بعدی درگیر می‌کند",
-      "‏از ۲۰۱۹ تا کنون بیش از ۲۰۰ نقشه چندنفره و ۴۰۰ اسلحه به بازی اضافه شده است"
-    ],
-    "body_fa": "‏در مصاحبه‌ای با جک اوهارا، معاون استودیو اینفینیتی‌ورد، جزئیات سرویس زنده Call of Duty بررسی شد. از سال ۲۰۱۹ این سری بازی به‌جای بسته‌های DLC پولی، محتواهای رایگان از طریق بَتل‌پاس و اسکین‌ها ارائه می‌کند. تا به امروز بیش از ۲۰۰ نقشه چندنفره، که حدود ۱۶۰ نقشه جدید و ۷۰ ریمستر هستند، و بیش از ۴۰۰ اسلحه به بازی افزوده شده‌اند. اوهارا توضیح داد که توزیع دیجیتال امکان رفع باگ و افزودن محتوا پس از انتشار را فراهم کرده و این روند در کل صنعت بازی‌ها گسترش یافته است. او که از زمان Call of Duty 4 در اینفینیتی‌ورد مشغول به کار است، مسیر شغلی‌اش را از QA و بومی‌سازی تا مدیریت استودیو شرح داد.",
-    "category": "گیم",
-    "subcategory": "بازی‌های ویدئویی",
-    "tag": "Call of Duty",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "IGN Africa",
-    "url": "https://za.ign.com/call-of-duty-modern-warfare-4/247505/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
-    "clean_url": "https://za.ign.com/call-of-duty-modern-warfare-4/247505/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
-    "image": "https://sm.ign.com/t/ign_za/news/i/infinity-w/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-l_q5sc.1200.jpg",
-    "timestamp": 1797260700.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "817c92e069",
-    "title_fa": "‏هند و آمریکا توافق تجاری در اجلاس G20 اعلام کردند",
-    "title_en": "India and US Say They Have a Trade Deal at G20",
-    "summary": [
-      "‏هند و ایالات متحده گفتند در نشست G20 به توافق تجاری دست یافتند.",
-      "‏این توافق می‌تواند روابط تجاری دو کشور را تقویت کند و بر جریان‌های تجاری جهانی تأثیر بگذارد.",
-      "‏جزئیات دقیق هنوز منتشر نشده."
-    ],
-    "body_fa": "‏در جریان اجلاس G20 ، مقامات هندی و آمریکایی اعلام کردند که به توافق تجاری رسیده‌اند. این خبر نشان‌دهنده تمایل دو اقتصاد بزرگ به گسترش همکاری‌های تجاری است و می‌تواند به افزایش حجم تجارت دو جانبه، کاهش موانع گمرکی و جذب سرمایه‌گذاری‌های متقابل منجر شود. هرچند جزئیات دقیق محتویات توافق هنوز منتشر نشده، انتظار می‌رود که این گام تأثیر قابل‌توجهی بر بازارهای جهانی داشته باشد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تجارت دو جانبه",
-    "tag": "تجارت",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-us-trade-deal-minus-the-terms-at-g20-evening-briefing-americas",
-    "clean_url": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-us-trade-deal-minus-the-terms-at-g20-evening-briefing-americas",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797260040.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d8758337c3",
-    "title_fa": "‏بانک مرکزی استرالیا حدود ۳۶ تن طلا فروخت",
-    "title_en": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
-    "summary": [
-      "‏بانک مرکزی استرالیا حدود ۳۶ تن طلا، تقریباً نیمی از ذخایر خود، را به فروش رساند.",
-      "‏این اقدام می‌تواند فشار نزولی بر قیمت جهانی طلا ایجاد کند و بازارهای کالایی را تحت تأثیر قرار دهد.",
-      "‏فروش طلا توسط بانک مرکزی استرالیا اولین بار در سال‌های اخیر است."
-    ],
-    "body_fa": "‏بانک مرکزی استرالیا (RBA) اعلام کرد که حدود ۳۶ تن طلا، معادل کمی کمتر از نیمی از کل ذخایر طلای خود، را به فروش رسانده است. این فروش در چارچوب برنامه‌ریزی برای بهینه‌سازی سبد دارایی‌های ارزی و تأمین نقدینگی انجام شد. کاهش ناگهانی موجودی طلا می‌تواند به کاهش قیمت جهانی این فلز گرانبها منجر شود، به‌ویژه در بازاری که تقاضا برای طلا به عنوان پناهگاه امن در حال افزایش است. تحلیل‌گران پیش‌بینی می‌کنند که این اقدام ممکن است فشار فروش را بر سایر بانک‌های مرکزی که قصد کاهش ذخایر طلا دارند، تقویت کند. در عین حال، برخی سرمایه‌گذاران ممکن است به دنبال فرصت‌های خرید طلا در صورت ادامه فشارهای نزولی باشند.",
-    "category": "انرژی و کالا",
-    "subcategory": "طلا",
-    "tag": "فروش طلا",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797260040.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "65f2ee77e7",
-    "title_fa": "‏ایالات متحده ۳٫۵ میلیارد دلار برای پروژه هوش مصنوعی در منطقه شیل آرژانتین اختصاص می‌دهد",
-    "title_en": "US Backs $3.5 Billion AI Push in Argentina’s Vast Shale Region",
-    "summary": [
-      "‏ایالات متحده تصمیم گرفت ۳٫۵ میلیارد دلار برای توسعه هوش مصنوعی در منطقه شیل آرژانتین سرمایه‌گذاری کند.",
-      "‏این سرمایه‌گذاری می‌تواند زیرساخت‌های فناوری و فرصت‌های اقتصادی در این بخش را تقویت کند.",
-      "‏جزئیات دقیق درباره مشارکت‌ها و برنامه‌های اجرایی هنوز منتشر نشده است."
-    ],
-    "body_fa": "‏بر اساس خبر بلومبرگ، ایالات متحده قصد دارد با سرمایه‌گذاری ۳٫۵ میلیارد دلاری، پروژه‌ای هوش مصنوعی در منطقه شیل وسیع آرژانتین را پشتیبانی کند. این اقدام می‌تواند زیرساخت‌های دیجیتال و توانمندی‌های فناوری را در این منطقه تقویت کرده و فرصت‌های شغلی و اقتصادی جدیدی ایجاد نماید. برنامه‌های اجرایی و مشارکت‌های دقیق هنوز به‌طور کامل اعلام نشده‌اند، اما انتظار می‌رود این سرمایه‌گذاری نقش مهمی در توسعه فناوری‌های پیشرفته در آمریکای لاتین ایفا کند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797257100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8c02f77d2c",
-    "title_fa": "‏شرکت‌های کریپتو در 2027 ترجیح فروش را به IPO می‌دهند",
-    "title_en": "More crypto firms will opt for a sale over an IPO in 2027, Houlihan Lokey says",
-    "summary": [
-      "‏شرکت‌های کریپتو در سال 2027 بیشتر به جای عرضه عمومی، فروش سهام را انتخاب می‌کنند.",
-      "‏این روند ناشی از بازده ضعیف لیستینگ‌های اخیر و حضور خریداران سرمایه‌دار است.",
-      "‏تحلیل Houlihan Lokey نشان می‌دهد شرکت‌های پرداختی نیز به این گزینه گرایش دارند."
-    ],
-    "body_fa": "‏تحقیقات Houlihan Lokey پیش‌بینی می‌کند که در سال 2027 تعداد بیشتری از شرکت‌های فعال در حوزه رمزارزها به جای انجام عرضه اولیه عمومی (IPO) مسیر فروش مستقیم به خریداران سرمایه‌دار را برمی‌گزینند. این تغییر استراتژی ناشی از عملکرد ضعیف لیستینگ‌های اخیر است که بازدهی پایین‌تری نسبت به انتظار سرمایه‌گذاران داشته‌اند. شرکت‌های پرداختی که در زمینه خدمات مالی مرتبط با رمزارزها فعالیت می‌کنند، به‌ویژه به این گزینه جذب سرمایه تمایل نشان می‌دهند. حضور خریداران با سرمایه‌گذاری قوی می‌تواند فرآیند فروش را سریع‌تر و با هزینه کمتر انجام دهد. در نتیجه، این روند می‌تواند ساختار بازار سرمایه‌گذاری در بخش کریپتو را تغییر داده و فشار بر بازارهای عمومی سهام را کاهش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "سرمایه‌گذاری در کریپتو",
-    "tag": "فروش",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-    "clean_url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-    "image": "https://s.yimg.com/bo/c5351d02-9581-557d-82ca-0095a15ac374_1796856553129.jpg",
-    "timestamp": 1797257006.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2b80661269",
-    "title_fa": "‏کامیون‌های بدون راننده شرکت Kodiak فعالیت تجاری را آغاز کردند",
-    "title_en": "Kodiak launches daily driverless freight runs in Texas",
-    "summary": [
-      "‏استارتاپ Kodiak رانندگان پشتیبان را حذف کرد و انتقال روزانه بار برای Ikea را بدون راننده آغاز نمود.",
-      "‏این اقدام گامی بزرگ در تجاری‌سازی خودروهای سنگین خودران در بزرگراه‌های عمومی به شمار می‌رود.",
-      "‏عملیات فعلاً با ۵ کامیون در مسیر شبانه دالاس به هیوستون انجام می‌شود و هدف نهایی فعالیت شبانه‌روزی تا سال 2027 است."
-    ],
-    "body_fa": "‏استارتاپ حمل‌ونقل خودران Kodiak AI پس از چهار سال آزمایش، رانندگان پشتیبان انسانی را از کامیون‌های باری سنگین خود در بزرگراه‌های عمومی حذف کرد. این شرکت اکنون انتقال روزانه محصولات شرکت Ikea را در مسیر میان دو شهر دالاس و هیوستون در تگزاس کاملاً بدون راننده انجام می‌دهد. این پروژه تجاری پس از پیمودن بیش از 800,000 مایل و جابه‌جایی نزدیک به 1,400 محموله تحت نظارت رانندگان آزمایشی کلید خورده است. در مرحله نخست، پنج دستگاه کامیون خودران این سفر شبانه را انجام می‌دهند، در حالی که ناوگان اصلی شرکت همچنان با رانندگان ناظر به همکاری با سایر شرکا ادامه می‌دهد. به گفته Don Burnette ، مدیرعامل Kodiak ، این آغاز یک عملیات تجاری پیوسته و دائمی است و این مجموعه قصد دارد تا سال 2027 سرویس خود را به صورت شبانه‌روزی توسعه دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "خودروهای خودران",
-    "tag": "کامیون خودران",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-    "clean_url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "timestamp": 1797256800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f457255008",
-    "title_fa": "‏TRON و TENET یکپارچه‌سازی استیبل‌کوین برای پرداخت‌های جهانی راه‌اندازی کردند",
-    "title_en": "TRON and TENET Integration Advances Stablecoin Interoperability and Global Payments Across Blockchain Networks",
-    "summary": [
-      "‏TRON و TENET با یکپارچه‌سازی Legacy Mesh ، USDT بومی TRON را بدون توکن‌های بسته به زنجیره‌های TENET متصل کردند.",
-      "‏این اتصال باعث تسهیل پرداخت‌های بین‌المللی و افزایش حجم تراکنش‌های استیبل‌کوین می‌شود.",
-      "‏در حال حاضر بیش از 10 میلیارد دلار حجم و 5.1 میلیارد دلار به TRON جریان دارد."
-    ],
-    "body_fa": "‏شرکت‌های بلاکچین TRON و TENET با به‌کارگیری فناوری Legacy Mesh ، امکان انتقال مستقیم USDT بومی TRON به زنجیره‌های TENET را بدون نیاز به توکن‌های بسته فراهم کردند. این پیشرفت تکنیکی به کاربران اجازه می‌دهد تا استیبل‌کوین را به‌صورت بومی و بدون هزینه‌های اضافی تبدیل کنند. حجم تراکنش‌های این مسیر در حال حاضر بیش از 10 میلیارد دلار است و حدود 5.1 میلیارد دلار به شبکه TRON وارد شده است. انتظار می‌رود این یکپارچه‌سازی، سرعت و کارایی پرداخت‌های بین‌المللی را بهبود بخشد و نقش استیبل‌کوین‌ها در اقتصاد دیجیتال را تقویت کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "پروتکل‌های بلاکچین",
-    "tag": "TRON",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/sponsored/2026-12-14-tron-and-tenet-integration-advances-stablecoin-interoperability-and-global-payments-across-blockchain-networks-455350",
-    "clean_url": "https://www.theblock.co/sponsored/2026-12-14-tron-and-tenet-integration-advances-stablecoin-interoperability-and-global-payments-across-blockchain-networks-455350",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797251520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "714bd93507",
-    "title_fa": "‏منلو ونچرز برای هوش مصنوعی 2 میلیارد دلار جمع‌آوری می‌کند",
-    "title_en": "Menlo Ventures Sets Out to Raise $2 Billion for Big AI Bets",
-    "summary": [
-      "‏منلو ونچرز قصد دارد برای سرمایه‌گذاری در هوش مصنوعی 2 میلیارد دلار جذب کند.",
-      "‏این سرمایه‌گذاری می‌تواند به رشد استارتاپ‌های AI و تقویت رقابت فناوری کمک کند.",
-      "‏منلو ونچرز پیش از این در چندین دور سرمایه‌گذاری موفق بوده است."
-    ],
-    "body_fa": "‏منلو ونچرز، شرکت سرمایه‌گذاری خطرپذیر مشهور سیلیکون‌ولی، یک صندوق جدید برای سرمایه‌گذاری در هوش مصنوعی راه‌اندازی کرده و هدفش جمع‌آوری 2 میلیارد دلار است. این مبلغ برای حمایت از استارتاپ‌های پیشرو در زمینه‌های یادگیری عمیق، پردازش زبان طبیعی و رباتیک اختصاص می‌یابد. صندوق جدید می‌تواند به تسریع توسعه فناوری‌های AI و افزایش توان رقابتی شرکت‌های نوپا کمک کند. منلو ونچرز پیش از این در چندین دور سرمایه‌گذاری موفق بوده و برخی از شرکت‌های پررونق امروز را پشتیبانی کرده است. اگر هدف مالی به‌سرعت محقق شود، انتظار می‌رود جریان سرمایه‌گذاری در حوزه هوش مصنوعی در سال‌های آینده به‌طور قابل‌توجهی افزایش یابد.",
-    "category": "تکنولوژی",
-    "subcategory": "سرمایه‌گذاری هوش مصنوعی",
-    "tag": "AI_fund",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-sets-out-to-raise-2-billion-for-big-ai-bets",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-sets-out-to-raise-2-billion-for-big-ai-bets",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797248580.0,
     "sent_to_telegram": true
   }
 ]
