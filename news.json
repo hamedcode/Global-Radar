@@ -1,5 +1,27 @@
 [
   {
+    "id": "9cdbd8204b",
+    "title_fa": "‏قوانین جدید چیپ‌به‌چین، سهام Nvidia و Marvell سقوط کردند",
+    "title_en": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China...",
+    "summary": [
+      "‏قوانین جدید صادرات چیپ پیشرفته به چین توسط کنگره آمریکا تصویب شد؛ سهام Nvidia ۴٪ و Marvell ۹٪ افت داشت.",
+      "‏این محدودیت‌ها نگرانی‌های بازارهای فناوری را تشدید کرده و شاخص Nasdaq را ۱٫۵٪ کاهش داد.",
+      "‏سرمایه‌گذاران به دنبال سهام دفاعی مانند Gilead و MP Materials می‌روند."
+    ],
+    "body_fa": "‏کنگره آمریکا قانون Export Controls Modernization Act را تصویب کرد که محدودیت‌های سخت‌تری برای صادرات چیپ‌های پیشرفته هوش مصنوعی به چین اعمال می‌کند. پس از اعلام این تصمیم، سهام Nvidia حدود ۴٫۴٪ و Marvell حدود ۹٫۴٪ سقوط کرد و شاخص Nasdaq تا ساعت ۱۱:۳۱ به وقت شرق آمریکا ۱٫۵۴٪ کاهش یافت. در عین حال، S&P 500 با کاهش ۰٫۷۶٪ و Dow Jones تنها ۰٫۲۴٪ افت داشت؛ طلا ۰٫۷۱٪ کاهش یافت و بازده اوراق ۱۰‑ساله به ۴٫۹۸٪ رسید. این تحولات نشان می‌دهد که محدودیت‌های جدید می‌تواند زنجیره تأمین نیمه‌رساناها، سفارشات تجهیزات و برنامه‌های سرمایه‌گذاری شرکت‌های فناوری را تحت فشار قرار دهد. سرمایه‌گذاران به سمت سهام دفاعی مانند Gilead Sciences و MP Materials که به ترتیب ۳٫۷۷٪ و ۱۱٫۷۲٪ رشد کردند، متمایل می‌شوند. در ادامه، گزارش‌های مالی شرکت‌های نیمه‌رسانا برای ارزیابی تأثیر این قوانین بر پیش‌بینی‌های درآمدی و سرمایه‌گذاری‌های آینده حیاتی خواهد بود.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام فناوری",
+    "tag": "محدودیت‌چیپ",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Motley Fool · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html",
+    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html",
+    "image": "https://media.zenfs.com/en/motleyfool.com/23656426607f9c463cf6fc3749fc06b6.jpg",
+    "timestamp": 1797962573.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "1ddbf01536",
     "title_fa": "‏قیمت نفت برنت به 94 دلار رسید؛ رالی پیش‌کریسمس",
     "title_en": "Brent Surges to $94 in Pre-Christmas Rally | OilPrice.com",
@@ -63,6 +85,72 @@
     "clean_url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
     "image": "https://s.yimg.com/bo/93aac7ca-6284-5d7c-ba3f-806d192aaed6_1797956345072.jpg",
     "timestamp": 1797956064.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8d357d2106",
+    "title_fa": "‏انتخاب دبیرکل جدید ملل به بن‌بست کشیده شد",
+    "title_en": "Troubled UN faces uncertain future after succession crisis",
+    "summary": [
+      "‏سازمان ملل نتوانست توافقی برای انتخاب دبیرکل جدید به دست آورد.",
+      "‏این بن‌بست رهبری باعث تردید درباره آینده و کارایی سازمان می‌شود.",
+      "‏کشورهای عضو دائمی فشار می‌آورند تا روند انتخاب تسریع شود."
+    ],
+    "body_fa": "‏پس از پایان دوره دبیرکل پیشین، کشورهای عضو نتوانستند بر سر نامزدهای پیشنهادی به توافق برسند و فرآیند انتخاب به بن‌بست کشیده شد. برخی از اعضای دائم شورای امنیت به دلایل سیاسی از نامزدهای خاصی استفاده از حق وتو کردند که باعث تعلیق کامل روند شد. این عدم توانایی در انتخاب رهبری جدید اعتبار و کارایی سازمان ملل را زیر سؤال می‌برد. کارشناسان پیش‌بینی می‌کنند که اگر این بحران حل نشود، فشارهای بین‌المللی برای اصلاح ساختارهای تصمیم‌گیری سازمان افزایش خواهد یافت. در همین حال، برخی کشورها خواستار تسریع در فرآیند و برگزاری انتخابات اضطراری هستند تا خلأ رهبری پر شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "انتخاب دبیرکل ملل",
+    "tag": "دبیرکل",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/troubled-un-faces-uncertain-future-after-succession-crisis-2026-12-22/",
+    "clean_url": "https://www.reuters.com/world/china/troubled-un-faces-uncertain-future-after-succession-crisis-2026-12-22",
+    "image": "https://s.yimg.com/bo/0787ddd1-ce0a-5de4-bc5a-6681bf66a92a_1797946242507.jpg",
+    "timestamp": 1797944577.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "271b8b760b",
+    "title_fa": "‏UNIFIL پس از پنج دهه از جنوب لبنان می‌رود",
+    "title_en": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
+    "summary": [
+      "‏نیروهای صلح‌بان یونیسفیل پس از نزدیک به پنج دهه مأموریت، پایان سال 2026 از جنوب لبنان خارج می‌شوند.",
+      "‏این خروج امنیت محلی را به خطر می‌اندازد و می‌تواند تنش‌های اسرائیل‑حزب‌الله را تشدید کند.",
+      "‏ساکنان شبا، که به حضور نیروها برای ایمنی و خدمات بهداشتی وابسته بودند، نگرانی شدید دارند."
+    ],
+    "body_fa": "‏یونیسفیل، نیروی صلح سازمان ملل در جنوب لبنان، پس از نزدیک به پنج دهه حضور، مهلت مأموریت خود را در پایان سال 2026 به پایان می‌رساند. این نیروها با حدود 7,400 سرباز از 45 کشور، مسیرهای امدادی را باز نگه داشته و حضور خود را به عنوان چشم‌دار بر ارتش اسرائیل در تپه‌های اطراف به مردم محلی اطمینان می‌دادند. ساکنان روستای شبا، که به حضور نیروها برای امنیت و خدمات پزشکی وابسته بودند، از خروج آنها و خطر احتمالی برای امنیت منطقه ابراز نگرانی کردند. منتقدان می‌گویند یونیسفیل نتوانست درگیری‌های مکرر بین اسرائیل و حزب‌الله، به‌ویژه جنگ‌های 2024 و 2026 ، را پیشگیری کند، در حالی که سازمان ادعا می‌کند این موارد خارج از حوزه مأموریت آن است. خروج نیروها در زمانی رخ می‌دهد که ارتش اسرائیل هنوز در عمق جنوب لبنان مستقر است و حزب‌الله به خواست‌های اسرائیل، ایالات متحده و لبنان برای تسلیح‌زدایی پاسخ نمی‌دهد. این تحولات می‌تواند به افزایش تنش‌های منطقه‌ای منجر شود و نقش ایران در حمایت از حزب‌الله را تحت فشار قرار دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "امنیت خاورمیانه",
+    "tag": "UNIFIL",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "WSAU Wausau",
+    "url": "https://wsau.com/2026/12/22/israeli-occupied-south-lebanon-on-edge-as-un-force-exits-after-decades/",
+    "clean_url": "https://wsau.com/2026/12/22/israeli-occupied-south-lebanon-on-edge-as-un-force-exits-after-decades",
+    "image": "https://s.yimg.com/bo/d7d49af5-1184-5c96-a8d3-3a57b85d284b_1797943215424.jpg",
+    "timestamp": 1797940977.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "30003ebd7f",
+    "title_fa": "‏دیتاسنترها پس از انتخابات میانی آمریکا به جلب حمایت می‌پردازند",
+    "title_en": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+    "summary": [
+      "‏انتخابات میانی آمریکا منجر به تصویب چندین طرح محلی برای محدود کردن دیتاسنترها شد",
+      "‏این فشار باعث شد شرکت‌های بزرگ مثل Amazon ، Microsoft و Google برنامه‌های جذب عمومی و سرمایه‌گذاری‌های سبز ارائه دهند",
+      "‏هدف آن‌ها جلب حمایت جوامع محلی و جلوگیری از ممنوعیت‌های بیشتر است"
+    ],
+    "body_fa": "‏نتایج انتخابات میانی ایالات متحده نشان داد که رای‌دهندگان به‌طور فزاینده‌ای نسبت به گسترش دیتاسنترها در مناطق مسکونی حساس هستند. در چندین ایالت، از جمله اوهایو و تگزاس، طرح‌های محلی برای محدود کردن مصرف انرژی و ترافیک داده‌ها به تصویب رسید. این تحولات به صنعت زیرساخت‌های دیجیتال هشدار داد که بدون پذیرش عمومی، پروژه‌های بزرگ ممکن است با موانع قانونی مواجه شوند. به همین دلیل، شرکت‌های بزرگ فناوری مانند Amazon Web Services ، Microsoft Azure و Google Cloud برنامه‌های جدیدی برای ارتقای پایداری، ایجاد شغل‌های محلی و مشارکت در پروژه‌های اجتماعی معرفی کردند. آن‌ها امیدوارند با نشان دادن مزایای اقتصادی و زیست‌محیطی، نگرانی ساکنان را کاهش دهند و از اعمال محدودیت‌های سخت‌گیرانه جلوگیری کنند.",
+    "category": "تکنولوژی",
+    "subcategory": "دیتاسنترها و سیاست",
+    "tag": "دیتاسنتر",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/",
+    "clean_url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797937260.0,
     "sent_to_telegram": true
   },
   {
@@ -219,6 +307,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "ced5db66b0",
+    "title_fa": "‏سهم Anthropic پس از عرضه اولیه 79 ٪ رشد کرد",
+    "title_en": "Why Anthropic has crushed the broader AI trade since its November IPO",
+    "summary": [
+      "‏سهم Anthropic پس از عرضه اولیه در 19 نوامبر، 79 ٪ افزایش یافت.",
+      "‏این رشد باعث پیشی گرفتن از شاخص‌های AI و جذب سرمایه‌گذاران به بازار شد.",
+      "‏شرکت با عرضه محدود سهام و ورود به Nasdaq‑100 تقاضا را تقویت کرد."
+    ],
+    "body_fa": "‏پس از عرضه عمومی در 19 نوامبر، سهام Anthropic حدود 79 ٪ از قیمت اولیه 83 دلار افزایش یافت و از زمان آغاز معاملات بیش از 33 ٪ رشد داشته است. در حالی که شاخص‌های مرتبط با هوش مصنوعی مانند Philadelphia Semiconductor Index و Invesco QQQ به ترتیب 24 ٪ و 11 ٪ از اوج اکتبر کاهش یافته‌اند، Anthropic توانسته است بازار را به‌طور چشمگیری پیشی بگیرد. یکی از دلایل اصلی این رشد، عرضه محدود سهام (حدود 10 ٪ از کل سهام) و برنامهٔ قفل‌گذاری طولانی‌مدت است که باعث کمبود عرضه در برابر تقاضای بالا می‌شود. علاوه بر این، ورود سهام به شاخص Nasdaq‑100 باعث خرید خودکار صندوق‌های شاخصی شده و فشار خرید را افزون کرده است. تحلیل‌گران همچنین اشاره می‌کنند که سرمایه‌گذاران با هزینهٔ پایهٔ پایین در سهام‌های AI مانند Nvidia ، برای حفظ سود خود به دنبال گزینه‌های جدیدی مانند Anthropic می‌گردند. حتی نظرات مثبت سرمایه‌گذار مشهور Leopold Aschenbrenner که پیش‌بینی می‌کند شرکت تا پایان سال آینده بیش از یک تریلیون دلار درآمد سالانه داشته باشد، به تقویت اعتماد بازار کمک کرده است.",
+    "category": "تکنولوژی",
+    "subcategory": "سهام هوش مصنوعی",
+    "tag": "Anthropic",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Insider",
+    "url": "https://www.businessinsider.com/anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion-2026-12",
+    "clean_url": "https://www.businessinsider.com/anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion-2026-12",
+    "image": "https://i.insider.com/6b29caec3a1d80f3ecacf762?width=1200&format=jpeg",
+    "timestamp": 1797918420.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c8e2fa59c5",
     "title_fa": "‏رشد تولید گاز از میدان خراساوی در یامال آغاز شد",
     "title_en": "Russia Launches Production at Giant Arctic Gas Field",
@@ -307,6 +417,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "1674524abd",
+    "title_fa": "‏شرکت‌های هوش مصنوعی برای شکل‌دادن به قوانین آمریکا پیش‌نویس می‌کنند",
+    "title_en": "AI firms seek to shape US rules before Democrats take control of Congress",
+    "summary": [
+      "‏مایکروسافت، Anthropic ، OpenAI ، Meta و Google پیشنهادهای مختلفی برای تنظیم هوش مصنوعی در ایالات متحده ارائه دادند.",
+      "‏این پیشنهادها شامل آزمون‌های ایمنی اجباری، ایجاد نهادهای دولتی جدید و محدودیت در انتشار مدل‌هاست.",
+      "‏شرکت‌ها این کار را پیش از به‌دست گرفتن کنگره توسط دموکرات‌ها انجام می‌دهند تا قوانین به نفعشان باشد."
+    ],
+    "body_fa": "‏مایکروسافت، Anthropic ، OpenAI ، Meta و Google در یک ابتکار مشترک، مجموعه‌ای از پیشنهادهای قانونی برای هوش مصنوعی در ایالات متحده ارائه کردند. آنها خواستار اعمال آزمون‌های ایمنی اجباری برای همه مدل‌های هوش مصنوعی پیش از انتشار هستند. همچنین پیشنهاد می‌کنند نهادهای دولتی جدیدی برای نظارت بر توسعه و استفاده از این فناوری ایجاد شود. محدودیت‌هایی برای انتشار مدل‌های پیشرفته که خطر سوءاستفاده دارند نیز در برنامه‌های پیشنهادی گنجانده شده است. این اقدامات پیش از این است که دموکرات‌ها کنترل کنگره را به دست بگیرند، تا بتوانند بر شکل‌گیری قوانین آینده تأثیر بگذارند. اگر این پیشنهادها پذیرفته شوند، می‌توانند چارچوب نظارتی جدیدی برای هوش مصنوعی در آمریکا ایجاد کنند که اثرات گسترده‌ای بر صنعت فناوری داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "قوانین هوش مصنوعی",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+    "clean_url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797908640.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5748606f3a",
+    "title_fa": "‏یک تانکر LNG توسط پرتابه‌ای در نزدیکی تنگه هرمز هدف شد",
+    "title_en": "Gas tanker hit by projectile near Strait of Hormuz, UK agency says",
+    "summary": [
+      "‏یک تانکر مایع‌گاز طبیعی توسط پرتابه‌ای در نزدیکی تنگه هرمز اصابت کرد",
+      "‏این حوادث می‌تواند ترافیک نفت و گاز خلیج فارس را مختل کرده و نوسان قیمت‌های انرژی را تشدید کند",
+      "‏همزمان دو پرتابه به بدنه یک تانکر دیگر در آب‌های عراقی رسید"
+    ],
+    "body_fa": "‏در صبح روز سه‌شنبه، یک تانکر مایع‌گاز طبیعی (LNG) توسط پرتابه‌ای در نزدیکی تنگه هرمز اصابت کرد. بر اساس اعلام سازمان UK Maritime Trade Operations (UKMTO) و شرکت امنیتی کشتی، آتش سوزی روی کشتی مهار شد و هیچ خدمه‌ای مفقود نشد. این حادثه در همان زمان دو پرتابه دیگر به بدنه یک تانکر دیگر در آب‌های عراقی رسید. تنگه هرمز که مسیر اصلی صادرات نفت، گاز و کودهای خلیج فارس است، همواره نقطه‌ی تنش بین واشنگتن و تهران بوده و هرگونه حمله می‌تواند جریان حمل‌ونقل انرژی را مختل کند. ایالات متحده برای حفاظت از صادرات نفتی منطقه حضور دارد، در حالی که ایران به‌نظر می‌رسد با حملات به کشتی‌ها فشار بر بخش انرژی خلیج می‌آورد. این رویدادها ممکن است نوسانات قیمت نفت و گاز را در بازارهای جهانی تشدید کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "حمل‌ونقل نفت و گاز",
+    "tag": "حمله",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/gas-tanker-hit-projectile-near-104844761.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/gas-tanker-hit-projectile-near-104844761.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7769634befdf0c722238fa6f2dc409fa5330b1876b25492dfdd0df83af8001f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fefc645f8feb7fd62e758deb34478d66a.jpg",
+    "timestamp": 1797907680.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "47edc94dc1",
     "title_fa": "‏گوگل برای Gemini تجربه کاربری هوش مصنوعی را بازطراحی می‌کند",
     "title_en": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like",
@@ -326,6 +480,28 @@
     "clean_url": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
     "image": "https://i.insider.com/6b29628f3a1d80f3ecacf570?width=1200&format=jpeg",
     "timestamp": 1797904740.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4061f98a29",
+    "title_fa": "‏چین اگر محدودیت‌های چیپ AI آمریکا ادامه یابد، واکنش می‌دهد",
+    "title_en": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+    "summary": [
+      "‏کنگره آمریکا لایحه‌ای برای محدود کردن صادرات چیپ‌های پیشرفته به چین تصویب کرد.",
+      "‏چین هشدار داد در صورت ادامه این محدودیت‌ها، اقدامات متقابل برای حفاظت از شرکت‌ها و منافعش اتخاذ خواهد کرد.",
+      "‏این تنش می‌تواند زنجیره تأمین فناوری‌های هوش مصنوعی و بازارهای نیمه‌رسانا را تحت فشار قرار دهد."
+    ],
+    "body_fa": "‏کنگره ایالات متحده لایحه‌ای را تصویب کرد که صادرات چیپ‌های پیشرفته و فناوری‌های مرتبط با هوش مصنوعی به چین را محدود می‌کند. این اقدام در پی نگرانی‌های امنیتی و رقابتی آمریکا نسبت به پیشرفت‌های فناوری چین انجام شد. چین به سرعت واکنش نشان داد و اعلام کرد در صورت اجرای کامل این محدودیت‌ها، اقدامات متقابل برای حفاظت از شرکت‌های داخلی و منافع ملی اتخاذ خواهد کرد. مقامات پکن اشاره کردند که این اقدامات می‌تواند شامل محدود کردن دسترسی شرکت‌های آمریکایی به بازار چین یا اعمال تعرفه‌های جدید باشد. تنش‌های اخیر در حوزه فناوری می‌تواند زنجیره تأمین نیمه‌رساناها و توسعه هوش مصنوعی را مختل کرده و بر بازارهای جهانی تأثیر بگذارد. تحلیل‌گران پیش‌بینی می‌کنند این رقابت فناوری می‌تواند به یک دوره جدید از رقابت اقتصادی و ژئوپلیتیک بین دو قدرت بزرگ منجر شود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "کنترل‌های فناوری",
+    "tag": "صادرات_چیپ",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
+    "clean_url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797902220.0,
     "sent_to_telegram": true
   },
   {
@@ -6418,182 +6594,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-14/menlo-ventures-sets-out-to-raise-2-billion-for-big-ai-bets",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797248580.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "dcfed9e89a",
-    "title_fa": "‏شرکت Nintendo بازی‌های بی‌کیفیت و کپی‌برداری‌شده را از فروشگاه دیجیتال خود حذف می‌کند",
-    "title_en": "Nintendo to crack down on misleading and low-quality eShop games from January",
-    "summary": [
-      "‏قوانین جدید Nintendo برای مقابله با بازی‌های بی‌کیفیت، گمراه‌کننده و کپی در Nintendo eShop اعلام شد.",
-      "‏این اقدام مانع دیده‌شدن عناوین اسپم و سوءاستفاده از نام بازی‌های معروف خواهد شد.",
-      "‏فروشگاه بازی‌های متخلف را از بخش جستجو و تخفیف‌ها حذف یا کاملاً مسدود می‌کند."
-    ],
-    "body_fa": "‏شرکت Nintendo با انتشار دستورالعمل‌های جدید در پورتال توسعه‌دهندگان خود، نظارت سخت‌گیرانه‌ای را برای پاک‌سازی Nintendo eShop از بازی‌های بی‌کیفیت و کپی آغاز کرده است. بر اساس این سیاست‌ها، عناوینی که محتوای تکراری و بی‌کیفیت دارند، ویژگی‌های بسیار محدودی ارائه می‌دهند یا گیم‌پلی بازی‌های دیگر را بدون تغییر معنادار شبیه‌سازی می‌کنند، ممنوع خواهند شد. همچنین آثاری که با باگ‌های اساسی عرضه شوند، از نام تجاری فرنچایزهای مشهور سوءاستفاده کنند یا تصاویری گمراه‌کننده در صفحه فروشگاه قرار دهند با جریمه مواجه می‌شوند. این ناشر اعلام کرده است که هدف از این اقدامات، تسهیل دسترسی کاربران به بازی‌های باکیفیت و جلوگیری از سردرگمی بازیکنان است. ناشرانی که اقدام به تولید انبوه و زنجیره‌ای بازی‌های شبیه به هم کنند نیز شناسایی شده و بازی‌های آنها از بخش‌های جستجو، تخفیف‌ها و بازی‌های جدید حذف یا به‌طور کامل از پلتفرم کنار گذاشته خواهند شد.",
-    "category": "گیم",
-    "subcategory": "فروشگاه‌های دیجیتال",
-    "tag": "Nintendo",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-    "clean_url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-    "image": "https://assetsio.gnwcdn.com/Nintendo_Logo_Nq9Ztsr.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1797243180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "62b4e640f8",
-    "title_fa": "‏فرصت ثبت‌نام ناشران استیبل‌کوین نزد رگولاتور بانکی آمریکا آغاز شد",
-    "title_en": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-    "summary": [
-      "‏دفتر کنترل ارز آمریکا (OCC) فرایند نظارت بر استیبل‌کوین‌ها را آغاز کرد.",
-      "‏این نهاد در تلاش است تا مهلت تعیین‌شده در ژانویه را عملیاتی کند.",
-      "‏از ناشران خواسته شده هرچه سریع‌تر برای دریافت معافیت‌ها اقدام کنند."
-    ],
-    "body_fa": "‏دفتر کنترل ارز آمریکا موسوم به OCC روند رسمی نظارت بر استیبل‌کوین‌ها را آغاز کرده و از شرکت‌های صادرکننده خواسته است سریعاً درخواست‌های خود را ثبت کنند. این نهاد نظارت بانکی در تلاش است تا مهلت تعیین‌شده در ماه ژانویه را برای استقرار کامل سازوکار نظارتی رعایت کند. به همین دلیل از شرکت‌های فعال در این حوزه خواسته شده تا بدون اتلاف وقت مدارک لازم برای دریافت معافیت‌ها را ارسال کنند. این اقدام نشان‌دهنده شتاب دولت آمریکا برای قانون‌مند کردن استیبل‌کوین‌ها و تعیین تکلیف حقوقی آن‌ها است. رعایت این الزامات می‌تواند مسیر ادغام این دارایی‌ها را در سیستم مالی سنتی تسریع کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قانون‌گذاری استیبل‌کوین",
-    "tag": "استیبل‌کوین",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-    "clean_url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797242340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "82e4474be3",
-    "title_fa": "‏استودیوی Meta Camouflaj ، بازی VR Lumines Arise را منتشر کرد",
-    "title_en": "How A Shuttered Meta Studio Came Back To Release An \"Impossible\" Game",
-    "summary": [
-      "‏Camouflaj پس از بسته شدن توسط Meta ، بازی Lumines Arise را برای Quest 3 منتشر کرد.",
-      "‏این بازگشت نشان می‌دهد استودیوهای VR می‌توانند پس از اخراج‌های بزرگ زنده بمانند و بازار Quest را تقویت کنند.",
-      "‏بازی قبلاً در 2025 بر روی PS5 و PC منتشر شد و به عنوان یکی از بهترین عناوین سال شناخته شد."
-    ],
-    "body_fa": "‏در ژانویه 2026 متا ۱۰٪ نیروی کار Reality Labs را اخراج کرد و سه استودیوی VR خود را بسته؛ از جمله Camouflaj که به‌نظر می‌رسید به‌طور کامل منحل شده است. مؤسس و سرپرست استودیو، Ryan Payton ، اعلام کرد که تیم اصلی تحت فشار جدی قرار گرفت اما تصمیم گرفتند به‌دنبال ارزش‌های اصلی خود بمانند. در اوایل سال استودیو استقلال خود را بازیابی کرد و به‌سرعت روی پروژه‌های جدید کار کرد. در همین هفته، Camouflaj نسخه کامل‌پورت شده بازی پازلی Lumines Arise را برای Meta Quest 3 و 3S عرضه کرد. این بازی که در سال ۲۰۲۵ بر روی PS5 و PC با حالت‌های VR منتشر شده بود، یکی از بهترین عناوین سال محسوب می‌شد. انتشار سریع این عنوان نشان می‌دهد که حتی پس از اخراج‌های بزرگ، استودیوهای VR می‌توانند به‌سرعت به بازار بازگردند و تنوع محتوا را برای پلتفرم‌های متا افزایش دهند.",
-    "category": "گیم",
-    "subcategory": "بازی‌های واقعیت مجازی",
-    "tag": "Camouflaj",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "UploadVR",
-    "url": "https://www.uploadvr.com/how-a-shuttered-meta-studio-came-back-to-release-an-impossible-game/",
-    "clean_url": "https://www.uploadvr.com/how-a-shuttered-meta-studio-came-back-to-release-an-impossible-game",
-    "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/size/w1200/2026/12/LA-QUEST-Key-Art-3.png",
-    "timestamp": 1797238920.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "369694835e",
-    "title_fa": "‏افزایش قیمت سهام Oracle پس از عملکرد مالی فراتر از انتظارات",
-    "title_en": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "summary": [
-      "‏درآمد فصلی شرکت Oracle با جهشی 38 درصدی به 22.1 میلیارد دلار رسید و فراتر از پیش‌بینی‌های تحلیل‌گران ظاهر شد.",
-      "‏تقاضای سنگین برای زیرساخت‌های پردازش ابری هوش مصنوعی و همکاری با غول‌هایی نظیر OpenAI محرک اصلی این رشد بوده است.",
-      "‏با وجود افزایش بدهی شرکت به 135 میلیارد دلار، پیش‌بینی درآمد فصل بعد نیز فراتر از برآوردهای وال‌استریت اعلام شد."
-    ],
-    "body_fa": "‏شرکت Oracle با انتشار جدیدترین گزارش مالی خود اعلام کرد درآمد سه‌ماهه آن با جهشی 38 درصدی به 22.1 میلیارد دلار رسیده و سود تعدیل‌شده هر سهم نیز به 2.04 دلار افزایش یافته است. این ارقام بالاتر از پیش‌بینی تحلیل‌گران وال‌استریت بود و باعث رشد قیمت سهام این شرکت در معاملات پس از ساعات رسمی شد. سرمایه‌گذاری گسترده در خرید تراشه‌های Nvidia و اجاره دادن سرورهای پردازشی به شرکت‌هایی مثل OpenAI و SpaceX به موتور محرک اصلی رشد درآمد ابری این غول نرم‌افزاری تبدیل شده است. هرچند این هزینه‌ها موجب منفی شدن جریان نقدی آزاد و افزایش بدهی شرکت به مرز 135 میلیارد دلار شده، مدیران ارشد تأکید کردند که تا سال 2030 نیازی به جذب سرمایه جدید نخواهند داشت.",
-    "category": "تکنولوژی",
-    "subcategory": "گزارش مالی ابری",
-    "tag": "اوراکل",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-    "clean_url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108469762-1793120289990-Screenshot_2026-10-27_at_125751_PM.png?v=1797032359&w=1920&h=1080",
-    "timestamp": 1797238800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ba075a9468",
-    "title_fa": "‏حملات سایبری هوش مصنوعی ده‌ها سازمان دولتی آمریکا را هدف قرار داد",
-    "title_en": "A fresh wave of AI-led hacks hit dozens of US government websites",
-    "summary": [
-      "‏هکرها با ابزار هوش‌مصنوعی Artex و آسیب‌پذیری سرورهای Microsoft ، به حداقل 80 سامانه دولتی آمریکا نفوذ کردند.",
-      "‏این رویداد نشان‌دهنده آغاز موج جدیدی از حملات سایبری فوق‌سریع و خودکار علیه زیرساخت‌های حیاتی با تکیه بر هوش‌مصنوعی است.",
-      "‏پایگاه‌های اینترنتی نهادهای حساسی نظیر NASA و وزارت انرژی آمریکا در میان اهداف هک‌شده قرار دارند."
-    ],
-    "body_fa": "‏موج تازه‌ای از حملات سایبری خودکار ده‌ها وب‌سایت دولتی در ایالات متحده را هدف قرار داده است. مهاجمان با بهره‌برداری از یک رخنه امنیتی تازه کشف‌شده در نرم‌افزارهای سرور وب Microsoft به نام NemesIIS ، بدون نیاز به گذرواژه توانستند کنترل سامانه‌ها را به دست بگیرند. بررسی شرکت‌های امنیتی نشان می‌دهد نفوذگران با استفاده از ابزار متن‌باز مبتنی بر هوش‌مصنوعی Artex این حملات را با سرعتی بی‌سابقه به شکل خودکار اجرا کرده‌اند. داده‌های منتشرشده حاکی از آن است که اهدافی همچون NASA ، وزارت انرژی، سازمان پارک‌های ملی و دادگاه‌های فدرال آمریکا هدف این نفوذ گسترده بوده‌اند. با اینکه هنوز هویت مهاجمان قطعی نشده است، اما پژوهشگران امنیتی یادداشت‌هایی به زبان چینی در زیرساخت‌های مورد استفاده هکرها پیدا کرده‌اند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "حملات سایبری",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-    "clean_url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
-    "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
-    "timestamp": 1797237480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "835c4e7286",
-    "title_fa": "‏کشاورزان اوکراین با طوفان کامل برای سال آینده مواجه شدند",
-    "title_en": "Ukraine's farmers face 'perfect storm' for next year",
-    "summary": [
-      "‏کشاورز ۵۹ سالهٔ اوکراین نمی‌داند در بهار چه بذر بکارند",
-      "‏به دلیل جنگ، کمبود کود، تغییرات آب و هوایی و مشکلات حمل‌ونقل، تولید گندم و ذرت در خطر است",
-      "‏این عدم قطعیت می‌تواند عرضه جهانی غلات را کاهش و قیمت‌ها را بالا ببرد"
-    ],
-    "body_fa": "‏هریگوری تکاچنکو، کشاورز ۵۹ ساله‌ای در شمال اوکراین، هنوز نمی‌داند در بهار چه محصولی بکارند؛ ذرت‌هایش هنوز در مزارع ایستاده‌اند. جنگ ادامه‌دار، خسارت‌های زیرساختی و حمل‌ونقل محدود از طریق دریای سیاه، کمبود کودهای شیمیایی به‌دلیل تحریم‌ها و بحران جهانی، و پیش‌بینی‌های نامساعد آب و هوایی، ترکیبی از عوامل خطرناک را ایجاد کرده‌اند. این «طوفان کامل» می‌تواند تولید گندم و ذرت اوکراین را به‌طور قابل‌توجهی کاهش دهد. اوکراین که یکی از بزرگ‌ترین صادرکنندگان غلات جهان است، اگر نتواند محصول کافی تأمین کند، فشار بر قیمت‌های جهانی غذا افزایش می‌یابد. تحلیل‌گران هشدار می‌دهند که این وضعیت می‌تواند به ناآرامی‌های بازارهای کالایی و تهدید امنیت غذایی در کشورهای وابسته به واردات غلات منجر شود.",
-    "category": "انرژی و کالا",
-    "subcategory": "کشاورزی",
-    "tag": "غلات",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14/",
-    "clean_url": "https://www.reuters.com/business/environment/ukraines-farmers-face-perfect-storm-next-year-2026-12-14",
-    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
-    "timestamp": 1797231188.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d68326e866",
-    "title_fa": "‏گروه Etisalat اماراتی ۲۵٪ سهام iQ عراق را خرید",
-    "title_en": "UAE's etisalat to buy 25% of Iraqi telecoms firm iQ to boost regional...",
-    "summary": [
-      "‏شرکت Etisalat اماراتی ۲۵٪ سهام iQ Group عراق را خرید",
-      "‏این خرید حضور Etisalat در خاورمیانه را تقویت می‌کند و رقابت در بخش مخابرات را تغییر می‌دهد",
-      "‏معامله در چارچوب برنامه‌ریزی استراتژیک برای گسترش خدمات دیجیتال در عراق است"
-    ],
-    "body_fa": "‏شرکت Etisalat اماراتی اعلام کرد ۲۵٪ سهام iQ Group ، بزرگ‌ترین اپراتور مخابراتی عراق، را به ارزش پیش‌پیش‌ارزیابی قابل‌توجه خریداری می‌کند. این معامله هدف دارد حضور Etisalat در بازار خاورمیانه را گسترش دهد و با انتقال فناوری و سرمایه‌گذاری در زیرساخت‌ها، کیفیت خدمات دیجیتال در عراق را ارتقا بخشد. خرید در چارچوب برنامه‌ریزی استراتژیک Etisalat برای تقویت موقعیت رقابتی‌اش در منطقه انجام می‌شود. معامله مشروط به دریافت تأییدات نظارتی است و انتظار می‌رود تا پایان سال جاری تکمیل شود. تحلیل‌گران پیش‌بینی می‌کنند این گام می‌تواند فشار رقابتی بر اپراتورهای محلی مانند Zain و Asiacell را افزایش دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه‌گذاری",
-    "tag": "Etisalat",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/uaes-etisalat-buy-25-iraqi-telecoms-firm-iq-boost-regional-connectivity-2026-12-14/",
-    "clean_url": "https://www.reuters.com/world/middle-east/uaes-etisalat-buy-25-iraqi-telecoms-firm-iq-boost-regional-connectivity-2026-12-14",
-    "image": "https://s.yimg.com/bo/c0eac150-7027-5742-b842-fe1da4ab13c6_1797231451249.jpg",
-    "timestamp": 1797230408.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "32187f7c3b",
-    "title_fa": "‏قیمت‌های عمده‌فروشی هند در نوامبر ۱۱٫۹۲٪ افزایش یافت",
-    "title_en": "India's wholesale prices rise 11.92% year-on-year in November",
-    "summary": [
-      "‏قیمت‌های عمده‌فروشی هند در نوامبر ۱۱٫۹۲٪ نسبت به سال گذشته رشد کرد.",
-      "‏رشد ناشی از افزایش هزینه‌های غذا و نفت است که فشار بر تورم و سیاست‌های پولی را تقویت می‌کند.",
-      "‏این افزایش بالاتر از پیش‌بینی‌های اقتصاددانان بوده و ممکن است تصمیمات بانک مرکزی را تحت تأثیر قرار دهد."
-    ],
-    "body_fa": "‏در ماه نوامبر، شاخص قیمت‌های عمده‌فروشی (WPI) هند ۱۱٫۹۲٪ نسبت به همان دوره سال قبل افزایش یافت. این رشد عمدتاً به دلیل افزایش قیمت‌های مواد غذایی و سوخت‌های نفتی بود که هزینه‌های تولید و توزیع را بالا برده‌اند. داده‌های منتشر شده توسط دولت نشان داد که این افزایش از پیش‌بینی‌های اکثر اقتصاددانان پیشی گرفته است. چنین نوسانی در تورم می‌تواند فشار بر بانک مرکزی هند (RBI) برای حفظ یا حتی افزایش نرخ بهره ایجاد کند تا از گسترش فشارهای قیمتی جلوگیری شود. تحلیل‌گران بازار به این نکته اشاره کردند که این شاخص می‌تواند روند کلی تورمی کشور را در ماه‌های آینده شکل دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "قیمت عمده‌فروشی",
-    "tag": "WPI",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/india/indias-wholesale-prices-rise-1192-year-on-year-november-cnbc-tv-18-reports-2026-12-14/",
-    "clean_url": "https://www.reuters.com/world/india/indias-wholesale-prices-rise-1192-year-on-year-november-cnbc-tv-18-reports-2026-12-14",
-    "image": "https://s.yimg.com/bo/e346e72b-00eb-564c-9ced-29511769704a_1797231200345.jpg",
-    "timestamp": 1797230348.0,
     "sent_to_telegram": true
   }
 ]
