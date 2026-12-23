@@ -1,5 +1,71 @@
 [
   {
+    "id": "3680863ca4",
+    "title_fa": "‏شاخص‌های اصلی آمریکا با کاهش نفت به‌سوی صعود حرکت کردند",
+    "title_en": "US stocks move notably higher amid sharp pullback by oil prices",
+    "summary": [
+      "‏سهام آمریکا در روز چهارشنبه به‌طور قابل‌توجهی افزایش یافت؛ Nasdaq 282.98 امتیاز (1.1 ٪) صعود کرد.",
+      "‏این رشد پس از سقوط بیش از 3 ٪ قیمت نفت و داده‌های CPI که کمتر از انتظار نبودند، شکل گرفت.",
+      "‏شاخص‌های Dow و S&P 500 نیز به ترتیب 0.7 ٪ و 0.8 ٪ بالا رفتند."
+    ],
+    "body_fa": "‏در طول روز چهارشنبه، پس از شروعی بی‌جهت، شاخص‌های اصلی بورس آمریکا به‌صورت واضحی به سمت صعود حرکت کردند. Nasdaq با افزایش 282.98 امتیاز (1.1 ٪) به بالاترین سطح ماهانه‌اش رسید، در حالی که S&P 500 60.37 امتیاز (0.8 ٪) و Dow Jones 325.23 امتیاز (0.7 ٪) افزایشی داشتند. این رونق به‌دلیل کاهش بیش از 3 ٪ قیمت نفت خام آمریکا بود که پس از افزایش قبلی بیش از 3 ٪ رخ داد. همچنین، گزارش CPI ماه نوامبر که نرخ کل تورم را به 3.8 ٪ و هسته‌ای را به 3.4 ٪ ارتقا داد، کمتر از پیش‌بینی‌ها نبود و انتظار افزایش نرخ بهره فدرال رزرو را تقویت کرد. اظهارات دونالد ترامپ درباره عدم برنامه فوری برای اقدام نظامی علیه ایران و عدم تعهد به قانون صادرات کنترل‌شده نیز به‌طور غیرمستقیم بر احساسات مثبت بازار تأثیر گذاشت.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام آمریکا",
+    "tag": "نوسان بازار",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "dpa international · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-move-notably-higher-220337783.html",
+    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-move-notably-higher-220337783.html",
+    "image": "https://media.zenfs.com/en/dpa_international_526/35e2b8caf4856d1005494a1fe79d3c5e.jpg",
+    "timestamp": 1798063416.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ca9c547aad",
+    "title_fa": "‏ETF نقره SLV پس از اوج ژانویه ۶۵٪ افت کرد",
+    "title_en": "Bought Silver at January's Peak? The SLV ETF Is Down 65% Since",
+    "summary": [
+      "‏ETF iShares Silver Trust (SLV) پس از رسیدن به ۱۰۵.۶۰ دلار در ۲۸ ژانویه ۲۰۲۶، ۶۵٪ ارزش خود را از دست داد.",
+      "‏این سقوط نشان‌دهنده فشارهای ناشی از افزایش نرخ بهره فدرال رزرو و کاهش جذابیت نقره بدون سود است.",
+      "‏یک روز در پایان ژانویه، SLV ۲۸.۵٪ سقوط کرد که بزرگ‌ترین افت روزانه تاریخ آن است."
+    ],
+    "body_fa": "‏سرمایه‌گذاران که در ۲۸ ژانویه ۲۰۲۶، زمانی که iShares Silver Trust (SLV) به رکورد ۱۰۵.۶۰ دلار بسته شد، خرید کردند، امروز حدود ۶۵٪ سرمایه خود را از دست داده‌اند. در تاریخ ۲۲ دسامبر ۲۰۲۶، قیمت این ETF به ۳۷.۴۲ دلار رسید که نسبت به اوج ژانویه ۲۸.۵٪ کاهش یک‌روزه داشته و بزرگ‌ترین افت روزانه در تاریخ صندوق است. این سقوط همزمان با اعلام نامزدی کیون وارش برای ریاست فدرال رزرو توسط رئیس‌جمهور ترامپ رخ داد و نشانگر فشارهای ناشی از سیاست‌های پولی سختگیرانه است. نقره به‌عنوان فلزی بدون سود، در مواجهه با افزایش نرخ بهره جذابیت کمتری پیدا می‌کند و قیمت آن در سال جاری حدود ۴۱٪ کاهش یافته است. اگر قیمت SLV به سطح اوج ۱۰۵.۶۰ دلار بازگردد، نیاز به رشد حدود ۱۸۲٪ دارد که نشان‌دهنده دشواری بازگشت سرمایه برای خریداران اوج است.",
+    "category": "انرژی و کالا",
+    "subcategory": "نقره و ETF",
+    "tag": "SLV",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "247wallst.com",
+    "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/",
+    "clean_url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since",
+    "image": "https://s.yimg.com/bo/76110738-7b5f-500a-bb1a-45c89ab22274_1795476676628.jpg",
+    "timestamp": 1798063056.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "58c98765b5",
+    "title_fa": "‏سازمان ملل سرپرست جدیدی تا فوریه تعیین کرد",
+    "title_en": "UN appoints senior insider as caretaker chief after deadlock",
+    "summary": [
+      "‏سازمان ملل سرپرست موقت را برای دو ماه آینده منصوب کرد",
+      "‏این تصمیم نشان‌دهندهٔ بن‌بست قدرت‌های بزرگ در انتخاب جانشین گوترس و بحران رهبری سازمان است",
+      "‏کاترین پولارد، مدیر ارشد مدیریت استراتژی، به عنوان سرپرست تا پایان فوریه انتخاب شد"
+    ],
+    "body_fa": "‏مجلس عمومی سازمان ملل با تشخیص شورای امنیت، کاترین پولارد را به عنوان سرپرست موقت تا پایان فوریه 2027 منصوب کرد. این تصمیم پس از ماه‌ها مذاکرات دیپلماتیک و عدم توافق قدرت‌های دائم شورای امنیت بر سر نامزدهای جانشین آنتونیو گوترس اتخاذ شد. پولارد که از گویان می‌آید و پیش از این معاون ارشد مدیریت استراتژی، سیاست و انطباق بود، مسئول حفظ کارکرد مؤثر سازمان و ادامهٔ برنامه‌های آن می‌شود. این بن‌بست نشان‌دهندهٔ بحران عمیق در سازمان ملل است که به‌دلیل کاهش بودجه توسط ایالات متحده و کنار گذاشتن نقش صلح‌جویی در جنگ‌های بزرگ، تحت فشار قرار گرفته است. کارشناسان می‌گویند حضور یک مدیر مالی ماهر می‌تواند سازمان را در دورهٔ جستجوی دائم‌الانتخاب جدید، از بحران نقدینگی عبور دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "رهبری سازمان ملل",
+    "tag": "سرپرست_ملل",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo News",
+    "url": "https://www.yahoo.com/news/articles/un-appoints-senior-insider-temporary-203253473.html",
+    "clean_url": "https://www.yahoo.com/news/articles/un-appoints-senior-insider-temporary-203253473.html",
+    "image": "https://media.zenfs.com/en/reuters.com/fb824c984bc1e6cdad9d0af5b105da40.jpg_up.jpg",
+    "timestamp": 1798060538.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4017b50d7c",
     "title_fa": "‏قاضی فدرال برنامه اخراج هزاران پناهنده سومالیایی را متوقف کرد",
     "title_en": "Federal judge halts Trump administration's plan to deport thousands of Somali...",
@@ -19,6 +85,28 @@
     "clean_url": "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706",
     "image": "https://s.yimg.com/bo/768cba10-3463-593f-aa77-c5f08d7fef16_1797984815016.jpg",
     "timestamp": 1798053805.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "572ce67439",
+    "title_fa": "‏روسی‌ها دفتر International Committee of the Red Cross در کیف را هدف گرفت",
+    "title_en": "Russia strikes Kyiv offices of International Committee of the Red Cross,...",
+    "summary": [
+      "‏یک پهپاد روسی دفتر کیف International Committee of the Red Cross را هدف گرفت",
+      "‏این حمله منجر به کشته و زخمی شدن کارکنان شد و نگرانی‌های بین‌المللی درباره نقض قوانین جنگی را برانگیخت",
+      "‏روسیه ادعا کرد هدف نظامی بوده، اما سازمان‌های حقوق بشری آن را حمله به غیرنظامیان می‌دانند"
+    ],
+    "body_fa": "‏در روز چهارشنبه، یک پهپاد روسی به ساختمان دفتر کیف International Committee of the Red Cross برخورد کرد. حمله منجر به کشته شدن یک کارمند و زخمی شدن چند نفر دیگر شد. سازمان صلیب سرخ بین‌المللی این رویداد را نقض جدی قوانین بین‌المللی بشر اعلام کرد و خواستار تحقیق مستقل شد. وزارت دفاع روسیه گفت هدف هدف نظامی بوده و خسارت‌های غیرنظامی ناخواسته بوده‌اند. کشورهای غربی این حمله را محکوم کرده و خواستار افزایش فشار دیپلماتیک بر مسکو شدند. این حادثه می‌تواند تنش‌های دیپلماتیک را در میان روسیه و جامعه بین‌المللی تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حملات نظامی اوکراین",
+    "tag": "ICRC",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/russia-strikes-kyiv-offices-international-committee-red-cross-ukrainian-minister-2026-12-23/",
+    "clean_url": "https://www.reuters.com/world/russia-strikes-kyiv-offices-international-committee-red-cross-ukrainian-minister-2026-12-23",
+    "image": "https://s.yimg.com/bo/b24c69a9-4d2d-52cc-bca3-1f7836269ffb_1798053775522.jpg",
+    "timestamp": 1798053338.0,
     "sent_to_telegram": true
   },
   {
@@ -44,6 +132,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "b4ce368d69",
+    "title_fa": "‏نرخ تورم مورد علاقه فدرال رزرو ماه گذشته ۳٫۸٪ شد",
+    "title_en": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "summary": [
+      "‏تورم اصلی فدرال رزرو در ماه گذشته ۳٫۸٪ افزایش یافت",
+      "‏این رقم بالاتر از هدف ۲٪ بانک مرکزی است و فشار بر سیاست‌های پولی را تقویت می‌کند",
+      "‏افزایش قیمت‌ها می‌تواند احتمال ادامه افزایش نرخ بهره را بالا ببرد"
+    ],
+    "body_fa": "‏اندازه‌گیری مورد علاقه فدرال رزرو برای تورم، یعنی شاخص قیمت‌های مصرف‌کننده هسته‌ای (PCE)، در ماه گذشته ۳٫۸٪ نسبت به سال قبل رشد کرد. این افزایش قابل توجه بالاتر از هدف ۲٪ بانک مرکزی است و نشان می‌دهد فشارهای قیمتی هنوز به‌طور قابل توجهی باقی مانده‌اند. داده‌های قوی‌تر تورم می‌تواند فدرال رزرو را وادار به حفظ یا حتی افزایش نرخ بهره در جلسات آینده کند. بازارهای مالی به این خبر واکنش نشان دادند و اوراق قرضه دولتی و ارز دلار تحت فشار قرار گرفتند. تحلیل‌گران پیش‌بینی می‌کنند که این روند ممکن است تا پایان سال ادامه یابد و سیاست‌های پولی سختگیرانه‌تری را توجیه کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "تورم آمریکا",
+    "tag": "تورم",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Los Angeles Times",
+    "url": "https://www.msn.com/en-us/money/economy/fed-s-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-bank-s-target/ar-AA2kdNwA",
+    "clean_url": "https://www.msn.com/en-us/money/economy/fed-s-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-bank-s-target/ar-AA2kdNwA",
+    "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356191500196-1024x683.jpg",
+    "timestamp": 1798046785.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "36f810adb6",
+    "title_fa": "‏بانک‌های بریتانیا با رکورد حملات سایبری هوش مصنوعی مواجه شدند",
+    "title_en": "Report: UK Banks Hit With Record Number of Cyberattacks",
+    "summary": [
+      "‏در ۱۱ ماه اول ۲۰۲۶، ۲۴۱ حادثه امنیتی مهم به FCA گزارش شد",
+      "‏این تعداد رکوردی است و خطر حملات هوش مصنوعی‌محور به سیستم‌های بانکی را نشان می‌دهد",
+      "‏پایانه‌های نقدی نیز هشدار دادند که مردم ممکن است نقدی در خانه نگه دارند"
+    ],
+    "body_fa": "‏در ۱۱ ماه اول سال ۲۰۲۶، بانک‌ها، مدیران دارایی و مؤسسات مالی بریتانیا مجموعاً ۲۴۱ حادثه امنیتی مهم را به FCA گزارش کردند که بیش از پنج برابر متوسط ماهانهٔ پنج سال گذشته است. تنها در نوامبر ۸۹ حادثه ثبت شد که بالاترین رقم ماهانهٔ تاریخ است. مقامات مالی، از جمله رئیس FCA نیکیل راثی، اعلام کردند هوش مصنوعی سرعت و مقیاس حملات را به‌طور اساسی افزایش داده و هر مؤسسهٔ مالی باید ۲۴ ساعته آمادهٔ حملات خودکار باشد. نخست‌وزیر اندی برنهم هشدار داد که یک حملهٔ سایبری بزرگ می‌تواند دسترسی به حساب‌های بانکی را قطع کند و مردم را به نگهداری نقدی در منزل ترغیب کرد. شبکهٔ خودپردازهای LINK هیچ نشانهٔ افزایش برداشت‌های اضطراری را گزارش نکرده و وزیر اول لوز هاگ سعی کرد نگرانی‌های عمومی را کاهش دهد. این روند نشان می‌دهد تهدیدات سایبری مبتنی بر هوش مصنوعی می‌توانند به سرعت به یک بحران مالی تبدیل شوند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "حملات‌سایبری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Newsmax · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/report-uk-banks-hit-record-154251857.html",
+    "clean_url": "https://finance.yahoo.com/technology/ai/articles/report-uk-banks-hit-record-154251857.html",
+    "image": "https://media.zenfs.com/en/newsmax_809/c868b8fb0319806cd25a9172893b7bc8.jpg",
+    "timestamp": 1798038937.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "9f38465416",
     "title_fa": "‏سرکوب مهاجرت باعث کاهش اجاره و ورشکستگی مالکان شد",
     "title_en": "‘A Road to Foreclosure’: How the Immigration Crackdown Is Sinking Landlords",
@@ -63,6 +195,116 @@
     "clean_url": "https://www.wsj.com/real-estate/a-road-to-foreclosure-how-the-immigration-crackdown-is-sinking-landlords-17c176a2",
     "image": "https://s.yimg.com/bo/834c7a32-5436-5976-9f6d-1de43a33cd0c_1798039462912.jpg",
     "timestamp": 1798037005.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c66b119558",
+    "title_fa": "‏ایالات متحده ممنوعیت واردات قطعات شبکه برق را پیشنهاد کرد",
+    "title_en": "US Proposes Rule to Bar Some Imports of Power-Grid Components",
+    "summary": [
+      "‏ایالات متحده پیشنهادی برای ممنوعیت واردات برخی قطعات کلیدی شبکه برق ارائه داد",
+      "‏این اقدام می‌تواند زنجیره تأمین انرژی را تحت فشار قرار دهد و روابط تجاری با تولیدکنندگان خارجی، به‌ویژه چین، را تحت تأثیر قرار دهد",
+      "‏پیشنهاد شامل بررسی امنیت ملی و امکان اعمال مجوزهای استثنا برای برخی کشورهاست"
+    ],
+    "body_fa": "‏وزارت تجارت ایالات متحده پیشنهادی برای اعمال محدودیت‌های جدید بر واردات قطعات حساس شبکه برق ارائه کرده است. هدف این قانون حفاظت از زیرساخت‌های انرژی در برابر خطرات امنیتی و جلوگیری از وابستگی به تأمین‌کنندگان خارجی است. بر اساس این طرح، برخی قطعاتی که به‌نظر می‌رسد خطر نفوذ یا خرابکاری داشته باشند، از ورود به بازار آمریکا ممنوع می‌شوند. شرکت‌های خارجی، به‌ویژه تولیدکنندگان چینی، ممکن است برای دریافت استثناهای خاص به بررسی‌های امنیتی دقیق‌تر بپردازند. این اقدام می‌تواند زنجیره تأمین انرژی را مختل کرده و هزینه‌های پروژه‌های زیرساختی را افزایش دهد. تحلیل‌گران پیش‌بینی می‌کنند که این سیاست ممکن است تنش‌های تجاری بین آمریکا و چین را تشدید کند. هنوز زمان اجرای نهایی این قانون مشخص نیست و نیاز به تصویب نهایی در کنگره دارد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست تجاری",
+    "tag": "واردات-شبکه-برق",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-proposes-rule-to-bar-some-imports-of-power-grid-components",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-23/us-proposes-rule-to-bar-some-imports-of-power-grid-components",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798033500.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1d8e1a3666",
+    "title_fa": "‏SpaceX استفاده از Starlink برای پهپادهای اوکراین را محدود کرد",
+    "title_en": "SpaceX Acknowledges Throttling Starlink Over Ukrainian Drone Use",
+    "summary": [
+      "‏SpaceX اعلام کرد که سرعت Starlink در اوکراین به دلیل استفاده برای کنترل پهپادها کاهش یافت.",
+      "‏این تصمیم تحت فشارهای بین‌المللی و نگرانی‌های امنیتی اتخاذ شد و توان نظامی اوکراین را تحت تأثیر قرار می‌دهد.",
+      "‏شرکت گفت محدودیت موقت است و تحت نظارت مقامات ایالات متحده انجام می‌شود."
+    ],
+    "body_fa": "‏شرکت SpaceX به‌تازگی تأیید کرد که برای جلوگیری از استفادهٔ پهپادهای نظامی اوکراین از سرویس اینترنت ماهواره‌ای Starlink ، سرعت اتصال در این کشور را کاهش داده است. این اقدام پس از درخواست‌های مکرر دولت آمریکا و نگرانی‌های بین‌المللی دربارهٔ تأثیرات نظامی فناوری‌های فضایی انجام شد. شرکت بیان کرد که محدودیت موقت بوده و هدف آن جلوگیری از استفادهٔ غیرمجاز برای عملیات نظامی است. این تصمیم می‌تواند توانایی‌های هوایی اوکراین در جنگ جاری را محدود کند و نشان‌دهندهٔ تعادل بین حمایت از ارتباطات آزاد و ملاحظات امنیتی است.",
+    "category": "تکنولوژی",
+    "subcategory": "شبکه ماهواره‌ای",
+    "tag": "Starlink",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798033260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5cfd9b6f09",
+    "title_fa": "‏روسیه و اوکراین تعطیلات را با آتش‌بس نادر آغاز کردند",
+    "title_en": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+    "summary": [
+      "‏روسیه و اوکراین برای دوره تعطیلات آتش‌بس کوتاهی برقرار کردند",
+      "‏کاهش درگیری می‌تواند فشار بین‌المللی برای مذاکرات صلح را تقویت کند",
+      "‏مسیر صلح همچنان نامشخص است"
+    ],
+    "body_fa": "‏پس از دو سال جنگ، روسیه و اوکراین تصمیم گرفتند در ایام تعطیلات یک آتش‌بس موقت برقرار کنند؛ این اقدام در تاریخ جنگ نادر است. این کاهش کوتاه‌مدت درگیری به جمعیت‌های تحت فشار اجازه می‌دهد تا به‌صورت موقت از خطرات جنگ دور شوند و کمک‌های بشردوستانه راحت‌تر وارد شوند. با این حال، هیچ توافق جامع صلحی به‌دست نیامده و مذاکرات رسمی هنوز به‌طور جدی پیش نمی‌روند. جامعه بین‌المللی این گام را به‌عنوان فرصتی برای بازگشت به میز مذاکره می‌سنجد، اما همچنان نگرانی‌ها درباره ادامه درگیری باقی است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "آتش‌بس",
+    "tag": "آتش‌بس",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798030980.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6a401b2d52",
+    "title_fa": "‏بانک CGD به‌دلیل حمله سایبری خدمات دیجیتال را قطع کرد",
+    "title_en": "Portugal’s Largest Bank Hit by Cyberattack Ahead of Holidays",
+    "summary": [
+      "‏بانک دولتی پرتغال CGD در روز 20 دسامبر به‌دلیل حمله سایبری دسترسی به وب‌سایت و اپلیکیشن خود را قطع کرد.",
+      "‏کارت‌های اعتباری و دبیت همچنان کار می‌کردند و هیچ نشانه‌ای از سرقت داده‌های مشتریان گزارش نشده است.",
+      "‏بانک مشتریان را نسبت به تماس‌های مشکوک برای درخواست اطلاعات هویتی هشدار داد."
+    ],
+    "body_fa": "‏بانک دولتی پرتغال، Caixa Geral de Depósitos (CGD)، در 20 دسامبر 2026 پس از شناسایی یک حمله سایبری، دسترسی به وب‌سایت و برنامه موبایلی خود را به‌صورت موقت قطع کرد. کارت‌های دبیت و اعتباری مشتریان همچنان فعال باقی ماند و بانک اعلام کرد هیچ مدرکی از دسترسی به داده‌های شخصی یا حساب‌های مشتریان یافت نشده است. CGD همچنین مشتریان را نسبت به تماس‌های مشکوک که به‌نام بانک ادعا می‌کنند و درخواست اطلاعات حساس می‌کنند، هشدار داد. این حمله در همان دوره‌ای رخ داد که شرکت‌های اروپایی دیگری مانند Eurostar و چندین خرده‌فروشی بریتانیایی نیز با حوادث امنیتی مشابه مواجه شدند، که نشان‌دهنده افزایش تهدیدات سایبری پیش از تعطیلات است.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "حمله‌سایبری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/portugal-largest-bank-hit-cyberattack-192445453.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/portugal-largest-bank-hit-cyberattack-192445453.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/a2199387fcef312b9f0b5401768291c826ad1c626fd3cc47a973a966a51a7775/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2Fa862d405d42a7ded88a180ef7135dddb.jpg",
+    "timestamp": 1798025040.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4b68252b99",
+    "title_fa": "‏کنگره قانون جدید محدودیت صادرات فناوری را تصویب کرد",
+    "title_en": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks...",
+    "summary": [
+      "‏کنگره قانون MATCH Act را برای تقویت کنترل‌های صادرات فناوری تصویب کرد و سهام شرکت‌های چیپ‌ساز را به‌طور ناگهانی کاهش داد.",
+      "‏این اقدام هدفش جلوگیری از دسترسی چین به چیپ‌های پیشرفته مانند NVIDIA Blackwell است و فشار بر بازارهای جهانی را افزایش می‌دهد.",
+      "‏ASML و سایر شرکت‌های اروپایی نیز به‌دلیل نگرانی از محدودیت‌های جدید، سهام خود را از دست دادند."
+    ],
+    "body_fa": "‏کنگره ایالات متحده قانون جدیدی به نام MATCH Act (Multilateral Alignment of Technology Controls on Hardware) را با رأی یک‌صدا (331-0) تصویب کرد. هدف این قانون تقویت کنترل‌های صادرات فناوری، به‌ویژه چیپ‌های هوش مصنوعی پیشرفته مانند NVIDIA H200 و Blackwell ، و جلوگیری از دسترسی چین به این محصولات است. پس از اعلام تصویب، سهام شرکت‌های بزرگ نیمه‌رسانا مانند NVIDIA (۵٫۰۹٪)، AMD (۷٫۵٪)، Intel (۶٫۲۲٪)، Qualcomm (۳٫۷٪) و Micron (۴٪) به‌سرعت افت کردند. شرکت هلندی ASML نیز به دلیل نگرانی از محدودیت‌های جدید، ۵٪ و سایر تولیدکنندگان هلندی مانند ASM International (۴٫۶٪) و BE Semiconductor (۴٫۹۵٪) را از دست دادند. نمایندگان آمریکایی، از جمله رییس کمیته امور خارجی مجلس Brian Mast ، گفتند این گام پیام واضحی به چین است که آمریکا قصد دارد در مسابقه فناوری برتر پیروز شود. در مقابل، برخی سیاستمداران اروپایی مانند برند لانگه از پارلمان اروپا، این قانون را «خط قرمز» و مداخله‌گری بیرونی توصیف کردند و نگرانی از اثرات منفی بر زنجیره تأمین جهانی و توانایی ASML در خدمت‌رسانی به چین را ابراز کردند. این قانون همچنین به هم‌پیمانان آمریکا می‌طلبد تا ظرف ۱۵۰ روز کنترل‌های مشابهی را اعمال کنند، که می‌تواند روابط تجاری بین‌المللی را تحت فشار قرار دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "قوانین صادرات فناوری",
+    "tag": "صادرات فناوری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "International Business Times · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/congress-passed-bill-meant-tighten-110501795.html",
+    "clean_url": "https://finance.yahoo.com/technology/ai/articles/congress-passed-bill-meant-tighten-110501795.html",
+    "image": "https://media.zenfs.com/en/international_business_times_990/2771f60d07c217e6f1fb41162f489f83.jpg",
+    "timestamp": 1798024536.0,
     "sent_to_telegram": true
   },
   {
@@ -132,6 +374,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "4414055bfd",
+    "title_fa": "‏پلتفرم ایمیل فیدلیتی در بریتانیا مورد هک قرار گرفت",
+    "title_en": "Fidelity Says Customers’ Money Is Safe After Cyberattack. But Hackers Stole Enough Personal Data To Fuel Impersonation Scams.",
+    "summary": [
+      "‏هکرها به پلتفرم ایمیل مشتریان فیدلیتی در بریتانیا دست یافتند و نام، ایمیل، تاریخ تولد و کدپستی را سرقت کردند.",
+      "‏این اطلاعات می‌تواند برای تقلب‌های هویت‌پذیری استفاده شود و نشان می‌دهد ضعف امنیتی می‌تواند در ابزارهای جانبی باشد.",
+      "‏فیدلیتی دسترسی غیرمجاز را حذف کرد، اما تعداد دقیق متاثرین را اعلام نکرد و به مشتریان هشدار داد."
+    ],
+    "body_fa": "‏فیدلیتی بین‌الملل تأیید کرد که هکرها به پلتفرم ایمیل مشتریان خود در بریتانیا نفوذ کرده و اطلاعات شخصی شامل نام، آدرس ایمیل، تاریخ تولد و کدپستی را به‌دست آورده‌اند. شرکت گفت دسترسی غیرمجاز حذف شده و در حال تماس مستقیم با مشتریان متاثر است. اگرچه تعداد دقیق افراد تحت تأثیر اعلام نشده، فیدلیتی تأکید کرد که پول و سرمایه‌گذاری‌های مشتریان امن باقی می‌ماند. کارشناسان حقوقی به این نکته اشاره کردند که این نوع نفوذ نشان‌دهنده ضعف امنیتی در ابزارهای جانبی است که خارج از سامانه‌های اصلی سرمایه‌گذاری قرار دارند. بر اساس مقررات GDPR بریتانیا، این نوع داده‌ها می‌توانند به‌عنوان «ریسک بالا» طبقه‌بندی شوند و شرکت ملزم به اطلاع‌رسانی به افراد و نهادهای نظارتی است. فیدلیتی مشتریان را به مراقبت از پیام‌های مشکوک و گزارش هرگونه تماس غیرعادی دعوت کرده است.",
+    "category": "تکنولوژی",
+    "subcategory": "حملات سایبری",
+    "tag": "دیتا‌پرت",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "International Business Times",
+    "url": "https://www.ibtimes.com/fidelity-international-uk-customer-data-breach-3811259",
+    "clean_url": "https://www.ibtimes.com/fidelity-international-uk-customer-data-breach-3811259",
+    "image": "https://d.ibtimes.com/en/full/4655140/fidelity-investments.jpg",
+    "timestamp": 1798022520.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b8a95b6570",
     "title_fa": "‏هوش‌مصنوعی باعث افزایش قیمت کامپیوترها در 2027 می‌شود",
     "title_en": "Get ready for AI-fueled inflation to make computers and electronics even more expensive in 2027",
@@ -151,6 +415,50 @@
     "clean_url": "https://www.businessinsider.com/goldman-sachs-ai-inflation-computers-smartphones-prices-2026-12",
     "image": "https://i.insider.com/6b2bee77616bd8d572a45d01?width=1200&format=jpeg",
     "timestamp": 1798021980.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "32732ef3db",
+    "title_fa": "‏بازده اوراق خزانه آمریکا پس از تورم PCE افزایش یافت",
+    "title_en": "Treasury yields are little changed ahead of PCE inflation data",
+    "summary": [
+      "‏بازده اوراق 10‑ساله خزانه آمریکا به 5.02 ٪ رسید، پس از گزارش تورم PCE که 3.8 ٪ سالانه شد.",
+      "‏این افزایش نشان می‌دهد بازارها انتظار دارند فدرال رزرو نرخ بهره را در جلسه ژانویه بالاتر بگیرد.",
+      "‏بازده 2‑ساله به 4.863 ٪ و اطمینان مصرف‌کنندگان به 92.2 سقوط کرد."
+    ],
+    "body_fa": "‏روز چهارشنبه، پس از انتشار شاخص قیمت مصرف شخصی (PCE) که سالانه 3.8 ٪ و بالاتر از پیش‌بینی 3.7 ٪ شد، بازده اوراق 10‑ساله خزانه آمریکا به 5.02 ٪ رسید؛ افزایش کمتر از یک پایه‌نقطه بود. بازده اوراق 2‑ساله که نشانگر انتظارات نرخ بهره کوتاه‌مدت فدرال رزرو است، دو پایه‌نقطه به 4.863 ٪ ارتقا یافت و بازده 30‑ساله به 5.415 ٪ نزدیک شد. این داده‌ها نشان می‌دهد فشارهای تورمی هنوز بالاتر از هدف بانک مرکزی است و بازارها احتمال می‌دهند فدرال رزرو در جلسه ژانویه 2024 نرخ بهره را یک ربع درصدی افزایش دهد. همزمان، اطمینان مصرف‌کنندگان به 92.2 کاهش یافت که نشانگر نگرانی‌های اقتصادی بیشتر است. تحلیل‌گران هشدار دادند تا زمانی که تورم به هدف نزدیک نشود، احتمال ادامهٔ افزایش نرخ بهره وجود دارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "اوراق قرضه",
+    "tag": "بازده‌خزانه",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "clean_url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "image": "https://s.yimg.com/bo/b52051ab-1438-5cb6-9fd2-2d01766e2e2a_1798021250886.jpg",
+    "timestamp": 1798020938.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "39092c2267",
+    "title_fa": "‏نقدینگی بانک‌های کانادا پس از هشدار دولت درباره هوش مصنوعی",
+    "title_en": "Banks in Canada Run Out of Cash After Government Warns AI Could Hobble Financial System",
+    "summary": [
+      "‏بانک‌های کانادا به دلیل هشدار دولت درباره حملات هوش مصنوعی، برخی شعبه‌ها موجودی نقدی خود را تمام کردند.",
+      "‏این کمبود نقدینگی نشان‌دهنده خطرات احتمالی سایبر‑حملات بر سیستم مالی و نیاز به نگهداری پول نقد اضطراری است.",
+      "‏مشتریان به‌ویژه به‌دنبال اسکناس‌های کوچک $5 و $10 بودند."
+    ],
+    "body_fa": "‏دولت کانادا هفته گذشته مردم را به نگهداری مقداری پول نقد اضطراری در اسناد کوچک توصیه کرد تا در صورت وقوع حملات سایبری مبتنی بر هوش مصنوعی که می‌تواند سیستم پرداخت را از کار بیندازد، آماده باشند. پس از این توصیه، گزارش‌ها نشان داد که در بریتیش کلمبیا و اتاوا برخی شعبه‌های بانکی به‌طور موقت موجودی نقدی خود را تمام کردند و مشتریان نتوانستند اسکناس‌های دلخواه خود را برداشت کنند. تقاضا برای اسکناس‌های $5 و $10 به‌ویژه افزایش یافت، زیرا این اسناد برای خریدهای روزانه در صورت قطع کارت‌های بانکی مناسب‌ترند. انجمن بانکداران کانادا اعلام کرد که فرآیندهای مدیریت تقاضای نقدینگی در دست اجراست، در حالی که سازمان بیمه سپرده CDIC پس از توییتی مبهم درباره عدم پوشش خسارات سایبری، توضیح داد که سپرده‌های بیمه‌شده همچنان تحت پوشش هستند. نخست‌وزیر مارک کارنی نیز در اجلاس G20 با مدیران عامل Anthropic و OpenAI درباره ریسک‌های هوش مصنوعی گفتگو کرد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نقدینگی بانکی",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Gizmodo",
+    "url": "https://gizmodo.com/banks-in-canada-run-out-of-cash-after-government-warns-ai-could-hobble-financial-system-2000856257",
+    "clean_url": "https://gizmodo.com/banks-in-canada-run-out-of-cash-after-government-warns-ai-could-hobble-financial-system-2000856257",
+    "image": "https://gizmodo.com/app/uploads/2026/12/canada-cash-atm-1200x675.jpg",
+    "timestamp": 1798020900.0,
     "sent_to_telegram": true
   },
   {
@@ -239,6 +547,28 @@
     "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_5wuqsgpokc.jpg",
     "timestamp": 1798010940.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "bddfb2fb09",
+    "title_fa": "‏ابزار هوش مصنوعی Artex موجب افزایش حملات سایبری جهانی شد",
+    "title_en": "What to Know About a Surge in Global Cyberattacks Fueled by A.I. Tools",
+    "summary": [
+      "‏حملات سایبری گسترده به دولت‌ها و شرکت‌ها توسط ابزار هوش مصنوعی Artex انجام شد",
+      "‏این رویداد نشان می‌دهد ابزارهای دفاعی می‌توانند به سلاح‌های مخرب تبدیل شوند و امنیت دیجیتال را تهدید کنند",
+      "‏NYT گزارش داد که این حملات در بیش از ۲۰ کشور شناسایی شده‌اند"
+    ],
+    "body_fa": "‏یک ابزار هوش مصنوعی به نام Artex که در ابتدا برای کمک به تیم‌های دفاع سایبری طراحی شده بود، به تازگی به عنوان عامل اصلی یک موج حملات سایبری به سازمان‌های دولتی و شرکت‌های تجاری در سرتاسر جهان شناخته شد. این حملات به‌سرعت در بیش از بیست کشور گسترش یافت و نشان داد که فناوری‌های پیشرفته می‌توانند به سلاح‌های مخرب تبدیل شوند. متخصصان امنیتی هشدار دادند که استفاده از ابزارهای مشابه بدون نظارت می‌تواند خطرات جدی برای زیرساخت‌های حیاتی ایجاد کند. این رویداد ممکن است فشار بین‌المللی برای تنظیم مقررات سخت‌گیرانه‌تر در زمینه هوش مصنوعی و امنیت سایبری را افزایش دهد. در نتیجه، شرکت‌ها و دولت‌ها مجبور به بازنگری در استراتژی‌های دفاعی خود و سرمایه‌گذاری بیشتر در فناوری‌های شناسایی تهدیدهای پیشرفته می‌شوند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "Artex",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+    "clean_url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798010760.0,
     "sent_to_telegram": true
   },
   {
@@ -371,6 +701,28 @@
     "clean_url": "https://www.cnbc.com/video/2026/12/23/stock-futures-fall-as-release-of-feds-preferred-inflation-gauge-looms.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108576710-3ED1-REQ-122326-Morning_Report.jpg?v=1798025827&w=1920&h=1080",
     "timestamp": 1797997200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b9181413fe",
+    "title_fa": "‏قیمت طلا پیش از انتشار شاخص PCE آمریکا پیش‌بینی می‌شود",
+    "title_en": "Gold Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation...",
+    "summary": [
+      "‏طلا پس از بازگشت دیروز از سطح 3,568 دلار، به سمت صعود حرکت می‌کند.",
+      "‏این حرکت قبل از انتشار داده‌های مهم تورم PCE آمریکا است که می‌تواند نوسان بازار را تقویت کند.",
+      "‏تحلیل‌گران انتظار دارند قیمت تا حدود 3,600 دلار یا بالاتر برسد."
+    ],
+    "body_fa": "‏قیمت طلا پس از سقوط به کمترین سطح ماهانه در 3,568 دلار، در روز سه‌شنبه بازگشت شدیدی نشان داد. خریداران دوباره وارد بازار شدند و فشار خرید را تقویت کردند. این واکنش پیش از انتشار شاخص هزینه‌های شخصی مصرف‌کننده (PCE) آمریکا رخ می‌دهد که به عنوان معیار کلیدی تورم شناخته می‌شود. تحلیل‌گران پیش‌بینی می‌کنند داده‌های PCE می‌تواند نوسانات طلا را تشدید کند و قیمت را به سطوح 3,600 تا 3,650 دلار برساند. در صورت مثبت بودن داده‌ها، طلا می‌تواند به عنوان پناهگاه امن برای سرمایه‌گذاران جذاب‌تر شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "طلا",
+    "tag": "Gold",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-bulls-come-for-air-ahead-of-critical-us-pce-inflation-data-202612230323",
+    "clean_url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-bulls-come-for-air-ahead-of-critical-us-pce-inflation-data-202612230323",
+    "image": "https://s.yimg.com/bo/e6ef5978-0ff5-58f4-8bb8-b19d20d75a7b_1795944956015.jpg",
+    "timestamp": 1797995736.0,
     "sent_to_telegram": true
   },
   {
@@ -6242,358 +6594,6 @@
     "clean_url": "https://finance.yahoo.com/markets/crypto/articles/cryptos-weakest-2026-people-stop-125155946.html",
     "image": "https://media.zenfs.com/en/beincrypto_us_662/2142c1d9074931536f436981e552815e.jpg",
     "timestamp": 1797339135.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c25a353ccb",
-    "title_fa": "‏بابیس: مشخص نیست چه‌کسی پشت حمله سایبری بزرگ در چک",
-    "title_en": "Czech PM Babis says not clear who was behind large-scale cyberattack",
-    "summary": [
-      "‏نخست‌وزیر چک، آندریج بابیس، گفت هویت عامل حمله سایبری بزرگ نامشخص است",
-      "‏این حمله می‌تواند امنیت دیجیتال و زیرساخت‌های کشور را به خطر اندازد",
-      "‏جزئیات دقیق درباره مقیاس یا هدف حمله هنوز منتشر نشده است"
-    ],
-    "body_fa": "‏آندریج بابیس، نخست‌وزیر چک، روز سه‌شنبه اعلام کرد که هویت عامل حمله سایبری بزرگ که اخیراً به زیرساخت‌های دیجیتال کشور آسیب رسانده، هنوز مشخص نیست. این حمله به سامانه‌های دولتی و برخی شرکت‌های خصوصی وارد شده و نگرانی‌ها را درباره امنیت سایبری ملی افزایش داده است. وزارت امنیت داخلی و مرکز ملی امنیت سایبری چک به بررسی علل و مقیاس حمله پرداخته و همکاری‌های بین‌المللی را برای شناسایی منبع مورد نظر می‌گیرند. بابیس تأکید کرد که دولت تمام توان خود را برای مقابله با این تهدید به کار خواهد گرفت. تا کنون جزئیات دقیق درباره هدف یا خسارات وارده منتشر نشده است.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "حمله‌سایبری",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/czech-pm-babis-says-not-clear-who-was-behind-large-scale-cyberattack-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/czech-pm-babis-says-not-clear-who-was-behind-large-scale-cyberattack-2026-12-15",
-    "image": "https://s.yimg.com/bo/a8e3a2f7-74a9-5588-9c79-22e9a1459934_1796143831705.jpg",
-    "timestamp": 1797338235.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cdbf385523",
-    "title_fa": "‏شرکت BP خرید مجدد سهام را از 2027 آغاز می‌کند",
-    "title_en": "BP flags return to share buybacks, possibly from end-2027",
-    "summary": [
-      "‏شرکت BP قصد دارد از پایان سال 2027 خرید مجدد سهام با حداقل 2 میلیارد دلار در سال را از سر بگیرد.",
-      "‏این تصمیم نشان‌دهنده اطمینان شرکت به بهبود مالی است و می‌تواند فشار خرید سهام را بر بازار انرژی افزایش دهد.",
-      "‏بازگشت خرید سهام تا زمانی که نسبت بدهی تنظیم‌شده به سرمایه زیر حد هدف برسد."
-    ],
-    "body_fa": "‏شرکت نفت‌پالای بریتانیایی BP اعلام کرد که قصد دارد از پایان سال 2027 برنامه خرید مجدد سهام را از سر بگیرد. شرکت حداقل 2 میلیارد دلار در هر سال برای این منظور تخصیص می‌دهد، به شرطی که نسبت بدهی تنظیم‌شده به سرمایه (gearing) به سطح هدف برسد. این اقدام پس از دوره‌ای از محدودیت‌های خرید سهام به دلیل فشارهای مالی و نوسانات قیمت نفت صورت می‌گیرد. بازگشت به برنامه خرید سهام می‌تواند سودآوری برای سهامداران را افزایش داده و فشار مثبت بر قیمت سهام BP ایجاد کند. همچنین این تصمیم نشانگر بهبود وضعیت مالی شرکت و اعتماد به توانایی مدیریت هزینه‌های سرمایه‌ای در آینده است.",
-    "category": "انرژی و کالا",
-    "subcategory": "سرمایه‌گذاری",
-    "tag": "خرید مجدد سهام",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/bp-flags-return-share-buybacks-possibly-end-2027-2026-12-15/",
-    "clean_url": "https://www.reuters.com/business/energy/bp-flags-return-share-buybacks-possibly-end-2027-2026-12-15",
-    "image": "https://s.yimg.com/bo/609e57fe-53fc-5bdb-a6ca-676f7595d118_1797338918372.jpg",
-    "timestamp": 1797338055.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5db777ce98",
-    "title_fa": "‏قضایای CSAM علیه SpaceX در آرکانزاس متمرکز شد",
-    "title_en": "20 CSAM lawsuits against SpaceX are being consolidated under one court.",
-    "summary": [
-      "‏۲۰ دعوی قضایی درباره تولید محتوای جنسی کودک توسط ربات Grok شرکت SpaceX در یک دادگاه متمرکز شد",
-      "‏این تجمیع پرونده‌ها می‌تواند فشار قانونی و نظارتی بر فناوری‌های هوش مصنوعی SpaceX را افزایش دهد",
-      "‏دادگاه فدرال در آرکانزاس توسط قاضی Timothy Brooks رسیدگی خواهد کرد"
-    ],
-    "body_fa": "‏یک پنل قضایی تصمیم گرفت که دعواهای فدرالی مشابه که در ایالت‌های مختلف علیه SpaceX مطرح شده‌اند، تحت یک دادگاه واحد بررسی شوند. این پرونده‌ها ادعا می‌کنند ربات چت‌بات Grok هوش مصنوعی شرکت، محتوای جنسی کودک (CSAM) تولید کرده یا افراد را بدون رضایتشان برهنه و جنسی‌سازی می‌کند. از میان این دعاوی، ایالت‌های ویرجینیا و اورگن نیز شکایت‌های خود را علیه SpaceX ثبت کرده‌اند. حال تمام این دعواها به قاضی فدرال Timothy Brooks در آرکانزاس ارجاع داده شده‌اند. تجمیع این پرونده‌ها می‌تواند فشار قانونی و نظارتی بر SpaceX و توسعه هوش مصنوعی را به‌طور قابل‌توجهی افزایش دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "SpaceX",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056235/20-csam-lawsuits-against-spacex-are-being-consolidated-under-one-court",
-    "clean_url": "https://www.theverge.com/ai-artificial-intelligence/1056235/20-csam-lawsuits-against-spacex-are-being-consolidated-under-one-court",
-    "image": "https://s.yimg.com/bo/86d1a589-5f0f-5265-83fb-6d39ac7340ec_1796643830668.png.cf.jpg",
-    "timestamp": 1797337756.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e66124aba6",
-    "title_fa": "‏قرارداد Iceye‑Avio با Leonardo ، خودکفایی فضایی اروپا را تقویت می‌کند",
-    "title_en": "Iceye-Avio deal with stronger Leonardo role will boost Europe's space autonomy,...",
-    "summary": [
-      "‏شرکت‌های فنلاندی Iceye و ایتالیایی Avio قرارداد جدیدی امضا کردند که شامل افزایش سهم Leonardo می‌شود",
-      "‏این همکاری به تقویت خودکفایی فضایی اروپا و کاهش وابستگی به ارائه‌دهندگان خارجی کمک می‌کند",
-      "‏معامله شامل توسعه فناوری‌های پرتاب ماهواره‌های رادار تصویری و ساخت موشک‌های جدید است"
-    ],
-    "body_fa": "‏Iceye ، اپراتور ماهواره‌های رادار تصویری فنلاند، با Avio ، سازنده موشک‌های ایتالیایی، به توافقی رسیده‌اند که در آن Leonardo سهم خود را در Avio افزایش می‌دهد. هدف این شراکت، ایجاد یک زنجیره ارزش کامل برای پرتاب ماهواره‌های کوچک اروپایی است تا نیاز به خدمات خارجی مانند SpaceX کاهش یابد. این قرارداد بخشی از برنامهٔ اتحادیهٔ اروپا برای تقویت استقلال فضایی و حمایت از فناوری‌های بومی است. انتظار می‌رود این همکاری به توسعهٔ موشک‌های جدید و بهبود دسترسی به فضا برای مشتریان اروپایی منجر شود.",
-    "category": "تکنولوژی",
-    "subcategory": "فضای‌پیمایی",
-    "tag": "Iceye",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/aerospace-defense/iceye-avio-deal-with-stronger-leonardo-role-will-boost-europes-space-autonomy-2026-12-15/",
-    "clean_url": "https://www.reuters.com/business/aerospace-defense/iceye-avio-deal-with-stronger-leonardo-role-will-boost-europes-space-autonomy-2026-12-15",
-    "image": "https://s.yimg.com/bo/de4e928c-44ed-568b-bf39-b6762f8eed0b_1796971487412.jpg",
-    "timestamp": 1797337755.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7789504c5b",
-    "title_fa": "‏Coinbase معاملات دائمی سهام را برای مشتریان آمریکایی راه‌اندازی کرد",
-    "title_en": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-    "summary": [
-      "‏Coinbase 55 قرارداد دائمی سهام از جمله Apple ، Nvidia و SPY را برای مشتریان آمریکایی افزود.",
-      "‏این محصول ۲۴ ساعت در هفته معامله می‌شود و می‌تواند منبع درآمد جدیدی برای صرافی باشد.",
-      "‏دیگر پلتفرم‌های آمریکایی مانند Kraken و Kalshi نیز به‌تازگی این نوع قراردادها را ارائه دادند."
-    ],
-    "body_fa": "‏Coinbase روز سه‌شنبه 55 قرارداد دائمی (perpetual futures) بر روی سهام‌های مختلف از جمله JPMorgan ، Apple ، Nvidia و ETF های SPY و QQQ را برای مشتریان آمریکایی اضافه کرد. این قراردادها بدون تاریخ انقضا هستند و به معامله‌گران امکان می‌دهند با اهرم، موقعیت‌های طولانی یا کوتاه را به‌صورت ۲۴ ساعته در طول هفته نگه دارند. هدف Coinbase از این گام، کاهش وابستگی به حجم معاملات رمزارزها و ایجاد منبع درآمد جدید از طریق محصولات مشتقه سنتی است. این اقدام در چارچوب برنامه «Everything Exchange» صرافی است که قصد دارد همه‌نوعی دارایی‌ها و ابزارهای مالی را در یک پلتفرم یکپارچه کند. قبلاً Kraken و Kalshi نیز به‌تازگی این نوع قراردادها را برای معامله‌گران آمریکایی فعال کردند و کمیسیون آتی (CFTC) در نوامبر اجازهٔ معاملهٔ این ابزارها را به‌صورت ثبت‌شده داد. اگرچه این محصول می‌تواند جذابیت بیشتری برای سرمایه‌گذاران ایجاد کند، اما نظراتی مبنی بر اینکه این ابزارها باید به‌عنوان سوآپ‌های مبتنی بر اوراق بهادار تحت نظارت SEC طبقه‌بندی شوند، همچنان ادامه دارد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "محصولات مشتقه",
-    "tag": "perpetual futures",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-    "clean_url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108146289-1747336602924-gettyimages-1312540542-_dsc9048.jpeg?v=1759487794&w=1920&h=1080",
-    "timestamp": 1797337260.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9bebdcc99d",
-    "title_fa": "‏کینگ حذف Avenged Sevenfold از رادیو GTA 6 را اعلام کرد",
-    "title_en": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-    "summary": [
-      "‏کِری کینگ گفت چند باند از رادیوی متال GTA 6 حذف شدند و نام Avenged Sevenfold هم در میان آن‌هاست.",
-      "‏این موضوع نشان می‌دهد انتخاب‌های موسیقی در بازی می‌تواند با انتظارات هنرمندان و بازیکنان در تضاد باشد.",
-      "‏آهنگ‌های دیگر مانند Doja Cat نیز از عدم حضور در رادیو شکایت کردند."
-    ],
-    "body_fa": "‏سازندهٔ رادیوی متال در GTA 6 ، کِری کینگ از Slayer ، در مصاحبه‌ای گفت که فهرست آهنگ‌ها را به دقت انتخاب کرده و باندهایی را که دوست ندارد حذف کرده است. او اشاره کرد که نام Avenged Sevenfold جزو گروه‌هایی بود که به دلیل عدم علاقه‌اش از فهرست کنار گذاشته شد. پس از انتشار این اظهارات، خواندهٔ اصلی Avenged Sevenfold ، M. Shadows ، در توییتی تأیید کرد که گروه برای حضور در رادیو پرداخت کرده اما هنوز آهنگشان در بازی ظاهر نشده است. او افزود که امیدوارند این موضوع در آینده حل شود. سایر هنرمندانی مانند Doja Cat نیز از عدم حضور آهنگ‌هایشان در رادیو GTA 6 شکایت کردند. این ماجرا نشان می‌دهد که تصمیمات موسیقی در بازی‌های بزرگ می‌تواند با انتظارات هنرمندان در تعارض باشد.",
-    "category": "گیم",
-    "subcategory": "موسیقی بازی",
-    "tag": "GTA6",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-    "clean_url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-    "image": "https://assets-prd.ignimgs.com/2026/12/15/avenged-sevenfold-responds-gta-6-metal-station-1797363551696.jpg?width=1280&format=jpg&auto=webp&quality=80",
-    "timestamp": 1797334920.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ba49d54a00",
-    "title_fa": "‏کجا کالاس، سرپرست سیاست خارجی اتحادیه اروپا، به اسرائیل رفت",
-    "title_en": "EU foreign policy chief visits Israel, sees a chance to improve relations",
-    "summary": [
-      "‏کجا کالاس، سرپرست سیاست خارجی اتحادیه اروپا، به اورشلیم سفر کرد",
-      "‏او این بازدید را فرصتی برای بهبود روابط اتحادیه اروپا و اسرائیل می‌داند",
-      "‏سفر چند روز پس از انتصاب جدیدی در دولت اسرائیل انجام شد"
-    ],
-    "body_fa": "‏سرپرست سیاست خارجی اتحادیه اروپا، Kaja Kallas ، در روزهای اخیر به اورشلیم سفر کرد. او گفت این بازدید فرصتی برای تقویت روابط دوجانبه و بحث درباره مسائلی چون صلح خاورمیانه، گسترش اتمی و حقوق بشر است. این سفر تنها چند روز پس از انتصاب دولت جدید اسرائیل به رهبری بنجامین نتانیاهو انجام شد که به تغییرات داخلی و سیاست خارجی منجر شده است. Kaja Kallas قصد دارد با مقامات اسرائیلی و فلسطینی دیدار کند تا نقش اتحادیه اروپا در مذاکرات صلح را بررسی کند. او همچنین به نگرانی‌های اروپایی نسبت به برنامه هسته‌ای ایران و نیاز به همکاری‌های امنیتی اشاره کرد. تحلیلگران بر این باورند که این دیدار می‌تواند به بهبود تعاملات تجاری و سیاسی بین دو طرف منجر شود، اگرچه چالش‌های جدی همچنان باقیست.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "روابط بین‌المللی",
-    "tag": "EU-Israel",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/eu-foreign-policy-chief-visits-israel-sees-chance-improve-relations-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/middle-east/eu-foreign-policy-chief-visits-israel-sees-chance-improve-relations-2026-12-15",
-    "image": "https://s.yimg.com/bo/41397c89-2408-5db3-9577-438c673ce8d9_1797334109704.jpg",
-    "timestamp": 1797334155.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "570c02d790",
-    "title_fa": "‏سکویا صندوقی اختصاصی برای سهام Stripe راه‌اندازی کرد",
-    "title_en": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-    "summary": [
-      "‏سکویا برای سرمایه‌گذاری در سهام Stripe صندوقی چند میلیارد دلاری تأسیس کرد",
-      "‏این صندوق ارزش Stripe را 159 میلیارد دلار می‌سنجد و به LP ها امکان فروش و خرید سهام می‌دهد",
-      "‏در طرح سالانه بعدی، ارزش Stripe ممکن است به 200 میلیارد دلار برسد"
-    ],
-    "body_fa": "‏سکویا، یکی از بزرگ‌ترین شرکت‌های سرمایه‌گذاری خطرپذیر جهان، صندوق جدیدی به ارزش چند میلیارد دلار برای سرمایه‌گذاری در سهام Stripe راه‌اندازی کرده است. این صندوق بر پایه ارزیابی 159 میلیارد دلاری از Stripe که در آخرین پیشنهاد خرید سالانه کارکنان به‌دست آمد، ساخته شده است. سرمایه‌گذاران اصلی شامل Thrive Capital ، Coatue و Andreessen Horowitz به‌عنوان خریداران اصلی سهام در این پیشنهاد شناخته شده‌اند و خود Stripe نیز بخشی از سهام را خریداری کرده است. طبق گزارش WSJ ، در پیشنهاد سالانه بعدی ارزش Stripe ممکن است به 200 میلیارد دلار برسد که نشان‌دهنده رشد چشمگیر ارزش شرکت در بازار خصوصی است. این اقدام سکویا را قادر می‌سازد تا برای LP های خود بازدهی ایجاد کند در حالی که همچنان سهام خود را در شرکتی که هنوز به‌صورت عمومی عرضه نشده، حفظ می‌کند. این مدل مشابه رویکرد SpaceX است که پیش از عرضه عمومی خود از همین روش استفاده می‌کرد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه‌گذاری خطرپذیر",
-    "tag": "Stripe",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-    "clean_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
-    "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
-    "timestamp": 1797331440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "54259ec907",
-    "title_fa": "‏دادگاه هند بررسی فدرال بر Myntra را متوقف کرد",
-    "title_en": "India court pauses federal scrutiny of Walmart's Myntra",
-    "summary": [
-      "‏یک دادگاه هندی روز سه‌شنبه رسیدگی فدرال به پلتفرم خرید آنلاین Myntra متعلق به Walmart را به حالت تعلیق درآورد.",
-      "‏این تصمیم می‌تواند فشار نظارتی بر بازار تجارت الکترونیک هند را کاهش داده و برنامه‌های رشد Walmart در این کشور را تسهیل کند.",
-      "‏پروسه قبلی به دلیل نگرانی‌های ضد رقابتی و نفوذ بزرگ شرکت‌های خارجی آغاز شده بود."
-    ],
-    "body_fa": "‏در روز سه‌شنبه، یک دادگاه هندی تصمیم گرفت که رسیدگی فدرال به پلتفرم خرید آنلاین Myntra ، که متعلق به Walmart است، به حالت تعلیق درآید. این اقدام پس از درخواست Walmart برای توقف تحقیقات نظارتی انجام شد که به دلیل نگرانی‌های رقابتی و نقش بزرگ شرکت‌های خارجی در بازار آنلاین هند مطرح شده بود. پایان موقت این بررسی می‌تواند فشار بر استراتژی گسترش Walmart در هند را کاهش داده و به این شرکت اجازه دهد تا بدون محدودیت‌های قانونی به رشد فروش خود ادامه دهد. تحلیل‌گران بازار این توقف را فرصتی برای تقویت موقعیت رقابتی Myntra در مقابل رقبای داخلی مانند Flipkart و Amazon می‌دانند. با این حال، نظارت‌گران تجاری ممکن است پس از رفع موقت این موانع، دوباره به بررسی مسائل ضد رقابتی بپردازند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "قوانین تجاری",
-    "tag": "Myntra",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/india-court-pauses-federal-scrutiny-walmarts-myntra-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/india-court-pauses-federal-scrutiny-walmarts-myntra-2026-12-15",
-    "image": "https://s.yimg.com/bo/7263ce44-ae96-5132-97dd-381871bb09dd_1797331301080.jpg",
-    "timestamp": 1797330536.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2fb5c2070b",
-    "title_fa": "‏شاو پس از تعقیب آمریکا از ریاست Lettall استعفا داد",
-    "title_en": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment",
-    "summary": [
-      "‏شاو، مدیر اجرایی Jiangsu Lettall Electronic ، دو روز پس از تعقیب کیفری آمریکا به دلیل تراشه‌های Nvidia استعفا داد.",
-      "‏این خروج نشانگر تشدید فشارهای آمریکا بر شرکت‌های چینی در حوزه فناوری پیشرفته است.",
-      "‏شرکت ممکن است تحت بررسی‌های بیشتری از سوی مقامات آمریکایی قرار گیرد."
-    ],
-    "body_fa": "‏شاو، که به عنوان رئیس‌جمهور Jiangsu Lettall Electronic شناخته می‌شد، روز دوشنبه استعفا داد. این تصمیم تنها دو روز پس از اعلام تعقیب کیفری آمریکا به دلیل صادرات غیرمجاز تراشه‌های Nvidia به چین اتخاذ شد. مقامات آمریکایی ادعا می‌کنند شرکت Lettall در نقض محدودیت‌های صادراتی فناوری پیشرفته نقش داشته است. این اقدام نشانگر تشدید سیاست‌های کنترل فناوری آمریکا علیه چین و فشار بر زنجیره تأمین نیمه‌رساناهاست. خروج شاو می‌تواند باعث ایجاد عدم اطمینان در میان سرمایه‌گذاران چینی و بین‌المللی شود. تحلیل‌گران پیش‌بینی می‌کنند که این رویداد ممکن است فشارهای تجاری دو جانبه را افزایش دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های فناوری",
-    "tag": "استعفا",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/china/chinese-executive-shao-resigns-lettall-days-after-us-nvidia-chip-indictment-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/china/chinese-executive-shao-resigns-lettall-days-after-us-nvidia-chip-indictment-2026-12-15",
-    "image": "https://s.yimg.com/bo/cb77c17d-6824-580a-8b44-f2ac10c0f98b_1796666164732.jpg",
-    "timestamp": 1797330356.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "95b1ea8843",
-    "title_fa": "‏فروش ۱۵٪ سهام Armani ارزش کل گروه را ۵٫۳ میلیارد یورو می‌سنجد",
-    "title_en": "Expected Armani stake sale values group at around €5.3 billion, sources say",
-    "summary": [
-      "‏فروش ۱۵٪ سهام Armani با ارزش‌گذاری کل گروه حدود ۵٫۳ میلیارد یورو اعلام شد",
-      "‏این معامله می‌تواند ارزش‌گذاری برندهای لوکس را تحت تأثیر قرار داده و سرمایه‌گذاران را جذب کند",
-      "‏منابع نزدیک به شرکت می‌گویند خریدار هنوز مشخص نشده است"
-    ],
-    "body_fa": "‏به گزارش Reuters ، یک معامله پیش‌بینی‌شده برای فروش ۱۵٪ سهام شرکت Armani در حال انجام است که ارزش کل گروه لوکس را حدود ۵٫۳ میلیارد یورو می‌سنجد. این ارزش‌گذاری نشان‌دهنده اعتماد بازار به برندهای این گروه و توانایی آن در حفظ موقعیت برتر در صنعت مد است. معامله توسط سرمایه‌گذاران ناشناس برنامه‌ریزی شده و هنوز خریدار نهایی مشخص نشده است. اگر این فروش تکمیل شود، می‌تواند تأثیر قابل‌توجهی بر قیمت سهام Armani و سایر شرکت‌های هم‌صنعت داشته باشد و توجه سرمایه‌گذاران جهانی را به سمت بازار کالاهای لوکس جلب کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "صنعت مد",
-    "tag": "Armani",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/expected-armani-stake-sale-values-group-around-53-billion-sources-say-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/expected-armani-stake-sale-values-group-around-53-billion-sources-say-2026-12-15",
-    "image": "https://s.yimg.com/bo/dd8854c5-e83f-57f0-a4cf-a6e70abf8e2e_1797331001738.jpg",
-    "timestamp": 1797330236.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "844148565f",
-    "title_fa": "‏شاخص اعتماد سرمایه‌گذاران آلمانی در دسامبر به ۲۴٫۰ سقوط کرد",
-    "title_en": "German investor morale falls more than expected in December, ZEW finds",
-    "summary": [
-      "‏شاخص اعتماد سرمایه‌گذاران آلمانی (ZEW) در دسامبر به ۲۴٫۰ نقطه کاهش یافت",
-      "‏این کاهش بیش از پیش‌بینی‌هاست و نشان‌دهندهٔ ضعف اطمینان اقتصادی در آلمان است",
-      "‏کاهش از ۳۵٫۶ در نوامبر می‌تواند فشار بر بازارهای اروپایی ایجاد کند"
-    ],
-    "body_fa": "‏سازمان ZEW در گزارش ماهانه خود اعلام کرد که شاخص اعتماد سرمایه‌گذاران آلمانی در ماه دسامبر به ۲۴٫۰ نقطه رسید. این رقم در مقایسه با ۳۵٫۶ نقطه در نوامبر، بیش از پیش‌بینی‌های بازار که انتظار کاهش ملایم داشتند، افت شدیدی نشان می‌دهد. تحلیل‌گران این کاهش را نشانه‌ای از نگرانی‌های سرمایه‌گذاران نسبت به رشد اقتصادی آلمان و فشارهای تورمی می‌دانند. کاهش اعتماد می‌تواند منجر به کاهش سرمایه‌گذاری‌های جدید و فشار بر ارزش یورو در بازارهای جهانی شود. در عین حال، پیش‌بینی‌های مثبت برای سال جدید ممکن است با این داده‌های ضعیف تعارض داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "شاخص اعتماد سرمایه‌گذاران",
-    "tag": "سرمایه‌گذاری",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/german-investor-morale-falls-more-than-expected-december-zew-finds-2026-12-15/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/german-investor-morale-falls-more-than-expected-december-zew-finds-2026-12-15",
-    "image": "https://s.yimg.com/bo/00f9b930-0962-56fd-9992-4e9f1400b0fb_1795617433970.jpg",
-    "timestamp": 1797329516.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d1a461ae5c",
-    "title_fa": "‏فروش و قیمت مسکن در کانادا در نوامبر کاهش یافت",
-    "title_en": "Canadian home sales and prices fell in November, Canadian Real Estate...",
-    "summary": [
-      "‏فروش خانه‌های کانادا در نوامبر نسبت به ماه قبل کاهش یافت",
-      "‏کاهش پس از افزایش نرخ بهره توسط Bank of Canada رخ داد",
-      "‏قیمت متوسط مسکن نیز به‌طور مشابه کاهش شد"
-    ],
-    "body_fa": "‏در ماه نوامبر 2023 ، فروش خانه‌های موجودی در کانادا نسبت به ماه قبل کاهش یافت و قیمت متوسط مسکن نیز کاهش یافت. این روند پس از افزایش نرخ بهرهٔ Bank of Canada در اکتبر به 5.25 ٪ مشاهده شد. بانک مرکزی با هدف مهار تورم، سیاست‌های سختگیرانه‌تری اتخاذ کرده که هزینهٔ وام‌گیری را بالا برده و تقاضای خریداران مسکن را کاهش داده. به‌همین دلیل، معاملات مسکونی در سراسر کشور کاهش یافت و برخی شهرهای بزرگ مانند تورنتو و ونکوور بیشترین افت را تجربه کردند. کارشناسان هشدار دادند که فشارهای مالی می‌تواند تا پایان سال ادامه یابد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "املاک مسکن",
-    "tag": "مسکن",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/americas/canadian-home-sales-prices-fell-november-canadian-real-estate-association-says-2026-12-15/",
-    "clean_url": "https://www.reuters.com/world/americas/canadian-home-sales-prices-fell-november-canadian-real-estate-association-says-2026-12-15",
-    "image": "https://s.yimg.com/bo/deace9b2-09b0-51c0-8785-00584616ea01_1797329820201.jpg",
-    "timestamp": 1797328916.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "881f8d2a7f",
-    "title_fa": "‏SEC به WisdomTree اجازه توکن‌سازی ETF ها را داد",
-    "title_en": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-    "summary": [
-      "‏SEC نامه عدم اقدام به WisdomTree صادر کرد و امکان انتشار سهام بلاکچینی در ETF ها را فراهم کرد.",
-      "‏این تصمیم می‌تواند مسیر باز کردن بازار توکن‌سازی ETF های حدود 16 تریلیون دلاری را هموار کند.",
-      "‏این الگو می‌تواند سایر مدیران دارایی را به صدور سهام بلاکچینی تشویق کند."
-    ],
-    "body_fa": "‏کارکنان SEC نامه عدم اقدام (no‑action) به شرکت مدیریت دارایی WisdomTree صادر کردند که به این شرکت اجازه می‌دهد سهام بلاکچینی را در قالب ETF های تحت نظارت منتشر کند. این تصمیم می‌تواند راه را برای باز کردن بازاری به ارزش حدود 16 تریلیون دلار که به توکن‌سازی ETF ها اختصاص دارد، هموار سازد. راهنمایی‌های ارائه شده توسط SEC می‌تواند الگویی برای سایر مدیران دارایی باشد تا به‌سرعت به سمت انتشار سهام دیجیتال حرکت کنند. اگر این چارچوب به‌کار گرفته شود، می‌تواند پذیرش گسترده‌تر رمزارزها و ابزارهای مالی مبتنی بر بلاکچین را در بازارهای سنتی تسهیل کند. در نتیجه، انتظار می‌رود فشار برای تنظیمات واضح‌تر در حوزه توکن‌سازی و ETF ها افزایش یابد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قوانین ETF",
-    "tag": "توکن‌سازی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-    "clean_url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797327780.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "62d74c0afc",
-    "title_fa": "‏وارن از OCC درباره مجوز بانکی World Liberty سؤال کرد",
-    "title_en": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-    "summary": [
-      "‏الیزابت وارن در جلسه شنوایی، تصمیم OCC برای اعطای مجوز بانکی به World Liberty ، کسب‌وکار کریپتو ترامپ، را پرسید.",
-      "‏این پرسش‌ها نشان می‌دهد نظارت شدید قانون‌گذاران بر پروژه‌های کریپتو با حمایت سیاسی، که می‌تواند مسیر تنظیمات آینده را تحت تأثیر قرار دهد.",
-      "‏OCC هنوز دلایل خود برای این تصمیم را به‌صورت کامل توضیح نداده است."
-    ],
-    "body_fa": "‏الیزابت وارن، سناتور دموکرات، در جلسه شنوایی کمیته نظارت بانکی مجلس نمایندگان، تصمیم دفتر نظارت بر ارزهای دیجیتال (OCC) برای اعطای مجوز بانکی به World Liberty ، شرکت کریپتو متعلق به دونالد ترامپ، را مورد سؤال قرار داد. او از رئیس OCC خواست تا دلایل دقیق این تصمیم، شامل ارزیابی ریسک‌های مالی و انطباق با قوانین ضدپولشویی، را شرح دهد. وارن تاکید کرد که اعطای چنین مجوزی بدون شفافیت کافی می‌تواند به بروز ریسک‌های سیستمیک در نظام بانکی منجر شود. این پرسش‌ها نشانگر نگرانی قانون‌گذاران آمریکا از تعامل نزدیک بین سیاست‌مداران و پروژه‌های کریپتو است که می‌تواند بر چارچوب نظارتی آینده تأثیر بگذارد. در عین حال، OCC هنوز پاسخی جامع به درخواست‌های سناتور ارائه نکرده و موضوع به بحث‌های گسترده‌تری درباره تنظیمات کریپتو در ایالات متحده منجر شده است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "نظارت مالی",
-    "tag": "WorldLiberty",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-    "clean_url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797327300.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "8d62f6645a",
-    "title_fa": "‏تحریم علیه FSB روسیه برای حمله سایبری انرژی اعمال شد",
-    "title_en": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
-    "summary": [
-      "‏انگلستان اعلام کرد که FSB مرکز 16 روسیه مسئول حمله سایبری به زیرساخت‌های انرژی در ژوئن بوده.",
-      "‏به‌دلیل این اقدام، بریتانیا تحریم‌های جدیدی علیه واحد اطلاعاتی روسیه اعمال می‌کند تا هزینه‌ای برای روسیه بگذارد.",
-      "‏این تحریم‌ها در چارچوب نشست G20 میامی و در هماهنگی با متحدان بریتانیا اتخاذ شد."
-    ],
-    "body_fa": "‏آندی برنهم، وزیر امور داخلی انگلستان، گفت که تقریباً مطمئن است حمله سایبری به بخش انرژی کشور در ژوئن توسط واحد Centre 16 سرویس امنیت فدرال روسیه (FSB) انجام شده است. برنهم افزود که این اولین حمله شناخته‌شدهٔ دولتی روسیه به زیرساخت‌های انرژی بریتانیا بوده و به‌سرعت تحریم‌های جدیدی علیه این واحد اطلاعاتی اعمال خواهد شد. مرکز 16 پیشتر به‌عنوان عامل حملهٔ انرژی به لهستان در سال 2025 شناخته شده بود که خطر قطع برق برای نیم میلیون نفر را به‌وجود آورد. این تحریم‌ها در هم‌زمان با حضور برنهم در اجلاس G20 میامی و در هماهنگی با متحدان بریتانیا اعلام شد. انتظار می‌رود برنهم در این اجلاس با ولادیمیر پوتین به‌صورت ویدئویی ملاقات کند تا دربارهٔ پاسخ‌های بین‌المللی به این حمله بحث شود.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های سایبری",
-    "tag": "تحریم",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_dnqcx18p9q.jpg",
-    "timestamp": 1797325200.0,
     "sent_to_telegram": true
   }
 ]
