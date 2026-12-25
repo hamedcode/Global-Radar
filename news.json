@@ -22,6 +22,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "6974a8a542",
+    "title_fa": "‏روسیه و اوکراین یکدیگر را درباره آتش‌بس کریسمس متهم کردند",
+    "title_en": "Russia and Ukraine swap accusations over Christmas cease-fire",
+    "summary": [
+      "‏روسیه و اوکراین ادعا کردند که آتش‌بس کریسمس در جبهه‌ها نقض می‌شود",
+      "‏کرسمین سخنگوی کرملین می‌گوید آتش‌بس پابرجاست در حالی که اوکراین هزاران تخلف را گزارش می‌دهد",
+      "‏این اختلاف می‌تواند تنش‌های نظامی در منطقه را تشدید کند"
+    ],
+    "body_fa": "‏در روزهای آخر سال، روسیه و اوکراین یکدیگر را به نقض آتش‌بس کریسمس متهم کردند. دیپلمات کرملین، دیمیتری پِسکُف، اعلام کرد که تعهد به آتش‌بس همچنان پابرجاست، در حالی که مقامات اوکراینی گزارش دادند هزاران مورد تخلف توسط نیروهای روسی رخ داده است. هر دو طرف ادعا می‌کنند که طرف مقابل به تعهدات خود عمل نمی‌کند و این اختلاف می‌تواند به تشدید درگیری‌های مرزی منجر شود. ناظران بین‌المللی به دنبال بررسی دقیق این ادعاها هستند تا از بروز تشدید جدی‌تر جلوگیری شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "آتش‌بس کریسمس",
+    "tag": "آتش‌بس",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+    "clean_url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25",
+    "image": "https://s.yimg.com/bo/b37fe949-c258-5dc0-a258-799b7231263a_1798217122986.jpg",
+    "timestamp": 1798215178.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3605c52658",
+    "title_fa": "‏تعرفه‌های خودروسازی ۱۰۳ میلیارد دلاری هزینه‌بر شد",
+    "title_en": "The Cost of Auto Tariffs: $103 Billion",
+    "summary": [
+      "‏هزینه تعرفه‌های خودرویی به ۱۰۳ میلیارد دلار رسید.",
+      "‏این مبلغ بزرگ مالیات بر خودروها است و اثرات اقتصادی گسترده‌ای دارد.",
+      "‏هزینه‌های مرزی بر فولاد و آلومینیوم هنوز محاسبه نشده‌اند."
+    ],
+    "body_fa": "‏طبق گزارش وال استریت ژورنال، تعرفه‌های اعمال‌شده بر خودروهای وارداتی در ایالات متحده منجر به هزینه‌ای برابر با ۱۰۳ میلیارد دلار شده است. این رقم تنها مالیات مستقیم بر خودروها را شامل می‌شود و هزینه‌های مرزی بر فولاد و آلومینیوم را در بر نمی‌گیرد. به‌دست آوردن چنین هزینه‌ای نشان می‌دهد که سیاست‌های تجاری سختگیرانه می‌توانند فشار قابل توجهی بر بازارهای داخلی و زنجیره تأمین ایجاد کنند. تحلیل‌گران پیش‌بینی می‌کنند این هزینه‌ها می‌توانند قیمت خودروهای داخلی را افزایش داده و تقاضای مصرف‌کنندگان را تحت تأثیر قرار دهند. همچنین، عدم احتساب مالیات‌های اضافی بر مواد اولیه می‌تواند مجموع هزینه‌ها را به مراتب بیشتر کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تعرفه‌های تجاری",
+    "tag": "تعرفه‌خودرو",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
+    "clean_url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798200180.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "06b1ea9de0",
     "title_fa": "‏نینتندو با ۲۱۰ میلیون ین مالکیت PUX Corp را گرفت",
     "title_en": "Not another game studio: Nintendo spends ¥210M to take control of image-tech partner PUX Corporation",
@@ -154,6 +198,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "13fc1a4c31",
+    "title_fa": "‏جیل‌بریک منبع باز برای PlayStation Portal منتشر شد",
+    "title_en": "PlayStation Portal gets open-source jailbreak",
+    "summary": [
+      "‏یک ابزار jailbreak منبع باز برای دستگاه PlayStation Portal منتشر شد",
+      "‏کاربران می‌توانند برنامه‌های غیررسمی اجرا کرده و قابلیت‌های دستگاه را گسترش دهند",
+      "‏این ابزار امکان توسعه محتواهای خانگی و تغییرات نرم‌افزاری را فراهم می‌کند"
+    ],
+    "body_fa": "‏یک جیل‌بریک منبع باز برای PlayStation Portal به‌تازگی منتشر شد. این ابزار به کاربران اجازه می‌دهد تا برنامه‌های غیررسمی نصب کرده و قابلیت‌های دستگاه را به‌صورت دلخواه تغییر دهند. توسعه‌دهندگان می‌توانند از این پلتفرم برای ساخت محتواهای خانگی و ابزارهای سفارشی استفاده کنند. اگرچه سونی این کار را تأیید نکرده و استفاده از جیل‌بریک ممکن است خطر مسدود شدن حساب کاربری را به‌همراه داشته باشد، اما برای جامعه گیمینگ فرصتی جدید برای نوآوری فراهم می‌کند.",
+    "category": "گیم",
+    "subcategory": "دستگاه‌های بازی",
+    "tag": "PlayStation Portal",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "VideoCardz.com",
+    "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
+    "clean_url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798183440.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4caa617fa4",
     "title_fa": "‏بازگشت شیخ حسینه به بنگلادش با واکنش‌های شدید مواجه شد",
     "title_en": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
@@ -261,6 +327,28 @@
     "clean_url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798169400.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "512602981f",
+    "title_fa": "‏دو تانکر در کره‌جنوبی به‌هم برخوردند؛ نشت نفت ادامه دارد",
+    "title_en": "South Korea battles oil spill in rough seas after tankers collide",
+    "summary": [
+      "‏دو تانکر در آب‌های کره‌جنوبی به‌هم برخوردند و نشت نفت ایجاد شد.",
+      "‏بادهای شدید و امواج بالا عملیات مهار را دشوار کرده و خطر آلودگی ساحل‌ها را افزایش می‌دهد.",
+      "‏مقدار نفت سرازیر شده چند هزار تن تخمین زده می‌شود."
+    ],
+    "body_fa": "‏جمعه گذشته دو تانکر حامل نفت در آب‌های جنوب کره‌جنوبی به‌هم برخوردند و باعث نشت مقدار قابل‌توجهی نفت به دریا شدند. بادهای قوی و امواج بالای ۲ متر عملیات مهار را با مشکل مواجه کرد و تیم‌های اضطراری مجبور به استفاده از تجهیزات ویژه برای جمع‌آوری نفت شدند. مقامات محلی اعلام کردند که حدود چند هزار تن نفت به‌صورت تخمینی در آب‌ها پخش شده است. این نشت خطر آلودگی سواحل، آسیب به اکوسیستم‌های دریایی و اختلال در مسیرهای کشتی‌رانی را به‌وجود آورده است. دولت کره‌جنوبی و سازمان‌های محیط‌زیستی در حال نظارت بر پیشرفت عملیات پاک‌سازی و ارزیابی اثرات زیست‌محیطی هستند.",
+    "category": "انرژی و کالا",
+    "subcategory": "آلودگی نفتی",
+    "tag": "نفت‌ریزی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/environment/south-korea-battles-oil-spill-rough-seas-after-tankers-collide-2026-12-25/",
+    "clean_url": "https://www.reuters.com/business/environment/south-korea-battles-oil-spill-rough-seas-after-tankers-collide-2026-12-25",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1795682861659.jpg",
+    "timestamp": 1798168378.0,
     "sent_to_telegram": true
   },
   {
@@ -6507,94 +6595,6 @@
     "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_zkexcvty5h.jpg",
     "timestamp": 1797489000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d396713651",
-    "title_fa": "‏هک Woolworths قفسه‌ها خالی؛ دولت خرید اضطراری را نهی کرد",
-    "title_en": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
-    "summary": [
-      "‏هک سایبری Woolworths باعث عدم توانایی در تکمیل سفارشات آنلاین و خالی شدن قفسه‌ها شد.",
-      "‏دولت از خرید اضطراری هشدار داد تا از تشدید کمبودها در دورهٔ شلوغ خریدهای کریسمس جلوگیری شود.",
-      "‏مدیرعامل شرکت اعلام کرد سیستم‌ها تا سال نو باز نخواهند گشت و ممکن است جلسهٔ پارلمانی برگزار شود."
-    ],
-    "body_fa": "‏هک سایبری به سامانه‌های آنلاین بزرگ‌ترین فروشگاه زنجیره‌ای استرالیا، Woolworths ، وارد شد و بیش از یک هفته توانایی تکمیل سفارشات آنلاین را از دست داد؛ این حمله داده‌های بیش از نیمی از جمعیت کشور را در معرض خطر قرار داد و در زمان اوج خریدهای کریسمس، قفسه‌ها را خالی کرد. وزیر امنیت سایبری، Tony Burke ، از مردم خواست تا از خرید اضطراری خودداری کنند تا از تکرار کمبودهای مشابه دوران همه‌گیری جلوگیری شود. مدیرعامل Woolworths ، Amanda Bardwell ، گفت بازگرداندن سیستم‌ها تا قبل از سال نو امکان‌پذیر نیست و مشتریان همچنان با خالی بودن برخی قفسه‌ها مواجه خواهند شد. سناتور James Paterson نیز اعلام کرد که احتمال حضور مدیران Woolworths در جلسهٔ پارلمانی برای بررسی این حمله وجود دارد. این رویداد نشان‌دهندهٔ آسیب‌پذیری زیرساخت‌های حیاتی تجاری در برابر تهدیدات سایبری است.",
-    "category": "تکنولوژی",
-    "subcategory": "هک سایبری",
-    "tag": "Woolworths",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters · via Yahoo News",
-    "url": "https://www.yahoo.com/news/articles/australias-opposition-plans-summon-woolworths-013228211.html",
-    "clean_url": "https://www.yahoo.com/news/articles/australias-opposition-plans-summon-woolworths-013228211.html",
-    "image": "https://media.zenfs.com/en/reuters.com/ea870ee7989be26106bcc6e8ff29141f.jpg_up.jpg",
-    "timestamp": 1797487370.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "850f638420",
-    "title_fa": "‏لوتنیک در سنا درباره کنترل صادرات چیپ پاسخ می‌دهد",
-    "title_en": "Commerce Secretary Howard Lutnick is set to answer to the Senate about chip export controls.",
-    "summary": [
-      "‏لوتنیک، مسئول نظارت بر صادرات چیپ، امروز در جلسه سنا شهادت می‌دهد.",
-      "‏این جلسه به بررسی اتهامات قاچاق چیپ‌های Nvidia و سیاست‌های صادرات می‌پردازد.",
-      "‏نظارت سنا می‌تواند قوانین سخت‌تری برای صادرات فناوری‌های پیشرفته اعمال کند."
-    ],
-    "body_fa": "‏در ساعت ۹ صبح امروز، لوتنیک که مسئول نظارت بر صادرات چیپ در وزارت تجارت است، در جلسه کمیته بانکی سنا مورد سؤال قرار می‌گیرد. این جلسه پس از رسوایی امنیتی مدیرعامل Nvidia ، جنسن هوانگ، برگزار شده و هدف بررسی کنترل‌های صادراتی و احتمال قاچاق چیپ‌های پیشرفته است. نمایندگان سنا به دنبال فهم اینکه آیا نظارت فعلی کافی بوده یا نیاز به تقویت دارد، سؤال می‌کنند. لوتنیک به جزئیات فرآیندهای صدور مجوز و اقدامات پیشگیرانه اشاره می‌کند. نتایج این جلسه می‌تواند به تغییرات قانونی در صادرات فناوری‌های حساس منجر شود.",
-    "category": "تکنولوژی",
-    "subcategory": "قوانین فناوری",
-    "tag": "صادرات_چیپ",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls",
-    "clean_url": "https://www.theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-    "timestamp": 1797486480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "40abaead7f",
-    "title_fa": "‏حفره امنیتی روشنایی هوشمند Govee آدرس منزل را فاش می‌کند",
-    "title_en": "Your Govee smart Christmas lights could have given a hacker your home address",
-    "summary": [
-      "‏هکر با استفاده از ضعف در لامپ‌های هوشمند Govee توانست دستگاه‌های 15 میلیون کاربر را کنترل کند.",
-      "‏این امکان دسترسی به روشنایی، کتری و حتی موقعیت جغرافیایی کاربران را فراهم کرد، که خطر حریم‌خصوصی و ایمنی را بالا می‌برد.",
-      "‏کلید رمز ساده‌ای به نام GoveeHome بود که به راحتی قابل حدس بود."
-    ],
-    "body_fa": "‏در اکتبر 2025 یک هکر از بارسلونا موفق شد با استفاده از یک کلید ساده به نام GoveeHome به حساب‌های ابری Govee دسترسی پیدا کند و تقریباً 15 میلیون دستگاه هوشمند این شرکت را از راه دور کنترل کند. او توانست چراغ‌های خارجی، کتری الکتریکی و حتی تایمر آب را روشن یا خاموش کند و با مشاهده مختصات جغرافیایی کاربران، آدرس دقیق منزل آن‌ها را استخراج کند. این ضعف به دلیل استفاده از یک کلید متقارن پیش‌بینی‌پذیر در برنامه GoveeHome بود که حتی یک نوجوان می‌توانست آن را پیدا کند. Govee که یکی از بزرگ‌ترین تولیدکنندگان روشنایی هوشمند با فروش نیم میلیارد دلار در آمریکا است، هنوز اطلاعیه‌ای رسمی درباره رفع مشکل منتشر نکرده و ممکن است تحت فشار نظارتی قرار گیرد. کارشناسان امنیتی هشدار دادند که کاربران باید کلیدهای پیش‌فرض را تغییر دهند و دسترسی‌های ابری را بررسی کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "Govee",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-    "clean_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "timestamp": 1797483600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6f4852815e",
-    "title_fa": "‏سیستم پرداخت فدرال‌رزرو در خطر حملات هوش مصنوعی",
-    "title_en": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "summary": [
-      "‏Fedwire ، سامانه انتقال پول فدرال‌رزرو، روزانه ۵٫۱۵ تریلیون دلار پردازش می‌کند و در معرض حملات هوش مصنوعی قرار دارد.",
-      "‏اگر این سامانه به‌طور موقت از کار بیفتد، می‌تواند باعث توقف پرداخت‌های بانکی و خسارت‌های اقتصادی تا چند تریلیون دلار شود.",
-      "‏فدرال‌رزرو تاکنون هیچ اختلال طولانی‌مدتی گزارش نکرده، اما کارشناسان هشدار می‌دهند که خطرات هوش مصنوعی می‌تواند به‌سرعت تغییر کند."
-    ],
-    "body_fa": "‏فدرال‌رزرو در میامی اعلام کرد که سامانه Fedwire ، که روزانه حدود ۹۱۹٬۰۰۰ تراکنش به ارزش ۵٫۱۵ تریلیون دلار را پردازش می‌کند، بزرگ‌ترین ریسک سایبری مالی است. گورنور کریستوفر والر هشدار داد که اگر Fedwire برای چند ساعت از کار بیفتد، سیستم بانکی به‌سرعت از کار خواهد افتاد و پرداخت‌های مهم مانند وام مسکن یا تسویه خریدهای شرکتی به‌تاخیر می‌افتند. حملات مبتنی بر هوش مصنوعی در ماه‌های اخیر به بانک‌ها و شرکت‌های بیمه ضربه زده‌اند و نگرانی‌ها درباره امنیت این زیرساخت حیاتی را تشدید کرده‌اند. پژوهش‌های قبلی نشان داده‌اند که یک نفوذ موفق می‌تواند هزینه‌های غیرمستقیم اقتصاد را تا ۲ تا ۳ تریلیون دلار برآورد کند. تا به امروز هیچ اختلال طولانی‌مدتی در Fedwire گزارش نشده، اما مقامات مالی به‌دنبال تقویت دفاع‌های سایبری هستند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیستم‌های پرداخت",
-    "tag": "Fedwire",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-    "clean_url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108572569-1797454869692-gettyimages-2263696116-1e76faf7-14a9-4b25-941f-951b1c895c76.jpeg?v=1797454944&w=1920&h=1080",
-    "timestamp": 1797480060.0,
     "sent_to_telegram": true
   }
 ]
