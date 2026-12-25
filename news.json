@@ -1,5 +1,137 @@
 [
   {
+    "id": "65141d2af8",
+    "title_fa": "‏آفریقای جنوبی دفاع سایبری را در برابر هوش مصنوعی تقویت کرد",
+    "title_en": "SA ramps up cybersecurity defences as AI threats and cyberattacks surge",
+    "summary": [
+      "‏آفریقای جنوبی برنامه‌های دفاع سایبری خود را برای مقابله با حملات هوش مصنوعی تقویت کرد.",
+      "‏این اقدام در پی افزایش حملات پیشرفته به زیرساخت‌های حیاتی و نشت داده‌های افراد است.",
+      "‏به‌عنوان مثال، فروشگاه Pick n Pay پس از نفوذ به اطلاعات ۳۴ مشتری خود سرویس‌های آنلاین را موقتاً قطع کرد."
+    ],
+    "body_fa": "‏دولت آفریقای جنوبی اعلام کرد که برای مقابله با تهدیدات سایبری پیشرفته، به‌ویژه آن‌هایی که با هوش مصنوعی ارتقا یافته‌اند، اقدامات حفاظتی جدیدی اتخاذ می‌کند. این اقدامات شامل تقویت همکاری بین نهادهای اطلاعاتی، نیروی انتظامی و مؤسسات تخصصی امنیت سایبری برای شناسایی زودهنگام، پیشگیری و پاسخ به حوادث می‌شود. ویلیام بالوی، معاون سخنگوی دولت، تأکید کرد که امنیت سایبری جزئی اساسی از امنیت ملی و ثبات اقتصادی کشور است. این تصمیم پس از چندین حمله مهم به شرکت‌ها و نهادهای دولتی، از جمله نفوذ به داده‌های ۳۴ مشتری فروشگاه Pick n Pay ، اتخاذ شد. مقامات هشدار دادند که پیشرفت سریع فناوری، به‌ویژه سوءاستفاده از هوش مصنوعی و بهره‌برداری از آسیب‌پذیری‌های زیرساخت‌های دیجیتال، خطرات سایبری را در سطح جهانی تشدید می‌کند. انتظار می‌رود این سیاست‌ها به‌خصوص در حفاظت از زیرساخت‌های حیاتی و اطلاعات شخصی شهروندان تأثیر مثبت داشته باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "سایبر",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Citizen",
+    "url": "https://www.citizen.co.za/lifestyle/technology/sa-ramps-up-cybersecurity-defences-ai-threats-cyberattacks-surge/",
+    "clean_url": "https://www.citizen.co.za/lifestyle/technology/sa-ramps-up-cybersecurity-defences-ai-threats-cyberattacks-surge",
+    "image": "https://media.citizen.co.za/wp-content/uploads/2026/12/William-Baloyi-2.jpg",
+    "timestamp": 1798173360.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9f313e6c34",
+    "title_fa": "‏هوش مصنوعی سرعت حملات سایبری را دوچندان کرد",
+    "title_en": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "summary": [
+      "‏هوش مصنوعی باعث افزایش ۱۶٪ حملات سایبری هفتگی شد؛ در نوامبر به‌طور متوسط ۲,۳۳۲ حمله گزارش شد.",
+      "‏این روند شامل رکورد ۱,۱۲۳ حمله باج‌افزار، افزایشی ۵۴٪ نسبت به سال گذشته، است که خطرات کسب‌وکارها را بالا می‌برد.",
+      "‏متخصصان امنیت توصیه می‌کنند از احراز هویت چندعاملی و به‌روزرسانی نرم‌افزارها استفاده کنند."
+    ],
+    "body_fa": "‏هوش مصنوعی به‌سرعت حملات سایبری را تقویت کرده و شرکت‌ها را در معرض خطرهای جدی قرار می‌دهد. در نوامبر، سازمان‌های امنیتی گزارش دادند که به‌طور متوسط ۲,۳۳۲ حمله هفتگی رخ داده و این رقم نسبت به سال قبل ۱۶٪ افزایش یافته است. همچنین تعداد حملات باج‌افزار به ۱,۱۲۳ رسیده که بالاترین رکورد تا به امروز است و نسبت به نوامبر ۲۰۲۵، ۵۴٪ رشد داشته. این حملات عمدتاً از طریق فیشینگ و استفاده از رمزهای عبور ضعیف انجام می‌شود؛ نمونه‌ای از این قبیل، نفوذ به زنجیره سوپرمارکت‌های فرانسوی و اختلال در حساب‌های بازنشستگی است. برخی ابزارهای هوش مصنوعی مانند Artex که برای تقویت امنیت شبکه‌ها طراحی شده بود، به‌سرعت توسط هکرها سوءاستفاده شد. کارشناسان امنیتی تأکید می‌کنند که استفاده از احراز هویت چندعاملی، تولیدکننده‌های رمز عبور و به‌روزرسانی مداوم نرم‌افزارها می‌تواند خطر این حملات را کاهش دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "clean_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+    "timestamp": 1798171200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b04e670b88",
+    "title_fa": "‏نیروهای نظامی سودان اعلام کردند نیروهای RSF از اتیوپی عبور کردند",
+    "title_en": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+    "summary": [
+      "‏نیروهای نظامی سودان گفتند نیروهای شبه‌نظامی RSF از مرز اتیوپی وارد شدند",
+      "‏این عبور خطر تشدید درگیری‌های داخلی و تنش‌های منطقه‌ای را افزایش می‌دهد",
+      "‏درگیری‌ها همچنان ادامه دارد و اطلاعات بیشتری در دست است"
+    ],
+    "body_fa": "‏سخنگوی ارتش سودان روز جمعه اعلام کرد که نیروهای شبه‌نظامی Rapid Support Forces (RSF) از مرز اتیوپی به داخل کشور نفوذ کرده‌اند. این حرکت تازه پس از ماه‌ها درگیری داخلی بین ارتش و RSF رخ داده و خطر گسترش جنگ به همسایگان را بالا برده است. دولت سودان ادعا کرد که این نیروها به‌صورت مسلحانه به مناطق شمالی پیشروی می‌کنند و درگیری‌ها همچنان ادامه دارد. در عین حال، مقامات اتیوپی رد کردند که گروه‌های مسلح در خاکشان حضور داشته باشند. این تحولات می‌تواند فشار بین‌المللی بر هر دو کشور را افزایش دهد و نگرانی‌ها دربارهٔ ثبات کل منطقه را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "جنگ داخلی سودان",
+    "tag": "RSF",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/",
+    "clean_url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798167900.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d8e18ca23f",
+    "title_fa": "‏فنلاند تأیید کرد شلیک موشک کروز روسی",
+    "title_en": "Finland says object it shot down was a Russian cruise missile",
+    "summary": [
+      "‏فنلاند اعلام کرد شیء شلیک‌شده از آسمان خود موشک کروز روسی بود.",
+      "‏این حادثه نشان‌دهنده تنش‌های نظامی بین روسیه و کشورهای ناتو است.",
+      "‏موشک از هواپیما پرتاب شد و توسط نیروی هوایی فنلاند سرنگون شد."
+    ],
+    "body_fa": "‏رئیس‌جمهور فنلاند، Alexander Stubb ، روز جمعه گفت شیء بی‌سرنشینی که دو روز پیش در فضای هوایی این کشور سرنگون شد، موشک کروز روسی بوده که از یک هواپیما پرتاب شده بود. این شلیک نشان‌دهنده افزایش تنش‌های نظامی در منطقه است، به‌ویژه پس از پیوستن فنلاند به ناتو. سرنگونی موشک توسط نیروی هوایی فنلاند از بروز خسارات جدی جلوگیری کرد. این رویداد می‌تواند به بحث‌های امنیتی میان روسیه و کشورهای غربی دامن بزند و نگرانی‌های امنیتی در شمال اروپا را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "امنیت بین‌المللی",
+    "tag": "راکت روسی",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798167480.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e355ed71ff",
+    "title_fa": "‏قیمت برنت تا ژانویه 2027: تنش ایران یا مازاد عرضه",
+    "title_en": "Oil Price Forecast January 2027: Will Iran or a Supply Glut Move Brent First?",
+    "summary": [
+      "‏برنت در 24 دسامبر 2026 به 90.80 دلار بسته شد.",
+      "‏تحلیلگران می‌گویند تنش‌های ایران و پیش‌بینی مازاد عرضه در 2027 می‌توانند قیمت را به سمت بالا یا پایین بکشند.",
+      "‏در صورت تحقق مازاد، برنت ممکن است زیر 80 دلار سقوط کند."
+    ],
+    "body_fa": "‏برنت در پایان روز 24 دسامبر 2026 به 90.80 دلار بسته شد. بازار نفت دو نیروی متضاد را تجربه می‌کند: از یک سو تنش‌های پیرامون ایران که ریسک‌پریمیوم را حفظ می‌کند، و از سوی دیگر پیش‌بینی‌های فراوان درباره مازاد عرضه در سال 2027 که می‌تواند فشار نزولی ایجاد کند. برخی تحلیل‌گران بر این باورند که اگر تولید بیش از تقاضا شود، قیمت برنت ممکن است به زیر 80 دلار برسد. اما ادامه تحریم‌ها یا بحران‌های ژئوپلیتیکی می‌تواند قیمت را در حدود 90 دلار نگه دارد. بنابراین پیش‌بینی‌ها نشان می‌دهند که مسیر قیمت برنت تا ژانویه 2027 به شدت به تحولات سیاسی و عرضه جهانی وابسته است.",
+    "category": "انرژی و کالا",
+    "subcategory": "پیش‌بینی قیمت",
+    "tag": "برنت",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Admiral Markets",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-forecast-january-2027",
+    "clean_url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-forecast-january-2027",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798164060.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3c92bed4ca",
+    "title_fa": "‏کاردانو از دارندگان ADA می‌خواهد قانون اساسی را به‌روزرسانی کنند",
+    "title_en": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+    "summary": [
+      "‏کاردانو پیشنهادی برای به‌روزرسانی قانون اساسی و افزودن ۱۵ تنظیم جدید شبکه ارائه داد",
+      "‏این تغییرات پیش‌از ارتقاء بزرگ برای افزایش ظرفیت تراکنش‌ها و بهبود کارایی شبکه هدف دارند",
+      "‏به‌روزرسانی قانون اساسی نیاز به رأی‌گیری جامعه ADA دارد"
+    ],
+    "body_fa": "‏کاردانو امروز از دارندگان توکن ADA درخواست کرد تا برای به‌روزرسانی قانون اساسی شبکه رأی دهند. این اصلاحیه پیشنهادی ۱۵ تنظیم جدید را تحت قوانین حاکمیتی Cardano قرار می‌دهد. هدف اصلی این تغییرات آماده‌سازی شبکه برای ارتقاء بزرگ است که قرار است ظرفیت پردازش تراکنش‌ها را به‌طور قابل توجهی افزایش دهد. توسعه‌دهندگان می‌گویند این بهبود می‌تواند زمان تأیید تراکنش را کاهش و هزینه‌ها را بهبود بخشد. رأی‌گیری در چارچوب سیستم حاکمیتی آن‑چین انجام می‌شود و نتایج آن مسیر ارتقاء آینده را تعیین می‌کند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "حاکمیت و به‌روزرسانی",
+    "tag": "Cardano",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "clean_url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798162680.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7c4afa0ac1",
     "title_fa": "‏سرمایه‌گذاران امارات سهام ۴۹٪ بانک رمزارزی خانواده ترامپ را واگذار کردند",
     "title_en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, sour...",
@@ -19,6 +151,28 @@
     "clean_url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
     "image": "https://s.yimg.com/bo/d3134c80-a8e9-590d-b9f9-2ed46fb6f8ca_1798039557449.jpg",
     "timestamp": 1798147443.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2368c96432",
+    "title_fa": "‏رکوردهای کسری تجاری و رشد واردات تایلند به‌دلیل هوش مصنوعی",
+    "title_en": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
+    "summary": [
+      "‏تایلند با کسری تجاری و رشد واردات به بالاترین سطح تاریخ مواجه شد.",
+      "‏این افزایش ناشی از تقاضای شدید برای تجهیزات هوش مصنوعی است که می‌تواند فشار بر تراز تجاری و ارز را افزایش دهد.",
+      "‏سیاست‌گذاران ممکن است برای توازن تجاری اقدامات حمایتی در نظر بگیرند."
+    ],
+    "body_fa": "‏تایلند در ماه اخیر با کسری تجاری تاریخی و رشد واردات به رکوردهای جدید روبه‌رو شد. افزایش چشمگیر واردات به‌دلیل تقاضای فراوان برای سخت‌افزارها و نرم‌افزارهای مرتبط با هوش مصنوعی بوده است. این روند باعث فشار بر تراز تجاری کشور و احتمال کاهش ارزش روپیه تایلندی می‌شود. مقامات اقتصادی ممکن است برای کاهش کسری تجاری، سیاست‌های حمایتی یا تشویقی برای صادرات فناوری‌های بومی اتخاذ کنند. در عین حال، رشد سرمایه‌گذاری در بخش هوش مصنوعی می‌تواند فرصت‌های شغلی و توسعه فناوری را در کشور تقویت کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "تجارت بین‌الملل",
+    "tag": "هوش مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798143240.0,
     "sent_to_telegram": true
   },
   {
@@ -6441,160 +6595,6 @@
     "clean_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
     "image": "https://s.yimg.com/bo/fac66dd1-4156-5d4c-a548-b4a87d4f32fe_1795748651061.webp",
     "timestamp": 1797458115.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d706fbfe3d",
-    "title_fa": "‏شورای امنیت ملل نتوانست توافقی برای دبیرکل جدید پیدا کند",
-    "title_en": "UN Security Council fails to break deadlock over UN chief",
-    "summary": [
-      "‏شورای امنیت ملل در نظرسنجی یازدهم نتوانست کاندیدای مورد توافق برای جایگزینی آنتونیو گوترس پیدا کند.",
-      "‏این بن‌بست تا 31 دسامبر ادامه دارد و خطر خالی ماندن رهبری سازمان ملل را که تنها یک بار در تاریخ رخ داده، به وجود می‌آورد.",
-      "‏کاندیداهای اماراتی لانا نوسیبه و ریکا گینسپن هر کدام یک و دو رأی دریافت کردند؛ روسیه و آمریکا مخالف گینسپن هستند."
-    ],
-    "body_fa": "‏شورای امنیت ملل در نظرسنجی غیررسمی یازدهم نتوانست به توافقی برای انتخاب دبیرکل جدید برسد، در حالی که آنتونیو گوترس پس از یک دهه خدمت در آستانه ترک سمت است. این بن‌بست دو هفته پیش از مهلت 31 دسامبر رخ داده؛ مهلتی که تنها یک بار در تاریخ 81 ساله شورا، در سال 1961 ، به دلیل مرگ داگ همرسکولد خالی مانده بود. نتایج نظرسنجی نشان داد لانا نوسیبه از امارات یک رأی و ریکا گینسپن از کاستاریکا دو رأی دریافت کردند، در حالی که روسیه و آمریکا به گینسپن رأی منفی دادند. بریتانیا به دلیل اتهامات حمایت امارات از نیروهای شبه‌نظامی در جنگ سودان، از نوسیبه حمایت نکرده و موضع خود را محکم نگه داشته است. اعضای دائم شورا برای بحث درباره این بحران رهبری روز پنجشنبه جلسه‌ای برگزار می‌کنند. برنده نهایی باید با کاهش کمک‌های آمریکا به سازمان ملل و چندین بحران جهانی که سازمان توان مقابله با آن‌ها را ندارد، مقابله کند.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "انتخاب دبیرکل ملل",
-    "tag": "دبیرکل",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters · via Yahoo News",
-    "url": "https://www.yahoo.com/news/articles/un-security-council-meets-last-153757696.html",
-    "clean_url": "https://www.yahoo.com/news/articles/un-security-council-meets-last-153757696.html",
-    "image": "https://media.zenfs.com/en/reuters.com/3538e447e590b03acdb5e5cedee15f34.jpg_up.jpg",
-    "timestamp": 1797458115.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9f17808689",
-    "title_fa": "‏چین پخش GTA 6 را در پلتفرم‌های استریمینگ ممنوع کرد",
-    "title_en": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-    "summary": [
-      "‏چین انتشار بازی GTA 6 را در سایت‌های استریمینگ مثل Bilibili و Douyin از 12 دسامبر ممنوع کرد.",
-      "‏این اقدام نشان‌دهنده تشدید سانسور دیجیتال در چین است و می‌تواند دسترسی و فروش بازی را تحت‌تاثیر قرار دهد.",
-      "‏بازیکنان با پوشاندن صحنه‌های حساس یا استفاده از عبارات کدگذاری‌شده همچنان به پخش ادامه می‌دهند."
-    ],
-    "body_fa": "‏در تاریخ 12 دسامبر چین به‌طور کامل پخش بازی Grand Theft Auto 6 را در سرویس‌های استریمینگ مانند Bilibili و Douyin ممنوع کرد. دلیل رسمی اعلام نشده بود، اما همزمان با کشف پرچم تایوان در بازی که چین آن را به رسمیت نمی‌شناسد، این تصمیم اتخاذ شد. بازیکنان چینی با روش‌های مختلفی چون پوشاندن بخش‌های حساس صفحه یا تغییر زاویه دوربین سعی می‌کنند محدودیت‌ها را دور بزنند؛ برخی نیز با جستجوی عبارت «Gei Ta Ai 6» (به‌معنی «Give Him Love 6») به استریم‌های مخفی دست می‌یابند. با وجود عدم توزیع رسمی، GTA 6 تا کنون 1.6 میلیون نسخه در چین فروخته و بازیکنان از فروشگاه Xbox هنگ‌کنگ و کافه‌های اینترنتی برای دسترسی به بازی استفاده می‌کنند. انتظار می‌رود با عرضه نسخه PC ، این ممنوعیت نتواند فروش را به‌طور چشمگیری محدود کند. همچنین عراق در اوایل ماه جاری به‌طور کامل GTA 6 را ممنوع کرده و آن را محتوای دیجیتال مضر اعلام کرده است.",
-    "category": "گیم",
-    "subcategory": "قوانین استریم",
-    "tag": "GTA6",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "pk.ign",
-    "url": "https://pk.ign.com/grand-theft-auto-vi-rumored-title/265521/china-outright-bans-gta-6-from-livestreaming-sites-but-players-are-still-finding-workarounds",
-    "clean_url": "https://pk.ign.com/grand-theft-auto-vi-rumored-title/265521/china-outright-bans-gta-6-from-livestreaming-sites-but-players-are-still-finding-workarounds",
-    "image": "https://sm.ign.com/t/ign_pk/news/c/china-outr/china-outright-bans-gta-6-from-livestreaming-sites-but-playe_scyj.1200.jpg",
-    "timestamp": 1797457560.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "33a800025c",
-    "title_fa": "‏سرمایه‌گذاری ۱۳.۸۵ میلیارد دلاری در پروژه Papua LNG تصویب شد",
-    "title_en": "Santos and Partners Approve $13.85 Billion Papua LNG Project",
-    "summary": [
-      "‏شرکت‌های Santos و ExxonMobil سرمایه‌گذاری ۱۳.۸۵ میلیارد دلاری روی پروژه گاز مایع Papua LNG را تصویب کردند.",
-      "‏این طرح با هدف صادرات به بازارهای آسیا، از سال 2031 سالانه تا ۶ میلیون تن گاز مایع تولید خواهد کرد.",
-      "‏کنسرسیوم مشترک قصد دارد دست‌کم ۶۰ درصد از هزینه‌های توسعه را از طریق تأمین مالی تا سال 2027 تأمین کند."
-    ],
-    "body_fa": "‏شرکت استرالیایی Santos و شرکای بین‌المللی آن چراغ سبز نهایی را برای اجرای پروژه عظیم Papua LNG به ارزش 13.85 میلیارد دلار در پاپوآ گینه نو صادر کردند. این کنسرسیوم مشترک شامل غول‌های انرژی نظیر ExxonMobil ، TotalEnergies ، ENEOS Xplora و Santos در کنار دولت محلی است و قصد دارد گاز میدان‌های Elk و Antelope را برای عرضه به بازارهای تشنه آسیایی توسعه دهد. بر اساس برنامه‌ریزی‌های انجام‌شده، نخستین محموله گازی این پروژه در سال 2031 استخراج خواهد شد. این تأسیسات شامل ساخت سه واحد مایع‌سازی جدید با ظرفیت سالانه ۴ میلیون تن و پردازش سالانه ۲ میلیون تن گاز دیگر از طریق تأسیسات موجود PNG LNG است. سهم شرکت Santos از این سرمایه‌گذاری پس از تصاحب بخشی از سهام TotalEnergies به 21.02 درصد می‌رسد که مستلزم صرف هزینه ۲.۹ میلیارد دلاری پیش از دریافت تسهیلات است. شرکای طرح در تلاش هستند تا برای پوشش حداقل ۶۰ درصد از کل هزینه‌های توسعه، توافقات تأمین مالی را تا نیمه نخست سال 2027 نهایی کنند.",
-    "category": "انرژی و کالا",
-    "subcategory": "گاز و نفت",
-    "tag": "LNG",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Company-News/Santos-and-Partners-Approve-1385-Billion-Papua-LNG-Project.html",
-    "clean_url": "https://oilprice.com/Company-News/Santos-and-Partners-Approve-1385-Billion-Papua-LNG-Project.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_h8uq2dxuk4.jpg",
-    "timestamp": 1797449400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "23e98609da",
-    "title_fa": "‏چین تمدید تعارض تجاری آمریکا را اعلام کرد",
-    "title_en": "China signals extension of US trade war truce",
-    "summary": [
-      "‏چین اعلام کرد ممکن است تعارض تجاری با آمریکا را تمدید کند",
-      "‏این می‌تواند فشار بر زنجیره‌های تأمین و بازارهای جهانی را کاهش دهد",
-      "‏تصمیم چین نشان‌دهنده تمایل به حفظ ثبات اقتصادی است"
-    ],
-    "body_fa": "‏چین اخیراً اعلام کرد که ممکن است توافق موقت پایان‌دادن به جنگ تجاری با ایالات متحده را تمدید کند. این تعارض که از سال ۲۰۱۸ آغاز شد، به‌ویژه در بخش‌های فناوری و کشاورزی فشارهای شدیدی بر شرکت‌ها وارد کرده بود. تمدید این تعارض می‌تواند باعث کاهش تنش‌های تجاری و ایجاد ثبات بیشتر در زنجیره‌های تأمین جهانی شود. کارشناسان بر این باورند که این گام چین می‌تواند نشان‌دهنده تمایل به جلوگیری از نوسانات شدید اقتصادی باشد، هرچند هنوز جزئیات دقیق زمان و شرایط تمدید مشخص نیست. در صورت ادامه، این تصمیم می‌تواند تأثیرات مثبت بر بازارهای مالی بین‌المللی داشته باشد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تجارت چین-آمریکا",
-    "tag": "تجارت",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-    "clean_url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797444240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5939af63ad",
-    "title_fa": "‏تولیدکنندگان نفت آمریکا دیگر تمایلی به افزایش شتاب‌زده تولید ندارند",
-    "title_en": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices |...",
-    "summary": [
-      "‏نظرسنجی Dallas Fed نشان می‌دهد حدود سه‌چهارم مدیران نفتی با افزایش قیمت‌ها تولید را جهش نخواهند داد.",
-      "‏این رویکرد محتاطانه از تغییر استراتژی صنعت شیل به سوی انضباط مالی و تصاحب ذخایر حکایت دارد.",
-      "‏مدیران انرژی قیمت نفت خام WTI را برای پایان سال 2027 حدود 79 دلار پیش‌بینی می‌کنند."
-    ],
-    "body_fa": "‏بر اساس جدیدترین نظرسنجی انرژی Dallas Fed ، افزایش قیمت نفت دیگر محرک اصلی تولیدکنندگان آمریکایی برای گسترش سریع حفاری‌ها نیست. نزدیک به سه‌چهارم مدیران حوزه نفت و گاز اعلام کرده‌اند حتی در صورت تداوم قیمت‌های بالاتر از بودجه‌بندی، برنامه‌های سرمایه‌گذاری قبلی خود را تغییر نخواهند داد. شرکت‌ها به جای افزایش شتابان عرضه، تمرکز خود را بر انضباط مالی و خرید شرکت‌های دیگر برای تضمین ذخایر آینده حفاری گذاشته‌اند. مدیران حاضر در این نظرسنجی میانگین قیمت نفت WTI را برای پایان سال 2027 حدود 79 دلار در هر بشکه تخمین زده‌اند، هرچند پیش‌بینی‌ها دامنه‌ای بین 60 تا 100 دلار را پوشش می‌دهد. در نهایت، تورم مداوم هزینه‌های عملیاتی باعث تضعیف چشم‌انداز کلی شرکت‌های اکتشاف و تولید با وجود رشد نسبی استخراج شده است.",
-    "category": "انرژی و کالا",
-    "subcategory": "بازار نفت آمریکا",
-    "tag": "نفت خام",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-    "image": "https://s.yimg.com/bo/94d93fd2-d467-548f-b339-a11d3bb7c753_1797442885980.jpg",
-    "timestamp": 1797443715.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4c934eefd0",
-    "title_fa": "‏مشارکت دو بانک بزرگ آمریکا در تامین مالی کارخانه‌های تراشه",
-    "title_en": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
-    "summary": [
-      "‏دو غول بانکی JPMorgan Chase و Bank of America در تامین مالی دو کارخانه تولید نیمه‌رسانا در ایالت New York مشارکت می‌کنند.",
-      "‏این اقدام در راستای تلاش‌های آمریکا برای تقویت زنجیره تامین داخلی و احیای صنعت تراشه‌سازی صورت می‌گیرد.",
-      "‏این پروژه‌ها با هدف کاهش وابستگی فناورانه به تولیدکنندگان خارجی اجرا می‌شوند."
-    ],
-    "body_fa": "‏بر اساس گزارش رسانه Nikkei ، دو غول بزرگ بانکی ایالات متحده یعنی JPMorgan Chase و Bank of America قصد دارند منابع مالی مورد نیاز برای ساخت دو کارخانه نیمه‌رسانا در ایالت New York را تامین کنند. این پروژه‌ها بخشی از استراتژی کلان ایالات متحده برای بازگرداندن ظرفیت تولید تراشه‌های پیشرفته به داخل خاک این کشور و کاهش وابستگی به آسیا به شمار می‌روند. ساخت چنین کارخانه‌هایی مستلزم سرمایه‌گذاری‌های سنگین ده‌ها میلیارد دلاری است که علاوه بر یارانه‌های دولتی، نیازمند همراهی نهادهای بزرگ اعتباری است. مشارکت این دو موسسه مالی برجسته نشان‌دهنده تعهد جدی‌تر بخش خصوصی و وال‌استریت به توسعه زیرساخت‌های فناوری و امنیت زنجیره تامین تراشه‌ها است.",
-    "category": "تکنولوژی",
-    "subcategory": "صنعت نیمه‌رسانا",
-    "tag": "تراشه",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/finance/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-2026-12-16/",
-    "clean_url": "https://www.reuters.com/business/finance/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-2026-12-16",
-    "image": "https://s.yimg.com/bo/f6395df2-0bdf-594f-ae5a-6cd0c8c4e669_1796896484504.jpg",
-    "timestamp": 1797442711.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4c538d1947",
-    "title_fa": "‏Coinbase توکن‌های ۱۱ ETF iShares بلک‌راک را عرضه کرد",
-    "title_en": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors",
-    "summary": [
-      "‏Coinbase توکن‌های جدیدی که پشتوانه ۱۱ ETF iShares بلک‌راک دارند، راه‌اندازی کرد.",
-      "‏این اقدام دسترسی سرمایه‌گذاران رمزارزی به دارایی‌های سنتی را گسترش می‌دهد و می‌تواند تقاطع مالی سنتی و دیجیتال را تقویت کند.",
-      "‏توکن‌ها به‌صورت مستقیم روی پلتفرم Coinbase قابل معامله خواهند بود."
-    ],
-    "body_fa": "‏Coinbase اعلام کرد که توکن‌های جدیدی که پشتوانه ۱۱ صندوق ETF iShares شرکت BlackRock هستند، به زودی بر روی پلتفرم خود قابل معامله می‌شوند. این توکن‌ها به سرمایه‌گذاران رمزارزی امکان می‌دهند بدون خرید مستقیم ETF های سنتی، در سبدهای متنوعی از سهام و اوراق قرضه شرکت‌های بزرگ شرکت کنند. این گام نشان‌دهنده نزدیک‌تر شدن بازارهای مالی سنتی به اکوسیستم رمزارزها و می‌تواند حجم معاملات و جذب کاربران جدید به Coinbase را افزایش دهد. بلک‌راک نیز با این همکاری حضور خود را در حوزه دیجیتال تقویت می‌کند. کارشناسان پیش‌بینی می‌کنند این محصول می‌تواند به پذیرش گسترده‌تر توکن‌های مبتنی بر دارایی‌های واقعی کمک کند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "توکن‌های ETF",
-    "tag": "Coinbase",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-    "clean_url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-    "image": "https://s.yimg.com/bo/5a5a015b-f04c-572e-9311-eeb5409e6258_1797308401986.png.cf.jpg",
-    "timestamp": 1797427141.0,
     "sent_to_telegram": true
   }
 ]
