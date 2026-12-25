@@ -1,5 +1,115 @@
 [
   {
+    "id": "b08489c4a0",
+    "title_fa": "‏هکرها داده‌های پرداختی Nexi ایتالیا را سرقت کردند",
+    "title_en": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+    "summary": [
+      "‏هکرها داده‌های تراکنش‌های کارتهای پرداختی مشتریان Nexi را به‌دست آوردند.",
+      "‏این نفوذ می‌تواند به سرقت مالی و فشار بر قوانین امنیتی در اروپا منجر شود.",
+      "‏Nexi در وبلاگ خود اعلام کرد که در حال بررسی و اطلاع‌رسانی به بانک‌هاست."
+    ],
+    "body_fa": "‏شرکت ایتالیایی Nexi ، یکی از بزرگ‌ترین ارائه‌دهندگان خدمات پرداخت در اروپا، اعلام کرد که در یک حمله سایبری، هکرها به داده‌های تراکنش‌های کارتهای مشتریان دست یافتند. اطلاعات سرقت‌شده شامل شماره کارت، تاریخ انقضا و جزئیات تراکنش‌های اخیر است. Nexi گفت در حال بررسی دامنه نفوذ و همکاری با مقامات قضایی و نهادهای نظارتی است. این حادثه می‌تواند اعتماد مصرف‌کنندگان و شرکای تجاری را تحت فشار قرار دهد و احتمالاً منجر به اعمال مقررات سخت‌گیرانه‌تر در حوزه امنیت پرداخت می‌شود. شرکت به مشتریان توصیه کرد که به‌دقت صورت‌حساب‌های خود را بررسی کنند و در صورت مشاهده هرگونه فعالیت مشکوک، کارت خود را مسدود کنند.",
+    "category": "تکنولوژی",
+    "subcategory": "حمله سایبری",
+    "tag": "دزدی‌داده",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+    "clean_url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25",
+    "image": "https://s.yimg.com/bo/598255a1-f607-5f8e-9664-a27e2f6ddf29_1798217333659.jpg",
+    "timestamp": 1798216491.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d835e29ae4",
+    "title_fa": "‏Sheikh Hasina ، نخست‌وزیر برکنار بنگلادش، دوشنبه بازمی‌گردد",
+    "title_en": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+    "summary": [
+      "‏نخست‌وزیر برکنار بنگلادش، Sheikh Hasina ، قصد دارد دوشنبه 28 دسامبر از طریق یک گذرگاه زمینی مرزی به کشور بازگردد.",
+      "‏بازگشت او پس از بیش از دو سال تبعید می‌تواند تعادل سیاسی منطقه و روابط با هند را تحت تأثیر قرار دهد.",
+      "‏حزب او، Awami League ، اعلام کرد که سفر با خطراتی همراه خواهد بود."
+    ],
+    "body_fa": "‏حزب Awami League اعلام کرد که نخست‌وزیر برکنار بنگلادش، Sheikh Hasina ، قصد دارد روز دوشنبه 28 دسامبر از طریق یک گذرگاه زمینی در مرز هند‑بنگلادش به کشور بازگردد. او بیش از دو سال در تبعید در هند زندگی می‌کرد و این بازگشت پس از مدت طولانی، نشانگر تغییر احتمالی در فضای سیاسی بنگلادش است. بازگشت او می‌تواند تعادل قدرت داخلی را تحت تأثیر قرار داده و رقابت بین جناح‌های سیاسی را تشدید کند. همچنین این حرکت می‌تواند روابط دوجانبه بنگلادش و هند را به‌چالش کشیده و احتمالاً بر پروژه‌های مرزی و تجاری منطقه‌ای تأثیر بگذارد. سخنران حزب افزود که سفر با خطراتی همراه است، اما حمایت گسترده‌ای از سوی برخی گروه‌های مردمی انتظار می‌رود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "بازگشت رهبر",
+    "tag": "Hasina",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+    "clean_url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798186920.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e122c6cb7f",
+    "title_fa": "‏محدودیت تراشه‌ها، هوش مصنوعی چین را دو ماه به تعویق می‌اندازد",
+    "title_en": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+    "summary": [
+      "‏ایالات متحده صادرات تراشه‌های پیشرفته را محدود کرد تا پیشرفت هوش مصنوعی چین را دو ماه به تعویق بیندازد.",
+      "‏این اقدام پس از رسوایی Nvidia و با هدف حفظ برتری آمریکا در رقابت فناوری، می‌تواند زمان برتری را دو ماه افزایش دهد.",
+      "‏تحلیل‌گران می‌گویند این محدودیت‌ها ممکن است بازار جهانی نیمه‌رساناها را تحت فشار قرار دهند."
+    ],
+    "body_fa": "‏پس از رسوایی Nvidia ، ایالات متحده قوانین جدیدی برای کنترل صادرات تراشه‌های پیشرفته تصویب کرد و به‌دنبال آن بازرسی‌های سخت‌تری برای جلوگیری از قاچاق انجام می‌دهد. کارشناسان بر این باورند این اقدامات می‌تواند برتری آمریکا در رقابت هوش مصنوعی با چین را حدود دو ماه تمدید کند. هدف اصلی این سیاست، محدود کردن دسترسی چین به فناوری‌های پیشرفته است تا زمان بیشتری برای توسعه داخلی آمریکا باقی بماند. این محدودیت‌ها احتمالاً فشار بر بازار جهانی نیمه‌رساناها و زنجیره تأمین آن‌ها را افزایش می‌دهد و می‌تواند قیمت‌ها را تحت تأثیر قرار دهد. در مجموع، این تصمیم ژئوپلیتیک می‌تواند تأثیرات اقتصادی و تکنولوژیکی قابل‌توجهی داشته باشد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "صنعت نیمه‌رسانا",
+    "tag": "صادرات تراشه",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+    "clean_url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798184940.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4caa617fa4",
+    "title_fa": "‏بازگشت شیخ حسینه به بنگلادش با واکنش‌های شدید مواجه شد",
+    "title_en": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+    "summary": [
+      "‏شیخ حسینه، نخست‌وزیر پیشین بنگلادش، این ماه پس از سال‌ها تبعید در دهلی نو قصد بازگشت به کشور را دارد.",
+      "‏بازگشت او با مخالفت نیروهای نظامی و احزاب مخالف مواجه است و می‌تواند به بی‌ثباتی سیاسی در منطقه منجر شود.",
+      "‏برخی نهادهای بین‌المللی نگرانی خود را نسبت به وضعیت حقوق بشر در بنگلادش ابراز کرده‌اند."
+    ],
+    "body_fa": "‏شیخ حسینه، که پس از 15 سال حکومت خود در بنگلادش توسط یک قیام دانشجویی سرنگون شد، از چند ماه پیش در دهلی نو به عنوان پناهنده زندگی می‌کند. این ماه او اعلام کرد قصد دارد به بنگلادش بازگردد. اما بازگشت او با مخالفت شدید نیروهای نظامی و احزاب مخالف مواجه است که او را تهدید به بازداشت می‌کنند. تحلیل‌گران هشدار می‌دهند این حرکت می‌تواند موجی از ناآرامی‌ها و تظاهرات را در شهرهای بزرگ به راه اندازد. همچنین روابط بین‌المللی بنگلادش، به‌ویژه با هند و چین، ممکن است تحت فشار قرار گیرد. نهادهای حقوق بشری نیز نگرانی خود را نسبت به وضعیت آزادی‌های مدنی و حقوق بشر در صورت بازگشت حسینه ابراز کرده‌اند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "بازگشت سیاسی",
+    "tag": "Hasina",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25/",
+    "clean_url": "https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798182600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "98c68e6308",
+    "title_fa": "‏SEC موانع وال استریت و رمزارزها را می‌زداید",
+    "title_en": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "summary": [
+      "‏SEC این ماه سه توسعه نظارتی جدید معرفی کرد که امکان معامله، نگهداری و انتقال دارایی‌ها بین بازارهای سنتی و بلاکچین را آسان‌تر می‌کند.",
+      "‏این اقدامات می‌توانند جریان سرمایه‌گذاری به سمت رمزارزها را تقویت کرده و بازارهای مالی را به هم نزدیک‌تر سازند.",
+      "‏انتظار می‌رود این تغییرات به سرعت پذیرش رمزارزها توسط سرمایه‌گذاران نهادی منجر شود."
+    ],
+    "body_fa": "‏کمیسیون بورس و اوراق بهادار آمریکا (SEC) این ماه سه اقدام نظارتی جدید اعلام کرد. هدف این اقدامات حذف موانعی است که تا به حال بین بازارهای سنتی وال استریت و بازارهای مبتنی بر بلاکچین وجود داشته است. با این تغییرات، سرمایه‌گذاران می‌توانند به راحتی دارایی‌های دیجیتال را خرید، نگهداری و انتقال دهند. این پیشرفت‌ها می‌توانند جریان سرمایه‌گذاری به سمت رمزارزها را تسهیل کرده و تعامل بین دو حوزه مالی را تقویت کنند. تحلیل‌گران پیش‌بینی می‌کنند که این گام‌های قانونی می‌تواند پذیرش گسترده‌تر رمزارزها توسط نهادهای مالی را به‌سرعت افزایش دهد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قوانین و مقررات",
+    "tag": "SEC",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "clean_url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798174800.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "65141d2af8",
     "title_fa": "‏آفریقای جنوبی دفاع سایبری را در برابر هوش مصنوعی تقویت کرد",
     "title_en": "SA ramps up cybersecurity defences as AI threats and cyberattacks surge",
@@ -41,6 +151,50 @@
     "clean_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
     "timestamp": 1798171200.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7848bbbfb5",
+    "title_fa": "‏ریپل برنامه‌ریزی ارتقای امنیت کوانتومی XRP را اعلام کرد",
+    "title_en": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+    "summary": [
+      "‏ریپل اعلام کرد که امضای مقاوم به کوانتوم برای XRP تا مارس 2027 آماده می‌شود",
+      "‏این ارتقا می‌تواند امنیت شبکه را در برابر تهدیدات کوانتومی آینده تضمین کند",
+      "‏رای‌گیری ناظران برای پذیرش این امضاها تا مارس 2027 برنامه‌ریزی شده است"
+    ],
+    "body_fa": "‏ریپل اعلام کرد که نسخه‌ای از امضای مقاوم به کوانتوم برای XRP تا مارس 2027 آماده خواهد شد. این امضاها پس از رأی‌گیری ناظران شبکه در آن تاریخ فعال می‌شوند و هدف نهایی انتقال کامل به این فناوری در همان سال 2027 است. ارتقای امنیتی به منظور مقابله با تهدیدات احتمالی محاسبات کوانتومی طراحی شده و می‌تواند خطرات احتمالی برای تراکنش‌های XRP را کاهش دهد. ریپل می‌گوید این تغییرات به‌صورت تدریجی اجرا می‌شود تا سازگاری شبکه و کاربران حفظ شود. این اقدام نشان‌دهنده تمرکز صنعت رمزارزها بر پیشگیری از خطرات فناوری‌های نوظهور است.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "به‌روزرسانی امنیتی",
+    "tag": "XRP",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "clean_url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798169400.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1f6a24c0e2",
+    "title_fa": "‏بانک چین پس سقوط بازده‌ها خطرات اوراق را هشدار داد",
+    "title_en": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+    "summary": [
+      "‏بانک مرکزی چین اعلام کرد که بازده اوراق قرضه به‌سرعت کاهش یافت.",
+      "‏این سقوط خطرات نقدینگی و نوسان در بازار بدهی چین را افزایش می‌دهد.",
+      "‏پیش‌بینی می‌شود بانک مرکزی اقدامات تنظیمی برای تثبیت بازار انجام دهد."
+    ],
+    "body_fa": "‏بانک مرکزی چین (PBOC) هشدار داد که بازده اوراق قرضه در روزهای اخیر به‌طور قابل‌توجهی کاهش یافته است. این کاهش بازده نشان‌دهنده فشار فروش در بازار بدهی و احتمال بروز مشکلات نقدینگی برای برخی سرمایه‌گذاران است. مسئولین بانک چین نگرانی‌های خود را دربارهٔ نوسان بیشتر قیمت اوراق و اثرات منفی بر هزینه‌های تأمین مالی دولت و شرکت‌ها ابراز کردند. به‌نظر می‌رسد این هشدار می‌تواند منجر به اتخاذ سیاست‌های تنظیمی جدید برای حمایت از ثبات بازار بدهی شود. تحلیل‌گران پیش‌بینی می‌کنند که این رویداد ممکن است تأثیر کوتاه‌مدتی بر نرخ ارز چین و جریان‌های سرمایه‌گذاری داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "اوراق قرضه",
+    "tag": "چین",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798167900.0,
     "sent_to_telegram": true
   },
   {
@@ -129,6 +283,72 @@
     "clean_url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798162680.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3629cb45ee",
+    "title_fa": "‏هک سایت شناسایی ژاپن داده‌های هزاران نفر را فاش کرد",
+    "title_en": "Japan National ID Site Hack Exposes Personal Data of Thousands",
+    "summary": [
+      "‏هک سایت شناسایی ژاپن اطلاعات شخصی هزاران شهروند را به معرض نمایش گذاشت.",
+      "‏این نفوذ می‌تواند نگرانی‌های امنیتی و حریم خصوصی را در ژاپن تشدید کند.",
+      "‏دولت ژاپن هنوز جزئیات کامل حمله را منتشر نکرده است."
+    ],
+    "body_fa": "‏یک هک بزرگ به سایت شناسایی ملی ژاپن انجام شد و اطلاعات شخصی هزاران شهروند فاش شد. داده‌های در دسترس شامل نام، تاریخ تولد، شماره شناسایی و جزئیات تماس بوده‌اند. مقامات ژاپنی هنوز جزئیات دقیق حمله را منتشر نکرده‌اند اما اعلام کردند که تحقیقات در حال انجام است. این نفوذ نگرانی‌های جدی درباره امنیت سایبری و حفاظت از داده‌های حساس در کشور ایجاد کرده است. کارشناسان هشدار می‌دهند که ممکن است این اطلاعات برای تقلب یا سرقت هویت مورد سوءاستفاده قرار گیرد. دولت برنامه‌های تقویت زیرساخت‌های دیجیتال و ارتقای پروتکل‌های امنیتی را برای جلوگیری از حوادث مشابه اعلام کرده است.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "هک",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798152420.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "f95866bda7",
+    "title_fa": "‏ژاپن هزینه دفاعی 78.5 میلیارد دلاری FY2027 را ثبت می‌کند",
+    "title_en": "Japan to Spend Record $78.5 Billion on Defense in FY2027",
+    "summary": [
+      "‏ژاپن اعلام کرد که در سال مالی 2027 هزینه دفاعی خود را به 78.5 میلیارد دلار ارتقا می‌دهد.",
+      "‏این افزایش رکوردی می‌تواند تعادل نظامی در آسیا‑پاسیفیک را تحت تأثیر قرار دهد.",
+      "‏هدف تقویت توانمندی‌های ژاپن در مقابل تهدیدات منطقه‌ای است."
+    ],
+    "body_fa": "‏ژاپن در بیانیه‌ای رسمی اعلام کرد که برای سال مالی 2027 بودجه دفاعی خود را به 78.5 میلیارد دلار افزایش می‌دهد؛ این رقم بالاترین سطح هزینه نظامی این کشور تا به امروز است. تصمیم در پی نگرانی‌های امنیتی منطقه‌ای و فشارهای ژئوپلیتیک اتخاذ شده و نشان‌دهنده تمایل توکایوی به تقویت توانمندی‌های نظامی است. این افزایش هزینه می‌تواند نقش مهمی در تعادل قدرت در آسیا‑پاسیفیک داشته باشد و روابط دفاعی ژاپن با ایالات متحده را تقویت کند. تحلیل‌گران پیش‌بینی می‌کنند که بخش‌های هوایی، دریایی و فناوری‌های پیشرفته نظامی بیشترین سهم را از این بودجه جدید خواهند برد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "دفاع و امنیت",
+    "tag": "هزینه دفاع",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798152420.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a2f72094fd",
+    "title_fa": "‏بانک‌های وال‌استریت پیش‌بینی می‌کنند طلا تا 2027 بهبود یابد",
+    "title_en": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+    "summary": [
+      "‏بانک‌های وال‌استریت پیش‌بینی کردند که پس از فروشی شدید در پایان سال، قیمت طلا تا سال 2027 رشد خواهد کرد.",
+      "‏این پیش‌بینی می‌تواند تصمیمات سرمایه‌گذاران در بازارهای کالا و ارز را تحت تأثیر قرار دهد.",
+      "‏تحلیل‌گران بر پایه کاهش نرخ بهره واقعی و فشارهای تورمی این روند را می‌بینند."
+    ],
+    "body_fa": "‏بر اساس گزارش‌های داخلی بانک‌های بزرگ وال‌استریت، پس از یک فروشی سنگین در پایان سال 2026 که قیمت طلا را به سطوح پایین‌تری کشاند، انتظار می‌رود که تا سال 2027 قیمت طلا به تدریج افزایش یابد. تحلیل‌گران این بانک‌ها معتقدند عوامل زیر—کاهش نرخ بهره واقعی، فشارهای تورمی و عدم اطمینان ژئوپولیتیک—به تقویت تقاضا برای طلا کمک خواهد کرد. این پیش‌بینی می‌تواند برای سرمایه‌گذاران و مدیران پرتفوی که به دنبال تنوع‌بخشی به دارایی‌های خود هستند، مهم باشد. با این حال، نوسانات بازار و تغییرات سیاست‌های پولی می‌تواند مسیر بازگشت قیمت را تحت تأثیر قرار دهد.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+    "clean_url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798149600.0,
     "sent_to_telegram": true
   },
   {
@@ -6375,226 +6595,6 @@
     "clean_url": "https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797477480.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9ca2b11564",
-    "title_fa": "‏Anthropic کار با Mercor را پس از هک متوقف کرد",
-    "title_en": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked",
-    "summary": [
-      "‏پس از هک شرکت Mercor که برچسب‌گذاری داده‌های هوش مصنوعی را انجام می‌داد، Anthropic همکاری خود را متوقف کرد.",
-      "‏این تصمیم، پس از اینکه هکرها به سامانه‌های برچسب‌گذاری دسترسی پیدا کردند، به نگرانی‌ها درباره امنیت داده‌های آموزشی هوش مصنوعی افزوده است.",
-      "‏گوگل نیز به‌موقع، همکاری خود را با Mercor متوقف کرد، نشان از تأثیر گستردهٔ این حمله دارد."
-    ],
-    "body_fa": "‏در اواخر ماه گذشته، شرکت Mercor که به‌عنوان یک استارتاپ برچسب‌گذاری داده‌های مورد استفاده در مدل‌های هوش مصنوعی شناخته می‌شود، هدف یک حمله سایبری قرار گرفت. پس از کشف نفوذ، Anthropic اعلام کرد که کار با Mercor را به‌طور موقت متوقف می‌کند تا امنیت داده‌ها بررسی شود. گوگل نیز به‌سرعت تصمیم مشابهی گرفت و همکاری خود را با این استارتاپ به تعویق انداخت. Mercor گفت که در حال بررسی جزئیات حمله و رفع آسیب‌هاست و می‌کوشد تا اعتماد مشتریان بزرگ خود را بازگرداند. این رویداد نشان می‌دهد که امنیت زنجیره تأمین داده‌های هوش مصنوعی به‌خصوص در مرحله برچسب‌گذاری، به‌یک مسألهٔ حیاتی برای شرکت‌های فناوری تبدیل شده است.",
-    "category": "تکنولوژی",
-    "subcategory": "حمله سایبری",
-    "tag": "هک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Forbes",
-    "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
-    "clean_url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic",
-    "image": "https://s.yimg.com/bo/3884d054-1e27-5008-83d9-7c5b3760767d_1797476466425.jpg",
-    "timestamp": 1797476113.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3207ddfb98",
-    "title_fa": "‏مرز حمایت منتقدی را برای رهبری SPD آلمان جلب کرد",
-    "title_en": "Merz Wins Backing From Critic Seeking to Lead Germany’s SPD",
-    "summary": [
-      "‏فریدریش مرز حمایت یک منتقدی را که قصد رهبری SPD را دارد، به دست آورد.",
-      "‏این تحولات می‌تواند مسیر رقابت داخلی SPD و تعادل سیاسی آلمان را تغییر دهد.",
-      "‏انتظار می‌رود تأثیرات این حمایت بر مذاکرات ائتلافی و سیاست‌های اتحادیه اروپا باشد."
-    ],
-    "body_fa": "‏فریدریش مرز، رهبر حزب CDU/CSU ، توانست حمایت یک منتقد سرسخت که خود قصد دارد رهبری حزب سوسیالیست آلمان (SPD) را به عهده بگیرد، به دست آورد. این حمایت نشان می‌دهد که فشارهای داخلی بر SPD در حال افزایش است و ممکن است رقابت برای ریاست این حزب را پیچیده‌تر کند. تحلیل‌گران بر این باورند که اگر این منتقد نتواند رهبری SPD را به دست آورد، ممکن است به سمت همکاری نزدیک‌تر با مرز و ائتلاف‌های مرکز‑راست متمایل شود. چنین تحولی می‌تواند تعادل سیاسی در برلین و سیاست‌های کلان اتحادیه اروپا را تحت تأثیر قرار دهد. در هر صورت، این رویداد نشانگر تغییرات مهمی در صحنه سیاسی آلمان است.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "آلمان حزب SPD",
-    "tag": "Merz",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/merz-wins-backing-from-critic-seeking-to-lead-germany-s-spd",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-17/merz-wins-backing-from-critic-seeking-to-lead-germany-s-spd",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797476100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c3a27ec71f",
-    "title_fa": "‏سنا لایحه افشای اسناد اپستین را از وتو تصویب کرد",
-    "title_en": "US Congress live: Senate overrides Epstein bill veto as Republicans defy Trump",
-    "summary": [
-      "‏سنا لایحه‌ای برای افشای اسناد جیفری اپستین را پس از وتوی ترامپ تصویب کرد",
-      "‏این اقدام نشان‌دهنده مخالفت شدید جمهوری‌خواهان با رئیس‌جمهور و می‌تواند فشار سیاسی بر دولت را افزایش دهد",
-      "‏در همین زمان، نمایندگان دو مجلس به تصمیماتی درباره Nvidia نیز واکنش نشان دادند"
-    ],
-    "body_fa": "‏سنا در یک رأی تاریخی لایحه‌ای را که برای افشای اسناد مربوط به جیفری اپستین پیش‌نهاد شده بود، پس از وتوی رئیس‌جمهور دونالد ترامپ تصویب کرد. این رأی نشان می‌دهد که جمهوری‌خواهان حاضرند علیه تصمیمات اجرایی رئیس‌جمهور ایستادگی کنند و فشار سیاسی بر دولت فدرال را افزون می‌کند. لایحه به‌طور خاص می‌خواهد تمام مدارک و اسناد مرتبط با پرونده اپستین را به‌صورت عمومی منتشر کند. همزمان، دو مجلس به موضوع دیگری پرداخته‌اند: تصویب یا مخالفت با مقرراتی که بر شرکت Nvidia و فعالیت‌های فناوری‌اش تأثیر می‌گذارد. این دو مسأله نشان می‌دهند که کنگره در حال استفاده از قدرت قانون‌گذاری برای مقابله با سیاست‌های اجرایی است. نتایج این تصمیمات می‌تواند بر روابط داخلی آمریکا و همچنین بر دیدگاه‌های بین‌المللی نسبت به شفافیت قضایی و سیاست‌های فناوری تأثیرگذار باشد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "قانونگذاری ایالات‌متحده",
-    "tag": "Epstein",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/live/us-congress-live-house-debates-overriding-trumps-epstein-bill-veto-while-2026-12-17/",
-    "clean_url": "https://www.reuters.com/live/us-congress-live-house-debates-overriding-trumps-epstein-bill-veto-while-2026-12-17",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797475320.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "08481263bb",
-    "title_fa": "‏ارزش معاملات ادغام و تملک جهانی به رکورد 5.6 تریلیون دلار رسید",
-    "title_en": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
-    "summary": [
-      "‏ارزش ادغام و تملک‌ها در سطح جهان به 5.61 تریلیون دلار رسید و دومین رکورد تاریخی را ثبت کرد.",
-      "‏موج بزرگی از ابرمعاملات در حوزه هوش مصنوعی و فناوری عامل اصلی این جهش تاریخی بوده است.",
-      "‏این جهش ارزش معاملات توانست کاهش تعداد کل قراردادها در بازار جهانی را جبران کند."
-    ],
-    "body_fa": "‏ارزش قراردادهای ادغام و تملک در سراسر جهان طی سال 2026 به رقم چشمگیر 5.61 تریلیون دلار رسید. این رقم دومین سطح بالای ثبت‌شده در تاریخ بازارهای مالی به شمار می‌رود. محرک اصلی این رشد کم‌سابقه، موجی از ابرمعاملات غول‌پیکر در بخش‌های هوش مصنوعی و فناوری بوده است. با وجود این‌که تعداد کلی معاملات در مقایسه با دوره‌های قبل کاهش یافته، اما بالا رفتن چشمگیر ارزش قراردادهای بزرگ توانسته است این افت عددی را به‌طور کامل خنثی کند. کارشناسان این تحول را نشانه تمرکز سرمایه‌گذاری‌های سنگین جهانی بر توسعه زیرساخت‌های فناوری می‌دانند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "بازار مالی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
-    "clean_url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797473100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7ebec8aeca",
-    "title_fa": "‏پیر هینتزه از هدایت Halo Studios کناره‌گیری کرد",
-    "title_en": "Pierre Hintze exits Halo Studios, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
-    "summary": [
-      "‏پیر هینتزه از سمت رئیس Halo Studios استعفا داد و دمون کان و آنجلا هیشن به‌عنوان سرپرست مشترک منصوب شدند",
-      "‏این تغییرات پس از انتقال Halo به Activision و تشکیل تیم جدید Methodical Games برای توسعه بازی‌های آینده صورت گرفت",
-      "‏همچنین CJ Cowan به‌عنوان مدیر طراحی روایت در Methodical Games منصوب شد"
-    ],
-    "body_fa": "‏پیر هینتزه از سمت رئیس Halo Studios کناره‌گیری کرد. به‌جای او، دمون کان به‌عنوان تولیدکننده اجرایی و آنجلا هیشن به‌عنوان مدیر عملیات به‌عنوان سرپرست‌های مشترک استودیو منصوب شدند. این دو نفر تجربه‌های گسترده‌ای در مایکروسافت دارند؛ کان از سال ۲۰۱۳ در پروژه‌های Halo 5: Guardians ، Halo Infinite و Halo: Campaign Evolved مشارکت داشته و هیشن پیش از این معاون رئیس اعتماد و ایمنی در Twitch و رئیس جهانی ایمنی بازی‌ها در مایکروسافت بوده است. این تغییرات پس از انتقال حق مالکیت Halo به Activision و تشکیل تیم جدیدی به نام Methodical Games رخ داد. شرکت Methodical Games که توسط مایکروسافت خریداری شده، CJ Cowan را به‌عنوان مدیر طراحی روایت برای عنوان جدید Halo منصوب کرده است. شرکت‌ها مایکروسافت و Activision امیدوارند این ترکیب تجربه‌های قدیمی و نوآوری‌های جدید، بهترین بازی Halo تاریخ را به‌وجود آورد.",
-    "category": "گیم",
-    "subcategory": "تغییرات مدیریتی",
-    "tag": "Halo",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-    "clean_url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-    "image": "https://assetsio.gnwcdn.com/Halo-Studios-Logo.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-    "timestamp": 1797471660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "39fef8f609",
-    "title_fa": "‏سهام MTN پس از دریافت فناوری آمریکا توسط Irancell سقوط",
-    "title_en": "MTN Falls After Saying Irancell Got US Tech Without Approval",
-    "summary": [
-      "‏سهام شرکت MTN پس از ادعای دریافت فناوری آمریکایی توسط Irancell بدون مجوز، به‌سرعت کاهش یافت.",
-      "‏این خبر نشان‌دهنده احتمال نقض تحریم‌های آمریکا علیه ایران و می‌تواند فشارهای دیپلماتیک و مالی را تشدید کند.",
-      "‏بازارهای خاورمیانه و فناوری نیز به این تحولات واکنش نشان دادند."
-    ],
-    "body_fa": "‏شرکت MTN اعلام کرد که Irancell ، اپراتور مخابراتی ایران، فناوری آمریکایی دریافت کرده اما بدون دریافت مجوزهای لازم از دولت ایالات متحده. پس از انتشار این ادعا، سهام MTN در بورس به‌سرعت افت کرد. این موضوع می‌تواند نشانگر نقض تحریم‌های تجاری آمریکا علیه ایران باشد. اگر صحت ادعاها تأیید شود، ممکن است مقامات آمریکایی اقدامات قانونی یا تحریم‌های جدیدی علیه Irancell یا شرکت‌های مرتبط اعمال کنند. بازارهای منطقه‌ای و بین‌المللی به این خبر واکنش نشان دادند و نگرانی‌ها درباره تأثیرات مالی و ژئوپلیتیکی آن افزایش یافت.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌ها",
-    "tag": "Irancell",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/irancell-bought-us-tech-without-american-approval-mtn-says",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-17/irancell-bought-us-tech-without-american-approval-mtn-says",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797470640.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "932e4d6e56",
-    "title_fa": "‏بانک‌های مرکزی اروپا و انگلستان نرخ بهره را بالا می‌برند",
-    "title_en": "Europe's major central banks poised to follow the Fed with year-end rate hikes",
-    "summary": [
-      "‏بانک انگلستان و بانک مرکزی اروپا در پنج‌شنبه تصمیم به افزایش 25 پایه نرخ بهره می‌گیرند.",
-      "‏این اقدام به دلیل فشارهای انرژی و تورم بالای منطقه، بازارهای مالی جهانی را تحت تأثیر قرار می‌دهد.",
-      "‏پیش‌بینی‌ها نشان می‌دهد این افزایش ممکن است آخرین بار در این دوره باشد."
-    ],
-    "body_fa": "‏بانک انگلستان و بانک مرکزی اروپا (ECB) در روز پنج‌شنبه تصمیم‌گیری نهایی درباره نرخ بهرهٔ سال را انجام می‌دهند. بازارها 80% احتمال می‌دهند که بانک انگلستان نرخ کلیدی خود را 25 پایه به 4.25% ارتقاء دهد، که دومین افزایش سالانه است. در عین حال، 97.3% احتمال می‌رود که ECB نیز نرخ بهرهٔ خود را 25 پایه به 2.75% افزایش دهد، سومین بار در سال جاری. این تصمیم‌ها تحت فشار تورم ناشی از هزینه‌های انرژی است؛ قیمت انرژی در ناحیهٔ یورو 18.1% نسبت به سال گذشته افزایش یافته است. اگرچه تورم سرسری در نوامبر به 3.7% کاهش یافت، اما نرخ‌های هسته‌ای هنوز بالاتر از هدف 2% مرکزی هستند. تحلیل‌گران معتقدند این افزایش ممکن است آخرین گام در دورهٔ فعلی افزایش نرخ باشد، هرچند احتمال ادامهٔ سیاست‌های سختگیرانه در اوایل 2027 وجود دارد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "نرخ بهره",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "clean_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108568063-17969005251796900522-50152892464-1080pnbcnews.jpg?v=1796900524&w=750&h=422&vtcrop=y",
-    "timestamp": 1797465720.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0a2629069f",
-    "title_fa": "‏نزدک به دلیل بازگشت سرمایه‌گذاران به سهام هوش مصنوعی صعود کرد",
-    "title_en": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-    "summary": [
-      "‏شاخص نزدک پس از سقوط قبلی، با افزایش قابل‌توجهی در سهام هوش مصنوعی به سمت اوج رفت.",
-      "‏این بازگشت نشان‌دهنده تمایل معامله‌گران به سرمایه‌گذاری در فناوری‌های نوین و می‌تواند فشار خرید بر بازار را تقویت کند.",
-      "‏روند صعودی ممکن است تا پایان سال ادامه یابد و شاخص‌های دیگر را نیز تحت تأثیر قرار دهد."
-    ],
-    "body_fa": "‏در اوایل ماه دسامبر، شاخص نزدک پس از دوره‌ای از فشار فروش، با افزایش قابل‌توجهی در سهام مرتبط با هوش مصنوعی به سطوح جدیدی رسید. سرمایه‌گذاران با توجه به انتظارات رشد درآمد شرکت‌های فناوری‌محور، به‌سرعت به این سهام بازگشتند. این حرکت باعث شد تا نزدک به‌طور قابل‌ملاحظه‌ای صعود کند. تحلیل‌گران بر این باورند که این روند می‌تواند تا پایان سال ادامه یابد و فشار خرید را بر بازارهای دیگر نیز افزایش دهد. همچنین، این بازگشت نشانگر اعتماد مجدد به فناوری‌های هوش مصنوعی پس از دوره‌ای از نوسان است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام",
-    "tag": "Nasdaq",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-    "clean_url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797465120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3e2a4a1957",
-    "title_fa": "‏قیمت طلا به نزدیک ۳۶۵۰ دلار سقوط کرد",
-    "title_en": "Gold tumbles to near $3,650 as hawkish Fed bets pressure bullion | FXStreet",
-    "summary": [
-      "‏قیمت طلا (XAU/USD) در اوایل بازار آسیا به حدود ۳۶۵۰ دلار رسید، نزدیک به کمترین سطح دو هفته‌ای.",
-      "‏این کاهش ناشی از انتظارات بازار برای سیاست‌های سخت‌گیرانه فدرال‌رزرو است که فشار بر طلا را افزایش می‌دهد.",
-      "‏نوسان طلا می‌تواند بر سبدهای سرمایه‌گذاری و ارزهای نوظهور تاثیر بگذارد."
-    ],
-    "body_fa": "‏قیمت طلا در اوایل جلسهٔ آسیا به حدود ۳۶۵۰ دلار رسید که نزدیک به کمترین سطح دو هفته‌ای آن است. این افت نشان‌دهندهٔ فشار فروش است که پس از انتشار انتظارات بازار برای سیاست‌های سخت‌گیرانه فدرال‌رزرو شکل گرفته است. معامله‌گران به این باور رسیده‌اند که فدرال‌رزرو احتمالاً نرخ بهره را افزایش خواهد داد و این امر طلا را به عنوان دارایی بدون بهره کمتر جذاب می‌کند. کاهش قیمت طلا می‌تواند به نفع ارزهای با بهره بالا باشد و فشار بر سبدهای سرمایه‌گذاری شامل طلا را افزایش دهد. تحلیل‌گران پیش‌بینی می‌کنند که تا پایان هفته، اگر انتظارات دربارهٔ سیاست‌های پولی ثابت بماند، قیمت طلا ممکن است در محدودهٔ ۳۶۰۰ تا ۳۷۰۰ دلار نوسان کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت طلا",
-    "tag": "طلا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
-    "clean_url": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
-    "image": "https://s.yimg.com/bo/89d1b570-534a-5b38-900b-359f701a86a9_1795963529067.jpg",
-    "timestamp": 1797462169.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c0b6874f69",
-    "title_fa": "‏گوگل مدل امنیتی جدید Titanium را معرفی کرد",
-    "title_en": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
-    "summary": [
-      "‏گوگل مدل هوش مصنوعی اختصاصی امنیتی به نام Titanium را برای شرکای منتخب عرضه کرد.",
-      "‏این مدل در 48 ساعت بیش از 100 آسیب‌پذیری صفر‑روز کشف کرد و در بنچمارک‌های کلیدی رقبای OpenAI و Anthropic را پیشی گرفت.",
-      "‏برنامه Fairwind Beacon برای زیرساخت‌های حیاتی و تیم‌های قرمز به‌صورت محدود گسترش یافت."
-    ],
-    "body_fa": "‏گوگل امروز مدل هوش مصنوعی اختصاصی امنیتی به نام Titanium را به گروهی محدود از شرکای خود معرفی کرد. این مدل برای هفت حوزهٔ کلیدی امنیتی از جمله کشف آسیب‌پذیری، تست نفوذ و مهندسی معکوس بدافزار طراحی شده است. گوگل اعلام کرد که پس از به اشتراک‌گذاری مدل با پنج پژوهشگر امنیتی، آن‌ها توانستند در 48 ساعت بیش از 100 آسیب‌پذیری صفر‑روز در سامانه‌های حیاتی اینترنتی شناسایی کنند. در بنچمارک‌های WebExploitBench ، SRE Bench و SEC‑bench Pro ، Titanium عملکرد بهتری نسبت به رقبای OpenAI (GPT Astra) و Anthropic (Claude Fable) نشان داد. به‌عنوان بخشی از انتشار محدود، برنامه Fairwind با افزودن لایهٔ جدیدی به نام Fairwind Beacon برای دفاع از زیرساخت‌های حیاتی و تیم‌های قرمز گسترش یافت. این گام نشان‌دهندهٔ افزایش نقش هوش مصنوعی در تقویت دفاع سایبری و رقابت بین شرکت‌های بزرگ فناوری است.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "Titanium",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "clean_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-    "image": "https://s.yimg.com/bo/fac66dd1-4156-5d4c-a548-b4a87d4f32fe_1795748651061.webp",
-    "timestamp": 1797458115.0,
     "sent_to_telegram": true
   }
 ]
