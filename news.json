@@ -44,6 +44,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "0608b5907e",
+    "title_fa": "‏رئیس‌جمهور چاد، گفت شبه‌نظامیان بکو حرام به نیجر فرار کردند",
+    "title_en": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+    "summary": [
+      "‏در حمله‌ای بکو حرام، ۵۶ سرباز چادی کشته و ۱۴۵ نفر دیگر زخمی شدند.",
+      "‏رئیس‌جمهور دیبی اعلام کرد که شبه‌نظامیان پس از حمله به نیجر پناه برده‌اند و امنیت منطقه را تهدید می‌کند.",
+      "‏این حمله یکی از کشنده‌ترین حملات مرزی اخیر بکو حرام است."
+    ],
+    "body_fa": "‏در اواخر جمعه، ارتش چاد اعلام کرد که یک حملهٔ مسلحانه توسط شبه‌نظامیان بکو حرام منجر به کشته شدن ۵۶ سرباز و زخمی شدن ۱۴۵ نفر دیگر شد. رئیس‌جمهور مای‌سید ایبراهیم دیبی در بیانیه‌ای گفت که این شبه‌نظامیان پس از انجام حمله به نیجر فرار کرده‌اند. این رخداد یکی از کشنده‌ترین حملات مرزی اخیر بکو حرام به نیروهای چادی است و نشان‌دهندهٔ گسترش نفوذ این گروه در منطقه است. فرار شبه‌نظامیان به نیجر می‌تواند تنش‌های مرزی را تشدید کرده و امنیت در کشورهای ساحلی دریاچهٔ چاد و سواحل نیجر را به خطر اندازد. دولت چاد خواستار همکاری نزدیک با نیجر برای تعقیب و نابودی این گروه شد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "امنیت منطقه‌ای",
+    "tag": "Boko Haram",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26/",
+    "clean_url": "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798268280.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "4b76665b6f",
+    "title_fa": "‏موشک موثی رهگیری شد؛ دو زن کشته شدند",
+    "title_en": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
+    "summary": [
+      "‏دو زن در اثر شلیک موشک موثی رهگیری‌شده در منطقه ریاض کشته شدند",
+      "‏این حمله ۲۴ نفر دیگر را زخمی کرد و تنش‌های منطقه‌ای را تشدید می‌کند",
+      "‏شلیک توسط نیروهای دفاع مدنی سعودی متوقف شد اما تکه‌های موشک به زمین افتاد"
+    ],
+    "body_fa": "‏دولت سعودی اعلام کرد که موشک کروز موثی در منطقه ریاض رهگیری شد و تکه‌های آن به صورت شلیک‌پرت شد. در نتیجه دو زن کشته و ۲۴ نفر دیگر زخمی شدند. دفاع مدنی سعودی گفت این شلیک از سوی حوثی‌های یمن انجام شده است. این حادثه نشان‌دهنده تشدید درگیری‌های بین‌المللی در خلیج فارس است و می‌تواند بر امنیت منطقه و بازارهای انرژی تأثیر بگذارد. مقامات سعودی تأکید کردند که اقدامات دفاعی برای محافظت از مردم ادامه خواهد داشت.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حملات موثی",
+    "tag": "موثی",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+    "clean_url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798266300.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aa61b6c2a2",
     "title_fa": "‏بیکاری طولانی‌مدت زنان سیاه در آمریکا به اوج رسید",
     "title_en": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
@@ -63,6 +107,28 @@
     "clean_url": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3",
     "image": "https://s.yimg.com/bo/3d5bc3c6-674a-5240-916f-95e8595753bc_1798261713044.jpg",
     "timestamp": 1798260981.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "426d4efd10",
+    "title_fa": "‏عادات قیمت‌گذاری شرکت‌های آمریکایی چالش‌برانگیز برای فدرال‌رزرو شد",
+    "title_en": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+    "summary": [
+      "‏شرکت‌های آمریکایی به‌طور مداوم قیمت‌ها را بالا می‌برند و فشار تورمی را تشدید می‌کنند",
+      "‏این رفتار باعث می‌شود فدرال‌رزرو در کنترل تورم و تنظیم نرخ بهره با مشکل مواجه شود",
+      "‏در همین زمان هکرهای شمال‌کره‌ای با استفاده از هوش مصنوعی آمریکایی داده‌ها و رمزارزها را سرقت کردند"
+    ],
+    "body_fa": "‏شرکت‌های بزرگ در ایالات متحده به‌جای جذب سود از طریق بهبود بهره‌وری، هزینه‌های تولید و مواد اولیه را مستقیماً به مصرف‌کنندگان منتقل می‌کنند و این روند قیمت‌گذاری باعث افزایش مداوم تورم می‌شود. فدرال‌رزرو که برای مهار تورم به‌دنبال افزایش نرخ بهره است، با این وضعیت مواجه است که ابزارهای پولی‌اش کمتر مؤثر می‌شوند. تحلیل‌گران هشدار می‌دهند اگر این عادت‌ها ادامه یابد، سیاست‌گذاران ممکن است مجبور شوند نرخ بهره را به سطوح بالاتر برسانند که می‌تواند رشد اقتصادی را تحت فشار قرار دهد. همزمان، گزارش‌ها نشان می‌دهد هکرهای شمال‌کره‌ای با بهره‌گیری از هوش مصنوعی تولید شده در آمریکا، چهره‌ها، اسناد و حتی رمزارزهای دیجیتال را به‌سرقت برده‌اند. این حوادث نشان می‌دهد فشارهای اقتصادی و امنیتی به‌صورت همزمان بر سیاست‌گذاران و بازارها اثر می‌گذارند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قیمت‌گذاری شرکت‌ها",
+    "tag": "قیمت‌گذاری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
+    "clean_url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798257720.0,
     "sent_to_telegram": true
   },
   {
@@ -88,6 +154,94 @@
     "sent_to_telegram": true
   },
   {
+    "id": "9cf33841eb",
+    "title_fa": "‏روسی‌ها پس از پایان آتش‌بس کریسمس به کی‌یف حمله کردند",
+    "title_en": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+    "summary": [
+      "‏روسی‌ها پس از پایان ۴۸ ساعت آتش‌بس کریسمس با موشک و پهپاد به پایتخت اوکراین، کی‌یف، حمله کردند.",
+      "‏حمله منجر به کشته شدن یک نفر، زخمی شدن ۱۳ نفر و قطع برق در بخش‌هایی از شهر شد.",
+      "‏روسی‌ها همچنین زیرساخت‌های برق و آب را هدف گرفتند و ۷۲۲ پهپاد شلیک شد که ۵۶ تا سرنگون شدند."
+    ],
+    "body_fa": "‏روسیه پس از پایان ۴۸ ساعت آتش‌بس کریسمس، با استفاده از موشک‌های بالستیک و پهپادهای شناسایی، به کی‌یف حمله کرد. حمله منجر به کشته شدن یک نفر و زخمی شدن ۱۳ نفر در پایتخت شد و بخش‌هایی از شهر را از برق محروم کرد. وزارت دفاع اوکراین اعلام کرد ۷۲۲ پهپاد شلیک شد که ۵۶ تا از آن‌ها توسط سامانه‌های دفاع هوایی سرنگون شدند. روسیه همچنین زیرساخت‌های برق و آب در کی‌یف و استان‌های نزدیک مانند ژیتومیر و ولین را هدف گرفت و برخی ایستگاه‌های برق را تخریب کرد. این حمله پس از پایان اولین از سه توقف موقت جنگ برای تعطیلات کریسمس رخ داد و نشان‌دهنده ادامه تخطی روسیه از توافقات آتش‌بس است. اوکراین اعلام کرد مهندسان در حال تعمیر خسارات هستند، اما وضعیت امنیتی هنوز مانع ادامه کار می‌شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حمله نظامی",
+    "tag": "کی‌یف",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "clean_url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108577487-17982832042026-12-26t092117z_1249243844_rc2kfpa1oyfv_rtrmadp_0_ukraine-crisis-attack-kyiv.jpeg?v=1798283247&w=1920&h=1080",
+    "timestamp": 1798254780.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "94ced23538",
+    "title_fa": "‏چین با الماس مصنوعی ارزان، تقاضای طبیعی را کاهش می‌دهد",
+    "title_en": "China's lab-grown diamond boom, fading demand squeeze global industry",
+    "summary": [
+      "‏چین به‌سرعت الماس‌های مصنوعی ارزان تولید می‌کند و خریداران داخلی تقاضای الماس طبیعی را کاهش داده‌اند.",
+      "‏این ترکیب فشار شدید بر تولیدکنندگان الماس سنتی جهانی وارد کرده و قیمت‌ها را تحت فشار قرار می‌دهد.",
+      "‏برخی خرده‌فروش‌ها به‌سرعت موجودی‌های خود را به‌روز می‌کنند تا از ریسک کاهش ارزش جلوگیری کنند."
+    ],
+    "body_fa": "‏چین در سال‌های اخیر با سرمایه‌گذاری گسترده در فناوری‌های تولید الماس مصنوعی، توانسته به‌صورت انبوه الماس‌های ارزان قیمت تولید کند. این الماس‌های آزمایشگاهی، که هزینه تولیدشان چند برابر کمتر از الماس‌های طبیعی است، به سرعت در بازار داخلی چین جایگاه پیدا کرده‌اند. همزمان، خریداران چینی به‌دلیل تغییر سلیقه و نگرانی‌های محیط‌زیستی، تقاضای خود برای الماس‌های طبیعی را به‌طور قابل‌توجهی کاهش داده‌اند. ترکیب عرضه فراوان الماس مصنوعی و کاهش تقاضای الماس طبیعی، فشار شدیدی بر تولیدکنندگان سنتی در سطح جهان وارد کرده و باعث کاهش قیمت‌های عمده‌فروشی شده است. شرکت‌های بزرگ استخراجی در کشورهای اصلی الماس، برای مقابله با این تحولات، به‌سرعت استراتژی‌های خود را بازنگری می‌کنند و برخی به تولید الماس مصنوعی نیز روی می‌آورند. تحلیل‌گران پیش‌بینی می‌کنند اگر روند فعلی ادامه یابد، بازار الماس طبیعی ممکن است در چند سال آینده به‌صورت اساسی تغییر کند.",
+    "category": "انرژی و کالا",
+    "subcategory": "الماس مصنوعی",
+    "tag": "الماس",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
+    "clean_url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798254300.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "3142c4603b",
+    "title_fa": "‏فریمور جدید پلی‌استیشن 5 توسط جیل‌بریک‌کنندگان شکسته شد",
+    "title_en": "Sony’s latest PlayStation 5 firmware has already been jailbroken",
+    "summary": [
+      "‏فریمور جدید پلی‌استیشن 5 توسط جیل‌بریک‌کنندگان شکسته شد",
+      "‏این امر می‌تواند امنیت کنسول را به خطر اندازد و امکان اجرای نرم‌افزارهای غیرمجاز را بدهد",
+      "‏سونی هنوز واکنشی رسمی منتشر نکرده است"
+    ],
+    "body_fa": "‏به‌سرعت پس از انتشار آخرین نسخه فریمور پلی‌استیشن 5 ، گروهی از جیل‌بریک‌کنندگان موفق به شکستن آن شدند. این دسترسی غیرمجاز به هکرها اجازه می‌دهد تا برنامه‌های غیررسمی و بازی‌های کپی‌رایت‌نشده را روی کنسول اجرا کنند و همچنین نقاط ضعف امنیتی را شناسایی کنند. سونی هنوز بیانیه‌ای رسمی درباره این نفوذ منتشر نکرده و احتمالاً به‌روزرسانی‌های امنیتی جدیدی را برنامه‌ریزی می‌کند. این اتفاق می‌تواند فشار بر شرکت برای تقویت سامانه‌های حفاظتی و تأثیراتی بر بازار بازی‌های دیجیتال داشته باشد.",
+    "category": "گیم",
+    "subcategory": "جیل‌بریک پلی‌استیشن",
+    "tag": "jailbreak",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "VideoCardz.com",
+    "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
+    "clean_url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798253520.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "af63bb8727",
+    "title_fa": "‏Coinbase در کریسمس 80 میلیون دلار سرقت کرد",
+    "title_en": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "summary": [
+      "‏در روز کریسمس، هکرها با بهره‌گیری از یک نقص در پلتفرم Coinbase حدود 80 میلیون دلار ارز دیجیتال برداشت کردند.",
+      "‏سرقت فقط از وجوه شرکتی بود و به حساب‌های مشتریان یا عملیات روزانه صرافی آسیب نرسید، اما نگرانی‌های امنیتی بازار را برانگیخت.",
+      "‏پس از حادثه، Coinbase نقص را رفع کرد و در پی بازیابی وجوه است."
+    ],
+    "body_fa": "‏Coinbase روز کریسمس یک نقص پردازش واریز را کشف کرد که توسط هکرها برای برداشت حدود 80 میلیون دلار ارز دیجیتال مورد سوءاستفاده قرار گرفت. برداشت‌ها شامل بیش از 80 میلیون USDC و 115.5 cbBTC به ارزش حدود 5.76 میلیون دلار بود که پس از آن به 41,791 ETH (تقریباً 66.79 میلیون دلار) و 18.68 میلیون DAI تبدیل شد. صرافی تأکید کرد این سرقت فقط از وجوه شرکتی بوده و هیچ‌یک از حساب‌های مشتریان یا عملیات روزانه تحت تأثیر قرار نگرفته است. تیم امنیتی Coinbase نقص را بلافاصله برطرف کرد و در حال پیگیری افراد مسئول و تلاش برای بازگرداندن وجوه است. این حادثه نشان‌دهنده خطرات امنیتی حتی در بزرگ‌ترین صرافی‌های دیجیتال است و ممکن است نگرانی‌های سرمایه‌گذاران را درباره امنیت دارایی‌های دیجیتال افزایش دهد. با این حال، Coinbase اعلام کرد که عملیات تجاری و خدمات به مشتریان به‌طور کامل ادامه دارد.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "حمله سایبری",
+    "tag": "هک",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bleeping Computer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "clean_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+    "timestamp": 1798252320.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "feacf7eaa1",
     "title_fa": "‏ناوشکن آمریکایی Hershel “Woody” Williams در آب‌های کوبا شناسایی شد",
     "title_en": "US warship spotted off Cuba as fears of military strike mount",
@@ -107,6 +261,28 @@
     "clean_url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26",
     "image": "https://s.yimg.com/bo/09a44c86-aaf4-5e52-8977-0695330ff604_1798248551306.jpg",
     "timestamp": 1798246580.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "7434f4fb6f",
+    "title_fa": "‏کاهش تخلیه مخزن گاز اضطراری اتحادیه اروپا با بازگشت موجودی‌ها به سطح 2021",
+    "title_en": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+    "summary": [
+      "‏مخزن گاز اضطراری EU با سرعت کمتری تخلیه می‌شود و موجودی‌ها به سطح 2021 بازگشتند.",
+      "‏این نشان‌دهنده بهبود تأمین گاز در اروپا و کاهش فشار بر بازارهای انرژی است.",
+      "‏کاهش تخلیه می‌تواند به تثبیت قیمت‌های گاز در فصل سرد کمک کند."
+    ],
+    "body_fa": "‏بر اساس آخرین گزارش‌ها، مخزن گاز اضطراری اتحادیه اروپا دیگر با سرعت قبلی تخلیه نمی‌شود و موجودی‌های آن به حدود سطح سال 2021 رسیده است. این تغییر نشان می‌دهد که تأمین گاز در اروپا نسبت به دوره‌های قبلی بهبود یافته و فشار بر بازارهای انرژی کاهش یافته است. کارشناسان بر این باورند که این وضعیت می‌تواند به تثبیت قیمت‌های گاز در ماه‌های سرد سال کمک کند و ریسک کمبود گاز را برای کشورهای عضو کاهش دهد. در عین حال، نظارت بر سطوح ذخیره‌سازی همچنان ادامه دارد تا در صورت بروز نوسانات شدید، اقدامات لازم انجام شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "گاز طبیعی",
+    "tag": "EU gas buffer",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798245900.0,
     "sent_to_telegram": true
   },
   {
@@ -6419,182 +6595,6 @@
     "clean_url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
     "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_ms3wiycc5o.jpg",
     "timestamp": 1797512400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a640f88f49",
-    "title_fa": "‏UBS با صندوق جدید به رقابت ذخیره‌سازی استیبل‌کوین پیوست",
-    "title_en": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "summary": [
-      "‏UBS صندوق جدیدی برای سرمایه‌گذاری در استیبل‌کوین‌ها راه‌اندازی کرد.",
-      "‏این حرکت پیش از اجرای قانون GENIUS در ژانویه و می‌تواند نقش بانک‌ها در بازارهای رمزارز را تغییر دهد.",
-      "‏همچنین این بانک قصد دارد سهام توکنیزه شده را از سال 2027 ارائه دهد."
-    ],
-    "body_fa": "‏واحد مدیریت دارایی UBS یک صندوق جدید برای سرمایه‌گذاری در صادرکنندگان استیبل‌کوین راه‌اندازی کرد. این اقدام پیش از به‌کارگیری قانون GENIUS در ژانویه است که بانک‌ها را ملزم به نگهداری ذخیره‌های استیبل‌کوین می‌کند. UBS قصد دارد با این صندوق نقش مهمی در بازارهای رمزارز ایفا کند و به عنوان یکی از اولین بانک‌های سنتی در این حوزه شناخته شود. علاوه بر این، بانک برنامه دارد تا سال 2027 سهام‌های توکنیزه شده خود را عرضه کند. این گام‌ها می‌تواند تعامل بین مالیات سنتی و فناوری بلاکچین را تقویت کرده و فشارهای نظارتی را در سطح جهانی تغییر دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "سرمایه‌گذاری پایدارکوین",
-    "tag": "UBS",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-    "clean_url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797511440.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5b0141176c",
-    "title_fa": "‏شرکت Payward پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی معرفی کرد",
-    "title_en": "Kraken parent Payward debuts xPO platform for tokenized private shares, pre-IPO...",
-    "summary": [
-      "‏Payward ، شرکت مادر Kraken ، پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی و پیش‌عرضه IPO راه‌اندازی کرد.",
-      "‏این سرویس امکان خرید توکن‌های سهام سه شرکت نوپا را برای سرمایه‌گذاران فراهم می‌کند و می‌تواند بازار سرمایه‌گذاری را دیجیتال‌تر کند.",
-      "‏شرکت‌های اولیه شامل سه استارتاپ فناوری هستند که به‌زودی پیش‌IPO می‌شوند."
-    ],
-    "body_fa": "‏Payward ، شرکت مادر صرافی Kraken ، پلتفرم xPO را برای توکنیزه‌سازی سهام خصوصی و پیش‌عرضه اولیه (pre‑IPO) راه‌اندازی کرد. این پلتفرم به سرمایه‌گذاران اجازه می‌دهد تا توکن‌های نمایندهٔ سهام شرکت‌های نوپا را به‌صورت جزئی خریداری کنند. در ابتدا سه شرکت فناوری منتخب به‌عنوان اولین انتشارکنندگان در xPO حضور دارند. Payward ادعا می‌کند که با رعایت چارچوب‌های قانونی، فرآیند خرید و فروش توکن‌های سهام را سریع، شفاف و بدون واسطه می‌سازد. این گام می‌تواند مسیر جدیدی برای ترکیب فناوری بلاکچین با بازارهای سرمایه‌گذاری سنتی باز کند و نقش مهمی در گسترش بازارهای توکنیزه داشته باشد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "توکنیزه‌سازی سهام",
-    "tag": "xPO",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-    "clean_url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-    "image": "https://s.yimg.com/bo/3c5198bc-5c9a-5683-b249-24565eb3a856_1796688232578.jpg",
-    "timestamp": 1797511229.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d35f90216f",
-    "title_fa": "‏سامسونگ حکم مالیاتی، تولید فرهای مکزیک را متوقف می‌کند",
-    "title_en": "Samsung to End Oven Production in Mexico in Wake of Tax Ruling",
-    "summary": [
-      "‏سامسونگ تصمیم گرفت تولید فرهای خانگی در مکزیک را پس از حکم مالیاتی متوقف کند.",
-      "‏این تصمیم می‌تواند بر اشتغال، زنجیره تأمین و جذابیت سرمایه‌گذاری خارجی در مکزیک تأثیر بگذارد.",
-      "‏حکم مالیاتی جدید باعث افزایش هزینه‌های تولید برای شرکت‌های خارجی شد."
-    ],
-    "body_fa": "‏شرکت سامسونگ اعلام کرد که به‌دلیل حکم مالیاتی جدید در مکزیک، تولید فرهای خانگی در این کشور را متوقف می‌کند. این تصمیم منجر به کاهش اشتغال در کارخانه‌های مرتبط و تغییر در زنجیره تأمین جهانی می‌شود. حکم مالیاتی باعث افزایش هزینه‌های تولید برای شرکت‌های خارجی شده و نگرانی‌هایی درباره جذابیت سرمایه‌گذاری در مکزیک ایجاد کرده است. تحلیل‌گران پیش‌بینی می‌کنند این اقدام می‌تواند فشار بیشتری بر مذاکرات تجاری بین‌المللی وارد کند و سایر شرکت‌های چندملیتی را به بازنگری استراتژی‌های تولیدشان وادار کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "صنعت الکترونیک",
-    "tag": "Samsung",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797510240.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cece8d46bb",
-    "title_fa": "‏بیت‌کوین پس از ضعف دلار دوباره رشد کرد",
-    "title_en": "Live updates: bitcoin rebounds as dollar strength fades ahead of central bank...",
-    "summary": [
-      "‏بیت‌کوین پس از کاهش ارزش دلار، حدود ۲٪ افزایش یافت و به سطح ۲۹٬۰۰۰ دلار رسید.",
-      "‏این بازگشت نشان می‌دهد که نوسانات ارزهای سنتی و تصمیمات بانک‌های مرکزی بر بازار رمزارزها تأثیر مستقیم دارد.",
-      "‏همزمان، سهام زیرساخت‌های هوش مصنوعی مانند Anthropic به رکوردهای جدید رسیدند."
-    ],
-    "body_fa": "‏قیمت بیت‌کوین در روزهای اخیر پس از کاهش ارزش دلار، حدود دو درصد افزایش یافت و به سطح ۲۹٬۰۰۰ دلار نزدیک شد. این حرکت در حالی رخ داد که بازارهای جهانی منتظر تصمیمات بانک مرکزی انگلستان و بانک مرکزی اروپا بودند و نوسان دلار به عنوان عامل اصلی شناخته شد. سرمایه‌گذاران رمزارزی به‌دلیل کاهش جذابیت دلار به بیت‌کوین روی آوردند و حجم معاملات افزایش یافت. در همین زمان، سهام شرکت‌های زیرساخت هوش مصنوعی مانند Anthropic نیز به‌سرعت رشد کرده و به سطوح تاریخی خود رسیدند، که نشان‌دهنده ترکیب مثبت بین فناوری‌های نوظهور و بازارهای مالی است.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "قیمت بیت‌کوین",
-    "tag": "bitcoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Coindesk",
-    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-    "clean_url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-    "image": "https://s.yimg.com/bo/5cda66a5-7d66-59ae-b556-afc5c6a3752f_1797506509107.png.cf.jpg",
-    "timestamp": 1797504029.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "faea01dea9",
-    "title_fa": "‏شرکت Anthropic ویژگی‌های صوتی جدیدی برای Claude معرفی کرد",
-    "title_en": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-    "summary": [
-      "‏شرکت Anthropic قابلیت «quick write» را به Claude افزود که با فشار کلید می‌توان با گفتن متن را وارد کرد",
-      "‏این ویژگی‌ها رقیب اصلی OpenAI را در رقابت برای بازارهای سازمانی تحت فشار می‌گذارند",
-      "‏مدل Claude حالا می‌تواند در ۵۰ زبان به‌صورت صوتی کارها را انجام دهد"
-    ],
-    "body_fa": "‏شرکت Anthropic روز پنجشنبه ویژگی‌های صوتی جدیدی برای مدل Claude معرفی کرد. این شرکت «quick write» را به‌صورت بتا عرضه کرد؛ کاربر با کلیک روی محل نوشتن و نگه داشتن یک کلید ترکیبی، گفتار خود را به متن تبدیل می‌کند. به‌علاوه حالت صوتی که پیش‌تر فقط برای مکالمه استفاده می‌شد، حالا می‌تواند دستورات برای ساخت ارائه، به‌روزرسانی جدول‌محور یا نوشتن اسناد را دریافت کند و در ۵۰ زبان مختلف پشتیبانی می‌شود، که نسبت به ۱۵ زبان پیشین افزایش چشمگیری است. این تحولات دقیقاً چند روز پس از معرفی «Skydive» توسط رقیب اصلی Anthropic ، OpenAI ، رخ داد؛ گریک بروکمن، رئیس OpenAI ، پیش‌تر گفت صدا «رابط کاربری آینده» است. این رقابت نشان می‌دهد هر دو شرکت برای جذب مشتریان سازمانی و افزایش درآمدهای خود به سرعت ویژگی‌های نوآورانه عرضه می‌کنند. قابلیت جدید برای کاربران رایگان و مشترکین Pro ، Max و Ultra در دسترس است، در حالی که کاربران تیم و سازمانی هنوز دسترسی ندارند.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "صدا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-    "clean_url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
-    "timestamp": 1797501540.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "73013ce932",
-    "title_fa": "‏سناتورها لوتنیک را درباره چپ‌های AI به چین سؤال کردند",
-    "title_en": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein",
-    "summary": [
-      "‏سناتورهای دموکرات و جمهوری‌خواه لوتنیک را درباره صادرات چپ‌های پیشرفته هوش مصنوعی به چین سؤال کردند",
-      "‏این پرسش‌ها فشار دو حزبی برای محدود کردن فناوری پیشرفته و بررسی روابط لوتنیک با اپستین را نشان می‌دهد",
-      "‏اگر قوانین جدید تصویب شوند، صادرات چپ‌های AI به چین ممکن است به‌طور قابل‌توجهی محدود شود"
-    ],
-    "body_fa": "‏در یک جلسه شنوایی در کنگره، سناتورهای دموکرات و جمهوری‌خواه به لوتنیک، وزیر تجارت ایالات متحده، پرسش‌های سختی درباره نحوه مدیریت صادرات چپ‌های پیشرفته هوش مصنوعی به چین مطرح کردند. آن‌ها همچنین به روابط لوتنیک با جیفری اپستین اشاره کردند و خواستند شفافیت بیشتری در این زمینه دیده شود. لوتنیک ادعا کرد که تمام صادرات تحت قوانین موجود بوده و هیچ تخلفی رخ نداده است. این جلسه نشان می‌دهد که فشار دو حزبی برای محدود کردن فناوری‌های حساس در مقابل چین در حال افزایش است. تصمیمات احتمالی در این زمینه می‌تواند تأثیر قابل‌توجهی بر زنجیره تأمین جهانی چپ‌های AI داشته باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "سیاست فناوری",
-    "tag": "چپ‌های AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/",
-    "clean_url": "https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797500340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4a48ba6d07",
-    "title_fa": "‏قوانین جدید ایالات متحده GPU های ممنوع در چین را می‌خاموشند",
-    "title_en": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
-    "summary": [
-      "‏دولت آمریکا قانون جدیدی برای افزودن کلید خاموش‌کننده به چیپ‌های پیشرفته NVIDIA در صورت ورود به چین پیشنهاد کرد.",
-      "‏این اقدام می‌تواند صادرات GPU های پیشرفته را محدود کند و فشار اقتصادی بر چین و شرکت‌های فناوری را افزایش دهد.",
-      "‏NVIDIA پیش از این امکان ردیابی مکان چیپ‌ها را با «fleet intelligence» فراهم کرده بود."
-    ],
-    "body_fa": "‏در جلسه‌ای با کمیته بانکداری سنا، هارد لوتنیک، وزیر تجارت آمریکا، اعلام کرد که دولت در حال تدوین قانونی است که تولیدکنندگان نیمه‌رسانا ملزم می‌شود برای تراشه‌های پیشرفته یک کلید «kill switch» تعبیه کنند. این کلید به‌محض تشخیص موقعیت جغرافیایی تراشه توسط GPS ، در صورت حضور در خاک چین، تراشه را به‌صورت ریموت «brick» و غیرقابل استفاده می‌کند. هدف این اقدام جلوگیری از قاچاق فیزیکی چیپ‌های پیشرفته NVIDIA به چین و استفاده آن‌ها توسط نهادهای نظامی این کشور است. پیش از این، NVIDIA با سامانه «fleet intelligence» امکان ردیابی مکان تراشه‌های خود را برای مشتریان فراهم کرده بود. قانون پیشنهادی می‌تواند زنجیره تأمین فناوری پیشرفته را تحت فشار قرار داده و رقابت بین آمریکا و چین را تشدید کند. اگر اجرا شود، شرکت‌های دیگر تولیدکننده چیپ نیز مجبور به پیاده‌سازی این مکانیزم خواهند شد و بازار جهانی GPU تحت تأثیر قرار می‌گیرد.",
-    "category": "تکنولوژی",
-    "subcategory": "قوانین فناوری",
-    "tag": "kill-switch",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
-    "clean_url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
-    "image": "https://i.insider.com/6b2407f3018aaec4473c1c41?width=1200&format=jpeg",
-    "timestamp": 1797498180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ca86e2bb99",
-    "title_fa": "‏تعلیق فعالیت تاکسی‌های خودران Tesla در تگزاس پس از تصادف",
-    "title_en": "Tesla Cybercabs suspended in Round Rock, Texas, following highway crash.",
-    "summary": [
-      "‏شرکت Tesla فعالیت تاکسی‌های خودران Cybercab را در شهر Round Rock تگزاس به دلیل برخورد با گاردریل متوقف کرد.",
-      "‏این تصمیم تنها دو هفته پس از گسترش سرویس روبوتاکسی به این منطقه و در پی چندین حادثه گرفته شد.",
-      "‏تکرار این سوانح می‌تواند نظارت نهادهای قانونی بر فناوری خودران این شرکت را تشدید کند."
-    ],
-    "body_fa": "‏شرکت Tesla تنها دو هفته پس از گسترش خدمات روبوتاکسی خود در شهر Round Rock ایالت تگزاس، فعالیت تاکسی‌های Cybercab را به حالت تعلیق درآورد. این تصمیم پس از آن اتخاذ شد که یکی از این خودروهای خودران در بزرگراه ظاهراً با یک گاردریل برخورد کرد. این سانحه یکی از چندین مورد تصادف گزارش‌شده برای ناوگان Cybercab از زمان آغاز به کار آن‌ها در ماه سپتامبر به شمار می‌رود. افزون بر این، حوادث مشابه متعددی نیز در شبکه گسترده‌تر سرویس‌های آزمایشی رانندگی خودکار Tesla ثبت شده است. این سوانح پی‌درپی بار دیگر چالش‌ها و نگرانی‌های ایمنی پیرامون اتکای کامل به سیستم‌های خودران را در کانون توجه ناظران قرار داده است.",
-    "category": "تکنولوژی",
-    "subcategory": "خودروهای خودران",
-    "tag": "روبوتاکسی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash",
-    "clean_url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash",
-    "image": "https://s.yimg.com/bo/86d1a589-5f0f-5265-83fb-6d39ac7340ec_1796643830668.png.cf.jpg",
-    "timestamp": 1797497715.0,
     "sent_to_telegram": true
   }
 ]
