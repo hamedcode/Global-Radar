@@ -1,5 +1,49 @@
 [
   {
+    "id": "94247dc45d",
+    "title_fa": "‏لوئلا لولا پس از 20 سال به داووس می‌رود و چندجانبه‌گرایی را تقویت می‌کند",
+    "title_en": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+    "summary": [
+      "‏رئیس‌جمهور برزیل، لوئلا لولا، حضور خود را در اجلاس جهانی اقتصاد داووس اعلام کرد.",
+      "‏او قصد دارد چندجانبه‌گرایی را ترویج داده و نقش برزیل را در مباحث اقتصادی جهانی تقویت کند.",
+      "‏این اولین حضور لولا در داووس پس از دو دهه است."
+    ],
+    "body_fa": "‏لوئلا لولا، رئیس‌جمهور برزیل، در روز شنبه اعلام کرد که پس از 20 سال برای اولین بار به اجلاس سالانهٔ جهان‌اقتصاد (WEF) در داووس می‌پیوندد. لولا قصد دارد در این رویداد به‌ویژه بر اهمیت چندجانبه‌گرایی و همکاری‌های جنوب-جنوب تأکید کند و نقش برزیل را به‌عنوان یک اقتصاد بزرگ نوظهور در صحنهٔ بین‌المللی برجسته سازد. او انتظار دارد که در نشست‌های مختلف دربارهٔ تغییرات اقلیمی، تجارت عادلانه و توسعه پایدار با رهبران دیگر کشورها گفتگو کند. حضور او می‌تواند نشانگر تمایل برزیل به بازیگری فعال‌تر در سازمان‌های بین‌المللی باشد و پیام واضحی به بازارهای جهانی دربارهٔ تعهد این کشور به ثبات اقتصادی و سیاسی می‌فرستد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط برزیل",
+    "tag": "Lula Davos",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/",
+    "clean_url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26",
+    "image": "https://s.yimg.com/bo/3c8cbe6a-6909-547f-90de-f623ebc6ca17_1798029105813.jpg",
+    "timestamp": 1798306113.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "91df161779",
+    "title_fa": "‏گروه Hezbollah نشست طولانی‌ترین را در فرودگاه بیروت برگزار کرد",
+    "title_en": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers...",
+    "summary": [
+      "‏گروه Hezbollah روز شنبه طولانی‌ترین نشست ساکن خود را در خارج از فرودگاه بیروت برگزار کرد",
+      "‏این اقدام مسیرهای هوایی را مسدود کرد و سفر هزاران مسافر را به تأخیر انداخت، فشار بر دولت لبنان را افزاش داد",
+      "‏اعتراض به تصمیمات سیاسی اخیر و حمایت از فلسطین بود"
+    ],
+    "body_fa": "‏روز شنبه، گروه Hezbollah در خارج از فرودگاه بین‌المللی بیروت به طولانی‌ترین نشست اعتراضی خود پرداخت. این اعتصاب ساکن که بیش از ۲ ساعت ادامه یافت، مسیرهای هوایی را مسدود کرد و هزاران مسافر را به تأخیر انداخت. گروه این اقدام را واکنشی به تصمیمات اخیر دولت لبنان و حمایت از فلسطین توصیف کرد. مقامات فرودگاهی اعلام کردند که پروازهای داخلی و بین‌المللی تا ساعت ۱۸ به تعویق افتاده‌اند. این ناآرامی فشار سیاسی و اقتصادی بر دولت لبنان را افزایش می‌دهد و نگرانی‌های بین‌المللی درباره ثبات منطقه را برانگیخته است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "ناآرامی لبنان",
+    "tag": "Hezbollah",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/",
+    "clean_url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26",
+    "image": "https://s.yimg.com/bo/613a9ff4-33ef-5a11-98b2-b9a92846f940_1798304686578.jpg",
+    "timestamp": 1798302453.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "54c8ebd1fb",
     "title_fa": "‏پاکستان آل‌جزیره را به‌دلیل پوشش حمله به معدن Barrick متوقف کرد",
     "title_en": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
@@ -19,6 +63,50 @@
     "clean_url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26",
     "image": "https://s.yimg.com/bo/620038f8-8c7a-5443-80df-9eafa434f5ad_1798285424387.jpg",
     "timestamp": 1798284440.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8bfd1f7f50",
+    "title_fa": "‏عراق به تهدید Kataib Hezbollah نیروها را به بالاترین هشدار برد",
+    "title_en": "Iraq puts security forces on highest alert after militia threat",
+    "summary": [
+      "‏گروه شبه‌نظامی Kataib Hezbollah در بغداد مردم را از نزدیک به سفارت آمریکا دور کرد و تهدید به کسب‌وکارهای هم‌پیمانان واشنگتن کرد",
+      "‏به‌دلیل این تهدید، دولت عراق نیروهای امنیتی را در بالاترین سطح هشدار قرار داد",
+      "‏این اقدام می‌تواند روابط آمریکا‑عراق و تنش‌های منطقه‌ای را تشدید کند"
+    ],
+    "body_fa": "‏گروه شبه‌نظامی Kataib Hezbollah که از ایران حمایت می‌کند، به ساکنان محله‌های نزدیک سفارت ایالات متحده در بغداد هشدار داد تا از این مناطق دور شوند و به شرکای تجاری دولت تحت حمایت واشنگتن، به‌ویژه نخست‌وزیر علی، تهدید کرد. واکنش دولت عراق سریع بود و نیروهای امنیتی را در بالاترین سطح هشدار قرار داد تا از هرگونه حمله یا تخلف احتمالی جلوگیری شود. این تصمیم نشان‌دهنده تشدید تنش‌های امنیتی در بغداد و احتمال تأثیر بر روابط آمریکا‑عراق است. همچنین، تهدیدهای مشابه می‌تواند بر فعالیت‌های تجاری خارجی در عراق اثر بگذارد و نگرانی‌های بین‌المللی درباره حضور گروه‌های شبه‌نظامی حامی ایران را افزایش دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "تهدید نظامی",
+    "tag": "Kataib Hezbollah",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+    "clean_url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798277280.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "640dd5f82f",
+    "title_fa": "‏سیل‌های شدید در کینشاسا 115 کشته شد",
+    "title_en": "Families grieve five children killed in Kinshasa's floods",
+    "summary": [
+      "‏باران‌های سنگین در کینشاسا باعث سیل شد که حداقل 115 نفر را کشته و پنج کودک را جان باختند.",
+      "‏این فاجعه نشان‌دهندهٔ ضعف زیرساخت‌های شهری و نیاز به کمک‌های بین‌المللی برای امداد و بازسازی است.",
+      "‏آمار اولیه نشان می‌دهد که تعداد کشته‌شدگان ممکن است بیشتر شود."
+    ],
+    "body_fa": "‏در طول هفتهٔ جاری باران‌های رعدآسا به شهر کینشاسا در جمهوری دموکراتیک کنگو رفته و سیل‌های گسترده‌ای ایجاد کرد. برآوردهای اولیه نشان می‌دهد حداقل 115 نفر جان خود را از دست داده‌اند که از میان آن‌ها پنج کودک بوده‌اند. خانواده‌های قربانیان در روز جمعه به مراسم سوگواری پرداخته و از مرگ عزیزانشان غمگین هستند. این حادثه ضعف زیرساخت‌های حمل و نقل و سامانه‌های زهکشی شهر را به وضوح نشان می‌دهد. سازمان‌های بین‌المللی و کشورهای همسایه در حال بررسی ارسال کمک‌های اضطراری برای حمایت از خانواده‌های متاثر و بازسازی مناطق آسیب‌دیده هستند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "فاجعه طبیعی",
+    "tag": "سیل",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW767526122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW767526122026RP1",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798276020.0,
     "sent_to_telegram": true
   },
   {
@@ -88,6 +176,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "c1ded9e7da",
+    "title_fa": "‏بانک سرمایه‌گذاری Goldman Sachs سهام‌های جذاب 2027 را معرفی کرد",
+    "title_en": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+    "summary": [
+      "‏بانک سرمایه‌گذاری Goldman Sachs چند شرکت را به‌عنوان سهام‌های جذاب تا سال 2027 معرفی کرد",
+      "‏این سهام‌ها شامل Argan ، First Solar ، Cleveland‑Cliffs ، Carnival و Sphere هستند که انتظار رشد قابل‌توجهی دارند",
+      "‏هدف قیمت‌های جدید برای Sphere و Carnival توسط Goldman اعلام شد"
+    ],
+    "body_fa": "‏بانک سرمایه‌گذاری Goldman Sachs فهرستی از سهام‌های جذاب تا سال 2027 منتشر کرد. این فهرست شامل Argan ، First Solar ، Cleveland‑Cliffs ، Carnival و Sphere می‌شود که تحلیل‌گران این بانک انتظار رشد قوی برای آن‌ها دارند. برای Sphere هدف قیمت 160 دلار در هر سهم تعیین شد و پیش‌بینی می‌شود که این شرکت پس از اعلام طرح ساخت یک مرکز جدید در نزدیکی پارک تفریحی Universal در اورلاند، رشد قابل‌توجهی داشته باشد. در مورد Carnival ، تحلیل‌گر Lizzie Dove قیمت هدف را به 40 دلار ارتقا داد و این سهام را در فهرست خریدهای قوی بانک قرار داد. Argan نیز به‌دلیل موقعیت رقابتی‌اش در پروژه‌های گاز و مراکز داده، به‌عنوان یک گزینه کم‌ارزش اما پرپتانسیل معرفی شد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سهام و سرمایه‌گذاری",
+    "tag": "GoldmanSachs",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+    "clean_url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/106865309-16178813032021-04-08t053504z_1848130267_rc2hrm9cqygp_rtrmadp_0_health-coronavirus-usa.jpeg?v=1617881342&w=1920&h=1080",
+    "timestamp": 1798264560.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c035345021",
+    "title_fa": "‏املاک بافتی ۳۰٪ سهام برکشیر هاثوی را به دست می‌گیرد",
+    "title_en": "Buffett's children remain in control at Berkshire... for now",
+    "summary": [
+      "‏املاک و ارث وارن بافت 182,140 سهم کلاس A برکشیر هاثوی را که تقریباً ۳۰٪ حق رأی است، به‌دست آورد.",
+      "‏این کنترل خانوادگی تصمیمات کلان شرکت را تحت نظارت خانواده نگه می‌دارد و نگرانی‌های سرمایه‌گذاران درباره فشار فعال‌گرها و پرداخت سود سهام را افزایش می‌دهد.",
+      "‏ارزش این سهام در پایان روز پنج‌شنبه حدود 160.6 میلیارد دلار برآورد شد."
+    ],
+    "body_fa": "‏املاک و ارث وارن بافت به‌صورت رسمی مالک 182,140 سهم کلاس A برکشیر هاثوی شد که تقریباً ۳۸٫۴٪ از کل سهام کلاس A و ۲۹٫۶٪ از حق رأی کلی را شامل می‌شود. این املاک همچنین 1,162 سهم کلاس B دارد که کمتر از ۰٫۰۱٪ از کل سهام B است. بر اساس وصیت‌نامه بافت، سه فرزند او—سوزان، هاوارد و پیتر—به‌صورت مشترک مسئول مدیریت این املاک و رأی‌گیری در مورد سهام هستند. بافت پیش از مرگ خود اعلام کرده بود که می‌خواهد تمام سهام برکشیر را تا پایان سال ۲۰۳۴ به‌صورت اهدایی منتقل کند، که این موضوع باعث افزایش نگرانی‌ها درباره احتمال فشار فعال‌گرها و تغییر سیاست‌های تقسیم سود می‌شود. ارزش سهام املاک در پایان پنج‌شنبه حدود ۱۶۰.۶ میلیارد دلار برآورد شد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "مالکیت سهام",
+    "tag": "Berkshire",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+    "clean_url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
+    "timestamp": 1798264320.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "e457a35b00",
+    "title_fa": "‏صادرات LNG روسیه به اروپا پیش از ممنوعیت شتاب گرفت",
+    "title_en": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+    "summary": [
+      "‏صادرات گاز طبیعی مایع (LNG) روسیه به اتحادیه اروپا پیش از اجرای ممنوعیت‌های جدید وارداتی شتاب گرفته است.",
+      "‏صادرکنندگان روس در تلاشند پیش از مسدود شدن بازار اروپا، حداکثر حجم ممکن از محموله‌های خود را بفروشند.",
+      "‏این تحویل‌های زودهنگام موقتاً حجم ذخایر انرژی کشورهای اروپایی را پیش از قطع نهایی جریان واردات افزایش می‌دهد."
+    ],
+    "body_fa": "‏محموله‌های گاز طبیعی مایع (LNG) روسیه با شتاب راهی بنادر اتحادیه اروپا شده‌اند تا پیش از آغاز ممنوعیت‌های وارداتی جدید به مقصد برسند. این هجوم تجاری در شرایطی روی می‌دهد که اتحادیه اروپا آماده اجرای محدودیت‌های سخت‌گیرانه‌تر علیه انرژی مسکو برای کاهش درآمدهای این کشور می‌شود. صادرکنندگان روسی تلاش می‌کنند تا پیش از فرا رسیدن مهلت قانونی، حداکثر تعهدات و محموله‌های ممکن را وارد این بازار کنند. این اقدام موقتاً ورودی گاز به تأسیسات ذخیره‌سازی اروپا را افزایش داده است، اما کارشناسان آن را آخرین جریان عمده سوخت روسیه به این قاره ارزیابی می‌کنند. با مسدود شدن این مسیر، کشورهای اروپایی برای پر کردن ظرفیت‌های خود اتکای بیشتری به تأمین‌کنندگانی مانند ایالات متحده و قطر خواهند داشت.",
+    "category": "انرژی و کالا",
+    "subcategory": "گاز طبیعی",
+    "tag": "LNG",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798264140.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "aa61b6c2a2",
     "title_fa": "‏بیکاری طولانی‌مدت زنان سیاه در آمریکا به اوج رسید",
     "title_en": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
@@ -107,6 +261,28 @@
     "clean_url": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3",
     "image": "https://s.yimg.com/bo/3d5bc3c6-674a-5240-916f-95e8595753bc_1798261713044.jpg",
     "timestamp": 1798260981.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "432daae108",
+    "title_fa": "‏پترواکوئادور پس از سیل ال‌نینیو تولید پالایشگاه را متوقف کرد",
+    "title_en": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+    "summary": [
+      "‏پترواکوئادور تولید را در پالایشگاه اصلی‌اش به دلیل سیل‌های ال‌نینیو متوقف کرد.",
+      "‏این توقف می‌تواند عرضه نفت اکوادور را کاهش داده و فشار بر قیمت‌های جهانی نفت را افزایش دهد.",
+      "‏سیل‌ها به زیرساخت‌های نفتی آسیب رسانده و بازگشت به کار ممکن است چند هفته طول بکشد."
+    ],
+    "body_fa": "‏پترواکوئادور اعلام کرد که به دلیل سیل‌های شدید ناشی از ال‌نینیو، تولید در پالایشگاه اصلی خود را متوقف کرده است. این پالایشگاه که بخش مهمی از صادرات نفتی اکوادور را تأمین می‌کرد، تحت فشار آب‌های بالا قرار گرفته و تجهیزات آن آسیب دیده‌اند. توقف موقت تولید می‌تواند عرضه نفت این کشور را به میزان قابل توجهی کاهش دهد و در نتیجه قیمت‌های جهانی نفت را تحت فشار قرار دهد. مقامات گفته‌اند که بازگشت به کار ممکن است چند هفته زمان ببرد تا خسارات جبران شود. بازارهای نفتی به این خبر واکنش نشان دادند و قیمت‌های نفت خام کمی افزایش یافت.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و گاز",
+    "tag": "Petroecuador",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798260600.0,
     "sent_to_telegram": true
   },
   {
@@ -6419,182 +6595,6 @@
     "clean_url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
     "image": "https://s.yimg.com/bo/36493907-bf0f-5f34-be75-31f9a4615be3_1796771742599.jpg",
     "timestamp": 1797522029.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "184c114b0f",
-    "title_fa": "‏کنگره آمریکا واردات خودروهای چینی را برای 15 سال ممنوع کرد",
-    "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "summary": [
-      "‏کنگره آمریکا لایحه‌ای را برای ممنوعیت ورود خودروهای چینی به مدت حداقل 15 سال تصویب کرد.",
-      "‏این اقدام حمایتی بزرگ به دلیل نگرانی‌های امنیتی تصویب شد و اکنون برای امضا در اختیار Donald Trump قرار دارد.",
-      "‏محدودیت‌های این مصوبه علاوه بر چین، شامل خودروهای ساخت روسیه، ایران و کره شمالی نیز می‌شود."
-    ],
-    "body_fa": "‏کنگره آمریکا با تصویب نهایی طرح امنیت خودروهای متصل، فروش و واردات خودروهای ساخت چین را حداقل تا سال 2042 ممنوع کرد و این مصوبه را برای تبدیل شدن به قانون به Donald Trump سپرد. قانون‌گذاران آمریکایی این تدابیر حفاظتی گسترده را به دلیل نگرانی از امنیت سامانه‌های ارتباطی خودروها و همچنین روش‌های ناعادلانه تجاری خودروسازان چینی ضروری دانسته‌اند. بر اساس این قانون، علاوه بر چین، خودروهای طراحی یا ساخته‌شده در روسیه، ایران و کره شمالی نیز مشمول این ممنوعیت خواهند شد. در صورت امضای نهایی، ممنوعیت ورود کل خودروها از ابتدای ماه ژانویه اجرا می‌شود و محدودیت‌های نرم‌افزارهای رانندگی خودکار نیز به صورت مرحله‌ای اعمال خواهند شد. این تصمیم واکنش شدید چین را به همراه داشته است که در حال حاضر به عنوان بزرگ‌ترین صادرکننده خودرو در جهان شناخته می‌شود.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تجارت بین‌الملل",
-    "tag": "خودروهای چینی",
-    "urgency": 8,
-    "iran_relevant": true,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-    "clean_url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-    "image": "https://s.yimg.com/bo/7a34ef26-0dde-5bdf-bd36-d4225d9b2940_1797524735467.jpg",
-    "timestamp": 1797522029.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e426372f2b",
-    "title_fa": "‏ایران در ۲۴ ساعت هشت تانکر نفتی را هدف قرار داد",
-    "title_en": "Iran hits at least eight oil tankers in a day, sources say",
-    "summary": [
-      "‏ایران در طول ۲۴ ساعت گذشته حداقل هشت تانکر نفتی را در خاورمیانه هدف گرفت.",
-      "‏این حملات می‌تواند فشار بر مسیرهای حمل‌ونقل نفت و نوسان قیمت جهانی را افزایش دهد.",
-      "‏برخی کشتی‌ها خسارت جزئی داشتند و به بنادر امن بازگشتند."
-    ],
-    "body_fa": "‏منابع خبری اعلام کردند که در طول یک روز، ایران به حداقل هشت تانکر نفتی که در خاورمیانه در حال عبور بودند، حمله کرد. این حوادث در سواحل خلیج فارس و دریای عرب اتفاق افتاد و برخی از کشتی‌ها آسیب جزئی دیدند. حملات به ناوگان حمل‌ونقل نفت می‌تواند مسیرهای بحرانی را مختل کرده و نوسان قیمت نفت را تشدید کند. بازارهای جهانی نفت به سرعت واکنش نشان دادند و قیمت نفت برنت در ساعات بعدی افزایش یافت. مقامات بین‌المللی نگرانی‌های خود را نسبت به امنیت مسیرهای دریایی ابراز کردند و خواستار بررسی دقیق این حوادث شدند.",
-    "category": "انرژی و کالا",
-    "subcategory": "حملات دریایی نفتی",
-    "tag": "نفت",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
-    "clean_url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17",
-    "image": "https://s.yimg.com/bo/ab8aef6c-251d-59bb-8a57-9417e92738ff_1797520320756.jpg",
-    "timestamp": 1797518429.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "13beb959c3",
-    "title_fa": "‏تصمیمات سه بانک مرکزی امروز بازار ارز را تکان نداد",
-    "title_en": "Major central bank decisions are failing to move the FX market | FXStreet",
-    "summary": [
-      "‏سه تصمیم کلان بانک مرکزی امروز، از جمله تصمیم BoJ که هنوز اعلام نشده، تأثیری بر بازار ارز نداشت.",
-      "‏این عدم واکنش نشان‌دهندهٔ بی‌تحرکی یا انتظارات قبلی بازار است.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند نوسان کم در جفت‌ارزهای اصلی ادامه یابد."
-    ],
-    "body_fa": "‏امروز سه تصمیم مهم بانک‌های مرکزی، شامل اعلام نرخ بهرهٔ فدرال رزرو، تصمیمات بانک مرکزی اروپا و بانک انگلستان، منتشر شد؛ تصمیم بانک ژاپن (BoJ) هنوز در انتظار است. با این حال، جفت‌ارزهای اصلی در بازار فارکس تغییر قابل‌توجهی نشان ندادند و نوسان‌ها در محدودهٔ قبلی باقی ماند. تحلیل‌گران این عدم واکنش را به دلیل انتظارات پیشین بازار از سیاست‌های پولی و کمبود اخبار جدید نسبت به دوره‌های قبلی نسبت می‌دهند. آنها هشدار دادند که اگر داده‌های اقتصادی جدیدی ظاهر نشود، نوسان کم ممکن است تا زمان اعلام BoJ ادامه یابد. این وضعیت نشان می‌دهد که بازار ارز در حال حاضر به سیاست‌های پولی اخیر حساسیت کمتری نشان می‌دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار ارز",
-    "tag": "central bank",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/analysis/major-central-bank-decisions-are-failing-to-move-the-fx-market-202612171341",
-    "clean_url": "https://www.fxstreet.com/analysis/major-central-bank-decisions-are-failing-to-move-the-fx-market-202612171341",
-    "image": "https://s.yimg.com/bo/050187fe-8078-528a-b1ea-9b337d1c9f5a_1796100062294.png.cf.jpg",
-    "timestamp": 1797516169.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "091d6ad082",
-    "title_fa": "‏کنگره جمهوری‌خواه با رأی 415‑5 واگذاری ویتو را لغو کرد",
-    "title_en": "In extraordinary act of defiance, Republican Congress moves quickly to override...",
-    "summary": [
-      "‏کنگره ایالات متحده با رأی 415‑5 واگذاری ویتو رئیس‌جمهور را لغو کرد",
-      "‏این اقدام تاریخی نشان‌دهنده مخالفت شدید کنگره با سیاست‌های اجرایی است",
-      "‏لغو ویتو می‌تواند بودجه فدرال و برنامه‌های کلان اقتصادی را تحت تأثیر قرار دهد"
-    ],
-    "body_fa": "‏کنگره ایالات متحده در یک جلسه اضطراری رأی 415‑5 به‌دست آورد و به‌راحتی آستانه دو‑سوم لازم برای لغو ویتو رئیس‌جمهور را پشت سر گذاشت. این واگذاری ویتو، که برای اولین بار در بیش از دو دهه رخ داد، نشان‌دهنده مخالفت گسترده کنگره با تصمیم اجرایی رئیس‌جمهور در خصوص قانون پیشنهادی بود. قانون مورد نظر، که شامل هزینه‌های کلان فدرال و برنامه‌های اقتصادی بود، اکنون بدون مانع اجرایی می‌تواند به‌سرعت به‌کار گرفته شود. تحلیل‌گران بر این باورند این حرکت می‌تواند تنش‌های بین قوه مقننه و اجرایی را تشدید کند و بر انتظارات بازارهای مالی اثر بگذارد. برخی نمایندگان گفتند این تصمیم برای حفظ ثبات مالی کشور ضروری است.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "واگذاری ویتو کنگره",
-    "tag": "override",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
-    "clean_url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17",
-    "image": "https://s.yimg.com/bo/812ed0b7-eb2a-50e1-9705-d70fffe3d566_1797528534868.jpg",
-    "timestamp": 1797514829.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "18def4ca4d",
-    "title_fa": "‏بانک مرکزی اروپا نرخ بهره را ۲۵ پایه افزایش داد",
-    "title_en": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-    "summary": [
-      "‏ECB نرخ بهره را ۲۵ پایه افزایش داد",
-      "‏هدف مهار تورم است که پس از جنگ ایران و افزایش قیمت انرژی تشدید شد",
-      "‏این تصمیم می‌تواند فشار بر بازارهای مالی و اقتصاد منطقه‌ای را افزایش دهد"
-    ],
-    "body_fa": "‏بانک مرکزی اروپا (ECB) روز پنجشنبه نرخ بهره مرجع خود را یک‌چهارم درصد، یعنی ۲۵ پایه، افزایش داد. این اقدام برای خنک کردن تورمی است که پس از جنگ در ایران و افزایش شدید قیمت‌های انرژی تشدید شده بود. جنگ ایران باعث شد قیمت نفت و گاز به سرعت بالا رود و فشار بر هزینه‌های زندگی در منطقهٔ یورو افزایش یابد. افزایش نرخ بهره هزینهٔ استقراض برای بانک‌ها و شرکت‌ها را بالا می‌برد و می‌تواند رشد اقتصادی را کمی کند. بازارهای مالی اروپا واکنش نشان دادند و اوراق قرضه دولتی تحت فشار قرار گرفتند. تصمیم ECB نشان می‌دهد که سیاست‌گذاران آماده‌اند با ابزارهای پولی به مقابله با فشارهای ناشی از تحولات ژئوپلیتیک بپردازند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ بهره",
-    "tag": "ECB",
-    "urgency": 8,
-    "iran_relevant": true,
-    "source": "Associated Press News",
-    "url": "https://www.msn.com/en-us/money/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/ar-AA2jMkCe",
-    "clean_url": "https://www.msn.com/en-us/money/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/ar-AA2jMkCe",
-    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jMKrq.img?w=768&amp;h=512&amp;m=6",
-    "timestamp": 1797513439.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "79fc862498",
-    "title_fa": "‏سرمایه‌گذار فعال Elliott فشار بر PepsiCo را افزایش داد",
-    "title_en": "Activist investor Elliott ramps up pressure on PepsiCo, WSJ reports",
-    "summary": [
-      "‏Elliott Investment Management فشار خود را بر PepsiCo افزایش داد.",
-      "‏PepsiCo به دلیل کاهش قیمت سهام و نارضایتی سرمایه‌گذاران تحت فشار است.",
-      "‏Elliott ممکن است برای بهبود عملکرد و بازدهی، تغییرات مدیریتی یا فروش دارایی‌ها را طلب کند."
-    ],
-    "body_fa": "‏سرمایه‌گذار فعال Elliott Investment Management فشار خود را بر شرکت نوشیدنی و تنقلات PepsiCo افزایش داده است. این اقدام پس از کاهش قابل توجه قیمت سهام شرکت و نارضایتی گسترده سرمایه‌گذاران صورت گرفته. Elliott بر اساس گزارش Wall Street Journal ، ممکن است برای بهبود سودآوری و بازدهی، تغییرات در هیئت مدیره یا برنامه‌ای برای فروش دارایی‌های غیر اصلی را پیشنهاد کند. شرکت در حال بررسی استراتژی‌های هزینه‌کاهش و بازنگری در سبد محصولات خود است. اگر Elliott موفق به اعمال فشار شود، می‌تواند منجر به تغییرات مدیریتی یا بازسازی ساختار سرمایه‌ای شود که احتمالاً بر قیمت سهام تأثیر خواهد گذاشت. این تحولات نشان می‌دهد که فشارهای سرمایه‌گذاری فعال می‌تواند مسیر استراتژیک شرکت‌های بزرگ مصرفی را تحت تأثیر قرار دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه‌گذاری فعال",
-    "tag": "PepsiCo",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/activist-investor-elliott-ramps-up-pressure-pepsico-wsj-reports-2026-12-17/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/activist-investor-elliott-ramps-up-pressure-pepsico-wsj-reports-2026-12-17",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797512580.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "316c0e0b0a",
-    "title_fa": "‏قیمت طلا با انتظار تصمیمات فدرال رزرو تثبیت شد",
-    "title_en": "Gold prices consolidate as markets assess Fed rate hike prospects | FXStreet",
-    "summary": [
-      "‏قیمت طلا پس از چند هفته رشد، در محدوده‌ای ثابت شد",
-      "‏بازارها به چشم‌انداز افزایش نرخ بهره فدرال رزرو نگاه می‌کنند که می‌تواند تقاضای طلا را تحت تأثیر قرار دهد",
-      "‏نوسان اخیر نشان می‌دهد سرمایه‌گذاران بین ریسک‌پذیری و پناهگاه امن تعادل می‌جویند"
-    ],
-    "body_fa": "‏طلا (XAU/USD) در هفته‌های اخیر نتوانست سودهای قبلی خود را حفظ کند و به‌جای ادامه صعود، در محدوده‌ای بین ۱۹۵۰ تا ۱۹۷۰ دلار تثبیت شد. این تثبیت در حالی رخ داد که سرمایه‌گذاران به تصمیمات احتمالی فدرال رزرو درباره افزایش نرخ بهره توجه دارند؛ هرچه احتمال افزایش بیشتر باشد، دلار قوی‌تر می‌شود و فشار بر طلا افزایش می‌یابد. با این حال، نگرانی‌های تورمی و عدم قطعیت اقتصادی همچنان تقاضای طلا را به عنوان دارایی امن حمایت می‌کند. تحلیل‌گران بر این باورند که اگر فدرال رزرو در جلسه آینده نرخ بهره را بالا ببرد، طلا ممکن است دوباره فشار فروش ببیند، اما هر گونه تردید درباره رشد اقتصادی می‌تواند به بازگشت سرمایه‌گذاران به طلا منجر شود. به‌طور کلی، بازار طلا در انتظار سیگنال‌های واضح از سیاست پولی آمریکا در حالت تعادل باقی مانده است.",
-    "category": "انرژی و کالا",
-    "subcategory": "طلا",
-    "tag": "قیمت طلا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/analysis/gold-prices-consolidate-as-markets-assess-fed-rate-hike-prospects-202612171236",
-    "clean_url": "https://www.fxstreet.com/analysis/gold-prices-consolidate-as-markets-assess-fed-rate-hike-prospects-202612171236",
-    "image": "https://s.yimg.com/bo/22f74303-7670-5a32-9994-72c61c6f31a8_1795958715053.jpg",
-    "timestamp": 1797512569.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6628eb6124",
-    "title_fa": "‏آسیا مصرف زغال‌سنگ را تا 2027 به رکورد تاریخی می‌رساند",
-    "title_en": "Asia Set to Drive Coal Consumption to Record High in 2027",
-    "summary": [
-      "‏آسیا مصرف زغال‌سنگ را به حدود 9 میلیارد تن در سال 2027 می‌رساند",
-      "‏این افزایش می‌تواند قیمت‌های جهانی زغال‌سنگ را بالا برده و فشار بر سیاست‌های انرژی و تغییرات اقلیمی را تقویت کند",
-      "‏پیش‌بینی بر پایه گزارش Argus Media است و نشانگر وابستگی چین و اندونزی به سوخت فسیلی است"
-    ],
-    "body_fa": "‏آمارهای جدید نشان می‌دهد که مصرف زغال‌سنگ در آسیا تا سال 2027 به حدود 9 میلیارد تن خواهد رسید. این پیش‌بینی توسط Argus Media در گزارش Energy and Commodities Horizon منتشر شد. علیرغم تلاش‌های غرب برای حذف نیروگاه‌های زغال‌سنگ، کشورهای آسیایی به دلیل ناامنی انرژی و رشد تقاضای برق ناشی از هوش مصنوعی به این سوخت متکی می‌شوند. قیمت‌های زغال‌سنگ نیز در حال افزایش است؛ بنچمارک Argus‑McCloskey API 2 برای اروپا در پایان 2026 نزدیک به 135 دلار تن بوده و در آسیا قیمت‌ها به بالای 160 دلار تن رسیده‌اند. حجم تجارت دریایی زغال‌سنگ نزدیک به 1.1 میلیارد تن باقی می‌ماند و مسیر قیمت‌ها به بازیابی تولید داخلی چین و سیاست‌های تولید اندونزی وابسته است. این روند می‌تواند فشار بر بازارهای انرژی جهانی را افزایش داده و چالش‌های زیست‌محیطی و تغییرات اقلیمی را تشدید کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "مصرف زغال‌سنگ آسیا",
-    "tag": "زغال‌سنگ",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
-    "clean_url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_ms3wiycc5o.jpg",
-    "timestamp": 1797512400.0,
     "sent_to_telegram": true
   }
 ]
