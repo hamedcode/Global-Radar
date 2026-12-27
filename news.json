@@ -1,5 +1,27 @@
 [
   {
+    "id": "37c27ed582",
+    "title_fa": "‏ایران به سمت فروپاشی اقتصادی به سبک شوروی پیش می‌رود",
+    "title_en": "Broke and brutal, Iran faces a Soviet-style collapse",
+    "summary": [
+      "‏پس‌اندازهای مردم ایران به‌طور کامل از بین رفته و کالاهای اساسی تبدیل به کالاهای لوکس شده‌اند.",
+      "‏این بحران اقتصادی می‌تواند ناپایداری سیاسی و تأثیرات منطقه‌ای و جهانی به‌همراه داشته باشد.",
+      "‏تلویزیون تنها تصویر قهرمانی را نشان می‌دهد، در حالی که واقعیت در آشپزخانه‌هاست."
+    ],
+    "body_fa": "‏در ایران امروز، همان‌طور که تلویزیون‌های دولتی تصویر سربازانه و وحدت ملی را پخش می‌کنند، واقعیت اقتصادی به‌طرز تلخی در خانه‌ها آشکار می‌شود. پس‌اندازهای زندگی بسیاری از مردم به‌طور کامل از بین رفته و طبقه متوسط به‌تدریج خالی می‌شود. قیمت مواد غذایی اساسی به سطوحی رسیده که برای بسیاری تبدیل به کالای لوکس شده است. این وضعیت نه تنها فشار بر رفاه شهروندان را افزایش می‌دهد، بلکه می‌تواند به ناپایداری سیاسی و ناآرامی‌های اجتماعی منجر شود. عواقب این بحران می‌تواند به بازارهای انرژی و سرمایه‌گذاری‌های بین‌المللی نیز سرایت کند، به‌ویژه در کشوری که نقش کلیدی در تولید نفت دارد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "بحران اقتصادی ایران",
+    "tag": "اقتصاد",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Australian Financial Review",
+    "url": "https://www.afr.com/world/middle-east/broke-and-brutal-iran-faces-a-soviet-style-collapse-20261228-p61o6s",
+    "clean_url": "https://www.afr.com/world/middle-east/broke-and-brutal-iran-faces-a-soviet-style-collapse-20261228-p61o6s",
+    "image": "https://www.bing.com/th?id=ONUT.selGo-VzcAOLXz3xEb4jRw",
+    "timestamp": 1798396850.9601326,
+    "sent_to_telegram": true
+  },
+  {
     "id": "80e44f07da",
     "title_fa": "‏قیمت مس با تعرفه 2027 و ذخیره آمریکا تحت فشار",
     "title_en": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China...",
@@ -66,6 +88,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "2a25287942",
+    "title_fa": "‏حملات هوایی گسترده اسرائیل به شرق لبنان آغاز شد",
+    "title_en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "summary": [
+      "‏جنگنده‌های اسرائیل پس از ترور یکی از فرماندهان ارشد Hezbollah ، مواضعی را در شرق لبنان هدف قرار دادند.",
+      "‏این تشدید حملات نشان‌دهنده تداوم درگیری‌های سنگین در منطقه و ضربه به ساختار عملیاتی Hezbollah است.",
+      "‏فرمانده کشته‌شده با نام Mohammed Ali Sharf مسئول برنامه‌ریزی عملیات و بازسازی توانمندی‌های این گروه بود."
+    ],
+    "body_fa": "‏ارتش اسرائیل در پی ترور یکی از فرماندهان ارشد نظامی Hezbollah ، موج جدیدی از حملات هوایی را به شرق لبنان آغاز کرد. گروه Hezbollah تایید کرده است که در حمله روز شنبه، Mohammed Ali Sharf معروف به Abu Issa جان باخته است. این فرمانده ارشد مسئولیت مستقیم طراحی عملیات‌ها و بازسازی توانمندی‌های نظامی این گروه را بر عهده داشت. این حملات هوایی گسترده نشان‌دهنده افزایش دوباره تنش‌های نظامی میان دو طرف در خاک لبنان است. تحلیل‌گران هدف قرار گرفتن فرماندهان کلیدی را تلاشی از سوی اسرائیل برای اختلال در ساماندهی مجدد نیروهای این گروه می‌دانند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "درگیری خاورمیانه",
+    "tag": "لبنان",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/",
+    "clean_url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798363560.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "80d9869b88",
     "title_fa": "‏هک‌های اخیر در نیوزیلند: افزایش تهدیدات سایبری",
     "title_en": "New Zealand cybersecurity breaches: Tracking the hacks",
@@ -107,6 +151,28 @@
     "clean_url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798358340.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b8c24fc63c",
+    "title_fa": "‏ترامپ قصد دارد حواله‌های آمریکا به سومالی را ممنوع کند",
+    "title_en": "Trump seeks to ban remittances from US to Somalia",
+    "summary": [
+      "‏ترامپ اعلام کرد به‌زودی فرمان اجرایی برای ممنوع کردن حواله‌های آمریکا به سومالی صادر خواهد کرد.",
+      "‏این اقدام می‌تواند جریان میلیاردهای دلار کمک‌های خانوارهای سومالیایی را قطع کند و روابط اقتصادی دو کشور را تحت فشار قرار دهد.",
+      "‏ترامپ این تصمیم را بدون ارائه مدرک برای حمایت از ادعای تأمین مالی تروریسم بیان کرد."
+    ],
+    "body_fa": "‏رئیس‌جمهور ایالات متحده، دونالد ترامپ، در یک پست روز یکشنبه اعلام کرد که به‌زودی فرمان اجرایی برای ممنوع کردن حواله‌های مالی از آمریکا به سومالی صادر خواهد کرد. او این اقدام را به‌دلیل ادعای تأمین مالی تروریسم توسط این حواله‌ها توجیه کرد، هرچند هیچ مدرکی برای این ادعا ارائه نکرد. اگر این فرمان اجرایی شود، میلیاردها دلار کمک‌های خانوارهای سومالیایی که به‌وسیلهٔ دیاسپورای این کشور ارسال می‌شود، قطع خواهد شد. این تصمیم می‌تواند فشار اقتصادی قابل‌توجهی بر سومالی وارد کند و روابط تجاری و مالی میان دو کشور را دچار تنش کند. واکنش‌های بین‌المللی و انتقادات حقوق بشر نسبت به محدود کردن آزادی ارسال پول به‌خصوص برای جمعیت‌های آسیب‌پذیر پیش‌بینی می‌شود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تحریم‌های مالی",
+    "tag": "حواله",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/",
+    "clean_url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798357140.0,
     "sent_to_telegram": true
   },
   {
@@ -6529,72 +6595,6 @@
     "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
     "image": "https://s.yimg.com/bo/761cb2b0-3149-500d-875e-1177237a45c5_1797589258009.jpg",
     "timestamp": 1797587804.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a5574eed5a",
-    "title_fa": "‏هکرها با تظاهر به استخدام‌کننده به شرکت‌های فناوری نفوذ می‌کنند",
-    "title_en": "Hackers are posing as recruiters to get inside tech companies",
-    "summary": [
-      "‏هکرها با تظاهر به مصاحبه‌کننده شغلی، توکن GitHub و کد مخرب را از کارمندان 1Password و Binance به‌دست آوردند",
-      "‏این روش باعث سرقت منبع کد و داده‌های حساس شد و خطرات جدیدی برای امنیت DevOps ایجاد می‌کند",
-      "‏FBI هشدار داد که گروه TraderTraitor از شرکت جعلی Cita Labs برای جذب مهندسان استفاده می‌کند"
-    ],
-    "body_fa": "‏هکرها اخیراً با تظاهر به استخدام‌کننده‌های واقعی، مصاحبه‌های شغلی تقلبی برگزار می‌کنند تا به سیستم‌های داخلی شرکت‌های فناوری نفوذ کنند. در مورد 1Password ، یک بازیگر مخرب توکن OAuth GitHub را که از یک مخزن شخصی کارمند استخراج شده بود، به‌دست آورد و با استفاده از آن کد مخرب را به یک سرویس پشتیبان بارگذاری کرد. این حمله از طریق دانلود مخزن کد در یک چالش کدنویسی زنده توسط کارمند انجام شد و دستگاه لینوکسی او که ابزارهای امنیتی جزئی داشت، مورد هدف قرار گرفت. مشابه این روش، Binance نیز گزارش داد که هکرهای گروه TraderTraitor با استفاده از شرکت جعلی Cita Labs ، مهندسی DevOps را فریب داده و کد مخرب را بر روی کامپیوتر کاری او نصب کردند. فدراسیون FBI هشدار داد که این کمپین اجتماعی مهندسان DevOps در حوزه بلاکچین و فناوری‌های مالی را هدف قرار می‌دهد. این نوع فیشینگ پیشرفته نشان می‌دهد که پیشرفت‌های هوش مصنوعی می‌تواند ابزارهای مهندسی اجتماعی را قدرتمندتر کند و شرکت‌ها باید امنیت دستگاه‌های شخصی و فرآیندهای استخدام را تقویت کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "هک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
-    "clean_url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
-    "image": "https://i.insider.com/6b25640455deaf2aeb0a8919?width=1200&format=jpeg",
-    "timestamp": 1797586920.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4a06688cce",
-    "title_fa": "‏قابلیت Bridgy ورود حساب فدیوِرس به AT Protocol را می‌دهد",
-    "title_en": "Login with Bridgy will connect fediverse accounts directly to the AT Protocol ecosystem.",
-    "summary": [
-      "‏ویژگی جدید Bridgy به زودی امکان ورود با حساب فدیوِرس به اکوسیستم AT Protocol را فراهم می‌کند.",
-      "‏این قابلیت دوطرفه می‌تواند تعامل بین Atmosphere و فدیوِرس را تقویت کند و کاربران را به سرویس‌های جدید هدایت کند.",
-      "‏اما ورود به Bluesky هنوز به دلیل عدم پشتیبانی از OAuth امکان‌پذیر نیست."
-    ],
-    "body_fa": "‏پروژه Bridgy به زودی قابلیت ورود مستقیم حساب‌های فدیوِرس را به اکوسیستم AT Protocol فراهم می‌کند. با این ویژگی کاربران می‌توانند با حساب فدیوِرس خود به Atmosphere وارد شوند یا بالعکس، یعنی با حساب Atmosphere به سرویس‌های فدیوِرس دسترسی پیدا کنند. این دوطرفه‌سازی تعامل بین دو بستر اجتماعی باز را گسترش می‌دهد و امکان تبادل محتوا و دنبال‌کردن نویسندگان را ساده‌تر می‌کند. به گفته Anuj Ahooja از A New Social ، این قابلیت در اوایل سال آینده راه‌اندازی می‌شود. در عین حال، ورود به Bluesky هنوز به دلیل عدم پشتیبانی از پروتکل OAuth امکان‌پذیر نیست.",
-    "category": "تکنولوژی",
-    "subcategory": "پروتکل‌های وب",
-    "tag": "Bridgy",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056189/bridgy-is-connecting-fediverse-accounts-directly-to-the-at-protocol-ecosystem",
-    "clean_url": "https://www.theverge.com/tech/1056189/bridgy-is-connecting-fediverse-accounts-directly-to-the-at-protocol-ecosystem",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-    "timestamp": 1797584400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "dd3ead6ea7",
-    "title_fa": "‏انل تا 3 میلیارد یورو اوراق هیبریدی صادر می‌کند",
-    "title_en": "Enel Approves Up to €3 Billion in Hybrid Bond Issuances | OilPrice.com",
-    "summary": [
-      "‏انل تصمیم گرفت تا حداکثر 3 میلیارد یورو اوراق هیبریدی تا مارس 2028 منتشر کند.",
-      "‏این اقدام برای بازپرداخت بدهی‌های سررسید و تقویت ساختار سرمایه شرکت در حین گسترش انرژی‌های تجدیدپذیر مهم است.",
-      "‏همزمان، انل خرید یک مزرعه بادی 205 مگاواتی در آمریکا به ارزش 355 میلیون دلار را تکمیل کرد."
-    ],
-    "body_fa": "‏انل در تاریخ 17 دسامبر تصمیم هیئت‌مدیره خود را برای انتشار حداکثر 3 میلیارد یورو اوراق هیبریدی تا پایان مارس 2028 اعلام کرد. این اوراق، که می‌توانند شامل اوراق دائمی بدون تاریخ سررسید باشند، برای بازپرداخت بدهی‌های موجود و تقویت ترازنامه شرکت طراحی شده‌اند. اوراق هیبریدی به دلیل ترکیب ویژگی‌های بدهی و سهام، برای شرکت‌های زیرساختی انرژی که سرمایه‌گذاری سنگین دارند، جذاب است؛ نهادهای رتبه‌بندی می‌توانند بخشی از اعتبار سهام را به این ابزارها اختصاص دهند. مجوز انتشار به مدیرعامل اجازه می‌دهد تا زمان، اندازه، ارز، نرخ بهره و سایر شرایط را بر اساس شرایط بازار تنظیم کند. در همان روز، انل اعلام کرد که خرید یک مزرعه بادی 205 مگاواتی در ایالات متحده به ارزش 355 میلیون دلار را با جریان نقدی عملیاتی خود تکمیل کرده است. این خرید بخشی از برنامه گسترده‌تر انل برای گسترش پرتفوی انرژی‌های تجدیدپذیر است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "اوراق قرضه هیبریدی",
-    "tag": "Enel",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Company-News/Enel-Approves-Up-to-3-Billion-in-Hybrid-Bond-Issuances.html",
-    "clean_url": "https://oilprice.com/Company-News/Enel-Approves-Up-to-3-Billion-in-Hybrid-Bond-Issuances.html",
-    "image": "https://s.yimg.com/bo/f7195881-9eba-50cd-b352-b4c60080986f_1797583961058.jpg",
-    "timestamp": 1797584204.0,
     "sent_to_telegram": true
   }
 ]
