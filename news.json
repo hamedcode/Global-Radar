@@ -22,6 +22,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5aaf3cdb65",
+    "title_fa": "‏سهم Micron تا 2027 می‌تواند صعود کند",
+    "title_en": "Why Micron Stock Could Soar in 2027",
+    "summary": [
+      "‏سهم Micron حدود ۴٪ کاهش یافت اما قیمت‌ها زیر سقف ۵۲ هفته‌ای باقی مانده‌اند.",
+      "‏به دلیل محدودیت‌های صادراتی نیمه‌رسانا برای هوش مصنوعی، عرضه حافظه تنگ می‌شود و قیمت‌ها ثابت می‌مانند، که می‌تواند سود Micron را تقویت کند.",
+      "‏مدیرعامل ۲.۶ میلیارد دلار در خود شرکت سرمایه‌گذاری کرده و پیش‌بینی می‌کند عرضه تا سال ۲۰۲۸ محدود بماند."
+    ],
+    "body_fa": "‏در روز ۲۲ دسامبر، سهم Micron Technology حدود ۴٪ افت کرد؛ این کاهش پس از تصویب لایحهٔ Export Controls Modernization Act 2026 توسط کنگره رخ داد که می‌تواند صادرات نیمه‌رساناهای هوش مصنوعی را محدود کند. شرکت در سه‌ماههٔ اول مالی خود رکورد درآمد ۶۳.۶ میلیارد دلاری را گزارش داد و مدیرعامل Sanjay Mehrotra پیش‌بینی می‌کند عرضه حافظه تا سال ۲۰۲۸ تنگ بماند. با توجه به کمبود تجهیزات ساخت چیپ و افزایش قیمت DRAM حدود ۱۰٪، انتظار می‌رود حاشیه سود Micron در سال‌های آینده ثابت یا ارتقا یابد. همچنین، مدیرعامل ۲.۶ میلیارد دلار از ثروت شخصی خود را در همین سهام سرمایه‌گذاری کرده که نشانگر اعتماد بالای او به آینده شرکت است. به همین دلیل، تحلیل‌گران برخی فرصت خرید برای سال ۲۰۲۷ می‌بینند، هرچند نوسانات قیمتی حافظه می‌تواند ریسک مهمی باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "سهم فناوری",
+    "tag": "Micron",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Motley Fool · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-could-soar-180502616.html",
+    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-could-soar-180502616.html",
+    "image": "https://media.zenfs.com/en/motleyfool.com/526c7a85b7e2c52df8cc062df162b457.jpg",
+    "timestamp": 1798392956.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "80e44f07da",
     "title_fa": "‏قیمت مس با تعرفه 2027 و ذخیره آمریکا تحت فشار",
     "title_en": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China...",
@@ -63,6 +85,116 @@
     "clean_url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
     "image": "https://s.yimg.com/bo/65707088-135c-5d4c-8c7e-975369f80d49_1797929824994.jpg",
     "timestamp": 1798382244.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "479f25a864",
+    "title_fa": "‏اوکراین با موشک داخلی به هدف روسی حمله کرد",
+    "title_en": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy...",
+    "summary": [
+      "‏نیروهای اوکراین شب‌روز یک کارخانه تولید قطعات موشک روسی را با موشک‌های ساخت داخلی هدف قرار دادند",
+      "‏این اولین حملهٔ اوکراین با سلاح داخلی است و نشان‌دهنده پیشرفت توان نظامی این کشور می‌شود",
+      "‏زلنسی، رئیس‌جمهور اوکراین، این اقدام را گام مهمی در مقابله با روسیه دانست"
+    ],
+    "body_fa": "‏در شب‌روز، نیروهای اوکراین به یک کارخانهٔ روسی که قطعات موشک تولید می‌کرد، با موشک‌های ساخته داخل کشور شلیک کردند. این حمله نخستین بار است که اوکراین از سلاح‌های داخلی برای ضربه‌زدن به خاک روسیه استفاده می‌کند. زلنسی در بیانیه‌ای گفت این گامی اساسی برای تقویت دفاع ملی و کاهش وابستگی به سلاح‌های خارجی است. تحلیلگران می‌گویند این نشان‌دهنده پیشرفت فناوری نظامی اوکراین و توانایی تولید سلاح‌های پیشرفته به‌صورت خودکفاست. این رویداد می‌تواند فشار نظامی بر روسیه را افزایش دهد و نقش مذاکرات صلح را تحت تأثیر قرار دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "جنگ اوکراین",
+    "tag": "موشک داخلی",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27",
+    "image": "https://s.yimg.com/bo/d6eb1e59-9ea1-58ba-9157-d6dcb696f53f_1798056179672.jpg",
+    "timestamp": 1798382158.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "99a63271b3",
+    "title_fa": "‏بازارهای خلیج پس از حملات حوثی به تانکرها سقوط کردند",
+    "title_en": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran...",
+    "summary": [
+      "‏بازارهای سهام خلیج در روز یکشنبه به‌طور گسترده کاهش یافتند.",
+      "‏کاهش به دلیل ادامه حملات به تانکرهای نفتی و تشدید تنش‌های سعودی‑حوثی بود.",
+      "‏این تحولات می‌تواند فشار بر قیمت نفت و جریان‌های سرمایه‌گذاری در منطقه را افزایش دهد."
+    ],
+    "body_fa": "‏در روز یکشنبه، شاخص‌های بورس‌های عربستان، امارات، قطر و کویت به‌طور متوسط بیش از ۲ درصد کاهش یافتند. این سقوط پس از ادامه حملات به تانکرهای حامل نفت در خلیج فارس و خلیج عمان، که توسط حوثی‌ها و گروه‌های وابسته به ایران انجام می‌شود، رخ داد. تنش‌های نظامی بین نیروهای سعودی و حوثی‌ها که در چند روز اخیر تشدید شده بود، باعث نگرانی سرمایه‌گذاران شد. تحلیل‌گران بازار اشاره کردند که این تحولات می‌تواند تقاضای نفت را تقویت کرده و نوسانات قیمت را افزایش دهد. به‌علاوه، کاهش اعتماد به امنیت حمل و نقل دریایی ممکن است جریان سرمایه‌گذاری در پروژه‌های انرژی منطقه را تحت فشار قرار دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازارهای مالی خلیج",
+    "tag": "بازار",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/",
+    "clean_url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27",
+    "image": "https://s.yimg.com/bo/1a894822-f04c-5404-93ac-be974b93b8c9_1797603215967.jpg",
+    "timestamp": 1798378558.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8c3a28f2e1",
+    "title_fa": "‏دموکرات‌ها و جمهوری‌خواهان از حمله ترامپ به کوبا هشدار دادند",
+    "title_en": "US Democrats, some Republicans warn against Trump attack on Cuba",
+    "summary": [
+      "‏دموکرات‌ها و برخی جمهوری‌خواهان نسبت به احتمال حمله نظامی ترامپ به کوبا هشدار دادند.",
+      "‏این اظهارات در حالی مطرح شد که یک ناو جنگی آمریکا در نزدیکی جزیره مستقر است و تنش‌ها را تشدید کرده.",
+      "‏اگر حمله‌ای رخ دهد، می‌تواند روابط آمریکا با آمریکای لاتین و سیاست‌های منطقه‌ای را دگرگون کند."
+    ],
+    "body_fa": "‏دموکرات‌ها و برخی جمهوری‌خواهان ایالات متحده نسبت به احتمال اقدام نظامی رئیس‌جمهور ترامپ علیه کوبا هشدار دادند. این نگرانی‌ها پس از حضور یک ناو جنگی آمریکایی در آب‌های اطراف جزیره و تشدید تنش‌های قبلی مطرح شد. سخنگویان دموکرات‌ها اعلام کردند هرگونه حمله نظامی می‌تواند به تضعیف روابط آمریکا با کشورهای آمریکای لاتین منجر شود. جمهوری‌خواهان نیز به خطرات اقتصادی و سیاسی ناشی از چنین اقدامی اشاره کردند. کوبا در عین حال از حمایت‌های بین‌المللی برای مقابله با تهدیدات نظامی بهره می‌گیرد. تحلیل‌گران پیش‌بینی می‌کنند اگر این سناریو تحقق یابد، فشارهای دیپلماتیک و تحریم‌های جدیدی ممکن است به‌وجود آید.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط آمریکا-کوبا",
+    "tag": "کوبا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+    "clean_url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798374300.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "52feac6f92",
+    "title_fa": "‏سعودی‌ها در یمن بازار را هدف گرفت؛ ۱۸ کشته شد",
+    "title_en": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+    "summary": [
+      "‏یک حمله هوایی سعودی به بازار در استان تایز یمن منجر به کشته شدن ۱۸ نفر شد",
+      "‏این حمله تنش‌های منطقه‌ای را تشدید کرده و خطر گسترش درگیری‌های بین‌المللی را افزایش می‌دهد",
+      "‏به گزارش تلویزیون حوثی Al Masirah ، ۲۱ نفر دیگر نیز زخمی شدند"
+    ],
+    "body_fa": "‏روز یکشنبه تلویزیون حوثی Al Masirah اعلام کرد که یک حمله هوایی سعودی به یک بازار در استان تایز یمن انجام شده است. این حمله منجر به کشته شدن ۱۸ نفر و زخمی شدن ۲۱ نفر دیگر شد. این رویداد در چارچوب جنگ طولانی‌مدت بین دولت یمن و حوثی‌ها رخ داد و نشانگر تشدید خشونت‌های هوایی در منطقه است. افزایش تلفات غیرنظامی می‌تواند فشار بین‌المللی بر سعودی‌ها را بالا برد و نگرانی‌ها دربارهٔ گسترش درگیری‌ها را تقویت کند. از آنجا که حوثی‌ها حمایت ایران دارند، این حادثه می‌تواند روابط بین‌المللی و تحولات ژئوپلیتیک خاورمیانه را تحت تأثیر قرار دهد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "حمله هوایی سعودی",
+    "tag": "یمن",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/",
+    "clean_url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798374300.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "27388059ae",
+    "title_fa": "‏حمل‌ونقل تجاری در تنگه هرمز به‌دلیل حملات کاهش یافت",
+    "title_en": "Strait of Hormuz: Why are vessels under attack as commercial traffic remains low?",
+    "summary": [
+      "‏حملات به کشتی‌ها در تنگه هرمز و آب‌های اطراف توسط UKMTO تأیید شد.",
+      "‏این حوادث باعث کاهش ترافیک تجاری نسبت به سال گذشته شد و خطر مسیرهای نفتی جهانی را افزون کرد.",
+      "‏ایران اعلام کرد چهار تانکر نفتی با مین‌های دریایی منفجر شدند و بودجه دفاعی سال ۱۴۰۶ را 12.9 ٪ افزایش می‌دهد."
+    ],
+    "body_fa": "‏حملات به کشتی‌های تجاری در تنگه هرمز و آب‌های مجاور توسط آژانس نظارت دریایی بریتانیا (UKMTO) تأیید شد. این حوادث، نخستین حمله تأیید شده به کشتی تجاری در دریای سرخ از اوت گذشته بود. ترافیک تجاری در تنگه هرمز نسبت به دوره مشابه سال پیش به‌طور قابل‌توجهی کاهش یافته است. نیروهای نیروی دریایی سپاه پاسداران و نیروی دریایی ارتش ایران اعلام کردند چهار تانکر نفتی «متخلف» پس از برخورد با مین‌های دریایی منفجر و سوزانده شدند. ایران این حملات را به «قابض‌سازی» نفت از طریق انتقال کشتی به کشتی در مناطق ممنوع نسبت می‌دهد. در همین حین، رئیس‌جمهور ایران مسعود پز eshian در مجلس بودجه دفاعی سال ۱۴۰۶ را با 12.9 ٪ سهم از کل بودجه معرفی کرد و 1.97 میلیارد دلار برای بازسازی خسارات جنگی اختصاص داد. این تحولات می‌تواند فشار بر مسیرهای حمل‌ونقل نفتی خاورمیانه را افزایش داده و نوسانات قیمت جهانی انرژی را تشدید کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "حمل‌ونقل دریایی",
+    "tag": "تنگه هرمز",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/world/us/strait-of-hormuz-why-are-vessels-under-attack-as-commercial-traffic-remains-low/articleshow/137091089.cms",
+    "clean_url": "https://economictimes.indiatimes.com/world/us/strait-of-hormuz-why-are-vessels-under-attack-as-commercial-traffic-remains-low/articleshow/137091089.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-120180,resizemode-75,msid-137091089/world/us/strait-of-hormuz-why-are-vessels-under-attack-as-commercial-traffic-remains-low.jpg",
+    "timestamp": 1798374120.0,
     "sent_to_telegram": true
   },
   {
@@ -173,6 +305,28 @@
     "clean_url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27",
     "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798357140.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "dd5efdd44d",
+    "title_fa": "‏Sumitomo Mitsui خرید سهم کنترل‌گر Yes Bank را اعلام کرد",
+    "title_en": "Sumitomo Mitsui Set To Acquire Controlling Stake in Yes Bank",
+    "summary": [
+      "‏Sumitomo Mitsui Financial Group قصد دارد سهم کنترل‌گر Yes Bank هندی را خریداری کند.",
+      "‏این معامله می‌تواند به تقویت سرمایه بانک و جذب سرمایه‌گذاری خارجی به بخش بانکی هند کمک کند.",
+      "‏جزئیات مالی هنوز منتشر نشده اما انتظار می‌رود ارزش معامله چند صد میلیارد روپیه باشد."
+    ],
+    "body_fa": "‏بانک ژاپنی Sumitomo Mitsui Financial Group اعلام کرد که در صدد خرید سهم کنترل‌گر Yes Bank ، یکی از بانک‌های بزرگ هند، است. این گام در پی مشکلات سرمایه‌ای Yes Bank و نیاز این بانک به تقویت سرمایه‌گذاری صورت می‌گیرد. ورود سرمایه‌گذار خارجی می‌تواند به بهبود اعتبار و توانایی اعطای وام‌های جدید به این بانک کمک کند. اگر معامله نهایی شود، نشانگر افزایش تمایل سرمایه‌گذاران بین‌المللی به بازار بانکی هند خواهد بود. جزئیات دقیق مبلغ معامله هنوز منتشر نشده است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سرمایه‌گذاری بانکی",
+    "tag": "Yes Bank",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798354320.0,
     "sent_to_telegram": true
   },
   {
@@ -6441,160 +6595,6 @@
     "clean_url": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18",
     "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797595980.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1c27360fd4",
-    "title_fa": "‏بندر لوس آنجلس با آشتی آمریکا‑چین رکورد بار را می‌شکند",
-    "title_en": "Los Angeles container port set to break volume record after US-China trade truce",
-    "summary": [
-      "‏بندر لوس آنجلس در سال 2026 حجم کامل سال خود را می‌شکند",
-      "‏این افزایش به دلیل آشتی تجاری آمریکا و چین و تقاضای داخلی است",
-      "‏رئیس بندر گفت این رکورد نشان‌دهنده بهبود زنجیره تأمین است"
-    ],
-    "body_fa": "‏بندر لوس آنجلس، شلوغ‌ترین بندر کانتینری ایالات متحده، پیش‌بینی می‌کند در سال 2026 حجم کل محموله‌های خود را به رکوردی جدید برساند. این رشد به‌دست آمده پس از آشتی تجاری میان آمریکا و چین است که محدودیت‌های تعرفه‌ای را کاهش داده و جریان کالاها را تسهیل کرده است. رئیس اداره بندر اعلام کرد تقاضای داخلی از سوی مصرف‌کنندگان و تولیدکنندگان به‌ویژه در بخش‌های الکترونیک و خودرو، نقش کلیدی در این افزایش داشته است. به‌دست آوردهای قبلی که به‌دلیل تنش‌های تجاری و اختلالات زنجیره تأمین کاهش یافتند، این رکورد نشانگر بهبود قابل‌توجهی در تجارت بین‌المللی است. تحلیل‌گران پیش‌بینی می‌کنند این روند می‌تواند فشار مثبت بر اقتصاد آمریکا وارد کند و نشانگر ادامه همکاری‌های تجاری بین دو قدرت بزرگ باشد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تجارت بین‌المللی",
-    "tag": "آشتی آمریکا‑چین",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797595980.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3ea2c5f8d9",
-    "title_fa": "‏دادگاه عالی برزیل معامله جداسازی دارایی‌های BRB را تصویب کرد",
-    "title_en": "Brazil Supreme Court Approves Deal to Separate BRB’s Assets",
-    "summary": [
-      "‏دادگاه عالی برزیل معامله‌ای برای جداسازی دارایی‌های بانک BRB را تأیید کرد.",
-      "‏این تصمیم می‌تواند ساختار مالی بانک را تغییر داده و بر بازارهای بانکی و سرمایه‌گذاری در برزیل تأثیر بگذارد.",
-      "‏جزییات شامل تقسیم بخش‌های خرده‌فروشی و سرمایه‌گذاری است."
-    ],
-    "body_fa": "‏دادگاه عالی برزیل به‌طور رسمی معامله‌ای برای جداسازی دارایی‌های بانک BRB را تصویب کرد. این اقدام به منظور بهبود کارایی و شفافیت ساختار مالی بانک انجام می‌شود. بر اساس برنامه، بخش‌های خرده‌فروشی و سرمایه‌گذاری به‌صورت مستقل مدیریت خواهند شد. انتظار می‌رود این تغییرات باعث جذب سرمایه‌گذاران جدید و بهبود ارزیابی‌های اعتباری بانک شود. بازارهای مالی برزیل نیز ممکن است واکنش مثبت نشان دهند و ارزش سهام BRB را تحت فشار مثبت قرار دهند. در عین حال، نظارت‌گران مالی به پیگیری اجرای دقیق شرایط معامله می‌پردازند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بانک‌ها و مالی",
-    "tag": "BRB",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-supreme-court-approves-deal-to-separate-brb-s-assets-mxtfbrji",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-supreme-court-approves-deal-to-separate-brb-s-assets-mxtfbrji",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797595860.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "481165d865",
-    "title_fa": "‏نایک استخدام و سفر را برای کاهش هزینه محدود می‌کند",
-    "title_en": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
-    "summary": [
-      "‏نایک استخدام نیمه دوم سال مالی 2027 را متوقف و سفرهای کاری را کاهش می‌دهد.",
-      "‏این اقدام برای جبران کاهش فروش و بهبود سودآوری شرکت است.",
-      "‏نایک پیش‌بینی می‌کند که هزینه‌ها تا 2027 کاهش یابد."
-    ],
-    "body_fa": "‏شرکت نایک تصمیم گرفته است برای نیمه دوم سال مالی 2027 استخدام جدید را متوقف کند و هزینه‌های سفرهای کاری را کاهش دهد. این اقدام پس از گزارش فروشی ضعیف در سه ماهه اخیر انجام می‌شود که فشار بر حاشیه سود شرکت ایجاد کرده است. نایک قصد دارد با این سیاست‌های صرفه‌جویی، هزینه‌های عملیاتی را بهبود بخشد و سودآوری را حفظ کند. این تصمیم می‌تواند بر انتظارات سرمایه‌گذاران و قیمت سهام نایک تأثیر بگذارد. همچنین، کاهش استخدام ممکن است بر زنجیره تأمین و فروشندگان مرتبط اثر داشته باشد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "کاهش هزینه",
-    "tag": "Nike",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/",
-    "clean_url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797594120.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b5ad39d600",
-    "title_fa": "‏طلا به‌دلیل چشم‌انداز فدرال رزرو، برای دومین هفته کاهش یافت",
-    "title_en": "Gold heads for second straight weekly loss amid hawkish Fed outlook | FXStreet",
-    "summary": [
-      "‏قیمت طلا (XAU/USD) در روز جمعه کاهش یافت و برای دومین هفته متوالی کاهش می‌یابد.",
-      "‏این روند ناشی از انتظارات بازار برای سیاست‌های سخت‌گیرانه فدرال رزرو است که فشار بر طلا وارد می‌کند.",
-      "‏قیمت طلا در پایان روز حدود 1,950 دلار در هر اونس ثبت شد."
-    ],
-    "body_fa": "‏قیمت طلا (XAU/USD) در روز جمعه کمی پایین آمد و برای دومین هفته متوالی کاهش یافت. در پایان جلسه معاملاتی، طلا نزدیک 1,950 دلار در هر اونس معامله شد که نشانگر فشار نزولی است. بازارها این حرکت را به دلیل چشم‌انداز سخت‌گیرانه فدرال رزرو نسبت به نرخ بهره نسبت دادند. سرمایه‌گذاران انتظار دارند که بانک مرکزی آمریکا سیاست‌های پولی محدودکننده‌تری اتخاذ کند تا تورم را مهار کند. این انتظارات باعث شد سرمایه‌گذاران به دارایی‌های دیگر مانند دلار و اوراق قرضه روی آورند و تقاضای طلا را کاهش دهند. اگر این روند ادامه یابد، ممکن است طلا به سطوح زیر 1,900 دلار سقوط کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "فلزات گرانبها",
-    "tag": "gold",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107",
-    "clean_url": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107",
-    "image": "https://s.yimg.com/bo/d0f96220-57c5-5e1a-8407-9b997236e640_1795955258154.png.cf.jpg",
-    "timestamp": 1797591400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2692926c68",
-    "title_fa": "‏Cato Networks هدف IPO در سال 2027 را اعلام کرد",
-    "title_en": "Cybersecurity startup Cato Networks is aiming for a 2027 IPO",
-    "summary": [
-      "‏شرکت اسرائیلی Cato Networks قصد دارد تا نیمه اول 2027 در آمریکا به‌صورت IPO عرضه شود.",
-      "‏هدف ارزش‌گذاری 8 تا 9 میلیارد دلار است که دو برابر ارزیابی قبلی خواهد بود.",
-      "‏این اقدام نشانگر تقاضای وال‌استریت برای شرکت‌های امنیت سایبری در مقابل تهدیدات هوش مصنوعی است."
-    ],
-    "body_fa": "‏Cato Networks ، شرکت اسرائیلی امنیت سایبری که توسط شلومو کرامر بنیان‌گذاری شده، برنامه‌ریزی می‌کند تا در اولین نیمهٔ سال 2027 در بازارهای آمریکا به‌صورت IPO حضور پیدا کند. هدف این عرضه عمومی، رسیدن به ارزش‌گذاری بین 8 تا 9 میلیارد دلار است که تقریباً دو برابر ارزیابی 4.8 میلیارد دلاری در دورهٔ تأمین مالی خصوصی سال گذشته می‌باشد. این شرکت به‌خصوص به‌دلیل توانایی‌اش در اتصال امن دفاتر و کارمندان از راه دور به برنامه‌های تجاری، مشتریانی چون Americor ، Ulta Beauty و Moonpay را جذب کرده است. تصمیم برای عرضه در زمان حاضر نشانگر تمایل وال‌استریت به سرمایه‌گذاری در حوزهٔ امنیت سایبری است، به‌ویژه با افزایش تهدیدات مبتنی بر هوش مصنوعی. Cato Networks با حمایت سرمایه‌گذاران بزرگی همچون Lightspeed Venture Partners و Greylock ، چندین سال است که برای این IPO آماده می‌شود و انتظار می‌رود در اولین یا دومین سه‌ماههٔ 2027 به بازار برسد.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "IPO",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Insider",
-    "url": "https://www.businessinsider.com/cybersecurity-giant-cato-networks-is-aiming-for-a-2027-ipo-2026-12",
-    "clean_url": "https://www.businessinsider.com/cybersecurity-giant-cato-networks-is-aiming-for-a-2027-ipo-2026-12",
-    "image": "https://i.insider.com/6b25797f55deaf2aeb0a89be?width=1200&format=jpeg",
-    "timestamp": 1797590340.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a1d769622d",
-    "title_fa": "‏TRON و Axiym ائتلاف پرداختی برای تسویه USDT راه‌اندازی کردند",
-    "title_en": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
-    "summary": [
-      "‏TRON DAO و Axiym ائتلاف پرداختی TRON را برای تسویه USDT (TRC‑20) بین بانک‌ها و ارائه‌دهندگان پرداخت راه‌اندازی کردند.",
-      "‏این امکان 24 ساعته باعث تسهیل تراکنش‌های ثابت‌کوین برای نهادهای مالی و افزایش کارایی زیرساخت‌های پرداخت می‌شود.",
-      "‏تسویه از طریق شبکه‌های بانکی موجود انجام می‌شود."
-    ],
-    "body_fa": "‏TRON DAO و شرکت Axiym امروز ائتلاف پرداختی جدیدی به نام TRON Payment Alliance را اعلام کردند. این ائتلاف به بانک‌ها و ارائه‌دهندگان خدمات پرداخت امکان می‌دهد تا توکن USDT بر بستر TRC‑20 را به صورت 24 ساعته و از طریق زیرساخت‌های بانکی موجود تسویه کنند. با استفاده از این سامانه، تراکنش‌های ثابت‌کوین برای نهادهای مالی سریع‌تر و با هزینه کمتر انجام می‌شود. پروژه هدف دارد تا پذیرش استیبل‌کوین‌ها در سیستم‌های پرداخت سنتی را گسترش دهد و نقش TRON را به عنوان یک زنجیره مقیاس‌پذیر تقویت کند. اگرچه جزئیات فنی کامل هنوز منتشر نشده، این گام می‌تواند رقابت‌پذیری TRON را در مقابل سایر بلاکچین‌های مقیاس‌پذیر مانند Solana و Avalanche افزایش دهد.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "استیبل‌کوین سازمانی",
-    "tag": "TRON",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Block",
-    "url": "https://www.theblock.co/sponsored/2026-12-18-tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement-456177",
-    "clean_url": "https://www.theblock.co/sponsored/2026-12-18-tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement-456177",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797588360.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ffb2d87be9",
-    "title_fa": "‏کره‌جنوبی ۷٫۶ میلیارد دلار برای نیروگاه گاز تگزاس تصویب کرد",
-    "title_en": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant |...",
-    "summary": [
-      "‏کره‌جنوبی ۷٫۶ میلیارد دلار برای بخش دوم پروژهٔ ۲۲٫۳ میلیارد دلاری Project Star در تگزاس تأیید کرد",
-      "‏این سرمایه‌گذاری ۶٫۴۷ گیگاوات ظرفیت تولید گاز و حمایت از مرکز داده ۵ گیگاواتی را فراهم می‌کند",
-      "‏پروژه بخشی از توافق تجاری کره‌جنوبی‑آمریکا برای خرید ۱۰۰ میلیارد دلار LNG است"
-    ],
-    "body_fa": "‏وزارت مالی و اقتصاد کره‌جنوبی ۷٫۶ میلیارد دلار برای تراشه دوم پروژهٔ ۲۲٫۳ میلیارد دلاری Project Star در شهر انسی‌نال تگزاس تصویب کرد. این پروژه شامل یک کمپین زیرساخت انرژی با ظرفیت ۶٫۴۷ گیگاوات است که با گاز طبیعی تگزاس تأمین می‌شود و به‌صورت کامل می‌تواند یک مرکز دادهٔ ۵ گیگاواتی متعلق به Related Digital را تأمین کند. سرمایه‌گذاری توسط شرکت NextEra Energy که یکی از توسعه‌دهندگان اصلی است، انجام می‌شود و بخشی از تعهدات توافق تجاری کره‌جنوبی‑آمریکا برای خرید ۱۰۰ میلیارد دلار LNG و سایر صادرات انرژی است. کره‌جنوبی از طریق شرکت استراتژیک سرمایه‌گذاری کره‑آمریکا (KUIC) این مبلغ را به حساب ویژهٔ سرمایه‌گذاری منتقل می‌کند. سفارشات اولیه برای تجهیزات کلیدی مانند ترانسفورماتورها به شرکت‌های کره‌ای داده شده و مذاکرات برای خریدهای بیشتر در حال ادامه است. دولت و KUIC پیشرفت پروژه را از طریق جلسات منظم با همتایان آمریکایی و افتتاح دفتر KUIC در ایالات متحده زیر نظر خواهند داشت.",
-    "category": "انرژی و کالا",
-    "subcategory": "سرمایه‌گذاری انرژی",
-    "tag": "پروژه‌ستار",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
-    "image": "https://s.yimg.com/bo/761cb2b0-3149-500d-875e-1177237a45c5_1797589258009.jpg",
-    "timestamp": 1797587804.0,
     "sent_to_telegram": true
   }
 ]
