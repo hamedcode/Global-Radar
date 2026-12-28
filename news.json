@@ -1,5 +1,93 @@
 [
   {
+    "id": "ab610d9b8c",
+    "title_fa": "‏اوکراین تسهیلات ضد هوایی جنوب روسیه را هدف گرفت",
+    "title_en": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
+    "summary": [
+      "‏اوکراین اعلام کرد که نیروهایش تسهیلات ضد هوایی در جنوب روسیه را مورد حمله قرار دادند",
+      "‏این حمله نشان‌دهنده ادامه توان عملیاتی اوکراین در جنگ و فشار بر دفاع هوایی روسیه است",
+      "‏هدف ممکن است تقویت برتری هوایی اوکراین باشد"
+    ],
+    "body_fa": "‏نیروهای نظامی اوکراین روز دوشنبه گفتند که به یک تسهیلات ضد هوایی در جنوب روسیه ضربه زدند. این ادعا نشان می‌دهد که اوکراین همچنان قادر به انجام عملیات دقیق در قلمرو روسیه است و سعی دارد فشار بر سامانه‌های دفاع هوایی روسیه را افزایش دهد. محل دقیق هدف در استان‌های روسیه جنوبی اعلام نشده اما احتمالاً به‌منظور تضعیف توان هوایی روسیه بوده است. واکنش مسکو هنوز منتشر نشده و احتمالاً به این حمله به‌عنوان یک تهدید جدی نسبت خواهد داد. این رویداد می‌تواند بر محاسبه‌های نظامی هر دو طرف و مذاکرات صلحی آینده تأثیر بگذارد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "جنگ اوکراین",
+    "tag": "حمله",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/ukrainian-military-says-it-struck-anti-aircraft-facility-southern-russia-2026-12-28/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/ukrainian-military-says-it-struck-anti-aircraft-facility-southern-russia-2026-12-28",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1798274894911.jpg",
+    "timestamp": 1798488077.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "fa8c2e1361",
+    "title_fa": "‏قیمت طلا زیر 3600 دلار سقوط کرد",
+    "title_en": "Gold tumbles below $3,600 as Fed bets point to more hikes | FXStreet",
+    "summary": [
+      "‏قیمت طلا در روز دوشنبه بیش از 1 ٪ افتید و زیر 3600 دلار رسید.",
+      "‏این سقوط نشانگر انتظار فدرال رزرو برای افزایش بیشتر نرخ بهره است.",
+      "‏طلا تا پایان 2026 حدود 17 ٪ کاهش یافته است."
+    ],
+    "body_fa": "‏قیمت طلا (XAU/USD) در روز دوشنبه بیش از یک درصد کاهش یافت و برای اولین بار زیر 3600 دلار معامله شد. این افت باعث شد تا طلا در طول سال 2026 نزدیک به 17 درصد ضرر ثبت کند. تحلیل‌گران این حرکت را به اظهارات فدرال رزرو نسبت می‌دهند که احتمال ادامه افزایش نرخ بهره را می‌بیند. افزایش نرخ بهره معمولاً باعث تقویت دلار و کاهش جذابیت طلا به عنوان دارایی امن می‌شود. سرمایه‌گذاران در پی این تغییرات ممکن است به سمت دارایی‌های دیگر مانند ارزهای دیجیتال یا اوراق قرضه حرکت کنند. در مجموع، این سقوط می‌تواند فشار بیشتری بر بازارهای طلا ایجاد کرده و نوسانات بیشتری را در ماه‌های آینده به همراه داشته باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/news/gold-tumbles-below-3-600-as-fed-bets-point-to-more-hikes-202612281830",
+    "clean_url": "https://www.fxstreet.com/news/gold-tumbles-below-3-600-as-fed-bets-point-to-more-hikes-202612281830",
+    "image": "https://s.yimg.com/bo/0e75b49f-037b-53db-8b8a-80d21bd906bb_1795960905693.jpg",
+    "timestamp": 1798481951.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "17773ecded",
+    "title_fa": "‏ایران روابط دیپلماتیک خود را با طالبان تقویت می‌کند",
+    "title_en": "War and Sanctions Are Driving Iran Into the Arms of the Taliban | OilPrice.com",
+    "summary": [
+      "‏ایران دیپلماسی خود را با دولت طالبان در کابل گسترش داد.",
+      "‏این حرکت ناشی از فشارهای تحریمی و جنگ با ایالات متحده است و می‌تواند تعادل امنیتی منطقه را تغییر دهد.",
+      "‏مذاکرات شامل حضور روسیه، چین و پاکستان نیز بوده است."
+    ],
+    "body_fa": "‏ایران در ماه جاری دیپلماسی خود را با رژیم طالبان که از سال 2021 قدرت را در افغانستان به دست گرفته، گسترش داده است. اگرچه تهران هنوز دولت طالبان را به رسمیت نمی‌شناسد، اما تبادل‌های دیپلماتیک بین دو کشور در سال گذشته افزایش یافته و پس از حملات هوایی ایالات متحده و اسرائیل به ایران در فوریه شدت یافته است. تحریم‌های بین‌المللی فشار بر صادرات نفت ایران و اقتصاد طالبان را تا حدی به لبهٔ ورشکستگی مالی کشانده و هر دو کشور را مجبور به جستجوی هم‌پیمانی‌های جدید کرده است. در همین راستا، ایران میزبان جلسهٔ چهارجانبه‌ای با حضور روسیه، چین و پاکستان برای بررسی وضعیت افغانستان بوده و نمایندگان پارلمان ایران به کابل سفر کرده‌اند. وزرای طالبان چندین بار به تهران برای حضور در اجلاس‌های سازمان همکاری اقتصادی (ECO) و مذاکرات مالی سفر کرده‌اند. تحلیل‌گران می‌گویند این همکاری عملی به دلیل نیازهای امنیتی و اقتصادی هر دو طرف شکل گرفته و ممکن است تعادل قدرت در شرق ایران را تحت تأثیر قرار دهد. با این حال، عدم اعتماد متقابل و نگرانی‌های حقوق بشر، به‌ویژه برای زنان، می‌تواند محدودیت‌هایی برای گسترش روابط ایجاد کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط ایران-افغانستان",
+    "tag": "تحریم‌ها",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+    "clean_url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+    "image": "https://s.yimg.com/bo/3cde61bf-1d0d-5c8a-8a1c-6df28b660b75_1798479647273.jpg",
+    "timestamp": 1798478358.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9107c69765",
+    "title_fa": "‏بازار سهام پس از حمله آمریکا به کوبا کاهش یافت",
+    "title_en": "Stock Market Today: Major Indexes Decline After U.S. Launches Strikes Against...",
+    "summary": [
+      "‏بازارهای سهام آمریکا در آغاز هفتهٔ آخر سال پس از اعلام حملهٔ آمریکا به کوبا کاهش یافتند.",
+      "‏این رویداد باعث افت 0.7 ٪ نزدک، 0.4 ٪ اس‌اند‌پی 500 و 0.1 ٪ داو شد و نوسان قیمت نفت و طلا را برانگیخت.",
+      "‏سهام‌های هوش مصنوعی مانند Nvidia و AMD و قیمت بیت‌کوین نیز کاهش یافتند."
+    ],
+    "body_fa": "‏رئیس‌جمهور ترامپ اعلام کرد که ایالات متحده یک «حملهٔ دقیق» به بندر هوانا در کوبا انجام داده تا برنامهٔ پهپاد و موشک تهاجمی این کشور را از بین ببرد. پس از این خبر، شاخص‌های اصلی بورس آمریکا کاهش یافتند؛ نزدک 0.7 ٪، اس‌اند‌پی 500 0.4 ٪ و داو جونز 0.1 ٪ کاهش یافتند. قیمت نفت خام WTI پس از جهش موقت بالای 82 دلار، به 79.85 دلار در هر بشکه افت کرد و طلا به حدود 3,600 دلار در هر اونس کاهش یافت. سهام‌های فناوری پیشرو همچون Nvidia ، AMD و Micron نیز با نزول بیش از 1 تا 2 ٪ فشار گرفتند و سرورهای Super Micro و Dell بیش از 4 ٪ سقوط کردند. قیمت بیت‌کوین به 48,600 دلار کاهش یافت و سهام مرتبط مانند Strategy و Coinbase نیز حدود 4 ٪ کاهش یافتند. در همین حال، بازده اوراق قرضهٔ 10‑ساله به 5.05 ٪ ارتقا یافت که می‌تواند بر هزینهٔ وام‌ها تأثیر بگذارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار سهام",
+    "tag": "کوبا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Investopedia · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
+    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
+    "image": "https://media.zenfs.com/en/investopedia_245/f9fea785714dc1b8dfef8e592ee88285.jpg",
+    "timestamp": 1798467551.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "4076534719",
     "title_fa": "‏UnitedHealth خرید Surgery Partners را پیشنهاد داد؛ می‌تواند بهتر شود",
     "title_en": "Surgery Partners says UnitedHealth bid could lead to superior offer",
@@ -151,6 +239,50 @@
     "clean_url": "https://www.reuters.com/video/watch/idRW781428122026RP1",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798438500.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9f688b2f8f",
+    "title_fa": "‏صحنه‌ای با هوش مصنوعی در فیلم دیوید فینچر ویرایش شد",
+    "title_en": "Alleged AI shot in David Fincher’s new movie has been edited for Netflix.",
+    "summary": [
+      "‏یک صحنهٔ مورد ادعا با هوش مصنوعی در فیلم جدید دیوید فینچر حذف شد",
+      "‏این نشان می‌دهد استفادهٔ عمومی هوش مصنوعی در تدوین فیلم‌ها به‌سرعت در حال گسترش است",
+      "‏دیوید فینچر قبلاً برای همگام‌سازی لب‌ها و تعمیر کلاه‌موی برد پیت از AI استفاده کرده بود"
+    ],
+    "body_fa": "‏فیلم جدید دیوید فینچر، The Further Mis‑Adventures of Cliff Booth ، پس از انتشار به‌دلیل حضور یک صحنهٔ مشکوک به استفاده از هوش مصنوعی مورد انتقاد قرار گرفت. در آن صحنه، افراد سوار بر یک کارتاژ اسب به‌صورت معکوس نشان داده می‌شد و به‌نظر می‌رسید با تکنیک‌های تولیدی ساخته شده باشد. کارگردان پس از فشار رسانه‌ها اعتراف کرد که در پس‌تولید فیلم از هوش مصنوعی برای همگام‌سازی لب‌ها، اصلاح کلاه‌موی برد پیت و سایر جزئیات استفاده کرده است. به‌محض این اعتراف، صحنهٔ مورد انتقاد برای نسخهٔ استریمینگ در نتفلیکس ویرایش شد و کارتاژ خالی نشان داده می‌شود. این اتفاق نشان می‌دهد که ابزارهای تولیدی هوش مصنوعی به‌سرعت وارد فرآیندهای خلاقانه سینمایی می‌شوند و پرسش‌های جدیدی دربارهٔ اعتبار و شفافیت آثار هنری ایجاد می‌کند.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی سینما",
+    "tag": "هوش‌مصنوعی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062807/ai-david-finchers-netflix-edit",
+    "clean_url": "https://www.theverge.com/ai-artificial-intelligence/1062807/ai-david-finchers-netflix-edit",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+    "timestamp": 1798432500.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "50e6d66db4",
+    "title_fa": "‏هکرهای کره‌شمالی با هوش مصنوعی آمریکایی به کارکنان بایننس نفوذ کردند",
+    "title_en": "North Korea Is Using American AI to Hack People, Not Bitcoin",
+    "summary": [
+      "‏هکرهای شمال‌کره‌ای با استفاده از چت‌بات‌های هوش مصنوعی آمریکا، به حداقل پنج کامپیوتر کارمندان بایننس، از جمله دو مدیر، دسترسی یافتند.",
+      "‏این حمله نشان می‌دهد هدف‌گیری افراد و استفاده از AI برای ساخت پروفایل‌های روانی، خطر جدیدی برای امنیت دارایی‌های رمزارزی است.",
+      "‏هکرها بیش از 1400 قربانی و تاریخ مرورگر یک ساله خود را در سرورهای «FaceStealer» رها کردند."
+    ],
+    "body_fa": "‏گزارش WSJ می‌گوید گروه هکری کره‌شمالی «FaceStealer» از چت‌بات‌های هوش مصنوعی آمریکایی مانند Gemini ، ChatGPT ، Claude و Grok برای سرقت رمزارز استفاده کرد. این هکرها به حداقل پنج کامپیوتر کارکنان بایننس، از جمله دو مدیر، دسترسی پیدا کردند و حتی کلیدهای مدیریت دارایی‌های مؤسسه‌ای را در اختیار داشتند. به جای شکستن رمزنگاری بیت‌کوین، آن‌ها با ساخت پروفایل‌های روانی قربانیان و استفاده از ویدیوهای چهره‌دار، تماس‌های تقلبی برقرار کرده و نرم‌افزارهای مخرب را دانلود می‌کردند. سرورهای مرتبط با این گروه بیش از 1400 پرونده قربانی و یک سال تاریخ مرور وب را در خود داشت. بایننس اعلام کرد نقض‌ها را رفع کرده و هیچ‌گونه از دست رفتن سرمایه‌ای را تأیید نکرده است، اما این رخداد نگرانی‌های جدی درباره امنیت پلتفرم‌های رمزارزی ایجاد کرده است.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "هک و امنیت",
+    "tag": "FaceStealer",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/north-korea-using-american-ai-120217604.html",
+    "clean_url": "https://finance.yahoo.com/markets/crypto/articles/north-korea-using-american-ai-120217604.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7cfbbde6050bc339a2e8a41d4afe7e3ff342768e176654823409ab2bb2151e5d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_wolf_den_382%2F8fd99735a15c8e13e5f6bb883209eaf3.png",
+    "timestamp": 1798430520.0,
     "sent_to_telegram": true
   },
   {
@@ -6463,138 +6595,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797649380.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "029ed1454f",
-    "title_fa": "‏سازمان FDA آزمایش خون جدید غربالگری سرطان را تایید کرد",
-    "title_en": "What to Know About a Newly Approved Blood Test that Screens for Cancer",
-    "summary": [
-      "‏سازمان FDA آزمایش خون Galleri را برای شناسایی ردپای ده‌ها نوع سرطان تایید کرد.",
-      "‏این آزمایش به تشخیص زودهنگام بیماری کمک می‌کند اما نجات‌بخش بودن قطعی آن هنوز اثبات نشده است.",
-      "‏پزشکان امیدوارند این فناوری آغازگر تحولی بزرگ در شیوه غربالگری تومورها باشد."
-    ],
-    "body_fa": "‏سازمان FDA آزمایش خون نوآورانه Galleri را تایید کرده است که توانایی شناسایی سیگنال‌های مربوط به ده‌ها نوع سرطان مختلف را از طریق یک نمونه‌گیری ساده دارد. این فناوری با ردیابی تکه‌های دی‌ان‌ای آزادشده از تومورها در جریان خون کار می‌کند و امکان تشخیص زودهنگام بیماری را پیش از بروز علائم بالینی فراهم می‌سازد. با این حال، هنوز شواهد قطعی و کافی وجود ندارد که نشان دهد استفاده از این آزمایش به شکل موثری به نجات جان بیماران و کاهش نرخ مرگ‌ومیر منجر می‌شود. جامعه پزشکی در عین استقبال از این نوآوری، بر لزوم انجام کارآزمایی‌های بالینی گسترده‌تر برای ارزیابی خطرات ناشی از نتایج مثبت کاذب تاکید دارند. کارشناسان معتقدند این دستاورد می‌تواند نحوه مدیریت و غربالگری بیماری‌های سرطانی را در سال‌های آینده به‌طور اساسی تغییر دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "فناوری زیستی و پزشکی",
-    "tag": "سرطان",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562",
-    "clean_url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797647400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "118007c195",
-    "title_fa": "‏قطعات سلاح نیروهای Houthi از طریق جیبوتی تامین می‌شود",
-    "title_en": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep",
-    "summary": [
-      "‏گزارش‌ها نشان می‌دهد نیروهای Houthi قطعات تسلیحاتی خود را از طریق جیبوتی دریافت می‌کنند.",
-      "‏این مسیر تدارکاتی دقیقاً در نزدیکی پایگاه اصلی ارتش آمریکا در شاخ آفریقا فعال است.",
-      "‏استفاده از این مسیر چالش‌های کنترل بحران و امنیت کشتیرانی در دریای سرخ را بیشتر می‌کند."
-    ],
-    "body_fa": "‏بر اساس گزارش‌های جدید، نیروهای Houthi در یمن موفق شده‌اند قطعات و تجهیزات نظامی مورد نیاز خود را از طریق کشور جیبوتی وارد کنند. نکته کلیدی این گزارش آن است که این مسیر تدارکاتی دقیقاً در نزدیکی پایگاه اصلی نظامی آمریکا در جیبوتی فعالیت می‌کند. جیبوتی به دلیل موقعیت جغرافیایی ویژه در دهانه تنگه باب‌المندب، نقطه‌ای بسیار حساس برای نظارت بر ترددهای نظامی و تجاری به شمار می‌رود. کارشناسان معتقدند فعال بودن چنین شبکه‌ای در مجاورت نیروهای آمریکایی، پیچیدگی و دشواری مقابله با توان تسلیحاتی Houthi را به تصویر می‌کشد. این تحول همچنین می‌تواند فشارهای امنیتی بر خطوط حیاتی کشتیرانی در دریای سرخ را بیش از پیش افزایش دهد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "امنیت دریای سرخ",
-    "tag": "Houthi",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/features/2026-12-19/houthis-get-weapon-parts-via-djibouti-on-us-military-s-doorstep",
-    "clean_url": "https://www.bloomberg.com/news/features/2026-12-19/houthis-get-weapon-parts-via-djibouti-on-us-military-s-doorstep",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797645660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4beed9f683",
-    "title_fa": "‏اجرای غیررسمی GTA VI روی کامپیوتر با کمک هوش مصنوعی ممکن شد",
-    "title_en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    "summary": [
-      "‏گروهی از هواداران با ابزارهای هوش مصنوعی نسخه فاش‌شده کنسولی GTA VI را روی کامپیوتر اجرا کردند.",
-      "‏شرکت Take-Two با ارسال اخطاریه‌های کپی‌رایت برای GitHub خواستار حذف این پروژه‌های غیرقانونی شد.",
-      "‏کارشناسان معتقدند این نسخه‌های غیررسمی تاثیری روی فروش نهایی بازی نخواهند گذاشت."
-    ],
-    "body_fa": "‏تنها دو هفته پس از عرضه بازی GTA VI روی کنسول‌های PlayStation و Xbox ، گروهی از بازیکنان موفق شدند با استفاده از نسخه توسعه‌دهندگان فاش‌شده از Xbox و کمک ابزارهای کدنویسی هوش مصنوعی، این عنوان را روی کامپیوتر اجرا کنند. این نسخه غیررسمی روی سیستمی مجهز به کارت گرافیک Nvidia GeForce RTX 4070 Super و پردازنده AMD Ryzen 7 7800X3D با عملکردی نزدیک به 30 فریم بر ثانیه به نمایش درآمد. در واکنش به این اقدام، شرکت Take-Two به عنوان مالک Rockstar Games درخواست‌های حذف نقض حق نشر متعددی را به پلتفرم GitHub ارسال کرد تا کدهای این پروژه‌ها مسدود شوند. با وجود اشتیاق کاربران برای تجربه زودهنگام بازی، کارشناسان صنعت معتقدند این پورت‌های ناقص تاثیری بر فروش رسمی آینده نسخه کامپیوتر نخواهند داشت، چرا که دسترسی به بخش چندنفره آنلاین همچنان نیازمند نسخه قانونی است.",
-    "category": "گیم",
-    "subcategory": "پورت غیررسمی بازی",
-    "tag": "GTA VI",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    "clean_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
-    "timestamp": 1797644760.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d7cd03e39c",
-    "title_fa": "‏الون ماسک می‌خواهد تا 2040 میلیون مرکز داده فضایی بسازد",
-    "title_en": "Can Elon Musk Really Launch Millions of Data Centers into Space? | OilPrice.com",
-    "summary": [
-      "‏الون ماسک برنامه‌ریزی کرده تا تا سال 2040 یک میلیون مرکز داده را در فضا مستقر کند.",
-      "‏این طرح با حمایت FCC و دولت آمریکا پیش می‌رود و می‌تواند نیاز برق هوش مصنوعی را بدون فشار بر جوامع زمینی برآورده کند.",
-      "‏اما مهندسان هشدار می‌دهند که خنک‌سازی، تابش و تعمیرات در فضا چالش‌های فنی جدی دارد."
-    ],
-    "body_fa": "‏الون ماسک و شرکت SpaceX برنامه‌ای بلندپروازانه برای ساخت یک میلیون مرکز داده در فضا تا سال ۲۰۴۰ اعلام کردند. این ایده به منظور رفع فشارهای ناشی از رشد تقاضای برق هوش مصنوعی در زمین و اجتناب از مخالفت‌های محلی درباره مراکز داده عظیم ارائه شده است. فدرال‌کمینیکیشن کمیشن (FCC) به این طرح رأی مثبت داده و اعلام کرده است که نه تنها SpaceX بلکه سایر شرکت‌ها نیز می‌توانند برای راه‌اندازی مراکز داده‌ orbital درخواست مجوز کنند. با این حال، مهندسان و کارشناسان فنی به مشکلات جدی از جمله خنک‌سازی بدون هوا، تابش پرتوهای کیهانی، زباله‌های فضایی و دشواری تعمیرات از راه دور اشاره کرده‌اند. استفاده از انرژی خورشیدی بی‌پایان در فضا می‌تواند بخشی از هزینه‌های انرژی را جبران کند، اما هزینه‌های پرتاب و نگهداری هنوز نامشخص است. اگرچه طرح هنوز به مرحله عملیاتی نرسیده، اما می‌تواند بازار پرتاب موشک‌ها و زیرساخت‌های فضایی را به طور چشمگیری تحت تأثیر قرار دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "دیتا سنتر فضایی",
-    "tag": "SpaceX",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
-    "clean_url": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
-    "image": "https://s.yimg.com/bo/e51d8fde-8ad0-5b59-afdb-69a8860fa454_1797636848459.jpg",
-    "timestamp": 1797635430.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "e5454ec073",
-    "title_fa": "‏سنای آمریکا فروش سالانه بنزین E15 را تصویب کرد",
-    "title_en": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
-    "summary": [
-      "‏سنای آمریکا فروش سالانه بنزین با ۱۵٪ اتیلن (E15) را تصویب کرد",
-      "‏این تصمیم تقاضای ذرت برای بیوفیول را افزایش و بازار سوخت‌های تجدیدپذیر را تقویت می‌کند",
-      "‏قوانین پیشین فقط در فصل تابستان اجازه استفاده از E15 را می‌دادند"
-    ],
-    "body_fa": "‏سنای ایالات متحده در هفته جاری لایحه کشاورزی را تصویب کرد که فروش بنزین با ترکیب ۱۵ درصد اتیلن (E15) را در تمام طول سال مجاز می‌سازد. این تغییر پس از سال‌ها فشار گروه‌های ذرت‌دار و تولیدکنندگان بیوفیول به قانونگذاران انجام شد. قوانین قبلی فقط در ماه‌های گرم سال اجازه استفاده از E15 را می‌دادند و در فصول سرد محدود به بنزین معمولی بود. گسترش فروش سالانه E15 می‌تواند تقاضای ذرت برای تولید اتیلن را به میزان قابل توجهی افزایش دهد و سودآوری کشاورزان ذرت آمریکایی را ارتقا دهد. علاوه بر این، استفاده گسترده‌تر از سوخت‌های با اتیلن بالاتر می‌تواند به کاهش انتشار گازهای گلخانه‌ای کمک کند، هرچند اثرات دقیق بر قیمت بنزین هنوز نامشخص است.",
-    "category": "انرژی و کالا",
-    "subcategory": "بیوفیول",
-    "tag": "E15",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/us-biofuels-industry-scores-major-win-senate-passes-farm-bill-with-year-round-2026-12-18/",
-    "clean_url": "https://www.reuters.com/business/energy/us-biofuels-industry-scores-major-win-senate-passes-farm-bill-with-year-round-2026-12-18",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797629580.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "da6aa7e1fb",
-    "title_fa": "‏کمارِت پس از نفوذ سایبری به داده‌های مشتریان عذرخواهی کرد",
-    "title_en": "Australian retailers Kmart, Aldi disclose cyberattacks",
-    "summary": [
-      "‏کمارِت استرالیا اعلام کرد هکرها به نام و ایمیل مشتریان دست یافتند",
-      "‏این نفوذ خطرات امنیتی پلتفرم‌های بازاریابی آنلاین را برای خرده‌فروشان نشان می‌دهد",
-      "‏داده‌ها توسط سرویس Yotpo ذخیره می‌شد"
-    ],
-    "body_fa": "‏کمارِت استرالیا روز شنبه از وقوع یک حمله سایبری به پلتفرم بازاریابی الکترونیکی Yotpo عذرخواهی کرد. هکرها توانستند به اطلاعات شخصی مشتریان شامل نام و آدرس ایمیل دسترسی پیدا کنند. این نفوذ به بخش فروشگاه‌های تخفیفی این شرکت آسیب زد و نگرانی‌های امنیتی را برای خرده‌فروشان آنلاین تشدید کرد. در همین زمان، زنجیره سوپرمارکتی آل‌دی نیز اعلام کرد که تحت حمله مشابهی قرار گرفته و داده‌های مشتریان خود را بررسی می‌کند. مقامات مربوطه در حال بررسی علت نفوذ و اقدامات پیشگیرانه برای جلوگیری از تکرار چنین حوادثی هستند.",
-    "category": "تکنولوژی",
-    "subcategory": "حملات سایبری",
-    "tag": "Kmart",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
-    "clean_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797620820.0,
     "sent_to_telegram": true
   }
 ]
