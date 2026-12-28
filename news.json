@@ -1,5 +1,49 @@
 [
   {
+    "id": "0bc83d2d8c",
+    "title_fa": "‏عراق کمبود بودجه 2027 را با خروج از اوپک حل می‌کند",
+    "title_en": "Why Iraq Won't Leave OPEC in 2027 | OilPrice.com",
+    "summary": [
+      "‏عراق پس از رد درخواست افزایش سهم تولید به 5.9 میلیون بشکه در روز، احتمال خروج از اوپک را بررسی می‌کند.",
+      "‏این خروج می‌تواند عرضه نفت را افزایش دهد، قیمت‌ها را فشار کند و خلأ بودجه 28 میلیارد دلاری عراق را تشدید کند.",
+      "‏آمریکا و سعودی‌ها به عراق فشار می‌آورند تا در مذاکرات اوپک+ نقش خود را حفظ کند."
+    ],
+    "body_fa": "‏عراق در جلسه اوپک+ نوامبر درخواست افزایش سهم تولید خود از 4.431 میلیون بشکه در روز به حدود 5.9 میلیون بشکه در روز کرد. اما سعودی‌ها این درخواست را رد کردند و عراق بدون سهم جدید از جلسه خارج شد. وزارت نفت عراق اعلام کرد که در نوامبر 280,000 بشکه در روز بیش از سهم تخصیص یافته تولید کرده و نزدیک به حداکثر ظرفیت‌اش بر اساس برآوردهای IEA است. دولت عراق برای سال 2027 بودجه‌ای با کمبود بیش از 28 میلیارد دلار تنظیم کرده که باعث فشار بر حفظ عضویت در اوپک می‌شود. گزارش‌ها حاکی از این است که ایالات متحده نیز به نخست‌وزیر علی ال‌زیدی پیشنهاد خروج از اوپک را داده است تا بازار نفت تحت کنترل باشد. اگر عراق واقعاً از اوپک خارج شود و سعودی‌ها با افزایش تولید واکنش نشان دهند، عرضه جهانی نفت افزایش یافته و قیمت‌ها ممکن است کاهش یابد، که به بحران مالی عراق افزوده می‌شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "نفت و اوپک",
+    "tag": "Iraq",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+    "image": "https://s.yimg.com/bo/603782d7-8aed-5a0a-8743-269c66c1ceef_1798500079875.jpg",
+    "timestamp": 1798498818.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c2d553b5ef",
+    "title_fa": "‏تحریم LNG روسیه اروپا با ذخایر گاز کم مواجه شد",
+    "title_en": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low | OilPrice.co...",
+    "summary": [
+      "‏دو کشتی آخر LNG یامال از روسیه به اتحادیه اروپا روانه شد، آخرین تحویل پیش از اعمال تحریم در ۱ ژانویه ۲۰۲۷.",
+      "‏این تحریم همزمان با ذخایر گاز اتحادیه اروپا که تنها ۵۴٫۸۴٪ است و پایین‌ترین سطح از ۲۰۲۱ است، فشار بر بازار انرژی را افزایش می‌دهد.",
+      "‏قیمت گاز بنچمارک EU هنوز ۱۳۰٪ بالاتر از سال گذشته است."
+    ],
+    "body_fa": "‏دو کشتی نهایی LNG یامال از روسیه به اتحادیه اروپا روانه شده‌اند، که آخرین تحویل‌های روسیه پیش از اعمال تحریم کامل در ۱ ژانویه ۲۰۲۷ خواهند بود. یکی از تانکرها، Georgiy Ushakov ، از فرانسه عبور کرده و انتظار می‌رود تا یکشنبه به مقصد نهایی برسد؛ دیگری، Georgiy Brusilov ، قرار است تا ۳۱ دسامبر تحویل داده شود. اتحادیه اروپا با این تحریم، خرید LNG روسیه را از سال ۲۰۲۷ ممنوع می‌کند و تمام گاز لوله‌ای را تا پایان سال قطع خواهد کرد. این اقدام همزمان با کاهش ذخایر گاز ذخیره‌شده در اتحادیه اروپا به ۵۴٫۸۴٪، پایین‌ترین سطح از سال ۲۰۲۱، رخ می‌دهد که خطر فشار بر تقاضای انرژی را در زمستان تقویت می‌کند. اگرچه قیمت بنچمارک گاز EU کاهش یافت، اما هنوز ۱۳۰٪ بالاتر از سال گذشته است و هزینه‌های برق نهایی را افزایش می‌دهد. این شرایط می‌تواند به تغییرات قابل توجه در بازار انرژی اروپا و وابستگی بیشتر به LNG آمریکایی منجر شود.",
+    "category": "انرژی و کالا",
+    "subcategory": "گاز طبیعی",
+    "tag": "LNG",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+    "image": "https://s.yimg.com/bo/3468bb27-bf33-5305-9c3c-e8ee302b2591_1798496378703.jpg",
+    "timestamp": 1798493538.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ab610d9b8c",
     "title_fa": "‏اوکراین تسهیلات ضد هوایی جنوب روسیه را هدف گرفت",
     "title_en": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
@@ -63,6 +107,28 @@
     "clean_url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
     "image": "https://s.yimg.com/bo/3cde61bf-1d0d-5c8a-8a1c-6df28b660b75_1798479647273.jpg",
     "timestamp": 1798478358.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "027dc5a315",
+    "title_fa": "‏هوش مصنوعی ژاپن به سمت نرم‌افزارهای کوچک‌پایانه و سایبری می‌چرخد",
+    "title_en": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+    "summary": [
+      "‏تجارت هوش مصنوعی ژاپن به سمت شرکت‌های نرم‌افزاری کوچک‌پایانه و حوزه سایبری تغییر کرد.",
+      "‏این جابه‌جایی می‌تواند جذب سرمایه جدید و رشد سریع‌تر این بخش‌ها را تحریک کند.",
+      "‏شرکت‌های بزرگ فناوری ممکن است استراتژی‌های خود را بازنگری کنند."
+    ],
+    "body_fa": "‏Bloomberg گزارش می‌دهد که جریان سرمایه‌گذاری در هوش مصنوعی ژاپن به سمت شرکت‌های نرم‌افزاری کوچک‌پایانه و شرکت‌های سایبری در حال تغییر است. این تغییر نشان می‌دهد سرمایه‌گذاران به دنبال فرصت‌های نوآورانه با پتانسیل رشد بالا در بخش‌های تخصصی‌تر هستند. شرکت‌های کوچک‌پایانه معمولاً انعطاف‌پذیری بیشتری در توسعه الگوریتم‌های پیشرفته دارند و می‌توانند به سرعت به نیازهای بازار پاسخ دهند. در عین حال، شرکت‌های سایبری با تقاضای رو به افزایش برای امنیت داده‌ها و حفاظت در برابر تهدیدات دیجیتال، جذابیت سرمایه‌گذاری بیشتری پیدا کرده‌اند. تحلیل‌گران پیش‌بینی می‌کنند این روند می‌تواند ساختار بازار فناوری ژاپن را بازنگری کرده و رقابت‌پذیری آن را در سطح جهانی تقویت کند.",
+    "category": "تکنولوژی",
+    "subcategory": "هوش مصنوعی",
+    "tag": "AI",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798470660.0,
     "sent_to_telegram": true
   },
   {
@@ -132,6 +198,72 @@
     "sent_to_telegram": true
   },
   {
+    "id": "760d98813a",
+    "title_fa": "‏کوبا خواستار برگزاری جلسه اضطراری شورای امنیت ملل شد",
+    "title_en": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+    "summary": [
+      "‏کوبا از نماینده دائم خود در سازمان ملل خواست تا جلسه اضطراری شورای امنیت و مجمع عمومی برگزار شود",
+      "‏این درخواست پس از حملات صبح زود ایالات متحده انجام شد و نشان‌دهنده تنش‌های رو به افزایش بین دو کشور است",
+      "‏ارائه این پیشنهاد می‌تواند به برگزاری جلسه اضطراری در روزهای آینده منجر شود"
+    ],
+    "body_fa": "‏ارنوستو سوبرون گوزمان، نماینده دائم کوبا در سازمان ملل، روز دوشنبه خواستار برگزاری جلسه اضطراری شورای امنیت و مجمع عمومی شد. او این درخواست را پس از حملات صبح زود ایالات متحده که به‌نظر می‌رسد به منافع کوبا مرتبط بوده است، مطرح کرد. کوبا این اقدام را فرصتی برای بیان نگرانی‌های خود درباره تداوم تهدیدات امنیتی می‌داند. این درخواست می‌تواند منجر به بحث‌های گسترده بین کشورهای عضو و بررسی پیامدهای سیاسی و اقتصادی این تنش شود. در صورت تصویب، جلسه اضطراری می‌تواند در هفته‌های آینده برگزار شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "مجلس امنیت ملل",
+    "tag": "Cuba",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/",
+    "clean_url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798461420.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d3a9dfc019",
+    "title_fa": "‏اوراق شهری در دسامبر بیشترین ضرر ۱۹۸۱ را ثبت کردند",
+    "title_en": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
+    "summary": [
+      "‏اوراق شهری در دسامبر 2023 بزرگ‌ترین ضرر خود را از سال ۱۹۸۱ ثبت کردند.",
+      "‏سرمایه‌گذاران نقدینگی را از این بازار خارج کردند که باعث افزایش نرخ بهره و فشار بر قیمت‌ها شد.",
+      "‏این خروج نقدینگی نشان‌دهنده نگرانی‌های سرمایه‌گذاران نسبت به بدهی‌های محلی است."
+    ],
+    "body_fa": "‏در دسامبر 2023 ، بازار اوراق شهری آمریکا با بزرگ‌ترین ضرر خود از زمان دسامبر ۱۹۸۱ مواجه شد. سرمایه‌گذاران مقدار قابل توجهی نقدینگی را از این بازار برداشتند و به سمت دارایی‌های امن‌تر یا نقدینگی بیشتر رفتند. خروج سرمایه باعث افزایش نرخ بهره اوراق شهری و کاهش قیمت‌های آن شد. تحلیل‌گران این حرکت را نشانه‌ای از نگرانی‌های مربوط به بدهی‌های محلی و احتمال ادامهٔ فشارهای پولی می‌دانند. در صورت ادامهٔ این روند، هزینه تأمین مالی شهرها ممکن است افزایش یابد و فشار بر بودجه‌های محلی بیشتر شود.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازار اوراق قرضه",
+    "tag": "اوراق_شهری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798452780.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "64d1657b06",
+    "title_fa": "‏پوتین اعتراف کرد موشکی روسی به‌خطا به فنلاند پرتاب شد",
+    "title_en": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+    "summary": [
+      "‏پوتین اعلام کرد موشکی روسی در تماس با Stubb به‌خطا به فنلاند رسید.",
+      "‏این حادثه می‌تواند تنش‌های روسیه‑فنلاند را تشدید کند و نگرانی‌های امنیتی را افزایش دهد.",
+      "‏فنلاند خواستار بررسی دقیق و توضیح رسمی از مسوولین روسیه شد."
+    ],
+    "body_fa": "‏پوتین در گفتگویی با Stubb تأیید کرد که یک موشک روسی به‌خطا به قلمرو فنلاند پرتاب شده است. این اتفاق پس از تماس تلفنی میان دو رهبر رخ داد و باعث نگرانی‌های امنیتی در منطقه شد. مقامات فنلاند خواستار بررسی کامل و ارائه توضیح رسمی از سوی روسیه شدند. روسیه نیز اعلام کرد که این خطا ناشی از نقص فنی بوده و قصد تهاجم نداشته است. کارشناسان پیش‌بینی می‌کنند این رویداد می‌تواند روابط دوجانبه را تحت فشار قرار دهد و واکنش‌های دیپلماتیک بیشتری را به دنبال داشته باشد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط روسیه فنلاند",
+    "tag": "موشک",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798450320.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b96626f1c9",
     "title_fa": "‏بانک‌های چین بودجه امنیت سایبری 2027 را 15 ٪ ارتقا می‌دهند",
     "title_en": "Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking...",
@@ -151,6 +283,28 @@
     "clean_url": "https://finance.yahoo.com/technology/ai/articles/exclusive-chinese-banks-raise-cybersecurity-084955943.html",
     "image": "https://media.zenfs.com/en/reuters.com/6272d6b6caf52bc229e2e54e1e4de4bd.jpg_up.jpg",
     "timestamp": 1798447863.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "164311341b",
+    "title_fa": "‏قیمت سویا و غلات آمریکا پس محدودیت تراشه کاهش یافت",
+    "title_en": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+    "summary": [
+      "‏قیمت سویا و سایر غلات در آمریکا پس از اعلام محدودیت‌های صادرات تراشه به چین سقوط کرد.",
+      "‏این سقوط به‌دلیل نگرانی از واکنش تجاری چین و احتمال تحریم‌های بیشتر است.",
+      "‏بازارهای کشاورزی جهانی نیز تحت فشار نوسان‌های قیمتی قرار گرفتند."
+    ],
+    "body_fa": "‏آمریکا محدودیت‌های جدیدی برای صادرات تراشه‌های پیشرفته به چین اعمال کرد و این اقدام نگرانی‌ها دربارهٔ واکنش تجاری پکن را برانگیخت. در پی این خبر، قیمت سویا و سایر غلات در بازارهای آمریکا به‌سرعت کاهش یافت و معاملات فروش گسترده‌ای ثبت شد. تحلیل‌گران بر این باورند که این نوسان می‌تواند به کاهش تقاضای جهانی برای محصولات کشاورزی منجر شود و فشار بر قیمت‌های دیگر کالاهای کشاورزی را افزایش دهد. در عین حال، سرمایه‌گذاران به دنبال نشانه‌های بیشتر از احتمال تحریم‌های تجاری جدید هستند.",
+    "category": "انرژی و کالا",
+    "subcategory": "غلات و سویا",
+    "tag": "سویا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798447620.0,
     "sent_to_telegram": true
   },
   {
@@ -6441,160 +6595,6 @@
     "clean_url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797666660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1519768425",
-    "title_fa": "‏سنا آمریکا بررسی می‌کند ترامپ چگونه به جنگ ایران رفت",
-    "title_en": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-    "summary": [
-      "‏سناتور کریس کونز به عنوان رئیس جدید کمیته روابط خارجی سنا، قصد دارد بررسی‌ای از تصمیم ترامپ برای ورود به جنگ با ایران انجام دهد.",
-      "‏این تحقیق می‌تواند افشای دلایل سیاسی و نظامی پشت تصمیم‌گیری‌ها را روشن کرده و فشارهای داخلی و بین‌المللی بر واشنگتن را افزایش دهد.",
-      "‏بررسی ممکن است به حسابرسی هزینه‌های انسانی و مالی جنگ منجر شود."
-    ],
-    "body_fa": "‏سناتور کریس کونز، که به تازگی ریاست کمیته روابط خارجی سنا را بر عهده گرفته، اعلام کرد اولین اقدام خود را به بررسی نحوهٔ ورود ایالات متحده به جنگ با ایران اختصاص می‌دهد. او می‌گوید این تحقیق باید دلایل سیاسی، نظامی و اطلاعاتی که منجر به تصمیم‌گیری ترامپ برای حملهٔ هوایی به پایگاه‌های ایرانی شد را روشن کند. کونز تأکید کرد که شفافیت در این زمینه می‌تواند به درک بهتر پیامدهای استراتژیک و هزینه‌های انسانی و مالی جنگ کمک کند. این بررسی در حالی صورت می‌گیرد که روابط آمریکا و ایران همچنان تحت فشارهای دیپلماتیک و تحریم‌های گسترده قرار دارد. نتایج احتمالی می‌تواند فشارهای داخلی بر دولت واشنگتن را افزایش داده و مبنای بحث‌های آینده دربارهٔ سیاست خارجی آمریکا باشد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "بررسی تصمیم جنگ",
-    "tag": "سنا",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/",
-    "clean_url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797666660.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f217729103",
-    "title_fa": "‏آتش‌سوزی بزرگ گاز NIPCO در نیجریه ضبط شد",
-    "title_en": "Witness video captures huge fireball in suspected gas blast in Nigeria",
-    "summary": [
-      "‏ویدئوی شاهدان حریق عظیم در تاسیسات گاز NIPCO در نیجریه را ضبط کرد.",
-      "‏این حادثه می‌تواند تأمین گاز داخلی را مختل کرده و نگرانی‌های بازار انرژی را افزایش دهد.",
-      "‏شعله‌ها به ارتفاع چند صد متر رسیدند و آتش‌سوزی به مدت ساعت‌ها ادامه یافت."
-    ],
-    "body_fa": "‏یک شاهد ویدئویی حریق عظیمی را در تاسیسات گاز NIPCO در نیجریه به تصویر کشید. طبق گزارش‌ها، شعله‌ها به ارتفاع چند صد متر ارتقا یافت و آتش‌سوزی به مدت چند ساعت ادامه داشت. مقامات محلی اعلام کردند که احتمالاً انفجار گاز منجر به این حریق شده است و عملیات خاموش‌سازی در حال انجام است. این حادثه می‌تواند تأمین گاز داخلی را مختل کرده و نگرانی‌های بازار انرژی را برانگیزد، به‌ویژه در کشوری که به گاز طبیعی برای تولید برق وابسته است. شرکت NIPCO هنوز جزئیات دقیق علت را منتشر نکرده و بررسی‌های فنی در حال انجام است.",
-    "category": "انرژی و کالا",
-    "subcategory": "حوادث گاز",
-    "tag": "NIPCO",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/video/watch/idRW668319122026RP1/",
-    "clean_url": "https://www.reuters.com/video/watch/idRW668319122026RP1",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797665880.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "0169296a25",
-    "title_fa": "‏حمله به توکن hyloSOL باعث خسارت 9.9 میلیون دلاری شد",
-    "title_en": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-    "summary": [
-      "‏هکری با فلش‌لون توکن hyloSOL را دستکاری کرد و 9.9 میلیون دلار به سپرده‌گذاران Hylo از دست رفت",
-      "‏این حمله نشان می‌دهد که نقص قیمت‌گذاری می‌تواند به سرعت منجر به زیان‌های بزرگ در پروتکل‌های DeFi شود",
-      "‏بازرس امنیتی این نقص را پنج ماه پیش شناسایی کرده بود اما به‌سرعت اصلاح نشد"
-    ],
-    "body_fa": "‏یک هکر با بهره‌گیری از فلش‌لون، توکن hyloSOL را مستقیماً انتقال داد و اختلاف قیمت‌های ذخیره‌شده را سوءاستفاده کرد. این روش باعث شد تا 9.9 میلیون دلار از سپرده‌گذاران پلتفرم Hylo به سرقت برود. بازرس امنیتی پیش از این، پنج ماه پیش یک نقص در الگوریتم قیمت‌گذاری این توکن را شناسایی کرده بود. اما اصلاح سریع این مشکل انجام نشد و فرصت برای حمله فراهم شد. این حادثه نشان می‌دهد که حتی نقص‌های فنی کوچک می‌توانند در اکوسیستم DeFi خسارات سنگینی ایجاد کنند. سرمایه‌گذاران و توسعه‌دهندگان اکنون خواستار ارتقای نظارت و به‌روزرسانی‌های سریع‌تر امنیتی هستند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "هک و امنیت",
-    "tag": "هک",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-    "clean_url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797663600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ad1ae7e85c",
-    "title_fa": "‏قیمت‌های سرسخت و نظرسنجی مصرف‌کنندگان، محور هفته اقتصادی آمریکا",
-    "title_en": "Inflation and how consumers feel about the economy remain the big focus",
-    "summary": [
-      "‏آمار جدید تورم و نظرسنجی اعتماد مصرف‌کنندگان آمریکا این هفته منتشر می‌شود.",
-      "‏این داده‌ها می‌توانند پیش‌بینی‌های وال‌استریت برای افزایش نرخ بهره فدرال‌رزرو در 2027 را روشن کنند.",
-      "‏قیمت بنزین همچنان عامل اصلی فشار بر تورم خانوارهاست."
-    ],
-    "body_fa": "‏هفته آینده در آمریکا گزارش‌های مهمی منتشر می‌شود که می‌تواند چشم‌انداز اقتصادی را شکل دهد. روز دوشنبه، سازمان Conference Board نظرسنجی نهایی اعتماد مصرف‌کنندگان برای سال جاری را منتشر می‌کند و انتظار می‌رود نشانگر بهبود احساسات نسبت به تورم باشد. روز سه‌شنبه نیز شاخص قیمت مصرف شخصی (PCE) که فدرال‌رزرو برای ارزیابی تورم از آن استفاده می‌کند، به‌روز می‌شود؛ این شاخص در اکتبر با ۳.۸٪ تورم ثبت شد، در حالی که هدف فدرال‌رزرو ۲٪ است. داده‌های این دو شاخص می‌توانند پیش‌بینی‌های بازار دربارهٔ احتمال افزایش نرخ بهره در سال ۲۰۲۷ را تحت تأثیر قرار دهند. علاوه بر این، قیمت بنزین که فشار اصلی بر تورم خانوارهاست، پس از کاهش موقت، هنوز اثرات سالانهٔ خود را حفظ کرده است. این تحولات نشان می‌دهد که فشارهای قیمتی همچنان پابرجاست و سیاست‌گذاران باید راهکارهای موثری برای مهار تورم پیدا کنند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نظرسنجی مصرف‌کننده",
-    "tag": "inflation",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Norfolk Daily News",
-    "url": "https://norfolkdailynews.com/news/national/news_national/inflation-and-how-consumers-feel-about-the-economy-remain-the-big-focus/article_d295f13e-7009-44d0-aff4-8df627039274.html",
-    "clean_url": "https://norfolkdailynews.com/news/national/news_national/inflation-and-how-consumers-feel-about-the-economy-remain-the-big-focus/article_d295f13e-7009-44d0-aff4-8df627039274.html",
-    "image": "https://bloximages.newyork1.vip.townnews.com/norfolkdailynews.com/content/tncms/assets/v3/editorial/e/b8/eb811b8b-5af4-4dca-911a-db381e834cf1/6b269a705bf0b.image.jpg?crop=620%2C326%2C0%2C43",
-    "timestamp": 1797663060.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "73db374b7c",
-    "title_fa": "‏کنگره به بررسی طرح Secure 3.0 برای بهبود پس‌انداز بازنشستگی می‌پردازد",
-    "title_en": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-    "summary": [
-      "‏کنگره آمریکا ممکن است در جلسه بعدی قانون جدیدی به نام Secure 3.0 برای بهبود سیستم پس‌انداز بازنشستگی مطرح کند.",
-      "‏اگر تصویب شود، می‌تواند دسترسی به طرح‌های کارفرمایی را گسترش داده، سن برداشت حداقل را تغییر داده و سقف‌های پس‌انداز را افزایش دهد.",
-      "‏در حال حاضر حدود 35 میلیون کارگر خصوصی (۲۸٪) هنوز به طرح‌های بازنشستگی کارفرمایی دسترسی ندارند."
-    ],
-    "body_fa": "‏کنگره آمریکا در جلسه آینده ممکن است قانون جدیدی به نام Secure 3.0 را برای اصلاح سیستم پس‌انداز بازنشستگی بررسی کند. این طرح پس از پیروزی دموکرات‌ها در هر دو مجلس در ژانویه، تحت رهبری نماینده ریچارد نیل و سناتور ران وایدن که سرپرست کمیته‌های مالیاتی خواهند شد، مطرح می‌شود. قانون Secure 3.0 می‌تواند دسترسی به طرح‌های کارفرمایی را برای کارگران پاره‌وقت گسترش دهد، سن شروع برداشت‌های اجباری را تغییر دهد و سقف‌های پس‌انداز برای افراد مسن‌تر را افزایش دهد. بر اساس گزارش Transamerica Center for Retirement Studies ، 90 ٪ کارگرانی که به 401(k) دسترسی دارند پس‌انداز می‌کنند، در حالی که فقط 53 ٪ بدون دسترسی این کار را انجام می‌دهند. با این حال، طبق آمار اداره آمار کار آمریکا، تا مارس حدود 35 میلیون کارگر بخش خصوصی (۲۸٪) هنوز به هیچ طرح بازنشستگی کارفرمایی دسترسی ندارند. کارشناسان اقتصادی معتقدند زمان مناسبی برای ارزیابی اثرات Secure 2.0 و پر کردن خلأهای موجود است و امید دارند دو حزب بتوانند بر سر بسته جدیدی به توافق برسند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازنشستگی مالیات",
-    "tag": "Secure3",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-    "clean_url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108569277-1797006835670-gettyimages-2277874313-capitol-blue-skies-03.jpeg?v=1797007033&w=1920&h=1080",
-    "timestamp": 1797661800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "091c2a17e5",
-    "title_fa": "‏رقیب زلنسکی برای انتخابات ریاست‌جمهوری اوکراین استعفا داد",
-    "title_en": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
-    "summary": [
-      "‏رقیب ولادیمیر زلنسکی از سمت خود استعفا داد و قصد دارد در انتخابات ریاست‌جمهوری اوکراین شرکت کند.",
-      "‏این حرکت می‌تواند معادلات سیاسی داخلی و حمایت‌های بین‌المللی در زمان جنگ را تغییر دهد.",
-      "‏رقیب مورد نظر پیش از این نقش کلیدی در دولت داشت."
-    ],
-    "body_fa": "‏یک چهره سیاسی نزدیک به ولادیمیر زلنسکی، که پیش از این در دولت اوکراین سمت مهمی داشت، امروز از مقام خود استعفا داد. او اعلام کرد قصد دارد در انتخابات ریاست‌جمهوری که برای سال 2024 برنامه‌ریزی شده است، نامزد شود. این تصمیم در میانه جنگ روسیه با اوکراین و فشارهای بین‌المللی بر کی‌وی‌ن رخ داد. تحلیل‌گران بر این باورند حضور یک رقیب داخلی می‌تواند تنش‌های سیاسی را افزاش دهد و ممکن است حمایت‌های خارجی را تحت تأثیر قرار دهد. همچنین این حرکت می‌تواند به تغییر تعادل قدرت در داخل اوکراین منجر شود و مسیر مذاکرات صلح را تحت تأثیر قرار دهد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "انتخابات اوکراین",
-    "tag": "زلنسکی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797660300.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6f7ff1be71",
-    "title_fa": "‏چین: وانگ توسعه بی‌قید هوش مصنوعی را هشدار داد",
-    "title_en": "China’s Wang Warns Against Unchecked AI Development, Competition",
-    "summary": [
-      "‏وانگ، رئیس کمیسیون نظارت بر فناوری چین، نسبت به توسعه بی‌قید هوش مصنوعی و رقابت‌های جهانی هشدار داد.",
-      "‏او خواستار تنظیمات سختگیرانه و همکاری بین‌المللی برای جلوگیری از خطرات احتمالی شد.",
-      "‏این اظهارات می‌تواند بر سیاست‌های نوآوری و سرمایه‌گذاری در AI چین تأثیر بگذارد."
-    ],
-    "body_fa": "‏وانگ، رئیس کمیسیون نظارت بر فناوری چین، در بیانیه‌ای نسبت به سرعت رشد هوش مصنوعی بدون محدودیت‌های قانونی هشدار داد. او معتقد است که عدم تنظیم مناسب می‌تواند خطرات امنیتی و اقتصادی جدی ایجاد کند و رقابت‌های جهانی را تشدید نماید. وانگ خواستار ایجاد چارچوب‌های نظارتی سختگیرانه و همکاری بین‌المللی برای مدیریت این فناوری شد. این اظهارات می‌تواند مسیر سیاست‌گذاری چین در حوزه نوآوری و سرمایه‌گذاری در AI را تغییر دهد و تأثیراتی بر بازارهای فناوری جهانی داشته باشد.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797649380.0,
     "sent_to_telegram": true
   }
 ]
