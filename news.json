@@ -22,6 +22,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "33f798a3b7",
+    "title_fa": "‏دو تانکر در تنگه هرمز توسط پرتابه‌ها آسیب یافتند",
+    "title_en": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+    "summary": [
+      "‏دو تانکر در مسیر عبور از تنگه هرمز نزدیک عمان توسط پرتابه‌ها مورد اصابت قرار گرفتند.",
+      "‏این حادثه امنیت مسیر اصلی حمل‌ونقل نفت را زیر سوال برده و می‌تواند فشار بر قیمت جهانی نفت را افزایش دهد.",
+      "‏سازمان UKMTO این رویداد را تأیید کرد و مقامات منطقه‌ای در حال بررسی دلایل هستند."
+    ],
+    "body_fa": "‏دو تانکر در روز دوشنبه هنگام عبور از تنگه هرمز، نزدیک سواحل عمان، توسط پرتابه‌های ناشناسی مورد اصابت قرار گرفتند. سازمان United Kingdom Maritime Trade Operations (UKMTO) این حادثه را گزارش کرد و اعلام کرد که هیچ خسارت جانی گزارش نشده است. این مسیر یکی از مهم‌ترین راه‌های عبور نفت خام از خلیج فارس به بازارهای جهانی است و هرگونه اختلال می‌تواند نوسان قیمت نفت را تشدید کند. مقامات منطقه‌ای، از جمله ایران و امارات، نگرانی‌های خود را درباره امنیت ناوگان‌های تجاری ابراز کرده و درخواست بررسی دقیق‌تر کرده‌اند. تحلیل‌گران پیش‌بینی می‌کنند که این رویداد ممکن است فشار بر قیمت نفت را به سمت بالا براند و ناوبری در هرمز را تحت تأثیر قرار دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "حمل‌ونقل دریایی",
+    "tag": "تانکر",
+    "urgency": 6,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/",
+    "clean_url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1798274894911.jpg",
+    "timestamp": 1798496226.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c2d553b5ef",
     "title_fa": "‏تحریم LNG روسیه اروپا با ذخایر گاز کم مواجه شد",
     "title_en": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low | OilPrice.co...",
@@ -239,6 +261,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798452780.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1ab6a1cec3",
+    "title_fa": "‏SEC تصمیم خود برای لغو قانون قدیمی را توجیه کرد",
+    "title_en": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+    "summary": [
+      "‏SEC تصمیم به پایان دادن به یک قانون چند دهه‌ قدیمی بازار سرمایه را اعلام کرد.",
+      "‏این اقدام که توسط Citadel Securities حمایت می‌شود، می‌تواند ساختار معاملات و شفافیت بازار را تحت تأثیر قرار دهد.",
+      "‏سازمان نظارتی این تصمیم را به بهبود کارایی و رقابت‌پذیری بازار نسبت داد."
+    ],
+    "body_fa": "‏سازمان بورس و اوراق بهادار ایالات متحده (SEC) امروز اعلام کرد که تصمیم به حذف یک قانون چند دهه‌ قدیمی در بازار سرمایه گرفته است و این تصمیم را به دلیل اینکه دیگر مناسب شرایط فعلی بازار نیست، توجیه کرد. این اقدام با حمایت Citadel Securities ، یکی از بزرگ‌ترین سازندگان بازار، همراه بود. SEC معتقد است لغو این قانون می‌تواند به بهبود کارایی، افزایش شفافیت و تقویت رقابت‌پذیری در بازارهای مالی منجر شود. منتقدان این تغییر می‌گویند ممکن است تأثیرات نامطلوبی بر نقدینگی و اجرای بهترین قیمت داشته باشد، اما نظارت‌کنندگان بر این باورند که مزایای طولانی‌مدت بیش از هزینه‌های کوتاه‌مدت خواهد بود. این تصمیم می‌تواند به‌طور مستقیم بر رفتار کارگزاران، سازندگان بازار و سرمایه‌گذاران نهادی تأثیر بگذارد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قوانین بازار سرمایه",
+    "tag": "SEC",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798450920.0,
     "sent_to_telegram": true
   },
   {
@@ -6551,50 +6595,6 @@
     "clean_url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
     "image": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080",
     "timestamp": 1797675540.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4496931389",
-    "title_fa": "‏جوانان نگران از دست رفتن شغل‌ها به‌دست هوش مصنوعی هستند",
-    "title_en": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-    "summary": [
-      "‏نظرسنجی نشان داد که افراد ۱۸ تا ۳۴ سال بیشتر از افراد بالای ۵۰ سال نگران از دست دادن شغل به‌دست هوش مصنوعی هستند.",
-      "‏این نگرانی با شواهدی از کاهش شغل‌های سنتی و افزایش استفاده از هوش مصنوعی در صنایع مختلف تأیید می‌شود.",
-      "‏پژوهش‌ها پیش‌بینی می‌کنند که تا ۲۰۳۰ میلیون شغل جدید مرتبط با هوش مصنوعی ایجاد خواهد شد."
-    ],
-    "body_fa": "‏یک نظرسنجی اخیر مرکز پژوهش Pew نشان داد که ۶۲ درصد از افراد ۱۸ تا ۳۴ سال نگرانند هوش مصنوعی شغل‌هایشان را از بین ببرد، در حالی که تنها ۳۴ درصد از افراد بالای ۵۰ سال همین نگرانی را دارند. این اختلاف نشان می‌دهد که نسل جوان به‌سرعت احساس تهدید می‌کند، چرا که هوش مصنوعی در حال جایگزینی کارهای تکراری در بخش‌های تولید، خدمات و حتی برنامه‌نویسی است. داده‌های بازار کار نشان می‌دهد که در دو سال گذشته تعداد آگهی‌های استخدام برای مهارت‌های مرتبط با هوش مصنوعی ۴۵ درصد افزایش یافته، در حالی که مشاغل سنتی مانند حسابداری و پشتیبانی فنی کاهش یافته‌اند. کارشناسان هشدار می‌دهند که اگر آموزش‌های بازآموزی به‌سرعت انجام نشود، بیکاری میان جوانان می‌تواند به‌صورت جدی افزایش یابد. در عین حال، برخی مطالعات پیش‌بینی می‌کنند که تا سال ۲۰۳۰ حدود ۱۰۰ میلیون شغل جدید در حوزه‌های هوش مصنوعی و داده‌کاوی ایجاد خواهد شد. این وضعیت نشان می‌دهد که نگرانی جوانان نه تنها عاطفی، بلکه بر پایه تغییرات واقعی در بازار کار است.",
-    "category": "تکنولوژی",
-    "subcategory": "هوش مصنوعی",
-    "tag": "هوش‌مصنوعی",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-    "clean_url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797671520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4ff7e12bfc",
-    "title_fa": "‏انفجار معدن زغال‌سنگ ۵۰ کارگر کشته شد؛ قرارداد بررسی می‌شود",
-    "title_en": "India coal mine disaster prompts review of private mining contract, safety audits",
-    "summary": [
-      "‏در معدن شرقی زغال‌سنگ هند، انفجار ۵۰ کارگر را کشته و خسارات جدی به همراه داشته است.",
-      "‏شرکت Eastern Coalfields Ltd درخواست تعلیق قرارداد شرکت خصوصی بهره‌بردار و بازنگری در پروتکل‌های ایمنی را کرده است.",
-      "‏این رویداد می‌تواند تأثیراتی بر عرضه زغال‌سنگ هند و قوانین ایمنی معدن داشته باشد."
-    ],
-    "body_fa": "‏انفجار در یک معدن زغال‌سنگ متعلق به Eastern Coalfields Ltd در منطقه شرقی هند، ۵۰ کارگر را به قتل رساند. این حادثه باعث شد مقامات شرکت درخواست تعلیق قرارداد شرکت خصوصی که عملیات استخراج را بر عهده داشته، کنند. Eastern Coalfields اعلام کرد تمام قراردادهای مشابه را بازنگری کرده و بازرسی‌های ایمنی را تقویت خواهد کرد. دولت هندی نیز قول داده است که ممیزی‌های جامع بر روی تمام معادن خصوصی انجام دهد. این رویداد می‌تواند تأثیر قابل توجهی بر عرضه زغال‌سنگ کشور داشته و فشار بر قیمت‌های انرژی داخلی را افزایش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "حوادث معدن",
-    "tag": "انفجار",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/",
-    "clean_url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797666660.0,
     "sent_to_telegram": true
   }
 ]
