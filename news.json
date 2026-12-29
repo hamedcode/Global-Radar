@@ -1,5 +1,27 @@
 [
   {
+    "id": "513f1c01ec",
+    "title_fa": "‏سرمایه‌گذاران برای دو افزایش نرخ بهره در سه‌ماهه اول آماده می‌شوند",
+    "title_en": "Investors Are Getting Ready for Two Rate Hikes in First Quarter",
+    "summary": [
+      "‏سرمایه‌گذاران برای دو افزایش نرخ بهره فدرال‌رزرو در سه‌ماهه اول آماده‌اند",
+      "‏این تصمیم می‌تواند بازارهای مالی، ارزها و اوراق قرضه را تحت فشار قرار دهد",
+      "‏پیش‌بینی‌ها نشان می‌دهد اولین افزایش ممکن است در ژانویه و دومین در مارس انجام شود"
+    ],
+    "body_fa": "‏فدرال‌رزرو مدت‌هاست که قصد دارد در سه‌ماهه اول سال 2024 دو بار نرخ بهره را افزایش دهد و این پیام به‌صورت واضحی توسط مسئولان این بانک مرکزی اعلام شده است. سرمایه‌گذاران بر اساس این انتظارات، سبدهای سرمایه‌گذاری خود را بازنگری کرده و در دارایی‌های امن‌تر مانند اوراق دولتی و طلا سرمایه‌گذاری می‌کنند. تحلیل‌گران بر این باورند که اولین افزایش احتمالاً در ژانویه و دومین در مارس رخ خواهد داد، که می‌تواند نوسانات شدید در بازارهای سهام و ارزها ایجاد کند. این سیاست پولی سختگیرانه نشان‌دهنده تلاش فدرال‌رزرو برای مهار تورم است و ممکن است فشار بر هزینه‌های استقراض برای شرکت‌ها و مصرف‌کنندگان را افزایش دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نرخ بهره",
+    "tag": "فدرال‌رزرو",
+    "urgency": 9,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/investors-are-getting-ready-for-two-rate-hikes-in-first-quarter-0bLetXSVjTE6hxekQSfx",
+    "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/investors-are-getting-ready-for-two-rate-hikes-in-first-quarter-0bLetXSVjTE6hxekQSfx",
+    "image": "https://s.yimg.com/bo/01524021-33df-5860-875d-4c6d7f3388da_1798570036688.png.cf.jpg",
+    "timestamp": 1798567113.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "dad98b482c",
     "title_fa": "‏روسیه و اوکراین 1,400 اسیر جنگی را مبادله می‌کنند",
     "title_en": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
@@ -242,6 +264,94 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5e3ad3f9be",
+    "title_fa": "‏بازارهای آسیا پس از حمله آمریکا به کوبا صعود کردند",
+    "title_en": "Stocks little changed in US, Europe a day after Cuba strike",
+    "summary": [
+      "‏بازارهای سهام آسیا روز سه‌شنبه کمی رشد کردند",
+      "‏این رشد ناشی از اطمینان بود که حمله نظامی آمریکا به کوبا واکنش نظامی دریافت نکرد",
+      "‏در عین حال، شاخص‌های آمریکا و اروپا تغییر چندانی نداشتند"
+    ],
+    "body_fa": "‏سه‌شنبه بازارهای سهام آسیا کمی بالاتر رفتند. این حرکت پس از اعلام عدم واکنش نظامی به حملهٔ ایالات متحده به کوبا صورت گرفت. سرمایه‌گذاران از این عدم تشدید تنش‌ها اطمینان یافتند و امید داشتند که بحران محلی باقی بماند. در مقابل، شاخص‌های اصلی آمریکا و اروپا تقریباً ثابت ماندند و تغییر قابل‌توجهی نشان ندادند. این واکنش محدود نشان می‌دهد که اگرچه حادثه ژئوپلیتیک است، تأثیر فوری بر بازارهای جهانی تا حدی کنترل شده است.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "بازارهای سهام",
+    "tag": "کوبا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+    "clean_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798542240.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c66ee70e40",
+    "title_fa": "‏بانک‌های آسیایی برای رمزنگاری مقاوم به کوانتوم پیش از 2030 اقدام می‌کنند",
+    "title_en": "Asia’s Banks Can’t Wait Until 2030 for Quantum-Safe Encryption",
+    "summary": [
+      "‏بانک‌های آسیایی قصد دارند پیش از سال 2030 از رمزنگاری مقاوم به کوانتوم استفاده کنند.",
+      "‏این اقدام می‌تواند امنیت داده‌های مالی را در برابر تهدیدات کوانتومی تقویت کند.",
+      "‏جزئیات فنی و زمان‌بندی دقیق هنوز منتشر نشده است."
+    ],
+    "body_fa": "‏بانک‌های بزرگ در آسیا برنامه‌ریزی کرده‌اند تا پیش از سال 2030 فناوری رمزنگاری مقاوم به کوانتوم را به سامانه‌های خود اضافه کنند. این تصمیم در واکنش به پیشرفت‌های سریع محاسبات کوانتومی است که می‌تواند الگوریتم‌های رمزنگاری سنتی را تهدید کند. اجرای این فناوری می‌تواند ریسک نفوذ و سرقت داده‌های مالی را به‌طور قابل‌توجهی کاهش دهد. اگرچه جزئیات فنی و جدول زمانی دقیق هنوز اعلام نشده، اما انتظار می‌رود این حرکت به‌سرعت در بین مؤسسات مالی منطقه گسترش یابد.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "quantum",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/asia-s-banks-can-t-wait-until-2030-for-quantum-safe-encryption",
+    "clean_url": "https://www.bloomberg.com/opinion/articles/2026-12-29/asia-s-banks-can-t-wait-until-2030-for-quantum-safe-encryption",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798538460.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "adba3e98a6",
+    "title_fa": "‏SpaceX برای راه‌اندازی سرویس ارتباطی ماهیانه Lunarlink درخواست داد",
+    "title_en": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
+    "summary": [
+      "‏SpaceX برای ارائه ارتباط بین زمین و ماه، سرویس Lunarlink را به مراجع فضایی پیشنهاد کرد.",
+      "‏این سرویس با صدها ماهواره می‌خواهد ارتباط پایدار برای حضور انسانی دائم بر ماه فراهم کند.",
+      "‏این طرح می‌تواند زیرساخت‌های ارتباطی مأموریت‌های Artemis را تقویت کند."
+    ],
+    "body_fa": "‏شرکت SpaceX برای راه‌اندازی سرویس ارتباطی ماهیانه به نام Lunarlink به مراجع نظارتی درخواست ارسال کرده است. Lunarlink قرار است با استفاده از صدها ماهواره در مدار زمین-ماه، ارتباط بی‌درنگ بین زمین و سطوح ماه را فراهم کند. این شبکه ارتباطی به منظور پشتیبانی از مأموریت‌های انسانی بلندمدت و حضور دائمی انسان بر ماه طراحی شده است. SpaceX این سرویس را به عنوان بخشی از برنامه‌های خود برای تقویت زیرساخت‌های Artemis و تسهیل عملیات علمی و تجاری در سطح ماه می‌بیند. اگر این طرح تأیید شود، می‌تواند نقش مهمی در توسعه اقتصاد فضایی و ایجاد بازارهای جدید برای خدمات ارتباطی فضایی ایفا کند.",
+    "category": "تکنولوژی",
+    "subcategory": "فضای‌پیمایی",
+    "tag": "Lunarlink",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/tech/spacex-applies-to-launch-moon-connectivity-service-lunarlink-5beec902",
+    "clean_url": "https://www.wsj.com/tech/spacex-applies-to-launch-moon-connectivity-service-lunarlink-5beec902",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798537440.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "6c1b772332",
+    "title_fa": "‏تحریم‌های آمریکا مانع مردی نشد که به ایران کمک کند",
+    "title_en": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
+    "summary": [
+      "‏مردی به نام مانسور گاندی با سرویس‌گیری از کشتی‌های ایستاده در سنگاپور، سال‌ها به تانکرهای حامل نفت ایران خدمات می‌داد.",
+      "‏این فعالیت نشان می‌دهد تحریم‌های آمریکا به‌تنهایی مانع انتقال نفت ایرانی به بازارهای بین‌المللی نمی‌شود.",
+      "‏شرکت او به‌خصوص در تعمیر و تأمین قطعات کشتی‌های خاموش تخصص دارد."
+    ],
+    "body_fa": "‏مانسور گاندی صاحب شرکتی است که به تعمیر و نگهداری کشتی‌های ایستاده در آب‌های نزدیک سنگاپور می‌پردازد. این شرکت به‌طور مداوم به تانکرهایی که نفت ایران حمل می‌کنند، خدمات فنی و لوجستیکی ارائه می‌دهد. گاندی این کار را طی سال‌ها انجام داده و نشان داده است که تحریم‌های آمریکا به‌تنهایی نمی‌تواند جریان نفت ایرانی را قطع کند. حضور این نوع خدمات در یک مرکز تجاری مهم چون سنگاپور، حفره‌های قابل‌استفاده برای دور زدن تحریم‌ها را برجسته می‌کند. این موضوع می‌تواند فشار بین‌المللی برای تقویت نظارت بر انتقالات نفتی و اعمال تحریم‌ها را افزایش دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "نقض تحریم‌ها",
+    "tag": "تحریم",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3",
+    "clean_url": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798536600.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "0735da1b0c",
     "title_fa": "‏FAA ممنوعیت پروازهای آمریکایی بر کوبا را تمدید کرد",
     "title_en": "FAA extends Cuba airspace ban for US airlines after military strikes",
@@ -371,6 +481,28 @@
     "clean_url": "https://www.msn.com/en-us/money/general/south-korea-opens-blockchain-to-banks-as-crypto-firms-draw-85-of-aml-fines/ar-AA2kxSzL",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798527789.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "94fc60e468",
+    "title_fa": "‏Shopify به رکورد جدید پس از بهبود قیمت سهام رسید",
+    "title_en": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism",
+    "summary": [
+      "‏Shopify پس از افت، قیمت سهامش به بالاترین سطح تاریخی رسید",
+      "‏این رشد به دلیل امیدهای بازار به هوش مصنوعی در خرید آنلاین است",
+      "‏سرمایه‌گذاران فناوری واکنش مثبت نشان دادند"
+    ],
+    "body_fa": "‏شرکت Shopify پس از دوره‌ای از فشارهای قیمتی، در معاملات امروز به بالاترین سطح تاریخی خود رسید. این صعود به دلیل انتظارات مثبت بازار از به‌کارگیری هوش مصنوعی در بهبود تجربه خرید آنلاین است. ابزارهای هوش مصنوعی Shopify ، مانند پیشنهادات محصول هوشمند و بهینه‌سازی تبلیغات، می‌توانند فروشندگان را در جذب مشتریان بیشتر یاری کنند. سرمایه‌گذاران فناوری این حرکت را نشانه‌ای از رشد آینده تجارت الکترونیک می‌دانند و به‌طور کلی به سهام این شرکت اطمینان بیشتری نشان داده‌اند.",
+    "category": "تکنولوژی",
+    "subcategory": "سهام فناوری",
+    "tag": "Shopify",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798522740.0,
     "sent_to_telegram": true
   },
   {
@@ -6463,138 +6595,6 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797763560.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "35050d294a",
-    "title_fa": "‏Artex به سلاح متن‌باز هکرهای جهانی تبدیل شد",
-    "title_en": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
-    "summary": [
-      "‏پژوهشگری به نام Autumn-27 ابزار Artex را برای شناسایی نقص‌های شبکه ساخت",
-      "‏امروزه این ابزار به‌صورت متن‌باز توسط هکرهای سراسر جهان برای نفوذ استفاده می‌شود",
-      "‏استفاده گسترده از Artex می‌تواند تهدیدات امنیتی شرکت‌ها را به‌طور قابل‌توجهی افزایش دهد"
-    ],
-    "body_fa": "‏پژوهشگر شناخته‌شده در فضای آنلاین با نام Autumn-27 در سال‌های اخیر نرم‌افزار Artex را به‌منظور کمک به شرکت‌ها در شناسایی آسیب‌پذیری‌های شبکه‌ای توسعه داد. این ابزار به‌صورت متن‌باز منتشر شد تا متخصصان امنیت بتوانند به‌سرعت نقاط ضعف را کشف و رفع کنند. اما پس از انتشار عمومی، گروه‌های هکری در سراسر جهان شروع به استفاده از قابلیت‌های پیشرفته Artex برای نفوذ به سامانه‌های هدف کردند. به‌ویژه قابلیت خودکار اسکن و بهره‌برداری از آسیب‌های شناخته‌شده، این برنامه را به یک سلاح قدرتمند تبدیل کرده است. تحلیل‌گران امنیتی هشدار می‌دهند که استفاده گسترده از این ابزار می‌تواند سطح تهدیدات سایبری را برای شرکت‌ها به‌طور قابل‌توجهی بالا ببرد و نیاز به به‌روزرسانی مستمر دفاع‌ها را ایجاد کند. در پاسخ، برخی از شرکت‌های فناوری در حال بررسی روش‌های محدود کردن دسترسی به کد منبع و ارائه راهکارهای مقابله‌ای هستند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "Artex",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-    "clean_url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-    "image": "https://s.yimg.com/bo/dfe4a28c-04a2-5d65-824f-646afddeabd8_1797763764210.jpg",
-    "timestamp": 1797762584.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "7e0e672b4c",
-    "title_fa": "‏چین واردات کنسنترا مس از روسیه را ۷۵٫۶٪ افزایش داد",
-    "title_en": "China taps more copper concentrate from Russia even as total imports fall",
-    "summary": [
-      "‏واردات کنسنترا مس چین از روسیه در سال جاری ۷۵٫۶٪ رشد کرد",
-      "‏این افزایش در حالی است که کل واردات مس چین کاهش یافته است",
-      "‏افزایش ممکن است به دلیل تحریم‌های غربی و جستجوی منابع جایگزین باشد"
-    ],
-    "body_fa": "‏چین در سال ۲۰۲۳ واردات کنسنترا مس از روسیه را به میزان ۷۵٫۶٪ افزایش داد. این رشد در حالی رخ داد که کل واردات مس چین نسبت به سال گذشته کاهش یافت. افزایش تقاضا برای روسیه ناشی از تحریم‌های غربی علیه مسکونی‌های روسی و جستجوی چین برای تأمین‌کنندگان جایگزین است. تغییر ترکیب منبع می‌تواند فشار بر قیمت جهانی مس را تقویت کند، چرا که روسیه یکی از بزرگ‌ترین صادرکنندگان این ماده است. تحلیل‌گران پیش‌بینی می‌کنند اگر این روند ادامه یابد، چین ممکن است سهم روسیه در کل واردات مس خود را به حدود ۲۰٪ برساند.",
-    "category": "انرژی و کالا",
-    "subcategory": "بازار مس",
-    "tag": "مس",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20/",
-    "clean_url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20",
-    "image": "https://s.yimg.com/bo/01cf33bd-e695-5a04-98a6-c7a2cfa5281e_1797760033130.jpg",
-    "timestamp": 1797757784.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5e7657289e",
-    "title_fa": "‏بانک Credit Mutuel Arkea هدف سرقت سایبری ۲۲۰ میلیون یورویی قرار گرفت",
-    "title_en": "French prosecutors put Credit Mutuel Arkea cyber heist at €220 million, Les Echo...",
-    "summary": [
-      "‏دادستان‌های فرانسه اعلام کردند در یک حمله سایبری به بانک Credit Mutuel Arkea مبلغ 220 میلیون یورو به سرقت رفته است.",
-      "‏این رخداد یکی از بزرگ‌ترین سرقت‌های سایبری ثبت‌شده در شبکه بانکی فرانسه به شمار می‌رود.",
-      "‏روزنامه Les Echos گزارش داد که تحقیقات قضایی گسترده‌ای برای شناسایی عاملان این نفوذ آغاز شده است."
-    ],
-    "body_fa": "‏دادستان‌های فرانسه ارزش دارایی‌های مسروقه در جریان یک حمله سایبری گسترده به بانک Credit Mutuel Arkea را 220 میلیون یورو تخمین زدند. بر اساس گزارش روزنامه Les Echos ، این سرقت سنگین یکی از بی‌سابقه‌ترین رخدادهای امنیتی در شبکه بانکی این کشور محسوب می‌شود. مقامات قضایی پاریس تحقیقات ویژه‌ای را برای کشف چگونگی دور زدن لایه‌های امنیتی و ردگیری مسیر جابه‌جایی این مبالغ آغاز کرده‌اند. بانک مذکور هنوز جزئیات کاملی درباره شیوه نفوذ هکرها و وضعیت دسترسی به حساب‌های مشتریان منتشر نکرده است. این رویداد زنگ خطری جدی برای نهادهای مالی اروپایی پیرامون آسیب‌پذیری زیرساخت‌های دیجیتال و لزوم ارتقای تدابیر امنیت سایبری است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بانکداری و امنیت مالی",
-    "tag": "سرقت سایبری",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
-    "clean_url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20",
-    "image": "https://s.yimg.com/bo/b132ca22-c514-5286-83eb-a19797bb618a_1795339983531.jpg",
-    "timestamp": 1797757784.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a78c56914b",
-    "title_fa": "‏حزب‌الله بزرگ‌ترین تظاهرات ضد دولت را در بیروت برگزار کرد",
-    "title_en": "Hezbollah stages largest anti-government rally yet in Beirut",
-    "summary": [
-      "‏حزب‌الله در روز یکشنبه بزرگ‌ترین تجمع ضد دولتی را در میادین نزدیک کاخ دولت بیروت برگزار کرد.",
-      "‏این تظاهرات نشان‌دهنده تشدید نارضایتی عمومی و فشار بر دولت لبنان است که می‌تواند ثبات منطقه را تحت تأثیر قرار دهد.",
-      "‏رئیس‌جمهور لبنان از این تجمع خبر داد و خواستار گفت‌وگو شد."
-    ],
-    "body_fa": "‏هزاران نفر از حامیان حزب‌الله در روز یکشنبه به میادین اطراف کاخ دولت بیروت هجوم آوردند و بزرگ‌ترین تظاهرات ضد دولتی لبنان را شکل دادند. این تجمع در پس‌زمینه بحران اقتصادی عمیق، تورم سرسام‌آور و عدم توانایی دولت در تشکیل کابینت جدید برگزار شد. رهبران حزب‌الله در سخنرانی‌هایشان به فساد اداری و عدم ارائه خدمات اساسی توسط دولت اشاره کردند و خواستار تغییرات اساسی شدند. این رویداد نشان می‌دهد که فشار داخلی بر دولت لبنان در حال افزایش است و می‌تواند به بی‌ثباتی سیاسی بیشتر منجر شود. از آنجا که حزب‌الله با ایران ارتباط نزدیک دارد، این تظاهرات می‌تواند تأثیرات ژئوپلیتیک منطقه‌ای داشته باشد. ناظران بین‌المللی به دنبال این هستند که آیا این فشارها منجر به تغییر در سیاست‌های داخلی یا خارجی لبنان می‌شود یا نه.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "تظاهرات سیاسی",
-    "tag": "Hezbollah",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/",
-    "clean_url": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797750180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cd2bdf7b95",
-    "title_fa": "‏حملات اوکراین حمله به پل کریمان را متوقف کرد",
-    "title_en": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-    "summary": [
-      "‏حملات جدید اوکراین بر پل استراتژیک کریمان حمل و نقل را کاملاً متوقف کرد",
-      "‏این اقدام مهم مسیر تأمین روسیه به شبه‌جزیره مشغول به تصرف را مختل می‌کند",
-      "‏کی‌یف این توقف را در روز یکشنبه اعلام کرد"
-    ],
-    "body_fa": "‏اوکراین روز یکشنبه چند حمله هوایی جدید به پل کریمان، پل استراتژیک که روسیه را به شبه‌جزیرهٔ مشغول به تصرف متصل می‌کند، انجام داد. کی‌یف اعلام کرد که این ضربه‌ها باعث «متوقف شدن کامل» حمل و نقل بر روی پل شده‌اند. پل کریمان برای روسیه مسیر اصلی تأمین نظامی و تجاری به کریمه است و قطع آن می‌تواند فشار زیادی بر زنجیره تأمین روسیه وارد کند. این رویداد نشان‌دهنده تشدید جدیدی در جنگ میان اوکراین و روسیه است و می‌تواند پیامدهای اقتصادی و ژئوپلیتیکی قابل‌توجهی داشته باشد. تحلیل‌گران پیش‌بینی می‌کنند که روسیه برای جبران این خسارت به مسیرهای جایگزین یا راه‌حل‌های لجستیکی دیگر روی خواهد آورد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "جنگ و امنیت",
-    "tag": "پل کریمان",
-    "urgency": 9,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
-    "clean_url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797750180.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cc56bc78b8",
-    "title_fa": "‏دو تانکر نفتی در بنادر بصره توسط پهپاد هدف شدند",
-    "title_en": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-    "summary": [
-      "‏دو تانکر نفتی در منطقه بارگیری بصره عراق توسط پهپاد مورد اصابت قرار گرفتند.",
-      "‏این حمله می‌تواند نگرانی‌ها درباره امنیت صادرات نفتی را افزایش دهد و بر قیمت جهانی نفت تأثیر بگذارد.",
-      "‏هنوز اطلاعاتی درباره خسارت یا توقف بارگیری منتشر نشده است."
-    ],
-    "body_fa": "‏دو تانکر نفتی در منطقه بارگیری کشتی‑به‑کشتی بنادر بصره عراق توسط پهپاد هدف شدند. منابع امنیتی و بندری این حادثه را تأیید کردند و گفتند که تهاجم در ساعت کاری بارگیری رخ داده است. هنوز جزئیات دقیق درباره میزان خسارت یا توقف عملیات بارگیری منتشر نشده است. بصره یکی از مهم‌ترین بنادر صادرات نفت عراق است و هر اختلالی می‌تواند نگرانی‌های بازار را برانگیزد. این رویداد در چارچوب افزایش حملات پهپادی به زیرساخت‌های انرژی در منطقه رخ داده و ممکن است فشار بر قیمت نفت جهانی را افزایشی کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "حمل‌ونقل نفت",
-    "tag": "drone",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
-    "clean_url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797749640.0,
     "sent_to_telegram": true
   }
 ]
