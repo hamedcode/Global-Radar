@@ -132,6 +132,50 @@
     "sent_to_telegram": true
   },
   {
+    "id": "436774b6b2",
+    "title_fa": "‏پخش NFL در Netflix رکورد ۳۶ میلیون بیننده شد",
+    "title_en": "Bills’ Christmas Day win draws 36M US viewers on Netflix, a streaming NFL record",
+    "summary": [
+      "‏در روز کریسمس، Buffalo با پیروزی ۲۴-۲۰ مقابل Denver از طریق Netflix به‌متوسط 36 میلیون بیننده رسید.",
+      "‏این رقم جدید رکورد پخش NFL در پلتفرم‌های استریمینگ و بزرگ‌ترین تماشای بازی NFL در کریسمس را ثبت کرد.",
+      "‏موفقیت نشان‌دهنده رشد مصرف محتوای ورزشی دیجیتال و اهمیت Netflix در بازار پخش زنده است."
+    ],
+    "body_fa": "‏در روز کریسمس، Buffalo Bills با پیروزی ۲۴-۲۰ مقابل Denver Broncos از طریق Netflix به‌صورت زنده پخش شد. بر اساس داده‌های پلتفرم، این بازی به‌متوسط 36 میلیون بیننده در ایالات‌متحده دست یافت. این رقم بالاترین تعداد بیننده برای هر بازی NFL در تاریخ استریمینگ و بزرگ‌ترین تماشای بازی NFL در کریسمس است. رکورد جدید نشان می‌دهد که مخاطبان ورزشی به‌سوی سرویس‌های دیجیتال برای مشاهده مسابقات زنده گرایش دارند. این موفقیت برای Netflix نقش مهمی در تقویت جایگاهش در بازار پخش زنده ایفا می‌کند.",
+    "category": "تکنولوژی",
+    "subcategory": "پخش آنلاین",
+    "tag": "Netflix",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/nfl-netflix-bills-broncos-bears-packers-fefd92abee7c29ea0a2c77b81c14363b",
+    "clean_url": "https://apnews.com/article/nfl-netflix-bills-broncos-bears-packers-fefd92abee7c29ea0a2c77b81c14363b",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798642140.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d4977d398a",
+    "title_fa": "‏سهم Anthropic به‌دلیل روند امنیت سایبری افزایش یافت",
+    "title_en": "Anthropic stock lifted by cybersecurity trend, market expert says",
+    "summary": [
+      "‏سهم Anthropic پس از اعلام رشد تقاضا برای امنیت سایبری، حدود ۷٪ ارتقا یافت.",
+      "‏این افزایش نشان می‌دهد که سرمایه‌گذاران هوش مصنوعی را به‌عنوان ابزار محافظ در برابر تهدیدات می‌بینند.",
+      "‏کارشناس بازار اشاره کرد که این روند می‌تواند برای سایر شرکت‌های AI نیز ادامه یابد."
+    ],
+    "body_fa": "‏شرکت Anthropic ، یکی از بازیگران نوظهور در حوزه هوش مصنوعی، در روزهای اخیر سهام خود را پس از گزارش افزایش تقاضا برای راهکارهای امنیت سایبری، حدود ۷ درصد ارتقا داد. کارشناس بازار که در مصاحبه‌ای با Reuters اظهار داشت، این حرکت را ناشی از تمایل سرمایه‌گذاران به استفاده از فناوری‌های AI برای مقابله با تهدیدات سایبری می‌داند. در حالی که بسیاری از سهام‌های مرتبط با هوش مصنوعی در ماه‌های اخیر تحت فشار قرار گرفته‌اند، Anthropic توانست با تمرکز بر کاربردهای امنیتی، روند نزولی را معکوس کند. تحلیل‌گران پیش‌بینی می‌کنند که اگر این تقاضا ادامه یابد، ممکن است سرمایه‌گذاری‌های بیشتری به سمت شرکت‌های AI با قابلیت‌های امنیتی هدایت شود. به‌علاوه، این افزایش می‌تواند نشانگر تغییر استراتژی سرمایه‌گذاران از تمرکز صرف بر مدل‌های زبانی به سمت کاربردهای عملی‌تر باشد.",
+    "category": "تکنولوژی",
+    "subcategory": "سهام فناوری",
+    "tag": "Anthropic",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW837830122026RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW837830122026RP1",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798637820.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "5604b6b828",
     "title_fa": "‏چین با گام‌های محدود به تحریم‌های چیپ آمریکا واکنش می‌دهد",
     "title_en": "China Set to Start With Measured Retaliation Over US Chip Curbs",
@@ -217,6 +261,28 @@
     "clean_url": "https://finance.yahoo.com/technology/ai/articles/sandisk-192-surge-sk-hynix-113005801.html",
     "image": "https://media.zenfs.com/en/Benzinga/d6a8d08b841eebd0e9d0d79df8e818f3.jpg",
     "timestamp": 1798629020.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d5b8af160d",
+    "title_fa": "‏دولت کوبا پس از حمله آمریکا مخالفان را بازداشت کرد",
+    "title_en": "Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown",
+    "summary": [
+      "‏دولت کوبا پس از حمله آمریکا به هوانا، فعالان و روزنامه‌نگاران مخالف را بازداشت کرد",
+      "‏این اقدام باعث ترس از سرکوب گسترده‌تر و نگرانی‌های بین‌المللی درباره حقوق بشر شد",
+      "‏سازمان‌های حقوق بشری گزارش دادند که بازداشت‌ها همراه با آزارهای روانی بود"
+    ],
+    "body_fa": "‏پس از حمله هوایی ایالات متحده به هوانا، دولت کوبا به سرعت اقدام به بازداشت فعالان سیاسی، روزنامه‌نگاران و دیگر صداهای مخالف کرد. گروه‌های حقوق بشری اعلام کردند که تعدادی از این افراد به‌صورت ناگهانی دستگیر و تحت فشارهای روانی قرار گرفته‌اند. این سرکوب به‌عنوان تلاشی برای مهار هرگونه اعتراض داخلی پس از حمله آمریکا توصیف شد. نهادهای بین‌المللی به این اقدامات انتقاد کرده و خواستار آزادی بلافاصله تمام بازداشت‌شدگان شده‌اند. این رویداد نشان‌دهنده تشدید تنش‌های سیاسی در منطقه و تأثیر مستقیم آن بر وضعیت حقوق بشر در کوباست.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "سرکوب سیاسی",
+    "tag": "کوبا",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Associated Press News",
+    "url": "https://apnews.com/article/cuba-dissent-detentions-democracy-us-trump-strike-repression-ec3bb2a75d9b41fbde1f9fb3eb6c10f6",
+    "clean_url": "https://apnews.com/article/cuba-dissent-detentions-democracy-us-trump-strike-repression-ec3bb2a75d9b41fbde1f9fb3eb6c10f6",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798628520.0,
     "sent_to_telegram": true
   },
   {
@@ -396,6 +462,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "bf347b4137",
+    "title_fa": "‏موزامبیک پس از حملات تروریستی کشنده امنیت را تقویت می‌کند",
+    "title_en": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
+    "summary": [
+      "‏موزامبیک پس از حملات تروریستی کشنده، قول تقویت امنیت ملی را داد.",
+      "‏این تصمیم برای مهار تهدیدات تروریستی و حفظ ثبات منطقه‌ای اهمیت دارد.",
+      "‏دولت قصد افزایش حضور نظامی در مناطق شمالی را دارد."
+    ],
+    "body_fa": "‏دولت موزامبیک پس از وقوع حملات تروریستی کشنده، اعلام کرد که امنیت کشور را تقویت خواهد کرد. این حملات منجر به تلفات جانی فراوان شد و نگرانی‌های جدی دربارهٔ گسترش تروریسم در منطقه ایجاد کرد. مقامات گفتند برنامه‌های جدید شامل افزایش حضور نظامی در مناطق آسیب‌پذیر و بهبود توانایی‌های اطلاعاتی خواهد بود. همچنین، دولت قصد دارد با کشورهای همسایه و نهادهای بین‌المللی برای مقابله با گروه‌های تروریستی همکاری نزدیک‌تر کند. این اقدام در پی درخواست‌های داخلی برای حفظ ثبات و جلوگیری از تکرار چنین حوادثی صورت گرفته است.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "امنیت و تروریسم",
+    "tag": "تروریسم",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798610460.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7e1383273e",
     "title_fa": "‏قیمت بنزین در روسیه به‌دلیل حملات اوکراین ۱۶٪ افزایش یافت",
     "title_en": "Pain at the pump: Russian drivers count cost of refinery attacks",
@@ -481,6 +569,28 @@
     "clean_url": "https://www.reuters.com/world/americas/israel-advance-settlement-expansion-plans-occupied-west-bank-2026-12-30",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798605300.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "41173b7109",
+    "title_fa": "‏قیمت طلا پس از رسیدن به ۳۵۳۰ دلار، بازگشت کرد",
+    "title_en": "Gold rebounds from monthly low as Fed bets and strong USD cap upside | FXStreet",
+    "summary": [
+      "‏قیمت طلا پس از رسیدن به کمترین سطح ماهانه حدود ۳۵۳۰ دلار، کمی بازگشت یافت.",
+      "‏این حرکت تحت تأثیر انتظارات بازار از سیاست‌های فدرال‌رزرو و دلار قوی بود که سقف صعود را محدود کرد.",
+      "‏قیمت هنوز زیر ۳۶۰۰ دلار باقی مانده و به سطوح حمایتی کلیدی توجه می‌شود."
+    ],
+    "body_fa": "‏طلا (XAU/USD) پس از سقوط به حدود ۳۵۳۰ دلار، پایین‌ترین سطح ماهانه، اندکی بازگشت کرد. کاهش شدید قیمت ناشی از انتظارات بازار برای ادامه سیاست‌های سخت‌گیرانه فدرال‌رزرو و تقویت دلار بود که تقاضای طلا را تحت فشار قرار داد. پس از این فشار، طلا به سطوح حدود ۳۵۶۰ دلار برگشت و در محدوده حمایت‌های فنی قرار گرفت. تحلیل‌گران معتقدند اگر دلار به قوت خود ادامه دهد، صعود طلا محدود خواهد شد. در عین حال، هر گونه تغییر در چشم‌انداز نرخ بهره می‌تواند مسیر قیمت طلا را دوباره تغییر دهد.",
+    "category": "انرژی و کالا",
+    "subcategory": "قیمت طلا",
+    "tag": "طلا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Forex Market",
+    "url": "https://www.fxstreet.com/news/gold-rebounds-from-monthly-low-faces-headwinds-from-fed-bets-and-bullish-usd-202612300352",
+    "clean_url": "https://www.fxstreet.com/news/gold-rebounds-from-monthly-low-faces-headwinds-from-fed-bets-and-bullish-usd-202612300352",
+    "image": "https://s.yimg.com/bo/d9e0c794-77f7-5a55-91a3-14e7fd545e36_1798586795632.jpg",
+    "timestamp": 1798603146.0,
     "sent_to_telegram": true
   },
   {
@@ -6485,116 +6595,6 @@
     "clean_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21",
     "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797849540.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "c69318c5e4",
-    "title_fa": "‏اکسون‌موبیل اولین محموله نفت پس از تعطیلی را به‌دست آورد",
-    "title_en": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
-    "summary": [
-      "‏یک محموله 1,000,000 بشکه نفت از میدان Bacalhau برزیل در 28‑29 ژانویه بارگیری شد.",
-      "‏این اولین محموله دولتی پس از تعطیلی ناشی از حادثه در کشتی تولید شناور است و عرضه نفت را تقویت می‌کند.",
-      "‏اکسون‌موبیل 40 ٪ سهم این میدان را دارد و در حراجی 17 دسامبر برنده شد."
-    ],
-    "body_fa": "‏یک محموله یک‌میلیون بشکه نفت خام دولتی برزیلی از میدان پیش‌نمکی Bacalhau برای بارگیری در 28 و 29 ژانویه برنامه‌ریزی شد. این اولین بارگیری پس از تعطیلی میدان در 18 نوامبر است که به دلیل آسیب به تجهیزات کشتی تولید شناور رخ داد. اکسون‌موبیل که 40 ٪ مالک این میدان است، در حراجی 17 دسامبر توسط Pré‑Sal Petróleo SA برنده این محموله شد. اپراتور میدان، Equinor ، هنوز زمان دقیق راه‌اندازی مجدد را اعلام نکرده و تخمین می‌زند تعطیلی 5 تا 8 هفته طول می‌کشد. این حادثه باعث کاهش پیش‌بینی رشد تولید 2026 Equinor از 4 ٪ به حدود 3 ٪ شد. محموله Bacalhau نشان می‌دهد که عرضه نفت برزیل به‌تدریج باز می‌گردد و می‌تواند فشار بر بازارهای جهانی را کمی کاهش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "Bacalhau",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_atnbhiinto.jpg",
-    "timestamp": 1797849000.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9afafbddf7",
-    "title_fa": "‏چین از آمریکا خواست تحریم‌های علیه کوبا را متوقف کند",
-    "title_en": "China demands U.S. immediately end threats, sanctions against Cuba",
-    "summary": [
-      "‏چین از آمریکا خواست تهدیدهای نظامی و تحریم‌های علیه کوبا را فوراً پایان دهد.",
-      "‏این درخواست می‌تواند تنش‌های تجاری و انرژی بین دو قدرت را تشدید کند و شرکت‌های چینی فعال در کوبا را تحت فشار قرار دهد.",
-      "‏سفیر چین به کوبا گفت \"نور خورشید نمی‌تواند مسدود شود\" و از حمایت چین برای حفظ منافع شرکت‌های چینی یاد کرد."
-    ],
-    "body_fa": "‏چین روز دوشنبه در کنفرانس خبری به سخنران وزارت امور خارجه، Guo Jiakun ، از ایالات متحده خواست تا تهدیدهای نظامی و تحریم‌های یک‌جانبه علیه کوبا را فوراً متوقف کند. وی افزود آمریکا باید اجرای قوانین خود را که همکاری‌های عادی چین و کوبا را مختل می‌کند، متوقف سازد. این اظهارات پس از اعلام وزارت خارجه آمریکا تحریم‌های جدید علیه پنج فرد و یازده نهاد مرتبط با بخش‌های مالی، صنعتی و انرژی کوبا بود. از میان شرکت‌های هدف، یک شرکت مشترک چینی‑کوبایی فعال در فروش پنل‌های خورشیدی در هوانا و دیگر شهرهای کوبا نیز قرار داشت که آمریکا آن را به‌دلیل دور زدن تحریم‌ها متهم کرد. چین در پاسخ به این اتهامات، فروش تجهیزات خورشیدی چینی را برای رفع بحران انرژی کوبا توجیه کرد و گفت \"نور خورشید نمی‌تواند مسدود شود\". اگرچه چین اعلام کرد برای حفاظت از منافع شرکت‌های چینی اقداماتی خواهد کرد، جزئیات اقدامات مشخص نشد. این کشمکش می‌تواند روابط تجاری و ژئوپلیتیکی بین آمریکا، چین و کوبا را پیچیده‌تر کند و بر بازارهای انرژی و سرمایه‌گذاری‌های چینی در کارائیب تأثیر بگذارد.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌ها و روابط بین‌المللی",
-    "tag": "تحریم",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Yahoo",
-    "url": "https://www.yahoo.com/news/world/articles/china-demands-u-immediately-end-181529939.html",
-    "clean_url": "https://www.yahoo.com/news/world/articles/china-demands-u-immediately-end-181529939.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/d54a611bf8a9e4d435dfa5dad6eedb8d7901f79ae513e994139d980c6056f5de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F295245344b9221a304c53352d862f1b6.jpg_up.jpg",
-    "timestamp": 1797848100.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "80ebd44951",
-    "title_fa": "‏پرتاب شانزدهمین فضاپیمای Starship با هدف فرود موفق هر دو بخش",
-    "title_en": "SpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehicle",
-    "summary": [
-      "‏شرکت SpaceX شانزدهمین پرواز آزمایشی فضاپیمای Starship را از ایالت Texas پرتاب کرد.",
-      "‏هدف اصلی این ماموریت بازیابی کامل و فرود هر دو بخش موشک با برج پرتاب است.",
-      "‏موفقیت در این پرواز گام بزرگی برای کاهش هزینه‌های سفرهای فضایی آینده خواهد بود."
-    ],
-    "body_fa": "‏شرکت SpaceX شانزدهمین پرواز آزمایشی فضاپیمای غول‌پیکر Starship را روز دوشنبه از پایگاه خود در ایالت Texas با موفقیت به فضا پرتاب کرد. هدف بلندپروازانه این ماموریت، بازیابی هم‌زمان هر دو بخش این فضاپیمای دومرحله‌ای شامل موشک پیشران و فضاپیمای اصلی از طریق مهار توسط بازوهای مکانیکی برج پرتاب است. این دستاورد فنی در صورت تحقق کامل، امکان استفاده مجدد و سریع از این سامانه پرتابی غول‌پیکر را فراهم می‌کند. فضاپیمای Starship نقش اساسی در برنامه‌های آتی سازمان‌های فضایی برای بازگشت انسان به ماه و سفرهای سرنشین‌دار به مریخ ایفا خواهد کرد. پرتاب‌های پیاپی این شرکت نشان‌دهنده سرعت بالای توسعه در صنعت هوافضای تجاری و پیشتازی بلامنازع آن است.",
-    "category": "تکنولوژی",
-    "subcategory": "صنعت هوافضا",
-    "tag": "SpaceX",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
-    "clean_url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797843780.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "cdcaf6689a",
-    "title_fa": "‏صادرات LNG روسیه؛ اتحادیه اروپا ممنوعیت واردات را اجرا می‌کند",
-    "title_en": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
-    "summary": [
-      "‏تولید LNG روسیه در سال جاری ثابت 32.9 میلیون تن باقی می‌ماند",
-      "‏اتحادیه اروپا از 1 ژانویه ممنوعیت کامل واردات LNG روسیه را اعمال می‌کند؛ روسیه باید به بازارهای آسیا روی آورد",
-      "‏نوا‌تک برنامه‌ای برای انتقال بارهای خود به چین، ترکیه، هند و جنوب‌شرق آسیا دارد"
-    ],
-    "body_fa": "‏تولید مایع‌گاز طبیعی (LNG) روسیه برای سال جاری همان سطح 32.9 میلیون تن سال 2025 را حفظ می‌کند. حدود نیمی از این مقدار تا کنون به اروپا صادر شده است. از 1 ژانویه 2027 اتحادیه اروپا ممنوعیت کامل واردات LNG روسیه را اجرا خواهد کرد و این تصمیم بازارهای روسیه را تحت فشار قرار می‌دهد. وزارت انرژی روسیه برنامه دارد تا صادرات را به چین، ترکیه، هند و کشورهای جنوب‌شرق آسیا منتقل کند. نوواتک، صاحب اصلی پروژه یامال LNG ، می‌گوید برنامه‌ریزی برای جابجایی کالاها به این بازارها تقریباً تکمیل شده و چین همچنان بزرگ‌ترین مقصد باقی می‌ماند. این تغییر مسیر می‌تواند تأثیر قابل‌توجهی بر عرضه جهانی LNG و قیمت‌ها داشته باشد.",
-    "category": "انرژی و کالا",
-    "subcategory": "صادرات گاز مایع",
-    "tag": "LNG",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_g4xwot7juo.jpg",
-    "timestamp": 1797841800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4c03ab5963",
-    "title_fa": "‏چین آمریکا را به سوءاستفاده از کنترل‌های صادراتی متهم کرد",
-    "title_en": "China accuses US of 'abusing export controls' in response to proposed chip restrictions",
-    "summary": [
-      "‏چین واکنش تند به لایحه پیشنهادی محدودیت‌های چیپ‌سازی ایالات متحده داد.",
-      "‏این اختلاف می‌تواند زنجیره تأمین نیمه‌رساناها و صادرات مواد کمیاب را تحت فشار قرار دهد.",
-      "‏چین ممکن است محدودیت‌های جدید بر مواد زمین کمیاب اعمال کند."
-    ],
-    "body_fa": "‏وزارت خارجه چین در واکنش به لایحه‌ای که در کنگره ایالات متحده برای محدود کردن صادرات چیپ‌های پیشرفته پیش می‌رود، آمریکا را به «سوءاستفاده از کنترل‌های صادراتی» متهم کرد. این لایحه، که پس از تصویب در سنا به مجلس نمایندگان ارسال می‌شود، می‌تواند محدودیت‌های سخت‌تری بر فروش فناوری‌های نیمه‌رسانا به چین اعمال کند. چین هشدار داد که در مقابل این اقدامات، از اهرم خود یعنی کنترل بر منابع زمین کمیاب برای پاسخگویی استفاده خواهد کرد. مواد زمین کمیاب، که بخش عمده‌ای از زنجیره تأمین فناوری‌های پیشرفته را تشکیل می‌دهند، توسط چین تأمین می‌شوند و محدودیت‌های جدید می‌تواند تأثیرات گسترده‌ای بر صنایع هوش مصنوعی و الکترونیک جهانی داشته باشد. این تنش‌ها در زمان مذاکرات تجاری برای تمدید تعهدات تجاری بین دو کشور، که تا ۱۰ ژانویه ۲۰۲۷ ادامه دارد، رخ می‌دهد و می‌تواند مذاکرات را به خطر اندازد. مقامات تجاری آمریکا تأکید کردند که تصمیم‌گیری درباره کنترل‌های صادراتی به تیم تجاری وزارت خزانه‌داری واگذار شده است، اما برخی مقامات دیگر نظرات متفاوتی بیان کردند. در صورت اعمال محدودیت‌های جدید، بازارهای فناوری و زنجیره تأمین جهانی ممکن است نوسان قابل توجهی را تجربه کنند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "تحریم‌های فناوری",
-    "tag": "چین-آمریکا",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html",
-    "clean_url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions-161730043.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/5119bd5bbb73fde1e65a6bb7f7032e29043895594219512435502b0efdeea0e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fd52d6fcd-ddc7-422b-b512-9fb5acc11f03",
-    "timestamp": 1797841020.0,
     "sent_to_telegram": true
   }
 ]
