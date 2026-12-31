@@ -1,5 +1,49 @@
 [
   {
+    "id": "b82cde7ec1",
+    "title_fa": "‏کانادا به نگهداری نقد توصیه کرد؛ برداشت‌های بانک‌ها رکوردی",
+    "title_en": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+    "summary": [
+      "‏دولت کانادا مردم را به نگهداری پول نقد به دلیل خطر حملات سایبری مبتنی بر هوش مصنوعی توصیه کرد.",
+      "‏این توصیه باعث افزایش سریع نقدینگی در گردش و برداشت‌های رکوردی از بانک‌ها شد.",
+      "‏مقدار پول نقد در دست مردم به بالاترین سطح تاریخی در سال‌های اخیر رسید."
+    ],
+    "body_fa": "‏در اوایل ماه آگوست، بانک مرکزی کانادا (Bank of Canada) هشدار داد که حملات سایبری پیشرفته با استفاده از هوش مصنوعی می‌توانند سیستم‌های پرداخت را تهدید کنند. به همین دلیل، وزرات مالی به شهروندان توصیه کرد تا مقدار معینی از پول نقد را در خانه نگه دارند. پس از انتشار این توصیه، مردم به سرعت به بانک‌ها رفتند و برداشت‌های نقدی به رکوردهای جدید رسید. پول نقد در گردش به حدود 30 میلیارد دلار افزایش یافت که بالاترین سطح در چند سال گذشته است. این رویداد نشان می‌دهد که نگرانی‌های امنیت سایبری می‌تواند رفتار مصرف‌کنندگان را تغییر دهد و فشار جدیدی بر سیاست‌گذاران پولی وارد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "نقدینگی و بانک‌ها",
+    "tag": "نقد",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Wall Street Journal",
+    "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8",
+    "clean_url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8",
+    "image": "https://s.yimg.com/bo/ed77f6c2-5203-548b-9fa9-4c478f14e8ae_1798756659389.jpg",
+    "timestamp": 1798755242.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9f3faf5cb5",
+    "title_fa": "‏نیجریه سفیرش را به‌دلیل اظهارات درباره حملات آمریکا پس می‌گیرد",
+    "title_en": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
+    "summary": [
+      "‏نقش‌درازی رئیس‌جمهور بولا تینوبو باعث شد نیجریه سفیر دائم خود در سازمان ملل را به‌سرعت پس بگیرد.",
+      "‏نشان می‌دهد تنش‌های دیپلماتیک پیرامون حملات آمریکا به کوبا و واکنش آفریقایی‌ها.",
+      "‏آمریکا هنوز درباره اظهارات نیجریه پاسخی نداده است."
+    ],
+    "body_fa": "‏رئیس‌جمهور نیجریه، بولا تینوبو، دستور داد سفیر دائم کشور در سازمان ملل متحد به‌سرعت پس گرفته شود. این تصمیم پس از انتشار گزارشی بود که سفیر نیجریه اظهاراتی درباره حملات هوایی ایالات متحده به کوبا داشته است. نیجریه این اظهارات را نادرست و توهین‌آمیز دانست و برای حفظ اعتبار دیپلماتیک خود واکنش نشان داد. این اقدام نشان‌دهنده حساسیت کشورهای آفریقایی نسبت به مداخلات نظامی آمریکا در منطقه کارائیب است. در عین حال، واشنگتن هنوز پاسخی رسمی به این ادعاها نداده و روابط بین دو کشور ممکن است تحت فشار قرار گیرد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط دیپلماتیک",
+    "tag": "پس‌گیری سفیر",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/africa/nigeria-recalls-un-ambassador-over-reported-remarks-us-strikes-cuba-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/africa/nigeria-recalls-un-ambassador-over-reported-remarks-us-strikes-cuba-2026-12-31",
+    "image": "https://s.yimg.com/bo/f945a29e-ba15-5660-8a79-9dd3eb6d74b4_1798754565477.jpg",
+    "timestamp": 1798753922.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "7f3197e192",
     "title_fa": "‏استان ویرجینیا به دلیل تهدیدهای سایبری حالت اضطراری اعلام کرد",
     "title_en": "Virginia governor declares state of emergency in response to escalating cyber...",
@@ -63,6 +107,94 @@
     "clean_url": "https://www.yahoo.com/news/world/articles/france-prosecutors-suspect-same-hacker-192005852.html",
     "image": "https://media.zenfs.com/en/afp.com/a37b99e437a92b36db3543b41624602e.jpg_up.jpg",
     "timestamp": 1798746174.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9293d2d9c0",
+    "title_fa": "‏پیش‌بینی 2027: هزینه تجهیزات نیمه‌رسانا به 216 میلیارد دلار می‌رسد",
+    "title_en": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the...",
+    "summary": [
+      "‏هزینه جهانی تجهیزات ساخت تراشه در سال 2027 به 216.3 میلیارد دلار می‌رسد، 38 ٪ رشد",
+      "‏رشد اصلی از دستگاه‌های حافظه DRAM است؛ پس از رفع کمبود، سرمایه‌گذاری در فاندری و منطق 90 ٪ هزینه اضافه را تشکیل می‌دهد",
+      "‏شرکت‌های Tokyo Electron و Applied Materials بیشترین بهره‌برداری را از تقاضای DRAM خواهند داشت"
+    ],
+    "body_fa": "‏تحلیل‌گران پیش‌بینی می‌کنند هزینه جهانی تجهیزات ساخت تراشه (WFE) در سال 2027 به 216.3 میلیارد دلار برسد که نسبت به سال قبل 37.6 ٪ افزایش دارد. رشد اصلی این افزایش از دستگاه‌های حافظه DRAM می‌آید که سریع‌ترین رشد را بین دسته‌های اصلی نشان می‌دهد. پس از تکمیل و تجهیز کارخانه‌های ساخته شده در 2026 ، انتظار می‌رود کمبود حافظه کاهش یابد و رشد تجهیزات حافظه در 2028 به حدود 4 ٪ برسد. در این شرایط، سرمایه‌گذاری در فاندری و منطق حدود 90 ٪ هزینه اضافی را تشکیل می‌دهد. شرکت‌های Tokyo Electron و Applied Materials به دلیل مواجهه بیشتر با تقاضای DRAM بیشترین سود را خواهند برد، در حالی که Lam Research به دلیل تمرکز بر NAND کمتر در رتبه‌بندی قرار می‌گیرد.",
+    "category": "تکنولوژی",
+    "subcategory": "تجهیزات نیمه‌رسانا",
+    "tag": "تجهیزات‌سیمیکندکتور",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "24/7 Wall St. · via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/2027-semiconductor-equipment-forecast-59-180822727.html",
+    "clean_url": "https://finance.yahoo.com/technology/articles/2027-semiconductor-equipment-forecast-59-180822727.html",
+    "image": "https://media.zenfs.com/en/24_7_wall_st__718/4606206ec68e130b309a25d56899fafa.jpg",
+    "timestamp": 1798739521.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2c1f7a8a48",
+    "title_fa": "‏پاکستان اعلام کرد ۴۵ شبه‌نظامی و ۲۳ سرباز کشته شدند",
+    "title_en": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+    "summary": [
+      "‏پاکستان گزارش داد ۴۵ شبه‌نظامی و ۲۳ سرباز در دو درگیری جداگانه کشته شدند.",
+      "‏این تلفات نشان‌دهنده تشدید خشونت در مناطق مرزی و تهدید امنیتی است.",
+      "‏درگیری‌ها در استان‌های سرحدی رخ داد و می‌تواند روابط منطقه‌ای را تحت فشار قرار دهد."
+    ],
+    "body_fa": "‏نظامی‌های پاکستان روز پنجشنبه اعلام کردند که در دو درگیری جداگانه ۴۵ شبه‌نظامی و ۲۳ سرباز کشته شده‌اند. این درگیری‌ها در مناطق مرزی کشور، که پیش از این هم با حملات مسلحان مواجه بوده‌اند، رخ داد. ارتش پاکستان گفت این عملیات‌ها در پاسخ به حملات مسلحان انجام شد. تلفات سنگین نشان می‌دهد که خشونت در این نواحی به شدت افزایش یافته و امنیت مرزها در خطر است. این رویداد می‌تواند تنش‌های منطقه‌ای را تشدید کند و نگرانی‌های امنیتی همسایگان، از جمله افغانستان و ایران، را برانگیزد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "درگیری نظامی",
+    "tag": "پاکستان",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/pakistan-says-45-militants-23-soldiers-killed-two-separate-clashes-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/asia-pacific/pakistan-says-45-militants-23-soldiers-killed-two-separate-clashes-2026-12-31",
+    "image": "https://s.yimg.com/bo/e618434a-4cc5-5b43-bdbf-ef8b2b63949b_1798496718302.jpg",
+    "timestamp": 1798735922.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2fbe2fb494",
+    "title_fa": "‏قانون آستانه دعواها را در دادگاه فدرال آمریکا بالا برد",
+    "title_en": "New law raises financial bar for lawsuits in US federal court",
+    "summary": [
+      "‏قانون جدید ایالات متحده آستانه مالی برای طرح دعواهای بین‌المللی در دادگاه فدرال را از 75,000 دلار به 100,000 دلار افزایش داد.",
+      "‏این تغییر باعث می‌شود بسیاری از شاکیان نتوانند پرونده‌های خود را در دادگاه فدرال پیگیری کنند و به دادگاه‌های ایالتی منتقل شوند.",
+      "‏قانون ممکن است بار قضایی فدرال را کاهش دهد و هزینه‌های حقوقی شرکت‌های چندملیتی را تحت تأثیر قرار دهد."
+    ],
+    "body_fa": "‏کنگره ایالات متحده قانون جدیدی تصویب کرد که آستانه مالی برای دعواهای تحت قوانین ایالتی علیه متهمان خارج از ایالت را در دادگاه فدرال افزایش می‌دهد. مبلغ مورد نیاز برای ورود به حوزه قضایی فدرال از 75,000 دلار به 100,000 دلار ارتقا یافت. این تغییر هدف دارد تا بار قضایی فدرال را کاهش داده و موارد کمتر مهم را به دادگاه‌های ایالتی بازگرداند. وکلای تجاری پیش‌بینی می‌کنند که این قانون باعث محدود شدن تعداد دعاوی جمعی و کلاس‌اکشن‌های مصرف‌کننده خواهد شد. شرکت‌های چندملیتی ممکن است استراتژی‌های حقوقی خود را بازنگری کنند تا از هزینه‌های اضافی جلوگیری کنند. در عین حال، منتقدان می‌گویند این اقدام دسترسی به عدالت را برای افراد با توان مالی متوسط محدود می‌کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "قوانین مالی",
+    "tag": "آستانه_مالی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/new-law-raises-financial-bar-lawsuits-us-federal-court-2026-12-31/",
+    "clean_url": "https://www.reuters.com/legal/government/new-law-raises-financial-bar-lawsuits-us-federal-court-2026-12-31",
+    "image": "https://s.yimg.com/bo/43aa68cf-1210-545e-8ffc-8a26862ba5c5_1798730948366.jpg",
+    "timestamp": 1798728722.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "27e8cd7f71",
+    "title_fa": "‏ترامپ تصمیم به افزایش تعرفه خودروهای کانادا گرفت",
+    "title_en": "Trump plans higher auto tariffs on Canada, escalating trade war",
+    "summary": [
+      "‏دولت ترامپ اعلام کرد که تعرفه‌های خودرو و قطعات خودرویی کانادا را افزایش می‌دهد.",
+      "‏این اقدام می‌تواند تنش‌های تجاری را تشدید کند و به صنعت خودروسازی آمریکا و کانادا ضربه بزند.",
+      "‏افزایش تعرفه‌ها احتمالاً به افزایش قیمت خودروهای وارداتی در آمریکا منجر خواهد شد."
+    ],
+    "body_fa": "‏دولت ترامپ برنامه‌ریزی کرده است تا تعرفه‌های واردات خودروهای کانادایی و قطعات خودرویی را به میزان قابل توجهی افزایش دهد. این تصمیم در چارچوب فشارهای تجاری قبلی علیه کانادا اتخاذ شده و هدف از آن حمایت از تولیدکنندگان داخلی آمریکا است. برآوردها نشان می‌دهد که تعرفه‌های جدید می‌توانند تا 25% برسند و هزینه خودروهای وارداتی را برای مصرف‌کنندگان آمریکایی بالا ببرند. کارشناسان پیش‌بینی می‌کنند که این اقدام ممکن است واکنش تلافی‌جویانه‌ای از سوی کانادا به دنبال داشته باشد و تجارت دو کشور را تحت فشار بیشتری قرار دهد. بازارهای سهام خودروسازی نیز به‌سرعت واکنش نشان داده و سهام برخی شرکت‌های بزرگ خودروسازی آمریکا تحت فشار قرار گرفته‌اند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت بین‌المللی",
+    "tag": "تعرفه خودرو",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/31/trump-trade-canada-autos",
+    "clean_url": "https://www.axios.com/2026/12/31/trump-trade-canada-autos",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798727520.0,
     "sent_to_telegram": true
   },
   {
@@ -6464,138 +6596,6 @@
     "clean_url": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
     "image": "https://i.insider.com/6b29628f3a1d80f3ecacf570?width=1200&format=jpeg",
     "timestamp": 1797904740.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "4061f98a29",
-    "title_fa": "‏چین اگر محدودیت‌های چیپ AI آمریکا ادامه یابد، واکنش می‌دهد",
-    "title_en": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-    "summary": [
-      "‏کنگره آمریکا لایحه‌ای برای محدود کردن صادرات چیپ‌های پیشرفته به چین تصویب کرد.",
-      "‏چین هشدار داد در صورت ادامه این محدودیت‌ها، اقدامات متقابل برای حفاظت از شرکت‌ها و منافعش اتخاذ خواهد کرد.",
-      "‏این تنش می‌تواند زنجیره تأمین فناوری‌های هوش مصنوعی و بازارهای نیمه‌رسانا را تحت فشار قرار دهد."
-    ],
-    "body_fa": "‏کنگره ایالات متحده لایحه‌ای را تصویب کرد که صادرات چیپ‌های پیشرفته و فناوری‌های مرتبط با هوش مصنوعی به چین را محدود می‌کند. این اقدام در پی نگرانی‌های امنیتی و رقابتی آمریکا نسبت به پیشرفت‌های فناوری چین انجام شد. چین به سرعت واکنش نشان داد و اعلام کرد در صورت اجرای کامل این محدودیت‌ها، اقدامات متقابل برای حفاظت از شرکت‌های داخلی و منافع ملی اتخاذ خواهد کرد. مقامات پکن اشاره کردند که این اقدامات می‌تواند شامل محدود کردن دسترسی شرکت‌های آمریکایی به بازار چین یا اعمال تعرفه‌های جدید باشد. تنش‌های اخیر در حوزه فناوری می‌تواند زنجیره تأمین نیمه‌رساناها و توسعه هوش مصنوعی را مختل کرده و بر بازارهای جهانی تأثیر بگذارد. تحلیل‌گران پیش‌بینی می‌کنند این رقابت فناوری می‌تواند به یک دوره جدید از رقابت اقتصادی و ژئوپلیتیک بین دو قدرت بزرگ منجر شود.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "کنترل‌های فناوری",
-    "tag": "صادرات_چیپ",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Associated Press News",
-    "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
-    "clean_url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
-    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797902220.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6124f07253",
-    "title_fa": "‏نتانیاهو می‌گوید پیش از خروج دستور حمله به ایران داد",
-    "title_en": "Netanyahu Claims He Ordered Strike on Iran Before Leaving Office",
-    "summary": [
-      "‏نتانیاهو ادعا کرد پیش از ترک‌منصب، دستور حمله هوایی به ایران را صادر کرده بود.",
-      "‏این ادعا می‌تواند تنش‌های خاورمیانه را تشدید کرده و روابط بین‌المللی را تحت فشار قرار دهد.",
-      "‏هنوز هیچ مدرکی برای تأیید این اقدام ارائه نشده است."
-    ],
-    "body_fa": "‏نتانیاهو، نخست‌وزیر پیشین اسرائیل، در مصاحبه‌ای ادعا کرد که پیش از ترک‌منصب خود، دستور حمله هوایی به ایران را صادر کرده بود. او گفت این تصمیم در زمان بحران هسته‌ای ایران اتخاذ شده بود اما پس از خروج او از دولت اجرا نشد. این اظهار نظر می‌تواند واکنش‌های بین‌المللی را به‌خصوص در روابط اسرائیل‑ایران و نقش آمریکا در منطقه تحت تأثیر قرار دهد. هنوز هیچ سند یا شواهد مستقلی برای تأیید این ادعا منتشر نشده و مقامات نظامی اسرائیل نیز آن را رد نکرده‌اند. اگر صحت این ادعا ثابت شود، می‌تواند به‌عنوان نشانه‌ای از تمایل اسرائیل به اقدام نظامی پیش‌دستی در برابر تهدیدات هسته‌ای تلقی شود.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "روابط اسرائیل ایران",
-    "tag": "Netanyahu",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/netanyahu-claims-he-ordered-strike-on-iran-before-leaving-office",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-22/netanyahu-claims-he-ordered-strike-on-iran-before-leaving-office",
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797901500.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "02666d8e94",
-    "title_fa": "‏Federal Reserve در نیمه اول 2027 پول‌سختی می‌کند",
-    "title_en": "Federal Reserve to deliver more tightening in first half of 2027",
-    "summary": [
-      "‏Federal Reserve اعلام کرد در شش ماه اول 2027 سیاست‌های پولی سختگیرانه‌تری اعمال خواهد کرد.",
-      "‏این تصمیم می‌تواند نرخ بهره را بالا برده و بازارهای مالی جهانی را تحت فشار قرار دهد.",
-      "‏پیش‌بینی‌ها نشان می‌دهد این اقدام به کنترل تورم و جلوگیری از رشد بیش از حد اقتصاد کمک می‌کند."
-    ],
-    "body_fa": "‏Federal Reserve برنامه‌ریزی کرده است تا در نیمه اول سال 2027 سیاست‌های پولی سخت‌تری اجرا کند. این اقدام پس از دوره‌ای از کاهش نرخ بهره و فشارهای تورمی صورت می‌گیرد. انتظار می‌رود نرخ بهره به‌طور قابل توجهی افزایش یابد و نقدینگی در بازارها محدود شود. بازارهای سهام و اوراق قرضه احتمالاً واکنش منفی نشان می‌دهند و نوسان ارزها تشدید می‌شود. هدف اصلی این سیاست، تثبیت تورم و جلوگیری از overheating اقتصادی است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی",
-    "tag": "Federal Reserve",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-    "clean_url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797899400.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b24641a39a",
-    "title_fa": "‏قیمت طلا به حدود ۳۶۰۰ دلار سقوط کرد",
-    "title_en": "Gold falls to near $3,600 on higher US yields ahead of US PCE inflation data |...",
-    "summary": [
-      "‏قیمت طلا در سشن آسیایی به حدود ۳۶۲۰ دلار رسید",
-      "‏این کاهش به دلیل افزایش بازده اوراق آمریکا و پیش‌روی داده‌های تورمی PCE بود",
-      "‏قیمت طلا نزدیک به کمترین سطح سه هفته‌ای خود شد"
-    ],
-    "body_fa": "‏قیمت طلا (XAU/USD) در اوایل سشن آسیایی به حدود ۳۶۲۰ دلار رسید که نزدیک به کمترین سطح سه هفته‌ای آن بود. این افت پس از افزایش بازده اوراق قرضه دولتی آمریکا رخ داد، که نشان‌دهنده انتظارات بازار برای سیاست‌های پولی سفت‌تر است. سرمایه‌گذاران همچنین منتظر انتشار داده‌های تورمی PCE آمریکا هستند که می‌تواند جهت‌گیری نرخ بهره را تعیین کند. افزایش بازده‌ها معمولاً باعث جذب سرمایه به دارایی‌های با درآمد ثابت می‌شود و تقاضا برای طلا را کاهش می‌دهد. تحلیل‌گران پیش‌بینی می‌کنند تا زمان انتشار PCE ، نوسانات طلا ادامه یابد.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت طلا",
-    "tag": "طلا",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Forex Market",
-    "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320",
-    "clean_url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320",
-    "image": "https://s.yimg.com/bo/393397d9-e970-5d4f-bef1-23eb257d4f34_1795961457406.jpg",
-    "timestamp": 1797895237.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "eec6c799ce",
-    "title_fa": "‏سهام Viking اثر توافق AbbVie برای چاقی 28 ٪ کاهش یافت",
-    "title_en": "Viking Therapeutics Shares Plunge as AbbVie Strikes Obesity-Drug Deal",
-    "summary": [
-      "‏سهام Viking Therapeutics پس از اعلام توافق با AbbVie برای داروی چاقی 28 ٪ سقوط کرد",
-      "‏بازار انتظار قیمت بالاتر یا شرایط بهتر برای معامله را داشت و این باعث افت شدید شد",
-      "‏توافق شامل دریافت حق‌الامتیاز یا خرید داروی پیشرفته این شرکت است"
-    ],
-    "body_fa": "‏شرکت بیوتکنولوژی چاقی Viking Therapeutics پس از اعلام توافق با AbbVie برای دسترسی به داروی پیشرفته خود در زمینه چاقی، سهامش را 28 ٪ در یک روز از دست داد. معامله شامل دریافت حق‌الامتیاز یا خرید بخشی از داروی امیدوارکننده این شرکت است که پیش‌تر انتظارات سرمایه‌گذاران را برانگیخته بود. تحلیل‌گران می‌گویند قیمت توافق کمتر از پیش‌بینی‌های بازار بوده و این باعث نارضایتی سهامداران شد. اگرچه این توافق می‌تواند به AbbVie کمک کند تا در بازار داروهای چاقی حضور قوی‌تری داشته باشد، اما برای Viking به معنای کاهش ارزش سهام در کوتاه‌مدت است. این رویداد نشان می‌دهد که معاملات دارویی می‌توانند تأثیر قابل‌توجهی بر نوسان قیمت سهام شرکت‌های کوچک داشته باشند.",
-    "category": "تکنولوژی",
-    "subcategory": "بیوتکنولوژی چاقی",
-    "tag": "Viking",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/viking-therapeutics-shares-plunge-as-abbvie-strikes-obesity-drug-deal-9DIQioUUKXjoQAoAGrYS",
-    "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/viking-therapeutics-shares-plunge-as-abbvie-strikes-obesity-drug-deal-9DIQioUUKXjoQAoAGrYS",
-    "image": "https://s.yimg.com/bo/973ae9ee-6bbc-50d7-a235-38a3ec56de17_1797895652666.jpg",
-    "timestamp": 1797893379.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5a78d48b76",
-    "title_fa": "‏قانون جدید BAAJA موانع فدرال انرژی خورشیدی را کاهش داد",
-    "title_en": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local | OilPrice.com",
-    "summary": [
-      "‏ایالات متحده قانون BAAJA را تصویب کرد تا موانع فدرالی پروژه‌های انرژی خورشیدی را حذف کند.",
-      "‏این اقدام می‌تواند سرعت توسعه پروژه‌های خورشیدی بزرگ را افزایش دهد، اما موانع محلی همچنان مانع رشد می‌شوند.",
-      "‏در عین حال، سرمایه‌گذاری در باتری‌های داخلی به دلیل فشار بر واردات چینی افزایش می‌یابد."
-    ],
-    "body_fa": "‏ایالات متحده قانون Bipartisan American Affordability and Jobs Act (BAAJA) را به عنوان گسترده‌ترین اصلاحات انرژی در دهه‌های اخیر تصویب کرد. این قانون هدف دارد موانع فدرالی را برای پروژه‌های بزرگ انرژی، به‌ویژه نیروگاه‌های خورشیدی، حذف کند و زمان اتصال به شبکه را کوتاه‌تر سازد. اگرچه این اقدام می‌تواند برخی پروژه‌های چند ایالتی را تسهیل کند، اما بسیاری از موانع اصلی همچنان در سطوح ایالتی و شهری باقی مانده‌اند. در سال‌های اخیر، تولید برق خورشیدی در آمریکا به سرعت رشد کرده و به‌عنوان بزرگ‌ترین منبع افزودنی ظرفیت برق برای ۲۸ ماه متوالی تا پایان 2025 ، ۷۲٫۶٪ از کل افزودنی‌ها را تشکیل می‌داد. با این حال، سیاست‌های جدید ترامپ که مشوق‌های بیدن را حذف کرده و برخی تعهدات زیست‌محیطی ایالت‌ها را بازنگری می‌کند، سرمایه‌گذاری در ظرفیت‌های جدید خورشیدی را کند کرده است. علاوه بر این، فشار بر واردات باتری‌های چینی باعث شده تمرکز بر تولید داخلی باتری‌ها افزایش یابد تا شبکه‌ای متکی بر خورشید را پشتیبانی کند. به‌طور کلی، اگرچه BAAJA گامی مهم در جهت تسهیل پروژه‌های فدرالی است، اما برای رفع گلوگاه‌های واقعی خورشیدی نیاز به اقدامات گسترده‌تر در سطوح محلی و سیاست‌های تجاری است.",
-    "category": "انرژی و کالا",
-    "subcategory": "سیاست انرژی خورشیدی",
-    "tag": "خورشیدی",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
-    "clean_url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
-    "image": "https://s.yimg.com/bo/1c14bdfd-297d-5f24-b68c-bab357fc1697_1797892225599.jpg",
-    "timestamp": 1797889779.0,
     "sent_to_telegram": true
   }
 ]
