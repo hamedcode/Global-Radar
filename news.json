@@ -1,5 +1,137 @@
 [
   {
+    "id": "358e1a7356",
+    "title_fa": "‏قیمت مس در پی اعمال تعرفه جدید Donald Trump جهش کرد",
+    "title_en": "Trump shocks markets with new copper tariffs, causing prices to surge",
+    "summary": [
+      "‏قیمت مس در پی اعلام تعرفه 15 درصدی بر واردات مس توسط Donald Trump تا 18 درصد جهش کرد.",
+      "‏این تصمیم هزینه‌های تأمین تجهیزات برای مراکز داده، خودروهای برقی و شبکه برق را به شدت افزایش می‌دهد.",
+      "‏تعرفه جدید از جمعه آغاز شده و نرخ آن از آغاز سال 2028 به 30 درصد خواهد رسید."
+    ],
+    "body_fa": "‏تصمیم اخیر Donald Trump برای اعمال تعرفه 15 درصدی بر واردات مس تصفیه‌شده، بازارهای جهانی را شگفت‌زده کرد و موجب جهش چشمگیر قیمت این فلز صنعتی شد. قراردادهای آتی مس در ابتدای معاملات تا 18 درصد صعود کردند و همزمان بهای سایر فلزات اساسی و گرانبها نیز افزایش یافت. طبق اعلام کاخ سفید، این تعرفه از روز جمعه اجرایی می‌شود و قرار است از آغاز سال 2028 به 30 درصد برسد. کارشناسان هشدار داده‌اند که این اقدام هزینه‌های تأمین مواد اولیه برای ساخت مراکز داده، شبکه‌های برق و خودروهای برقی را به طور محسوسی افزایش خواهد داد. سهام شرکت‌های بزرگ معدنی نظیر Freeport-McMoRan و BHP Group در پی این خبر با رشد قابل‌توجهی همراه شد. هم‌زمان، انتشار گزارش‌هایی مبنی بر بررسی حملات بیشتر به ایران توسط دولت آمریکا، جهش بهای نفت را نیز در بازارهای جهانی به همراه داشت.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تعرفه‌های تجاری",
+    "tag": "مس",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "NBC NEWS",
+    "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+    "clean_url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+    "image": "https://s.yimg.com/bo/c508924c-3821-55f7-8900-cd5d264028ef_1798723480908.jpg",
+    "timestamp": 1798722073.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a0e1157e2e",
+    "title_fa": "‏ترکیه خواستار لغو تحریم‌های آمریکا پس از برچیدن S-400 شد",
+    "title_en": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
+    "summary": [
+      "‏دولت ترکیه اعلام کرد با حل مسئله سامانه‌های پدافندی S-400 ، واشنگتن باید روند لغو تحریم‌های دفاعی را آغاز کند.",
+      "‏این اقدام می‌تواند مسیر بازگشت آنکارا به برنامه جنگنده‌های F-35 و احیای همکاری‌های نظامی با ناتو را هموار کند.",
+      "‏آنکارا به دلیل خرید این سامانه‌های روسی، سال‌ها تحت تحریم‌های سخت‌گیرانه قانون CAATSA قرار داشته است."
+    ],
+    "body_fa": "‏دولت ترکیه از ایالات متحده خواسته است تا پس از توافق بر سر کنار گذاشتن سامانه‌های پدافند موشکی S-400 ساخت روسیه، روند اداری و قانونی لازم برای لغو تحریم‌ها علیه صنایع دفاعی این کشور را در اسرع وقت اجرا کند. خرید این سامانه‌ها در سال 2019 باعث شد آنکارا هدف تحریم‌های قانون CAATSA قرار گیرد و از برنامه توسعه جنگنده‌های نسل پنجم F-35 کنار گذاشته شود. مقامات ترکیه معتقدند با خروج این تسلیحات روسی، مانع اصلی برای ارتقای توان هوایی و همکاری‌های استراتژیک در ناتو برطرف خواهد شد. لغو این تحریم‌ها نیازمند همراهی کنگره آمریکا و بررسی‌های حقوقی پیچیده در واشنگتن است و مسیر نهایی این توافق هنوز با چالش‌های دیپلماتیک روبه‌رو خواهد بود.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط واشنگتن و آنکارا",
+    "tag": "تحریم‌های تسلیحاتی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/turkey-says-us-must-lift-sanctions-restrictions-after-removal-s-400-systems-2026-12-31/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/turkey-says-us-must-lift-sanctions-restrictions-after-removal-s-400-systems-2026-12-31",
+    "image": "https://s.yimg.com/bo/0d3c3288-e11f-5965-8be8-d4aa84c8b2ae_1798268953367.jpg",
+    "timestamp": 1798709355.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "246c16624d",
+    "title_fa": "‏قیمت نفت با انتشار گزارش احتمال حملات آمریکا جهش کرد",
+    "title_en": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "summary": [
+      "‏قیمت جهانی نفت در پی گزارش‌ها درباره بررسی حملات نظامی جدید آمریکا علیه ایران نزدیک به ۶ درصد جهش کرد.",
+      "‏بهای نفت Brent به بالای ۸۹ دلار رسید و بازارها نگران تشدید تنش‌ها و اختلال در تنگه هرمز هستند.",
+      "‏روزنامه The New York Times اعلام کرد Donald Trump هنوز تصمیم نهایی را نگرفته اما تنش‌های دیپلماتیک به اوج رسیده است."
+    ],
+    "body_fa": "‏بهای نفت خام پس از انتشار گزارشی از سوی روزنامه The New York Times مبنی بر بررسی حملات نظامی گسترده علیه ایران توسط Donald Trump ، نزدیک به ۶ درصد جهش کرد. بر اساس این گزارش، قراردادهای آتی نفت خام Brent با ۵.۹ درصد افزایش به رقم ۸۹.۳۱ دلار در هر بشکه و نفت WTI آمریکا نیز با رشدی مشابه به ۸۰.۸۸ دلار رسید. مقامات آمریکایی و اسرائیلی اعلام کرده‌اند که بن‌بست دیپلماتیک در پایان دادن به این درگیری‌ها، واشنگتن را به فکر بازگشت به اقدام نظامی گسترده انداخته است، هرچند Donald Trump هنوز تصمیم نهایی را اتخاذ نکرده است. در واکنش به این گزارش، Abbas Araghchi وزیر امور خارجه ایران با رد تهدیدها تأکید کرد که کشورش با فشار و ارعاب تسلیم نخواهد شد. تداوم تنش‌ها و ناامنی در مسیرهای کشتیرانی تنگه هرمز، نگرانی‌ها درباره اختلال در عرضه جهانی انرژی را شدت بخشیده و نفت را در مسیر بزرگ‌ترین رشد سالانه خود طی ۵ سال اخیر قرار داده است.",
+    "category": "انرژی و کالا",
+    "subcategory": "بازار نفت",
+    "tag": "قیمت نفت",
+    "urgency": 8,
+    "iran_relevant": true,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "clean_url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
+    "timestamp": 1798677600.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d567067fa0",
+    "title_fa": "‏دارایی چین از بدهی‌های خارجی به بالاترین سطح تاریخی رسید",
+    "title_en": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+    "summary": [
+      "‏سرمایه‌گذاری نهادهای چینی در بدهی‌های خارجی با رشدی 7 درصدی به رکورد تاریخی تازه‌ای دست یافت.",
+      "‏این جهش بازتاب‌دهنده تمایل سرمایه‌گذاران چینی به کسب بازدهی بالاتر در بازارهای بین‌المللی است.",
+      "‏تفاوت نرخ بهره و جذابیت دارایی‌های خارجی نقش مهمی در رکوردشکنی این جریان سرمایه داشته است."
+    ],
+    "body_fa": "‏گزارش‌های جدید نشان می‌دهد حجم دارایی‌های چین از بدهی‌ها و اوراق قرضه خارجی با رشدی 7 درصدی به بالاترین سطح تاریخی خود رسیده است. این روند صعودی ناشی از تلاش نهادها و سرمایه‌گذاران چینی برای دستیابی به بازدهی بالاتر در بازارهای مالی بین‌المللی ارزیابی می‌شود. با توجه به پایین بودن نرخ بهره در بازار داخلی چین، جذابیت سود اوراق قرضه خارجی انگیزه خروج سرمایه به سمت این دارایی‌ها را تقویت کرده است. این رکوردشکنی همچنین نشان‌دهنده راهبرد تنوع‌بخشی به دارایی‌ها در شرایط پیچیده ژئوپلیتیک و نوسانات بازارهای جهانی است. تحلیل‌گران تداوم این روند را نشانه‌ای از اثرگذاری تفاوت نرخ‌های بهره میان چین و سایر اقتصادهای بزرگ بر جریان‌های مالی بین‌المللی می‌دانند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "اوراق قرضه جهانی",
+    "tag": "بدهی خارجی",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798672980.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "9a30fa2b2f",
+    "title_fa": "‏چین معافیت‌های تعرفه‌ای برای کانادا را تمدید کرد",
+    "title_en": "China Extends Tariff Relief on Canada Under Deal With Carney",
+    "summary": [
+      "‏دولت چین معافیت‌های تعرفه‌ای اعمال‌شده علیه کانادا را تمدید کرد.",
+      "‏این تصمیم تنش‌های تجاری میان پکن و اتاوا را موقتاً کاهش می‌دهد.",
+      "‏این تمدید در چارچوب توافقی با Carney به سرانجام رسیده است."
+    ],
+    "body_fa": "‏دولت چین تصمیم گرفته است مهلت تخفیف‌ها و معافیت‌های تعرفه‌ای اعمال‌شده بر برخی کالاهای وارداتی از کانادا را تمدید کند. این توافق که در پی رایزنی‌ها با Carney حاصل شده، نشان‌دهنده تمایل دو طرف به مدیریت اختلافات تجاری موجود است. روابط اقتصادی میان پکن و اتاوا در سال‌های اخیر به دلیل محدودیت‌ها و تنش‌های سیاسی با چالش‌های متعددی روبه‌رو بوده است. تداوم این معافیت‌های گمرکی می‌تواند به تثبیت صادرات بخش‌هایی از اقتصاد کانادا به دومین اقتصاد بزرگ جهان کمک کند. تحلیل‌گران این اقدام را گامی محتاطانه اما مثبت در جهت کاهش تنش‌های تجاری میان دو کشور ارزیابی می‌کنند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت بین‌الملل",
+    "tag": "تعرفه تجاری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798663920.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "c15cf9f16f",
+    "title_fa": "‏قانون ممنوعیت خودروهای چینی با امضای Trump اجرایی شد",
+    "title_en": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+    "summary": [
+      "‏دونالد Trump لایحه ممنوعیت ورود خودروهای چینی را رسماً امضا و قانونی کرد.",
+      "‏این تصمیم خطر تشدید دوباره جنگ تجاری میان آمریکا و چین را به همراه دارد.",
+      "‏واشنگتن پیش‌تر نگرانی‌های امنیتی و حفظ توان رقابتی صنعت خودروسازی داخلی را دلیل این محدودیت‌ها دانسته بود."
+    ],
+    "body_fa": "‏طرح ممنوعیت ورود و فعالیت خودروهای ساخت چین با امضای دونالد Trump رسماً به قانون تبدیل شد تا مرحله تازه‌ای از تنش‌های ژئوپلیتیک میان دو اقتصاد بزرگ جهان آغاز شود. این تصمیم در شرایطی اتخاذ می‌شود که واشنگتن نسبت به خطرات امنیتی و جمع‌آوری داده‌ها توسط سیستم‌های هوشمند خودروهای چینی هشدار داده بود. امضای این مصوبه خطر بروز دور تازه‌ای از اقدامات تلافی‌جویانه تجاری از سوی پکن را افزایش می‌دهد و زنجیره تأمین صنعت خودروسازی را متأثر می‌کند. کارشناسان بر این باورند که این اقدام سخت‌گیرانه می‌تواند مراودات تجاری شرکت‌های خودروساز چندملیتی را نیز با چالش‌های حقوقی و لجستیکی جدیدی روبه‌رو سازد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "تجارت بین‌الملل",
+    "tag": "جنگ تجاری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798660860.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "c3e0d90a4e",
     "title_fa": "‏ترامپ قانون شرط‌بندی پیش‌بینی مرگ و جنگ را امضا کرد",
     "title_en": "Trump signs ban on prediction market gambling involving war and death",
@@ -6463,138 +6595,6 @@
     "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
     "image": "https://s.yimg.com/bo/474b9b43-ef95-53e6-aee8-c1600d082450_1797858685126.jpg",
     "timestamp": 1797858029.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "41a9d6c04e",
-    "title_fa": "‏بزرگ‌ترین شبکه برق آمریکا درباره خطر قطعی برق هشدار داد",
-    "title_en": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
-    "summary": [
-      "‏اپراتور بزرگ‌ترین شبکه برق آمریکا، PJM Interconnection ، درباره خطر قطعی برق هشدار داد.",
-      "‏سرعت ساخت نیروگاه‌های جدید و خطوط انتقال هنوز نتوانسته به جهش تقاضای مصرف برسد.",
-      "‏این ناترازی فزاینده می‌تواند پایداری انرژی در بخش‌های وسیعی از آمریکا را تهدید کند."
-    ],
-    "body_fa": "‏اپراتور PJM Interconnection که مدیریت بزرگ‌ترین شبکه برق در آمریکا را بر عهده دارد، نسبت به احتمال بروز خاموشی به دلیل رشد سرسام‌آور تقاضای انرژی هشدار داده است. این نهاد اعلام کرد که زیرساخت‌های فعلی انتقال نیرو و پروژه‌های تولید برق جدید نتوانسته‌اند با این افزایش سریع تقاضا همگام شوند. رشد شتابان مصرف، به‌ویژه با گسترش مراکز داده و برقی‌سازی صنایع، فشار بی‌سابقه‌ای بر سیستم وارد کرده است. در صورتی که اتصال ظرفیت‌های جدید تولید انرژی به شبکه تسریع نشود، پایداری شبکه در ساعات اوج مصرف با چالش جدی مواجه خواهد شد.",
-    "category": "انرژی و کالا",
-    "subcategory": "بحران شبکه برق",
-    "tag": "برق",
-    "urgency": 6,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46",
-    "clean_url": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797857940.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "633b8b0a0f",
-    "title_fa": "‏سنتوس پیره‌را: اثرات دومین‌دوره‌ای تورم محدود است",
-    "title_en": "ECB's Santos Pereira says inflation's second-round effects are contained",
-    "summary": [
-      "‏سنتوس پیره‌را، سیاست‌گذار ECB ، گفت اثرات دومین‌دوره‌ای تورم در اروپا محدود است.",
-      "‏این اظهارات می‌تواند فشار بر کاهش نرخ بهره را کاهش دهد و بازارهای مالی را آرام کند.",
-      "‏سنتوس پیره‌را افزود که هنوز ریسک‌های تورمی وجود دارد اما به‌نظر می‌رسد تحت کنترل هستند."
-    ],
-    "body_fa": "‏در روز دوشنبه، الفارو سنتوس پیره‌را، یکی از سیاست‌گذاران بانک مرکزی اروپا، اعلام کرد که اثرات دومین‌دوره‌ای تورم در منطقه محدود است و نشانه‌ای از شروع فرایند تثبیت قیمت‌هاست. او اشاره کرد که فشارهای دستمزد و قیمت‌ها هنوز وجود دارد اما به‌نظر می‌رسد تحت کنترل باشند. این دیدگاه می‌تواند انتظارات بازارها را نسبت به کاهش نرخ بهره در ماه‌های آینده کاهش دهد و نوسانات بازارهای مالی را آرام کند. با این حال، او هشدار داد که ریسک‌های تورمی به‌خصوص در بخش‌های انرژی و مواد غذایی همچنان باقی است. این اظهارات در حالی مطرح شد که بانک مرکزی اروپا به دنبال تعادل بین کنترل تورم و حمایت از رشد اقتصادی است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "تورم و سیاست پولی",
-    "tag": "تورم",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/markets/europe/ecbs-santos-pereira-says-inflations-second-round-effects-are-contained-2026-12-21/",
-    "clean_url": "https://www.reuters.com/markets/europe/ecbs-santos-pereira-says-inflations-second-round-effects-are-contained-2026-12-21",
-    "image": "https://s.yimg.com/bo/000ed489-3118-5dba-bf7d-48f7e09786dd_1797857098433.jpg",
-    "timestamp": 1797856348.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b2697879d1",
-    "title_fa": "‏پولند شرکت‌های دولتی را به افزایش هزینه‌های امنیت سایبری ملزم کرد",
-    "title_en": "Poland tells state firms to boost cybersecurity spending amid growing threats",
-    "summary": [
-      "‏دولت پولند به شرکت‌های دولتی دستور داد هزینه‌های امنیت سایبری را افزایش دهند",
-      "‏این اقدام پس از حمله سایبری به PKN Orlen و تهدیدهای هوش مصنوعی صورت گرفت",
-      "‏وزارت ویژه‌سرویس‌ها اعلام کرد کشور هدف اصلی جنگ سایبری است"
-    ],
-    "body_fa": "‏پولند به شرکت‌های تحت کنترل دولتی خود اعلام کرد که باید بودجه امنیت سایبری را افزایش دهند. این تصمیم پس از حملهٔ بزرگ سایبری به شرکت انرژی PKN Orlen اتخاذ شد که عملیات آن را مختل کرد و همچنین پس از بررسی یک حادثهٔ سایبری در واحدهای فروش برق شرکت Tauron اتخاذ شد. سرپرست خدمات ویژه، توماس زی‌مونیاک، گفت هوش مصنوعی و رایانه‌های فوق‌سریع باعث پیچیده‌تر شدن حملات سایبری شده‌اند و کشور به‌عنوان یکی از اهداف اصلی این جنگ شناخته می‌شود. پولند، به‌عنوان هم‌پیمان کلیدی اوکراین، روسیه را متهم به انجام حملات سایبری، تخریب و اطلاعات‌نادرست می‌کند، هرچند مسکو این ادعاها را رد می‌کند. این سیاست جدید نشان می‌دهد که دولت‌های اروپایی در حال تقویت زیرساخت‌های دیجیتال خود در برابر تهدیدهای پیشرفته هستند.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "امنیت‌سایبری",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters · via Yahoo News",
-    "url": "https://www.yahoo.com/news/articles/poland-tells-state-firms-boost-120233670.html",
-    "clean_url": "https://www.yahoo.com/news/articles/poland-tells-state-firms-boost-120233670.html",
-    "image": "https://media.zenfs.com/en/reuters.com/6be44e5bfb5f693e4ba69c275e71d17c.jpg_up.jpg",
-    "timestamp": 1797853922.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ae7102634e",
-    "title_fa": "‏دوپون Nelipak را به‌قیمت ۱٫۶۳ میلیارد دلار خریداری می‌کند",
-    "title_en": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63...",
-    "summary": [
-      "‏دوپون توافق کرد تا شرکت بسته‌بندی بهداشتی Nelipak را از Kohlberg به‌قیمت ۱٫۶۳ میلیارد دلار خریداری کند",
-      "‏این خرید حضور دوپون را در بازار بسته‌بندی دارویی گسترش می‌دهد",
-      "‏معامله می‌تواند رقابت در بسته‌بندی‌های ایمن و پایدار را تقویت کند"
-    ],
-    "body_fa": "‏دوپون اعلام کرد که شرکت بسته‌بندی بهداشتی Nelipak را از سرمایه‌گذار Kohlberg به‌قیمت ۱٫۶۳ میلیارد دلار خریداری خواهد کرد. این معامله بخشی از برنامه دوپون برای تقویت موقعیتش در بازار بسته‌بندی دارویی است. Nelipak با ارائه راه‌حل‌های بسته‌بندی ایمن و پایدار شناخته می‌شود و می‌تواند به دوپون در گسترش پورتفولیوی محصولاتش کمک کند. انتظار می‌رود توافق در سه ماه آینده نهایی شود و پس از آن، Nelipak به‌عنوان بخشی از واحدهای تجاری دوپون ادغام شود. این خرید می‌تواند فشار رقابتی بر سایر شرکت‌های بسته‌بندی دارویی را افزایش دهد و نوآوری در این حوزه را تسریع کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "DuPont",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-    "clean_url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272",
-    "image": "https://s.yimg.com/bo/3102053d-197b-5f94-85ea-6138e8424a67_1793708294733.jpg",
-    "timestamp": 1797852748.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "ce57401c9a",
-    "title_fa": "‏مایکروسافت استودیوی سازنده Dishonored را تعطیل کرد",
-    "title_en": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
-    "summary": [
-      "‏مایکروسافت تصمیم به حذف استودیوی سازنده‌ی Dishonored گرفت.",
-      "‏این اقدام پس از ادغام ZeniMax نشان‌دهنده تغییرات ساختاری و خطر برای پروژه‌های آینده است.",
-      "‏خالق BioShock ، Ken Levine ، این تصمیم را تعجب‌آور ندانست."
-    ],
-    "body_fa": "‏مایکروسافت پس از خرید ZeniMax Studios ، اعلام کرد استودیوی مسئول بازی‌های Dishonored را تعطیل می‌کند و کارکنان آن را اخراج می‌نماید. خالق BioShock ، Ken Levine ، در واکنش به این خبر گفت که چالش‌های تجاری این نوع بازی‌ها را می‌داند و از این تصمیم تعجب نمی‌کند. این اقدام نشان‌دهندهٔ تمرکز مایکروسافت بر عایدی‌پذیری و بازنگری در پورتفولیوی خود است. بسته شدن استودیو می‌تواند برنامه‌های آیندهٔ سری Dishonored ، از جمله نسخهٔ سوم، را به خطر بیندازد. تحلیل‌گران این تغییر را نشانه‌ای از بازسازی استراتژیک شرکت در بازار بازی‌های بزرگ می‌دانند.",
-    "category": "گیم",
-    "subcategory": "استودیوهای بازی",
-    "tag": "Microsoft",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-    "clean_url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator",
-    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797850620.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "29a5525667",
-    "title_fa": "‏قیمت نفت به دلیل حملات ایران و Houthis افزایش یافت",
-    "title_en": "Oil prices choppy as market assesses Middle East attacks and supply expectations",
-    "summary": [
-      "‏قیمت نفت در صبح دوشنبه به دلیل نگرانی‌های مداوم از حملات ایران و Houths به تأسیسات و تانکرهای نفتی افزایش یافت.",
-      "‏این نگرانی‌ها می‌تواند فشار بر بازار جهانی نفت را ادامه دهد و نوسان قیمت‌ها را تشدید کند.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند قیمت‌ها تا پایان هفته ممکن است بالاتر بروند."
-    ],
-    "body_fa": "‏قیمت نفت در معاملات اولیه دوشنبه افزایش یافت، چرا که نگرانی‌ها دربارهٔ حملات مداوم ایران و Houths به تأسیسات نفتی و تانکرها ادامه دارد. این حملات، که هدفشان تخریب زیرساخت‌های انرژی است، باعث اضطراب بازارهای جهانی شد. تحلیل‌گران بر این باورند که هرگونه تشدید در این درگیری‌ها می‌تواند فشار بر عرضه نفت را افزایش داده و نوسانات قیمتی را تشدید کند. در نتیجه، پیش‌بینی می‌شود که قیمت نفت در روزهای آینده تحت تأثیر این تحولات ژئوپلیتیک باقی بماند. این وضعیت برای کشورهای وابسته به واردات نفت، به‌ویژه ایران، پیامدهای اقتصادی مهمی دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت نفت",
-    "tag": "نفت",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
-    "clean_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797849540.0,
     "sent_to_telegram": true
   }
 ]
