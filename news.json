@@ -1,5 +1,71 @@
 [
   {
+    "id": "7f3197e192",
+    "title_fa": "‏استان ویرجینیا به دلیل تهدیدهای سایبری حالت اضطراری اعلام کرد",
+    "title_en": "Virginia governor declares state of emergency in response to escalating cyber...",
+    "summary": [
+      "‏استان ویرجینیا در پی حملات سایبری گسترده و یک حمله باج‌افزاری به سامانه‌های دولتی، حالت اضطراری اعلام کرد.",
+      "‏این اقدام باعث تقویت اقدامات امنیتی، تخصیص بودجه اضطراری و درخواست کمک فدرال برای محافظت از زیرساخت‌های حیاتی می‌شود.",
+      "‏گ ouver نر Abigail Spanberger نیز فرمان داد تا تمام نهادهای دولتی برنامه‌های اضطراری سایبری را فعال کنند."
+    ],
+    "body_fa": "‏روز پنجشنبه، گ ouver نر ویرجینیا Abigail Spanberger پس از یک حمله باج‌افزاری به سامانه‌های بهداشتی و سایر نهادهای دولتی، حالت اضطراری اعلام کرد. او دستور داد تا تمام ادارات دولتی برنامه‌های اضطراری سایبری خود را فعال کنند و بودجه اضطراری برای ارتقاء زیرساخت‌های امنیتی اختصاص دهند. همچنین درخواست کمک فدرال از وزارت امنیت داخلی و FBI برای شناسایی منبع حملات و جلوگیری از گسترش آن شد. این اقدام نشان‌دهنده افزایش نگرانی‌ها درباره تهدیدهای سایبری در ایالات متحده است و ممکن است سایر ایالت‌ها را به اتخاذ تدابیر مشابه وادار کند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "حالت اضطراری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+    "clean_url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31",
+    "image": "https://s.yimg.com/bo/5bf28f48-f43f-5cb7-addb-b412bee86014_1798747639275.jpg",
+    "timestamp": 1798746776.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ad50044c81",
+    "title_fa": "‏کنگو و حامیان رواندا ماه آتش‌بس شرق را اعلام کردند",
+    "title_en": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+    "summary": [
+      "‏دولت کنگو و گروه‌های حامی رواندا یک ماه آتش‌بس در شرق کشور اعلام کردند",
+      "‏این توقف برای تسهیل عملیات‌های انسانی و کاهش تلفات غیرنظامی مهم است",
+      "‏آتش‌بس می‌تواند مسیر مذاکرات صلح‌آمیز را هموار کند"
+    ],
+    "body_fa": "‏دولت جمهوری دموکراتیک کنگو و نیروهای مسلح حامی رواندا توافق کردند که یک ماه آتش‌بس در مناطق شرقی کشور برقرار شود. این تصمیم به منظور تسهیل دسترسی سازمان‌های بشردوستانه به جمعیت‌های آواره و کاهش تلفات غیرنظامی اتخاذ شد. در طول این دوره، سازمان ملل و نهادهای بین‌المللی قصد دارند کمک‌های اضطراری را به مناطق تحت کنترل گروه‌های مخالف تحویل دهند. اگرچه این آتش‌بس می‌تواند گامی مثبت برای مذاکرات صلح‌آمیز باشد، اما نگرانی‌ها دربارهٔ پایبندی به تعهدات و احتمال تجدید درگیری‌ها باقیست. نظرسنجی‌های محلی نشان می‌دهد که جمعیت محلی به این اقدام امیدواری دارد که به ثبات طولانی‌مدت منجر شود.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "آتش‌بس شرق",
+    "tag": "کنگو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1798274894911.jpg",
+    "timestamp": 1798746176.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "bb76478a60",
+    "title_fa": "‏پروسورهای فرانسه هکر OxRuby را مسئول چندین نفوذ سایبری می‌دانند",
+    "title_en": "France prosecutors say suspect same hacker behind holiday cyberattacks",
+    "summary": [
+      "‏پروسورهای فرانسه هکر OxRuby را مقصر چهار نفوذ سایبری در تعطیلات سال نو اعلام کردند",
+      "‏این حملات به وب‌سایت‌های پارلمان، سامانه ملی شناسایی، ثبت املاک و Parcoursup دسترسی یافتند و داده‌های میلیون‌ها نفر را به سرقت بردند",
+      "‏هکر ادعا کرد 120.4 میلیون رکورد گواهینامه رانندگی و 81 میلیون رکورد املاک را دزدیده است"
+    ],
+    "body_fa": "‏پروسورهای پاریس اعلام کردند که هکر شناخته‌شده به نام OxRuby مسئول چهار حمله سایبری در تعطیلات سال نو بوده است. این نفوذها به وب‌سایت پارلمان، سامانه ملی شناسایی (ANTS)، سامانه ثبت املاک و پلتفرم پذیرش دانشگاهی Parcoursup هدف گرفته و باعث سرقت داده‌های میلیون‌ها شهروند شده‌اند. بر اساس ادعای هکر، 120.4 میلیون رکورد گواهینامه رانندگی و 70 هزار اسکن کارت‌های شناسایی و پاسپورت به دست او رسیده و همچنین 81 میلیون رکورد ثبت املاک شامل اطلاعات ورود 35 میلیون فرد و 3.5 میلیون شرکت به سرقت رفته است. وزارت داخلی پس از این حمله سامانه ANTS را موقتاً قطع کرد و مقامات هشدار دادند که این موج حملات با استفاده از هوش مصنوعی پیشرفته رخ داده است. این رخدادها پیش از انتخابات ریاست‌جمهوری سال آینده رخ داده و نگرانی‌ها درباره امنیت داده‌های شخصی و تأثیرات سیاسی آن را افزایش داده‌اند.",
+    "category": "تکنولوژی",
+    "subcategory": "حملات سایبری",
+    "tag": "داده‌نقض",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "AFP · via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/france-prosecutors-suspect-same-hacker-192005852.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/france-prosecutors-suspect-same-hacker-192005852.html",
+    "image": "https://media.zenfs.com/en/afp.com/a37b99e437a92b36db3543b41624602e.jpg_up.jpg",
+    "timestamp": 1798746174.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "addcb795f0",
     "title_fa": "‏روسی‌ها خانه‌های پناهندگان اوکراینی را مصادره و به دیگران می‌دهند",
     "title_en": "She fled a deadly siege in Ukraine. Then Russia gave her home to a stranger.",
@@ -66,6 +132,94 @@
     "sent_to_telegram": true
   },
   {
+    "id": "5603330501",
+    "title_fa": "‏وزیر خارجه ایران آمادگی جنگ را در صورت حمله آمریکا",
+    "title_en": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+    "summary": [
+      "‏ایران اعلام کرد آمادهٔ تجدید جنگ است اگر ترامپ حملات جدیدی به این کشور انجام دهد.",
+      "‏این اظهارات می‌تواند تنش‌های خاورمیانه را تشدید کند و بر بازارهای نفت و سهام جهانی اثر بگذارد.",
+      "‏وزیر خارجه، عباس آراغچی، گفت هر حمله جدیدی «منجر به جنگ گسترده» خواهد شد."
+    ],
+    "body_fa": "‏وزیر خارجه ایران، عباس آراغچی، روز پنجشنبه گفت ایران آمادهٔ تجدید جنگ است اگر ایالات متحده تحت رهبری ترامپ به این کشور حمله جدیدی انجام دهد. او افزود هر اقدام نظامی جدید می‌تواند به یک جنگ گسترده در منطقه منجر شود و صلح را به خطر اندازد. این اظهارات پس از گزارش نیویورک تایمز درباره احتمال ادامه حملات هوایی آمریکا به ایران منتشر شد. آراغچی تأکید کرد که چنین حمله‌ای نه تنها تلاش‌های پایان جنگ را خنثی می‌کند، بلکه امنیت کل خاورمیانه را تهدید می‌کند. او هشدار داد که ایران برای دفاع از سرزمین‌های خود تمام گزینه‌ها را در نظر دارد. این بیانیه می‌تواند نوسانات قیمت نفت و نگرانی‌های سرمایه‌گذاران در بازارهای جهانی را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "تنش خاورمیانه",
+    "tag": "ایران-آمریکا",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798719540.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a73a03cfb4",
+    "title_fa": "‏شی جین‌پینگ خواستار روابط صلح‌آمیز با تایوان شد",
+    "title_en": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+    "summary": [
+      "‏شی جین‌پینگ در سخنرانی سالانه‌اش خواستار صلح در روابط چین‑تایوان شد.",
+      "‏این پیام در پس‌زمینه اظهارات ترامپ درباره تایوان که نگرانی بین‌المللی برانگیخت، اهمیت دارد.",
+      "‏تحلیل‌گران به دنبال نشانه‌ای از تغییر موضع پکن در مقابل فشارهای واشنگتن هستند."
+    ],
+    "body_fa": "‏در سخنرانی سالانه‌اش که روز پنج‌شنبه برگزار می‌شود، رئیس‌جمهور چین شی جین‌پینگ بر ضرورت حفظ صلح و ثبات در روابط با تایوان تأکید کرد. این بیانیه در حالی مطرح می‌شود که اظهارات اخیر رئیس‌جمهور آمریکا دونالد ترامپ درباره تایوان نگرانی‌های بین‌المللی را برانگیخته است. شی در ادامه گفت که چین به دنبال حل مسالمت‌آمیز اختلافات است و از هر گونه اقدام تند و تیز خودداری می‌کند. کارشناسان به دنبال هر نشانه‌ای از تغییر استراتژی پکن هستند که می‌تواند بر تنش‌های منطقه‌ای و بازارهای مالی جهانی تأثیر بگذارد. اگرچه چین هنوز موضع خود را در مورد حاکمیت تایوان ثابت نگه داشته، این پیام می‌تواند نشانگر تمایل به کاهش تنش‌ها باشد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط چین‑تایوان",
+    "tag": "تایوان",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798719540.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "94f85067a5",
+    "title_fa": "‏تشدید آمریکا بر کوبا، چین را در معرض خطر می‌گذارد",
+    "title_en": "Analysis-From solar power to alleged spying: Trump strikes threaten China-Cuba...",
+    "summary": [
+      "‏آمریکا این هفته با حملات هوایی به بندر هوآنا، تهدیدهای جدیدی علیه کوبا انجام داد",
+      "‏این اقدام می‌تواند روابط تجاری و سرمایه‌گذاری چین در کوبا را تحت فشار قرار دهد",
+      "‏چین به‌همراه پروژه‌های برق و مخابراتی در جزیره حضور دارد و به‌دلیل تحریم‌ها پرداخت‌های طولانی‌مدت می‌پذیرد"
+    ],
+    "body_fa": "‏در پایان سال ۲۰۲۶، نیروی هوایی ایالات متحده به تاسیسات بندری هوآنا در کوبا حمله کرد و رئیس‌جمهور ترامپ گفت این تنها آغاز است. چین که سال‌ها به‌عنوان شریک اقتصادی و ایدئولوژیک کوبا شناخته می‌شود، در زمینه ساخت نیروگاه‌ها، تأمین ماشین‌آلات و توسعه شبکه‌های مخابراتی سرمایه‌گذاری کرده و پرداخت‌های طولانی‌مدت می‌پذیرد. واشنگتن ادعا می‌کند ایستگاه‌های جاسوسی چینی در جزیره وجود دارد؛ هر دو طرف این ادعاها را رد می‌کنند. این تشدید می‌تواند پروژه‌های چینی را با ریسک‌های سیاسی و مالی بیشتری مواجه کند و روابط چین‑کوبا را تحت فشار بگذارد. کارشناسان می‌گویند چین با توجه به تجربه بحران موشکی کوبا در سال ۱۹۶۲، محتاطانه رفتار خواهد کرد تا از تشدید تنش‌های بزرگ جلوگیری کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "روابط چین-کوبا",
+    "tag": "تشدید_امریکا",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters · via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/analysis-solar-power-alleged-spying-114243191.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/analysis-solar-power-alleged-spying-114243191.html",
+    "image": "https://media.zenfs.com/en/reuters.com/c93ace0ee6ea956ae6e4ad637f554dc7.jpg_up.jpg",
+    "timestamp": 1798717373.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "5221cd24ef",
+    "title_fa": "‏وضع تعرفه 15 درصدی بر واردات مس توسط Donald Trump",
+    "title_en": "Trump hits refined copper imports with 15% tariff",
+    "summary": [
+      "‏رئیس‌جمهور Donald Trump فرمانی برای اعمال تعرفه 15 درصدی بر واردات مس تصفیه‌شده امضا کرد.",
+      "‏این تصمیم سیاست‌های تجاری تهاجمی آمریکا را گسترش می‌دهد و زنجیره تأمین فلزات صنعتی را متأثر می‌کند.",
+      "‏این تعرفه‌ها از ابتدای سال 2027 اجرایی می‌شوند و یک سال بعد به 30 درصد افزایش خواهند یافت."
+    ],
+    "body_fa": "‏رئیس‌جمهور Donald Trump با امضای فرمانی جدید، تعرفه 15 درصدی بر واردات مس تصفیه‌شده به آمریکا اعمال کرد. بر اساس این تصمیم، تعرفه‌های مذکور از تاریخ 1 ژانویه 2027 اجرایی خواهند شد. همچنین طبق این طرح، نرخ این تعرفه‌ها دقیقاً یک سال پس از آغاز اجرا به 30 درصد جهش پیدا خواهد کرد. این اقدام تازه می‌تواند هزینه‌های تولید در صنایع الکترونیک، خودروسازی و ساخت‌وساز ایالات متحده را به‌شدت تحت تأثیر قرار دهد و ساختار مبادلات جهانی این فلز استراتژیک را دستخوش تغییر کند.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "سیاست تجاری و تعرفه",
+    "tag": "تعرفه مس",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+    "clean_url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798716600.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "2019d5cbf9",
     "title_fa": "‏قیمت نفت برنت تا ۲۰۲۷ زیر ۹۰ دلار می‌ماند",
     "title_en": "The fragile Jenga tower keeping oil prices below $100 a barrel",
@@ -85,6 +239,50 @@
     "clean_url": "https://www.msn.com/en-us/money/economy/the-fragile-jenga-tower-keeping-oil-prices-below-100-a-barrel/ar-AA2kFwro",
     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA27huyv.img?w=768&h=432&m=6",
     "timestamp": 1798711619.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1180c197dc",
+    "title_fa": "‏آمریکا در کوبا ترک جزیره را به شهروندانش توصیه کرد",
+    "title_en": "US embassy says Americans in Cuba should consider departing the island",
+    "summary": [
+      "‏سفارت آمریکا در کوبا اعلام کرد که شهروندان آمریکایی باید به خروج از جزیره فکر کنند.",
+      "‏این توصیه پس از حملهٔ رئیس‌جمهور دونالد ترامپ به کوبا در دوشنبه صادر شد و نگرانی‌های امنیتی را افزایش داد.",
+      "‏دموکرات‌ها این اقدام را انتقاد کردند و خواستار تدابیر حفاظتی بیشتر برای آمریکایی‌ها شدند."
+    ],
+    "body_fa": "‏سفارت ایالات متحده در هوانا روز چهارشنبه اعلام کرد که شهروندان آمریکایی مقیم در کوبا باید به خروج از این جزیره فکر کنند. این توصیه پس از آن که رئیس‌جمهور جمهوری‌خواه دونالد ترامپ تصمیم به انجام حملهٔ نظامی به کوبا در دوشنبه گرفت، صادر شد. حمله منجر به تشدید تنش‌های نظامی بین دو کشور شد. دموکرات‌ها این اقدام را به شدت نقد کرده و خواستار اتخاذ تدابیر حفاظتی بیشتر برای آمریکایی‌های مقیم در کوبا شدند. این رویداد می‌تواند روابط تجاری و مسافرتی بین آمریکا و کوبا را به خطر اندازد و فشارهای اقتصادی جدیدی بر هر دو طرف وارد کند. کارشناسان پیش‌بینی می‌کنند که سفرهای تفریحی و تجاری آمریکایی به کوبا در هفته‌های آینده به شدت کاهش یابد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط آمریکا-کوبا",
+    "tag": "آمریکا-کوبا",
+    "urgency": 8,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/us/us-embassy-says-americans-cuba-should-consider-departing-island-2026-12-31/",
+    "clean_url": "https://www.reuters.com/world/us/us-embassy-says-americans-cuba-should-consider-departing-island-2026-12-31",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798710960.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2997de3c16",
+    "title_fa": "‏موج حملات سایبری مبتنی بر هوش مصنوعی آسیا را فراگرفت",
+    "title_en": "A Christmas wave of AI-enabled cyberattacks hits Asia’s banks, hospitals, and ai...",
+    "summary": [
+      "‏حملات سایبری پیشرفته و مجهز به هوش مصنوعی در تعطیلات کریسمس نهادهای مالی، درمانی و فرودگاهی آسیا را هدف قرار دادند.",
+      "‏این حملات گسترده باعث سرقت مالی و افشای اطلاعات میلیون‌ها مسافر و شهروند در کشورهای مختلف شده است.",
+      "‏کشورهای سنگاپور، هنگ‌کنگ، چین و کره جنوبی بالاترین سطح آماده‌باش سایبری را اعلام کرده‌اند."
+    ],
+    "body_fa": "‏موج گسترده‌ای از حملات سایبری مبتنی بر هوش مصنوعی در ایام کریسمس، زیرساخت‌های بانکی، مراکز درمانی و فرودگاه‌های بزرگ منطقه آسیا را هدف قرار داده است. سنگاپور یکی از آسیب‌دیده‌ترین کشورها بوده و پس از گزارش دست‌کم 33 حادثه سایبری طی دو ماه گذشته، سطح هشدار امنیتی خود را افزایش داده است؛ از جمله نفوذ به Changi Airport Group که به افشای اطلاعات گذرنامه حدود 1,700,000 مسافر منجر شد. همچنین در شب کریسمس، حمله به درگاه بانکداری آنلاین Maybank در سنگاپور باعث انتقال غیرمجاز حدود 174,400 دلار از حساب بیش از صد مشتری گردید. هم‌زمان، شرکت امنیتی Fortinet اعلام کرد تنها در هنگ‌کنگ طی یک ماه گذشته از 45,000,000 تلاش برای نفوذ جلوگیری کرده است. در چین نیز حساب‌های تسویه بیش از 50 شرکت پرداخت شخص ثالث هک شده و گمرک کره جنوبی نیز از افشای اطلاعات شخصی 860,000 مسافر بر اثر نفوذ سایبری خبر داده است.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری و هوش مصنوعی",
+    "tag": "امنیت سایبری",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Fortune · via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/christmas-wave-ai-enabled-cyberattacks-095738990.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/christmas-wave-ai-enabled-cyberattacks-095738990.html",
+    "image": "https://media.zenfs.com/en/fortune_175/21d4e2dc405b286668d0fe9160f2b7d9.jpg",
+    "timestamp": 1798710174.0,
     "sent_to_telegram": true
   },
   {
@@ -173,6 +371,28 @@
     "clean_url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798704660.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "8d951912a6",
+    "title_fa": "‏رشد اقتصادی چین به ۴.۶٪ کاهش یافت",
+    "title_en": "China Growth Slows to 4.6% as Xi Projects Confidence for 2027",
+    "summary": [
+      "‏رشد سالانهٔ اقتصاد چین به ۴.۶٪ رسید.",
+      "‏این کاهش نشان‌دهندهٔ کندی رشد بزرگ‌ترین اقتصاد جهان است.",
+      "‏شی جین‌پینگ هدف رشد ۵٪ تا سال ۲۰۲۷ را اعلام کرد."
+    ],
+    "body_fa": "‏آمارهای جدید نشان می‌دهد که نرخ رشد ناخالص داخلی چین در سال جاری به ۴.۶٪ کاهش یافته است، که پایین‌تر از پیش‌بینی‌های اکثر تحلیل‌گران بود. این افت نشان می‌دهد که اقتصاد چین با چالش‌های داخلی و فشارهای خارجی مواجه است. در همین حال، رئیس‌جمهور شی جین‌پینگ ابراز امیدواری کرد که با اصلاحات ساختاری و حمایت‌های دولتی، اقتصاد چین تا سال ۲۰۲۷ به نرخ رشد حدود ۵٪ برسد. کارشناسان هشدار می‌دهند که اگر این هدف محقق نشود، می‌تواند تأثیرات منفی بر بازارهای جهانی داشته باشد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "رشد اقتصادی",
+    "tag": "چین",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-growth-slows-to-4-6-as-xi-projects-confidence-for-2027",
+    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-31/china-growth-slows-to-4-6-as-xi-projects-confidence-for-2027",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798688760.0,
     "sent_to_telegram": true
   },
   {
@@ -6376,225 +6596,6 @@
     "clean_url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
     "image": "https://s.yimg.com/bo/1c14bdfd-297d-5f24-b68c-bab357fc1697_1797892225599.jpg",
     "timestamp": 1797889779.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "639ad5ee4c",
-    "title_fa": "‏Anthropic مدل‌های جدید Claude Opus 5.6 و Sonnet 5.6 را عرضه کرد",
-    "title_en": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-    "summary": [
-      "‏Anthropic دو مدل هوش مصنوعی جدید Claude Opus 5.6 و Claude Sonnet 5.6 را معرفی کرد",
-      "‏مدل Opus برای کدنویسی، بهداشت و حقوق بهبود یافته و Sonnet برای کارهای تکراری مثل بررسی جدول‌ها مناسب است",
-      "‏این انتشار همزمان با واکنش‌های منفی به سیاست‌های جدید محدودیت پیش‌آموزی Anthropic صورت گرفت"
-    ],
-    "body_fa": "‏Anthropic دو مدل هوش مصنوعی جدید به نام‌های Claude Opus 5.6 و Claude Sonnet 5.6 را امروز اعلام کرد. Claude Opus 5.6 به عنوان یک همکار بهتر نسبت به نسخه قبلی توی زمینه‌های کدنویسی، بهداشت و کارهای حقوقی عملکرد بالاتری دارد. Claude Sonnet 5.6 به‌عنوان مدل پیش‌فرض برای کاربران رایگان معرفی شد و برای کارهای تکراری مثل بررسی صفحات گسترده و صندوق‌های ورودی بهینه شده است. این عرضه همزمان با اعلام سیاست‌های جدید Anthropic برای مسدود کردن درخواست‌های پیش‌آموزی صورت می‌گیرد که باعث انتقادات برخی مدیران فناوری از جمله ایلان ماسک شده است. Anthropic معتقد است این محدودیت‌ها برای ایمنی هوش مصنوعی ضروری هستند و می‌خواهد ریسک‌های توسعه سریع مدل‌ها را کاهش دهد.",
-    "category": "تکنولوژی",
-    "subcategory": "مدل‌های هوش مصنوعی",
-    "tag": "Anthropic",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-    "clean_url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-    "image": "https://s.yimg.com/bo/9871fc88-11c7-54aa-a508-146f3212e66c_1797882682923.jpg",
-    "timestamp": 1797882724.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d52b5b40bd",
-    "title_fa": "‏کنگره ممنوعیت شرط‌بندی پیش‌بینی مرگ و جنگ را تصویب کرد",
-    "title_en": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
-    "summary": [
-      "‏کنگره ایالات‌متحده قانون دوپارتی برای ممنوع کردن شرط‌بندی‌های پیش‌بینی بر مرگ، ترور و جنگ تصویب کرد",
-      "‏این اقدام بازارهای پیش‌بینی تحت نظارت فدرال را محدود می‌کند و نگرانی‌های اخلاقی و مالی را برطرف می‌کند",
-      "‏قانون می‌تواند بر پلتفرم‌های شرط‌بندی آنلاین و سرمایه‌گذاران اثر بگذارد"
-    ],
-    "body_fa": "‏قانونی دوحزبی در کنگره ایالات‌متحده تصویب شد که شرط‌بندی‌های پیش‌بینی مرتبط با مرگ، ترور و جنگ را در بازارهای تحت نظارت فدرال ممنوع می‌کند. این اقدام به‌عنوان پاسخی به انتقادات اخلاقی و خطرات مالی این نوع شرط‌بندی‌ها مطرح شد. قانون بر تمام پلتفرم‌های آنلاین که تحت قوانین فدرال عمل می‌کنند اعمال می‌شود و می‌تواند فعالیت‌های موجود را متوقف یا محدود کند. منتقدان می‌گویند این مقررات ممکن است نوآوری در حوزه پیش‌بینی‌های مالی را محدود کند، در حالی که حامیان آن به حفظ ارزش‌های اخلاقی و جلوگیری از سوءاستفاده‌های احتمالی اشاره می‌کنند. اثرات این قانون بر بازارهای شرط‌بندی و سرمایه‌گذاران هنوز به‌طور کامل مشخص نیست.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "قوانین مالی",
-    "tag": "پیش‌بینی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Associated Press",
-    "url": "https://apnews.com/article/prediction-markets-bets-war-assassination-congress-6aca06ef931f6f0e6226e7f50007e0e9",
-    "clean_url": "https://apnews.com/article/prediction-markets-bets-war-assassination-congress-6aca06ef931f6f0e6226e7f50007e0e9",
-    "image": "https://s.yimg.com/bo/ede1f11b-b709-5e66-884d-4b23229c4b3c_1797880845871.jpg",
-    "timestamp": 1797880038.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "a75e68f372",
-    "title_fa": "‏بانک‌های بزرگ پیش‌بینی رشد خورشیدی در سال 2027",
-    "title_en": "Goldman and two other banks see a solar rebound in 2027. Here are their stock...",
-    "summary": [
-      "‏بانک‌های Goldman Sachs و دو بانک دیگر پیش‌بینی کردند که سرمایه‌گذاری در انرژی خورشیدی در سال 2027 به‌طور قابل‌توجهی افزایش یابد.",
-      "‏این پیش‌بینی همراه با نظرسنجی فدرال رزرو دالاس درباره هزینه‌های سرمایه‌ای نفت و گاز و رکورد مصرف زغال‌سنگ جهانی است.",
-      "‏شرکت‌های نفتی انتظار ندارند که قیمت نفت به‌بالای 100 دلار برسد و سرمایه‌گذاری خود را تغییر دهند."
-    ],
-    "body_fa": "‏بانک‌های Goldman Sachs و دو بانک دیگر پیش‌بینی کردند که سرمایه‌گذاری در انرژی خورشیدی در سال 2027 به‌طور چشمگیری افزایش یابد. این پیش‌بینی در حالی مطرح شد که نظرسنجی جدید فدرال رزرو دالاس نشان داد اکثر شرکت‌های نفت و گاز قصد ندارند هزینه سرمایه‌ای خود را در سال آینده به‌طور قابل‌توجهی افزایش دهند. مدیران 115 شرکت نفتی گفتند هزینه‌های سرمایه‌ایشان یا ثابت می‌ماند یا فقط کمی افزایش می‌یابد و انتظار دارند قیمت نفت بین 70 تا 90 دلار در سال آینده باقی بماند. علاوه بر این، نظرسنجی نشان داد تقریباً 72 درصد شرکت‌ها حتی اگر قیمت نفت در نیمه اول 2027 بالاتر از بودجه‌شان باشد، تغییری در برنامه‌های خود ایجاد نمی‌کنند. در زمینه زغال‌سنگ، گزارش‌ها نشان می‌دهد که سال جاری بیشترین مصرف زغال‌سنگ تاریخ را داشته و احتمالاً سال آینده نیز این روند ادامه خواهد یافت. این ترکیب از پیش‌بینی‌های خورشیدی، سرمایه‌گذاری ثابت نفت و رکورد مصرف زغال‌سنگ می‌تواند نشانگر تغییرات ساختاری در بازار انرژی جهانی باشد.",
-    "category": "انرژی و کالا",
-    "subcategory": "سرمایه‌گذاری انرژی",
-    "tag": "انرژی خورشیدی",
-    "urgency": 5,
-    "iran_relevant": true,
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-    "clean_url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-    "image": "https://s.yimg.com/bo/e4612e8a-6dac-5d14-a6c3-a4c0a2014979_1796812138633.jpg",
-    "timestamp": 1797877638.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2ebadcc7a5",
-    "title_fa": "‏رئیس‌جمهور شیلی برای اعمال تحریم علیه Anglo American درخواست کرد",
-    "title_en": "Chile's president seeks sanctions against copper mining company over polluting...",
-    "summary": [
-      "‏رئیس‌جمهور شیلی، گابریل بوریک، پس از آلودگی شدید آب توسط معدن مس Anglo American ، تحریم‌ها را طلب کرد",
-      "‏این اقدام می‌تواند فشار بین‌المللی بر شرکت و تأثیر بر عرضه مس جهانی داشته باشد",
-      "‏شرکت در حال بررسی پاسخ و ممکن است جریمه‌های مالی اعمال شود"
-    ],
-    "body_fa": "‏رئیس‌جمهور شیلی، گابریل بوریک، پس از وقوع نشت آب‌های آلوده از معدن مس Anglo American در منطقه آنتوفاگاستا، به‌سرعت خواستار تحریم‌های بین‌المللی علیه این شرکت شد. او اعلام کرد که دولت برای جلوگیری از آسیب‌های بیشتر به منابع آب و جوامع محلی، اقدامات قانونی و دیپلماتیک را پیگیری خواهد کرد. Anglo American گفته است که در حال بررسی حادثه و همکاری با مقامات محلی برای رفع خسارت است. چون شیلی حدود ۲۸٪ از تولید جهانی مس را تأمین می‌کند، هر گونه اختلال در استخراج می‌تواند بر قیمت‌های جهانی مس تأثیر بگذارد. این تصمیم همچنین نشانگر افزایش فشارهای زیست‌محیطی بر شرکت‌های معدنی بزرگ است.",
-    "category": "انرژی و کالا",
-    "subcategory": "آلودگی محیط‌زیست",
-    "tag": "AngloAmerican",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Associated Press",
-    "url": "https://apnews.com/article/chile-mining-spill-copper-river-anglo-american-5de106cdb393157406f8d1440020e136",
-    "clean_url": "https://apnews.com/article/chile-mining-spill-copper-river-anglo-american-5de106cdb393157406f8d1440020e136",
-    "image": "https://s.yimg.com/bo/fbd5a2c8-028e-5774-9737-7c20e03ed173_1797880794735.jpg",
-    "timestamp": 1797877578.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "db18f2b773",
-    "title_fa": "‏موسک و SpaceX سهام 2.8 میلیارد به کودکان آمریکا دادند",
-    "title_en": "Musk, SpaceX begin distributing shares to millions of children in US",
-    "summary": [
-      "‏موسک و SpaceX حدود 2.8 میلیارد دلار سهام را به 9.2 میلیون کودک آمریکایی واریز کردند",
-      "‏این توزیع بزرگ می‌تواند تأثیر قابل‌توجهی بر بازارهای سهام و توزیع ثروت داشته باشد",
-      "‏در همین زمان، دونالد ترامپ از گسترش چنین برنامه‌هایی حمایت کرد"
-    ],
-    "body_fa": "‏در روز دوشنبه، ایلان ماسک و شرکت فضایی‌اش SpaceX شروع به واریز سهام به ارزش حدود 2.8 میلیارد دلار در حساب‌های سرمایه‌گذاری 9.2 میلیون کودک آمریکایی کردند. این اقدام به‌عنوان بخشی از برنامه‌ای برای افزایش مشارکت مالی نسل جوان معرفی شد و به‌سرعت توجه رسانه‌ها و سیاست‌گذاران را به خود جلب کرد. مقادیر سهام به‌صورت مساوی بین کودکان تقسیم شد و به‌نظر می‌رسد که این انتقال می‌تواند حجم قابل‌توجهی از سهام‌های SpaceX را در دست سرمایه‌گذاران خرد قرار دهد. در همین حین، رئیس‌جمهور دونالد ترامپ از گسترش چنین ابتکاراتی حمایت کرد و خواستار تشویق بیشتر سرمایه‌گذاری‌های مشابه شد. تحلیل‌گران هشدار دادند که ورود این حجم بزرگ سهام به حساب‌های خرد می‌تواند نوسانات کوتاه‌مدت در بازارهای سهام ایجاد کند. با این حال، اثرات بلندمدت بر توزیع ثروت و مشارکت مالی جوانان هنوز نامشخص است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سرمایه گذاری",
-    "tag": "سهام",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/",
-    "clean_url": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797865920.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "2d8824ecf5",
-    "title_fa": "‏دپارتمان انرژی آمریکا ۲۶ میلیون دلار به هفت پالایشگاه داد",
-    "title_en": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
-    "summary": [
-      "‏دپارتمان انرژی ایالات متحده ۲۶ میلیون دلار به هفت پالایشگاه از ساحل شرقی تا کالیفرنیا اختصاص داد تا تولید سوخت را افزایش دهند.",
-      "‏این کمک‌ها تحت قانون تولید دفاعی (DPPA) برای تقویت امنیت انرژی داخلی در مواجهه با فشارهای ژئوپلیتیک ارائه شد.",
-      "‏مجموع مبلغ ۲۶ میلیون دلار نسبت به درخواست‌های قبلی کم است اما نشان‌دهنده توجه دولت به ظرفیت پالایش است."
-    ],
-    "body_fa": "‏دپارتمان انرژی آمریکا اعلام کرد که هفت پالایشگاه در سرتاسر کشور، از ساحل شرقی تا خلیج و کالیفرنیا، مبلغ کل ۲۶ میلیون دلار دریافت خواهند کرد. این سرمایه‌گذاری تحت قانون تولید دفاعی (Defense Production Act) انجام می‌شود تا ظرفیت تولید سوخت‌های نفتی در مواجهه با چالش‌های تأمین انرژی افزایش یابد. هر یک از این پالایشگاه‌ها می‌توانند با این کمک‌ها تجهیزات جدید یا بهبود فرآیندهای موجود را برای افزایش خروجی بنزین، دیزل و سایر محصولات نفتی گسترش دهند. اگرچه مبلغ کل نسبتاً کم است، اما نشانگر تمایل دولت به استفاده از ابزارهای قانونی برای تقویت امنیت انرژی داخلی است. این اقدام می‌تواند به تثبیت عرضه سوخت در بازار داخلی کمک کرده و فشارهای قیمتی را در مواجهه با نوسانات جهانی کاهش دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "دفاعی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/delek-pbf-refineries-get-26-million-us-defense-production-act-funds-expand-fuel-2026-12-21/",
-    "clean_url": "https://www.reuters.com/legal/litigation/delek-pbf-refineries-get-26-million-us-defense-production-act-funds-expand-fuel-2026-12-21",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797865560.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "48e017fde6",
-    "title_fa": "‏مدیرعامل Commerzbank همزمان با تصاحب UniCredit استعفا داد",
-    "title_en": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
-    "summary": [
-      "‏مدیرعامل بانک آلمانی Commerzbank و سه عضو هیئت‌مدیره در پی تصاحب کنترل توسط UniCredit از سمت خود کناره‌گیری می‌کنند.",
-      "‏این تحول بزرگ راه را برای تکمیل یکی از مهم‌ترین ادغام‌های فرامرزی در صنعت بانکداری اروپا هموار می‌سازد."
-    ],
-    "body_fa": "‏مدیرعامل بانک آلمانی Commerzbank یعنی Bettina Orlopp به همراه سه عضو دیگر هیئت‌مدیره این موسسه مالی توافق کردند که از سمت‌های خود کناره‌گیری کنند. این تصمیم بزرگ پس از آن اتخاذ شد که غول بانکی ایتالیایی UniCredit کنترل این وام‌دهنده آلمانی را در دست گرفت. بانک Commerzbank روز دوشنبه در بیانیه‌ای رسمی این تغییرات کلیدی در سطح رهبری را تایید کرد. تصاحب این بانک آلمانی توسط UniCredit یکی از بزرگ‌ترین و بحث‌برانگیزترین ادغام‌های بانکی در اتحادیه اروپا طی سال‌های اخیر محسوب می‌شود. کناره‌گیری مدیران ارشد نشان‌دهنده پایان مقاومت داخلی و آغاز مرحله نهایی یکپارچه‌سازی این دو غول مالی است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بانکداری بین‌الملل",
-    "tag": "Commerzbank",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/business/finance/commerzbank-ceo-three-board-members-agree-step-down-unicredit-takes-control-2026-12-21/",
-    "clean_url": "https://www.reuters.com/business/finance/commerzbank-ceo-three-board-members-agree-step-down-unicredit-takes-control-2026-12-21",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797863820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "17b252df66",
-    "title_fa": "‏کنگره نظارت بدون حکم را تمدید کرد؛ اصلاحات در راه",
-    "title_en": "Congress approves warrantless surveillance — but swears change is coming",
-    "summary": [
-      "‏کنگره ایالات متحده بخش 702 قانون FISA را تا میانه ژوئن تمدید کرد.",
-      "‏این تصمیم نظارت بدون حکم را ادامه می‌دهد اما گفت‌وگو برای اصلاحات آینده را نشان می‌دهد.",
-      "‏سناتور مایک لی مخالفت خود را پس از گفت‌وگو با کاش پاتل و جِی کلایتون کنار گذاشت."
-    ],
-    "body_fa": "‏در یک رأی‌گیری دیرهنگام آخر هفته، سنای ایالات متحده با اکثریت 73-25 بخش 702 قانون نظارت بر اطلاعات خارجی (FISA) را تا میانه ژوئن تمدید کرد. این تمدید بدون افزودن شرط حکم قضایی یا حذف حفرهٔ «جستجوی پشت‌در» انجام شد، که هنوز به مقامات اجازه می‌دهد ارتباطات آمریکایی‌ها را تحت پوشش نظارت بر خارجی‌ها بگیرند. سناتور مایک لی (R‑UT) ابتدا مخالفت خود را برای افزودن شرط حکم اعلام کرد، اما پس از گفتگو با کاش پاتل، مدیر اف‌بی‌آی، و جِی کلایتون، رئیس ملی اطلاعات، اعتراض خود را پس کشید. لی اعلام کرد که در شش ماه آینده برای اصلاحات جدیدی که حقوق متمم چهارم را محافظت می‌کند، حمایت خواهد کرد. انتظار می‌رود رئیس‌جمهور دونالد ترامپ این تمدید را امضا کند، در حالی که منتقدان امیدوارند این گام، فشار برای اصلاحات اساسی را افزایش دهد.",
-    "category": "سیاست مهم جهانی",
-    "subcategory": "قوانین نظارت",
-    "tag": "FISA",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "clean_url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "timestamp": 1797863820.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b16ce4ac82",
-    "title_fa": "‏سرمایه‌بانکی Bank of America و JPMorgan ثابت باقی ماند",
-    "title_en": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
-    "summary": [
-      "‏بانک‌های Bank of America و JPMorgan نیازهای سرمایه‌ای خود را پیش از اجرای قانون جدید فدرال‌رزرو تغییر ندادند.",
-      "‏این تصمیم باعث شد فشار مالی بر این دو بانک بزرگ در سال مالی جدید کاهش یابد.",
-      "‏فدرال‌رزرو هنوز برنامه نهایی خود را برای افزایش سرمایه در سال 2025 اعلام نکرده است."
-    ],
-    "body_fa": "‏بانک‌های Bank of America و JPMorgan پیش از اعمال قانون جدید فدرال‌رزرو، نیازهای سرمایه‌ای خود را همانند قبل نگه داشتند. این قانون که قرار بود از ابتدای سال مالی جدید اجرا شود، بانک‌ها را ملزم می‌کرد تا مقدار سرمایه‌ای بیشتری را در ترازنامه‌هایشان داشته باشند. اما تصمیم فدرال‌رزرو مبنی بر عدم تغییر الزامات سرمایه‌ای این دو بانک، فشار مالی کوتاه‌مدت بر آن‌ها را کاهش می‌دهد. این امر می‌تواند به حفظ سودآوری و نوسانات کمتر سهام این مؤسسات منجر شود. در عین حال، فدرال‌رزرو هنوز برنامه نهایی خود برای افزایش سرمایه در سال 2025 را نهایی نکرده است.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بانک‌ها",
-    "tag": "سرمایه",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f",
-    "clean_url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797863760.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "51fffe8a61",
-    "title_fa": "‏فدرال‌رزرو اضافه سرمایه نظارتی بانک‌های بزرگ آمریکا را محدود می‌کند",
-    "title_en": "Fed to Cap Next Year’s JPMorgan, BofA Surcharges at 2026 Levels",
-    "summary": [
-      "‏فدرال‌رزرو اضافه سرمایه نظارتی سال آینده برای بانک‌هایی مانند JPMorgan و Bank of America را در سطوح سال 2026 تثبیت می‌کند.",
-      "‏این تصمیم از افزایش ناگهانی الزامات سرمایه‌ای غول‌های بانکی آمریکا جلوگیری کرده و فشار مالی بر آن‌ها را کاهش می‌دهد.",
-      "‏سرمایه مازاد نگهداری‌شده توسط این بانک‌ها می‌تواند در قالب تسهیلات به بازار بازگردد."
-    ],
-    "body_fa": "‏بانک مرکزی آمریکا تصمیم گرفته است سقف اضافه سرمایه نظارتی سال آینده را برای بانک‌های بزرگ وال‌استریت، از جمله JPMorgan و Bank of America ، در سطح تعیین‌شده برای سال 2026 محدود نگه دارد. این تصمیم نظارتی به بزرگ‌ترین موسسات مالی ایالات متحده اجازه می‌دهد بدون روبه‌رو شدن با جهش ناگهانی الزامات ذخیره سرمایه اضطراری، به فعالیت‌های اعتباری خود ادامه دهند. الزامات سخت‌گیرانه موسوم به اضافه سرمایه بانک‌های دارای اهمیت سیستمیک معمولاً بر اساس بزرگی و ریسک فعالیت‌های این بانک‌ها محاسبه می‌شود. با این تعدیل قانونی، فدرال‌رزرو عملاً مانع افزایش هزینه‌های نگهداری سرمایه در این نهادها در کوتاه‌مدت خواهد شد. کارشناسان معتقدند این اقدام می‌تواند انعطاف‌پذیری مالی بانک‌ها را حفظ کرده و ثبات بیشتری به جریان تسهیلات و بازارهای پولی تزریق کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "سیاست پولی و بانکی",
-    "tag": "فدرال‌رزرو",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/fed-to-cap-next-year-s-jpmorgan-bofa-surcharges-at-2026-levels",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-21/fed-to-cap-next-year-s-jpmorgan-bofa-surcharges-at-2026-levels",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797862740.0,
     "sent_to_telegram": true
   }
 ]
