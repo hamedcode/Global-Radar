@@ -1,5 +1,49 @@
 [
   {
+    "id": "03ae4ea822",
+    "title_fa": "‏اندی برنهم جلسه اضطراری با ایران؛ سفارت‌گذاران انگلیس تخلیه شدند",
+    "title_en": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News...",
+    "summary": [
+      "‏اندی برنهم، وزیر ارشد بریتانیا، جلسه‌ای غیرمنتظره با مقامات ایرانی برگزار کرد.",
+      "‏در عین حال دولت انگلستان برای جلوگیری از خطرات امنیتی، سفارت‌گذاران خود را از تهران تخلیه کرد.",
+      "‏این تحولات نشانگر تشدید تنش‌های دیپلماتیک بین دو کشور است."
+    ],
+    "body_fa": "‏اندی برنهم، وزیر ارشد دولت انگلستان، در روز دوشنبه جلسه‌ای غیرمنتظره با مقامات ارشد ایرانی برگزار کرد. در همین زمان، مقامات بریتانیایی تصمیم به تخلیه تمام سفارت‌گذاران خود از تهران گرفتند تا از خطرات احتمالی محافظت کنند. این اقدام پس از افزایش تنش‌های امنیتی و گزارش‌های اخیر درباره تهدیدات علیه پرسنل دیپلماتیک انجام شد. دولت انگلستان اعلام کرد که سفارت‌گذاران به صورت امن به فرودگاه‌های بین‌المللی منتقل شده‌اند. تحلیل‌گران پیش‌بینی می‌کنند این بحران دیپلماتیک می‌تواند روابط تجاری دو کشور را تحت فشار قرار دهد و بازارهای منطقه‌ای را ناآرام کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "دیپلماسی ایران-انگلستان",
+    "tag": "خارج_سفارت",
+    "urgency": 7,
+    "iran_relevant": true,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01/",
+    "clean_url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01",
+    "image": "https://s.yimg.com/bo/3b287a0e-499d-52ac-bb45-23929b81e57a_1798842543182.jpg",
+    "timestamp": 1798841713.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "f0c274d747",
+    "title_fa": "‏بمب‌گذاری کشته‌کننده ۲۹ عضو گروه مسلح در کلمبیا",
+    "title_en": "At least 29 members of Colombia armed group killed in bombing, president says",
+    "summary": [
+      "‏حداقل ۲۹ عضو گروه مسلح Conquistadores de la Sierra Nevada در یک بمب‌گذاری کشته شدند",
+      "‏این حمله به‌دست نیروهای دولتی گزارش شد و نشان‌دهنده تشدید جنگ دولت با گروه‌های شبه‌نظامی است",
+      "‏رئیس‌جمهور گاستو پیترو این رویداد را پیشرفت در مبارزه با قاچاق مواد مخدر توصیف کرد"
+    ],
+    "body_fa": "‏رئیس‌جمهور کلمبیا، گاستو پیترو، اعلام کرد که در عملیات نظامی اخیر حداقل ۲۹ عضو گروه مسلح Conquistadores de la Sierra Nevada کشته شدند. این گروه که در مناطق کوهستانی سیرای نوئوا فعال است، به‌خاطر مشارکت در قاچاق مواد مخدر و ارتکاب جرائم جدی شناخته می‌شود. بمب‌گذاری در یک کمپ این گروه در یکی از استان‌های کشور انجام شد و توسط نیروهای نظامی یا پلیس انجام شد. پیترو این موفقیت را گامی مهم در مبارزه دولت با گروه‌های شبه‌نظامی و کاهش نفوذ مخدرها توصیف کرد. تحلیل‌گران هشدار دادند که این نوع عملیات می‌تواند تنش‌های امنیتی را در مناطق روستایی تشدید کند و واکنش‌های گروه‌های دیگر را برانگیزد. اگرچه این حمله به‌نظر می‌رسد تأثیر مستقیم بر اقتصاد جهانی نداشته باشد، اما می‌تواند بر بازارهای مواد مخدر و مهاجرت‌های مرتبط با آن اثر بگذارد.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "امنیت داخلی",
+    "tag": "بمب‌گذاری",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01/",
+    "clean_url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01",
+    "image": "https://s.yimg.com/bo/99013d89-b6e0-5aa2-9c73-253d1c9bdeb5_1798274894911.jpg",
+    "timestamp": 1798833313.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b3ba64aece",
     "title_fa": "‏هجوم هک‌های هوش مصنوعی به‌نام «زمستان سایبری» آغاز شد",
     "title_en": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
@@ -22,6 +66,28 @@
     "sent_to_telegram": true
   },
   {
+    "id": "235829cee1",
+    "title_fa": "‏کوبا و نیکاراگوئه برای پهپادهای نظامی به چین وابسته‌اند",
+    "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "summary": [
+      "‏کوبا و نیکاراگوئه برای توسعه سیستم‌های پهپاد نظامی به چین تکیه می‌کنند.",
+      "‏این وابستگی نشان‌دهنده گسترش نفوذ نظامی چین در آمریکای لاتین و نگرانی‌های ایالات متحده است.",
+      "‏اطلاعات از یک ارزیابی اطلاعاتی آمریکا که تازه منتشر شد، تأیید شد."
+    ],
+    "body_fa": "‏یک ارزیابی اطلاعاتی آمریکا که به تازگی افشا شد، نشان می‌دهد که کوبا به شدت به چین برای توسعه سیستم‌های پهپاد نظامی وابسته است. نیکاراگوئه نیز در همین مسیر قدم گذاشته و به تجهیزات هوایی چینی متکی است. این همکاری نظامی نشان‌دهنده گسترش نفوذ چین در منطقه آمریکای لاتین است و می‌تواند تنش‌های ژئوپلیتیک با ایالات متحده را تشدید کند. واشنگتن این موضوع را به عنوان تهدیدی برای امنیت منطقه‌ای مطرح کرده و احتمالاً سیاست‌های جدیدی در قبال چین اتخاذ خواهد کرد. تحلیل‌گران بر این باورند که این روند می‌تواند بازارهای دفاعی چین را در خارج از آسیا گسترش دهد.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "نفوذ نظامی چین",
+    "tag": "چین",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
+    "clean_url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798813800.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "ce2a8e393e",
     "title_fa": "‏تحلیل‌گران وال‌استریت پیش‌بینی ۵۰۰۰ دلار طلا در ۲۰۲۷",
     "title_en": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -41,6 +107,50 @@
     "clean_url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
     "image": "https://s.yimg.com/bo/52cfac5b-4f5d-5adb-96fa-a3d3ad299643_1798813879838.jpg",
     "timestamp": 1798812133.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "b241f255f8",
+    "title_fa": "‏بیت‌کوین زیر 48,000 دلار؛ 100 میلیون لِونگ منقضی شد",
+    "title_en": "Bitcoin falls below $48,000 after reports Trump may launch major strikes on Iran",
+    "summary": [
+      "‏بیت‌کوین زیر 48,000 دلار افت کرد.",
+      "‏این سقوط باعث منقضی شدن بیش از 100 میلیون دلار موقعیت‌های لِونگ در بازار رمزارز شد.",
+      "‏گزارش‌های احتمالی حملات ترامپ به ایران باعث اضطراب سرمایه‌گذاران شد."
+    ],
+    "body_fa": "‏قیمت بیت‌کوین پس از انتشار خبرهای احتمالی حملات بزرگ ترامپ به ایران، به زیر 48,000 دلار رسید. این افت ناگهانی منجر به منقضی شدن بیش از 100 میلیون دلار موقعیت‌های لِونگ در بازار رمزارز شد که نشان‌دهنده تراکم بالای اهرم‌گذاری در سمت خرید بود. در همان زمان، قیمت نفت تا 7 درصد افزایش یافت و بازده اوراق 10 ساله نزدیک 5.2 درصد شد. این تحرکات نشان می‌دهد بیت‌کوین در زمان‌های اضطراب ژئوپلیتیک به عنوان یک دارایی پرخطر رفتار می‌کند و با سهام و سایر دارایی‌های ریسک‌پذیر هم‌جهت می‌شود. معامله‌گران با توجه به این رویدادها باید به ریسک اهرم‌گذاری خود توجه بیشتری داشته باشند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قیمت بیت‌کوین",
+    "tag": "Bitcoin",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/bitcoin-falls-below-48000-trump-iran-strikes/",
+    "clean_url": "https://cryptobriefing.com/bitcoin-falls-below-48000-trump-iran-strikes",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2027/01/01162716/library-bitcoin-falls-below-48-000-after-reports-trump-may-launc.jpg",
+    "timestamp": 1798810020.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "2d96de2979",
+    "title_fa": "‏پلاود اعلام کرد هکرها به ضبط‌های صوتی خصوصی دست یافتند",
+    "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": [
+      "‏هکرها به ضبط‌ها، رونوشت‌ها و خلاصه‌های هوش مصنوعی برخی کاربران Plaud دست یافتند",
+      "‏این نفوذ امنیتی می‌تواند حریم خصوصی میلیون‌ها کاربر را به خطر بیندازد",
+      "‏پلاود 90 روز خدمات رایگان و اطلاع‌رسانی مستقیم به کاربران متاثر را وعده داد"
+    ],
+    "body_fa": "‏پلاود، یکی از پرطرفدارترین ضبط‌کننده‌های صوتی هوش مصنوعی، اعلام کرد که در تاریخ 15 دسامبر یک نفوذ سایبری رخ داده و هکرها به ضبط‌ها، رونوشت‌ها و خلاصه‌های هوش مصنوعی برخی کاربران دسترسی پیدا کرده‌اند. شرکت هنوز تعداد دقیق کاربران متاثر را فاش نکرده و سخنگوی آن، Stella Hall ، از پاسخ به این سؤال خودداری کرد. پلاود قول داد که به کاربران متاثر اطلاع‌رسانی کند و جزئیات فایل‌های دسترسی‌پذیر را از طریق برنامه خود ارائه دهد. برای جبران خسارت، 90 روز خدمات رایگان به کاربران ارائه می‌شود. شرکت همچنین دسترسی غیرمجاز را قطع، مقامات قانونی را مطلع و کارشناسان مستقل امنیت سایبری را برای رفع مشکل استخدام کرده است. این حادثه نشان می‌دهد که حتی دستگاه‌های ضبط صوتی مستقل نیز می‌توانند هدف هکرها شوند و نگرانی‌های حریم خصوصی را تشدید می‌کند.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "دیتابریک",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "clean_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+    "timestamp": 1798808880.0,
     "sent_to_telegram": true
   },
   {
@@ -151,6 +261,28 @@
     "clean_url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
     "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798791120.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "50a5d5efca",
+    "title_fa": "‏سرمایه‌گذاری‌های چنداستراتژی D.E. Shaw در 2026 تا 35.5 ٪ رشد کردند",
+    "title_en": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+    "summary": [
+      "‏صندوق‌های چنداستراتژی D.E. Shaw در سال 2026 بازدهی تا 35.5 ٪ ثبت کردند.",
+      "‏این رشد چشمگیر می‌تواند جذابیت سرمایه‌گذاری در این نوع صندوق‌ها را افزایش دهد.",
+      "‏عملکرد آن‌ها پیش از این به‌مرور زمان از متوسط بازارهای جهانی پیشی گرفته بود."
+    ],
+    "body_fa": "‏دیت‌اِی شاو در گزارش سالانه‌اش اعلام کرد که صندوق‌های چنداستراتژی این شرکت در سال 2026 بازدهی تا 35.5 ٪ داشته‌اند. این رقم به‌مراتب بالاتر از میانگین بازدهی صندوق‌های مشابه در بازار جهانی است. عوامل موفقیت شامل ترکیب هوشمندانه‌ای از استراتژی‌های سهام، اوراق قرضه و معاملات ماکرو می‌شود. سرمایه‌گذاران بزرگ به‌دلیل این عملکرد قوی، تمایل به افزایش سرمایه‌گذاری در این صندوق‌ها نشان داده‌اند. انتظار می‌رود این روند مثبت بتواند فشار رقابتی بر سایر مدیران سرمایه‌گذاری ایجاد کند.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "سرمایه‌گذاری صندوق",
+    "tag": "D.E. Shaw",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+    "clean_url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798787760.0,
     "sent_to_telegram": true
   },
   {
@@ -283,6 +415,28 @@
     "clean_url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
     "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798782180.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "ef73524970",
+    "title_fa": "‏ارزش‌گذاری ارزان انرژی بر پایه سود اوج‌ساله",
+    "title_en": "Energy's Cheap P/E Is a Peak-Earnings Number",
+    "summary": [
+      "‏انرژی با P/E 11.6 برابر سود پیش‌بینی‌شده، پایین‌ترین در بازار است.",
+      "‏این رقم ناشی از سود بالای پالایشگاه‌ها در سال جنگی است و ممکن است ارزیابی نادرست باشد.",
+      "‏سهام XLE سال 2026 را 40 ٪ افزایش داد اما فقط 3.55 ٪ شاخص S&P 500 را تشکیل می‌دهد."
+    ],
+    "body_fa": "‏پلتفرم تحقیقاتی AInvest اعلام کرد که شاخص انرژی (XLE) با نسبت P/E 11.6 برابر، ارزان‌ترین بخش بازار است. این عدد به دلیل سود اوج‌ساله حاصل از پالایشگاه‌ها به دست آمده، نه از استخراج نفت. در سال 2026 ، سود هر سهم (EPS) انرژی 112.8 ٪ رشد کرد و پیش‌بینی برای سه‌ماهه چهارم رشد 147.2 ٪ است. اگرچه XLE سالانه 40.3 ٪ افزایش یافت، تنها 3.55 ٪ از شاخص S&P 500 را تشکیل می‌دهد، بنابراین تاثیر آن بر سرمایه‌گذاران شاخصی محدود است. تحلیلگران هشدار می‌دهند که این ارزیابی ممکن است به دلیل پایه‌گذاری بر سود غیرپایدار، گمراه‌کننده باشد.",
+    "category": "انرژی و کالا",
+    "subcategory": "ارزش‌گذاری انرژی",
+    "tag": "P/E",
+    "urgency": 5,
+    "iran_relevant": true,
+    "source": "ainvest",
+    "url": "https://www.ainvest.com/news/energys-cheap-p-e-is-a-peak-earnings-number-2701/",
+    "clean_url": "https://www.ainvest.com/news/energys-cheap-p-e-is-a-peak-earnings-number-2701",
+    "image": "https://cdn.ainvest.com/news/visual/visual_components/img_047efc9dea4f1b79-440c3aadd55d.png?format=webp",
+    "timestamp": 1798781580.0,
     "sent_to_telegram": true
   },
   {
@@ -6443,160 +6597,6 @@
     "clean_url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
     "image": "https://media.zenfs.com/en/oilprice.com/68163c29d1fb6253a73af9642d308216.jpg",
     "timestamp": 1797971411.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6205f56d7b",
-    "title_fa": "‏سرکوب قاچاق نفت، سرنوشت نخست‌وزیر عراق را می‌سازد",
-    "title_en": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister | OilPrice...",
-    "summary": [
-      "‏نخست‌وزیر عراق، علی الزیادی، عملیات گسترده‌ای برای متوقف کردن شبکه قاچاق نفت در جرف السخر آغاز کرد.",
-      "‏این اقدام برای بازگرداندن درآمدهای دولتی، تضعیف شبه‌نظام‌های حامی ایران و تثبیت اقتدار بغداد مهم است.",
-      "‏قواهای نظامی ایران برای حل مناقشه به عراق فرستاده شدند."
-    ],
-    "body_fa": "‏نخست‌وزیر عراق، علی الزیادی، در اواخر نوامبر 2026 حمله‌ای نظامی و اداری علیه شبکه قاچاق نفت در جرف‌السخر، استان بابل، آغاز کرد. این شبکه که توسط شبه‌نظامی‌های کاتائب حشاشه اداره می‌شود، از طریق خطوط لوله‌کشی مخفی، پمپ‌ها و مخازن غیرقانونی، سالانه صدها میلیون دلار به این گروه‌ها می‌فرستد. الزیادی با برکناری مقامات ارشد امنیتی، نفتی و اداری، از جمله رئیس مرزها و مدیران شرکت‌های نفتی، و ارجاع متهمان به دادگاه، سعی در بازگرداندن این درآمدها به خزانه دولت دارد. توافقی در 19 نوامبر به نیروهای فدرال اجازه داد تا به تدریج در جرف‌السخر مستقر شوند و مرکز عملیات مشترک ایجاد کنند، در حالی که کاتائب حشاشه ملزم به خروج از منطقه شد. حضور بریگادیر ژنرال اسماعیل قانی، فرمانده نیروی قدس ایران، برای کاهش تنش نشان می‌دهد که تهران هنوز توان واسطه‌گری در مناقشات عراقی را دارد. موفقیت این کمپین می‌تواند توان مالی شبه‌نظام‌ها را کاهش دهد، روابط بغداد‑کرگ را تحت فشار قرار دهد و سرنوشت سیاسی الزیادی را تعیین کند.",
-    "category": "ژئوپلیتیک و سیاست اقتصادی",
-    "subcategory": "مبارزه با قاچاق نفت",
-    "tag": "آل-زیدی",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
-    "clean_url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
-    "image": "https://s.yimg.com/bo/002fa13e-f93f-5bd6-b5c5-c6ee8eff8d72_1797970491006.jpg",
-    "timestamp": 1797967814.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "806fc5ed7f",
-    "title_fa": "‏هوش مصنوعی، تهدید جدید سایبری برای بانک‌های آمریکا و اروپا",
-    "title_en": "AI-Driven Cyberattacks on American Banks and the Strategic Vulnerabilities of Europe's Financial System",
-    "summary": [
-      "‏FBI تأیید کرد که فریم‌ورک خودکار ARTEX برای نفوذ به سامانه‌های مالی آمریکا استفاده شده است.",
-      "‏این حملات هوش مصنوعی می‌توانند پرداخت‌ها و نقدینگی بانک‌های اروپایی را تحت فشار قرار دهند و ثبات مالی را تهدید کنند.",
-      "‏در سال 2025 ، مقامات اروپایی 3,383 حادثه ICT مهم را گزارش دادند که یک‌سوم آن‌ها اثرات فرامرزی داشت."
-    ],
-    "body_fa": "‏فدراسیون تحقیقات فدرال (FBI) در 13 نوامبر 2026 اعلام کرد که فریم‌ورک خودکار ARTEX برای انجام نفوذهای سایبری به سامانه‌های مالی ایالات متحده به کار رفته است. این ابزار هوش مصنوعی توانست در کمتر از سه ساعت دسترسی‌های ویژه به سامانه‌ها به دست آورد. بر اساس گزارش مقامات نظارتی اروپایی، در سال 2025 تعداد 3,383 حادثه ICT مهم ثبت شد که حدود یک‌سوم آن‌ها پیامدهای فرامرزی داشت. تحلیل‌گران هشدار می‌دهند که چنین حملات می‌توانند اجرای پرداخت‌ها، یکپارچگی تراکنش‌ها و مدیریت نقدینگی بانک‌های اروپایی را مختل کرده و اعتماد عمومی را تحت فشار قرار دهند. اگرچه هنوز شواهدی برای یک کمپین هماهنگ علیه بانک‌های آمریکایی به اروپا وجود ندارد، اما وابستگی‌های فناوری متمرکز و زیرساخت‌های تسویه‌حساب متقابل، اروپا را به عنوان یک صحنه‌ی آسیب‌پذیر تبدیل کرده است. این تهدیدات نشان می‌دهد که جنگ اقتصادی آینده می‌تواند شامل عملیات سایبری خودکار مبتنی بر هوش مصنوعی باشد و نیاز به تقویت امنیت سایبری و استقلال فناوری دارد.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "حمله‌سایبری",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "debuglies",
-    "url": "https://debuglies.com/2026/12/22/ai-driven-cyberattacks-on-american-banks-and-the-strategic-vulnerabilities-of-europes-financial-system/",
-    "clean_url": "https://debuglies.com/2026/12/22/ai-driven-cyberattacks-on-american-banks-and-the-strategic-vulnerabilities-of-europes-financial-system",
-    "image": "https://debuglies.com/wp-content/uploads/2026/12/AI-Driven-Cyberattacks-on-American-Banks-and-the-Strategic-Vulnerabilities-of-Europes-Financial-System.jpg",
-    "timestamp": 1797965520.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9cdbd8204b",
-    "title_fa": "‏قوانین جدید چیپ‌به‌چین، سهام Nvidia و Marvell سقوط کردند",
-    "title_en": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China...",
-    "summary": [
-      "‏قوانین جدید صادرات چیپ پیشرفته به چین توسط کنگره آمریکا تصویب شد؛ سهام Nvidia ۴٪ و Marvell ۹٪ افت داشت.",
-      "‏این محدودیت‌ها نگرانی‌های بازارهای فناوری را تشدید کرده و شاخص Nasdaq را ۱٫۵٪ کاهش داد.",
-      "‏سرمایه‌گذاران به دنبال سهام دفاعی مانند Gilead و MP Materials می‌روند."
-    ],
-    "body_fa": "‏کنگره آمریکا قانون Export Controls Modernization Act را تصویب کرد که محدودیت‌های سخت‌تری برای صادرات چیپ‌های پیشرفته هوش مصنوعی به چین اعمال می‌کند. پس از اعلام این تصمیم، سهام Nvidia حدود ۴٫۴٪ و Marvell حدود ۹٫۴٪ سقوط کرد و شاخص Nasdaq تا ساعت ۱۱:۳۱ به وقت شرق آمریکا ۱٫۵۴٪ کاهش یافت. در عین حال، S&P 500 با کاهش ۰٫۷۶٪ و Dow Jones تنها ۰٫۲۴٪ افت داشت؛ طلا ۰٫۷۱٪ کاهش یافت و بازده اوراق ۱۰‑ساله به ۴٫۹۸٪ رسید. این تحولات نشان می‌دهد که محدودیت‌های جدید می‌تواند زنجیره تأمین نیمه‌رساناها، سفارشات تجهیزات و برنامه‌های سرمایه‌گذاری شرکت‌های فناوری را تحت فشار قرار دهد. سرمایه‌گذاران به سمت سهام دفاعی مانند Gilead Sciences و MP Materials که به ترتیب ۳٫۷۷٪ و ۱۱٫۷۲٪ رشد کردند، متمایل می‌شوند. در ادامه، گزارش‌های مالی شرکت‌های نیمه‌رسانا برای ارزیابی تأثیر این قوانین بر پیش‌بینی‌های درآمدی و سرمایه‌گذاری‌های آینده حیاتی خواهد بود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "بازار سهام فناوری",
-    "tag": "محدودیت‌چیپ",
-    "urgency": 8,
-    "iran_relevant": false,
-    "source": "Motley Fool · via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html",
-    "clean_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-22-182403089.html",
-    "image": "https://media.zenfs.com/en/motleyfool.com/23656426607f9c463cf6fc3749fc06b6.jpg",
-    "timestamp": 1797962573.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "1ddbf01536",
-    "title_fa": "‏قیمت نفت برنت به 94 دلار رسید؛ رالی پیش‌کریسمس",
-    "title_en": "Brent Surges to $94 in Pre-Christmas Rally | OilPrice.com",
-    "summary": [
-      "‏قیمت نفت برنت در هفته پیش از کریسمس 10 دلار افزایش یافت و به 94 دلار رسید.",
-      "‏این جهش ناشی از تشدید تنش‌های خاورمیانه است که خطر بحران عرضه جهانی نفت را زنده می‌کند.",
-      "‏سرمایه‌گذاری‌های جدید LNG به ارزش 99 میلیارد دلار و قراردادهای کلیدی نیز بازار انرژی را تحت تأثیر قرار دادند."
-    ],
-    "body_fa": "‏در هفته پیش از کریسمس، قیمت نفت برنت با افزایش 10 دلاری به 94 دلار رسید. این رشد به‌سرعت ناشی از تشدید تنش‌های خاورمیانه بود که خطر بروز بحران جدید عرضه نفت را زنده می‌کند. همزمان، بازار گاز مایع (LNG) با سرمایه‌گذاری‌های تاریخی مواجه شده؛ سرمایه‌گذاران در سال 2026 حدود 99 میلیارد دلار در پروژه‌های جدید LNG اختصاص دادند، از جمله پروژه 29 میلیارد دلاری آرژانتین. تحلیل‌گران هشدار می‌دهند که اگر عرضه خاورمیانه بهبود یابد، تولید جهانی LNG می‌تواند تا سال‌های 2031‑2032 بیش از 103 میلیون تن از تقاضا پیشی بگیرد. در همین دوره، چند معامله کلیدی در صنعت انرژی انجام شد: TotalEnergies با NextDecade چارچوبی برای توسعه سه قطار LNG در پروژه Rio Grande امضا کرد، و Shell کسب‌وکار موبیلیت و راحتی خود در فرانسه را به DCC Energy فروخت. همچنین QatarEnergy قرارداد سه‌ساله‌ای با KOGAS برای تحویل تا 2 میلیون تن LNG در سال 2028 امضا کرد و ExxonMobil با شرکت نفتی عراق برای توسعه میدانی Majnoon با ظرفیت هدف 970000 بشکه در روز همکاری می‌کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت نفت برنت",
-    "tag": "برنت",
-    "urgency": 7,
-    "iran_relevant": true,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
-    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
-    "image": "https://s.yimg.com/bo/78161f06-79e7-57e3-a5a2-887d1cca3e95_1797958386587.jpg",
-    "timestamp": 1797957564.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "565ade2f27",
-    "title_fa": "‏قیمت نفت برنت امروز ۴٪ افزایش یافت؛ چشم‌انداز محدود",
-    "title_en": "Where Do Oil Prices Go From Here?",
-    "summary": [
-      "‏برنت امروز نزدیک به ۴٪ رشد کرد.",
-      "‏تحلیل‌گران معتقدند فضای صعود بیشتر محدود است.",
-      "‏این پیش‌بینی‌ها بر پایه تقاضای جهانی، عرضه محدود و تحولات ژئوپلیتیک است."
-    ],
-    "body_fa": "‏نفت خام برنت امروز نزدیک به ۴٪ افزایش یافت و به سطوح بالاتری رسید. کارشناسان بازار بر این باورند که فرصت‌های صعودی بیشتر محدود است، چرا که عرضه جهانی در حال تنگ شدن است و تقاضا هنوز به سطوح پیشین بازنگشته. علاوه بر این، تصمیمات اخیر اوپک+ و تحولات سیاسی در خاورمیانه می‌توانند نوساناتی کوتاه‌مدت ایجاد کنند. در نتیجه، پیش‌بینی می‌شود قیمت‌ها در هفته‌های آینده به‌صورت نسبتاً ثابت یا با کاهش جزئی ادامه یابند. این روند برای سرمایه‌گذاران و کشورهای تولیدکننده نفت، از جمله ایران، پیامدهای مهمی دارد.",
-    "category": "انرژی و کالا",
-    "subcategory": "قیمت نفت",
-    "tag": "نفت",
-    "urgency": 6,
-    "iran_relevant": true,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/where-do-oil-prices-go-from-here--Z8OvTRZm1lfai8Rg78Q7",
-    "clean_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/where-do-oil-prices-go-from-here--Z8OvTRZm1lfai8Rg78Q7",
-    "image": "https://s.yimg.com/bo/e74576b2-0c81-5bdf-9b63-567b90d6969c_1797958988607.jpg",
-    "timestamp": 1797957023.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "9f3f7d3d5b",
-    "title_fa": "‏نروژ نوامبر تولید نفت را ۹٪ کاهش داد",
-    "title_en": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter | Oil...",
-    "summary": [
-      "‏در نوامبر، تولید نفت خام نروژ ۹٪ نسبت به سال گذشته کاهش یافت و به ۱٫۷۱۳ میلیون بشکه در روز رسید.",
-      "‏این کاهش، در حالی که اروپا به اوج تقاضای گاز زمستانی می‌رسد، می‌تواند فشار بر امنیت انرژی قاره را افزایش دهد.",
-      "‏همزمان فروش گاز طبیعی نروژ ۳٪ کمتر از پیش‌بینی شد و ۱۰٫۵ میلیارد متر مکعب ثبت شد."
-    ],
-    "body_fa": "‏دستگاه‌های تولید نفت در قاره‌ساحلی نروژ در ماه نوامبر 2026 ، خروجی خود را تقریباً ۹٪ نسبت به سال گذشته کاهش دادند. طبق آمار اولیهٔ ادارهٔ سواحل نفتی نروژ (NOD)، متوسط تولید مایعات به ۱٫۹۰۲ میلیون بشکه در روز رسید که ۵٫۳٪ کمتر از پیش‌بینی این نهاد بود. تولید نفت خام به ۱٫۷۱۳ میلیون بشکه در روز کاهش یافت و کاهش ماهانهٔ ۶٫۹٪ را نشان داد. فروش گاز طبیعی نیز ۳٫۱٪ کاهش یافت؛ در نوامبر ۱۰٫۵ میلیارد متر مکعب گاز به اروپا فروخته شد که ۵۰۰ میلیون متر مکعب کمتر از اکتبر بود. این کاهش در حالی رخ داد که اروپا به اوج مصرف گاز در فصل سرد می‌رسد و نروژ به عنوان بزرگ‌ترین تأمین‌کنندهٔ گاز لوله‌ای قاره، نقش کلیدی در امنیت انرژی دارد. اگرچه تولید کل نفت و گاز در ۱۱ ماه اول سال 2026 کمی بالاتر از پیش‌بینی‌ها بود، اما کاهش شدید نوامبر می‌تواند نوسانات قیمت نفت و گاز در بازارهای جهانی را تشدید کند.",
-    "category": "انرژی و کالا",
-    "subcategory": "نفت و گاز",
-    "tag": "نفت",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
-    "clean_url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
-    "image": "https://s.yimg.com/bo/93aac7ca-6284-5d7c-ba3f-806d192aaed6_1797956345072.jpg",
-    "timestamp": 1797956064.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "62b10e7859",
-    "title_fa": "‏التریا برای خرید Imperial Brands ریسک‌های جهانی را می‌پذیرد",
-    "title_en": "Altria's Imperial Brands gamble offers global reach, but not without risks",
-    "summary": [
-      "‏التریا قصد دارد Imperial Brands را خریداری کند تا به بازار جهانی تنباکو دست یابد.",
-      "‏این معامله می‌تواند درآمدهای شرکت را تنوع بخشد اما با ریسک‌های نظارتی و مالی همراه است.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند ارزش معامله تا ۲۲ میلیارد دلار برسد."
-    ],
-    "body_fa": "‏التریا، سازنده سیگار مارلبورو در ایالات متحده، در حال بررسی خرید شرکت بریتانیایی Imperial Brands است. این اقدام می‌تواند به التریا امکان دسترسی به بازارهای اروپایی، آسیایی و آفریقایی را بدهد و حضور جهانی‌اش را گسترش دهد. ارزش پیشنهادی برای خرید تقریباً ۲۲ میلیارد دلار است که شامل بدهی‌های موجود Imperial Brands می‌شود. با این حال، معامله با ریسک‌های نظارتی در ایالات متحده و اتحادیه اروپا، به‌علاوه فشارهای مالی ناشی از بدهی‌های سنگین، مواجه است. تحلیل‌گران بازار سهام پیش‌بینی می‌کنند که تکمیل این ادغام می‌تواند سهام التریا را در کوتاه‌مدت تحت فشار قرار دهد، اما در درازمدت سودآوری را ارتقا دهد. در صورت موفقیت، این خرید بزرگ‌ترین گسترش جغرافیایی التریا در تاریخ اخیر خواهد بود.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "ادغام و تملک",
-    "tag": "Altria",
-    "urgency": 7,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22/",
-    "clean_url": "https://www.reuters.com/legal/transactional/altrias-imperial-brands-gamble-offers-global-reach-not-without-risks-2026-12-22",
-    "image": "https://s.yimg.com/bo/d11f5024-2b00-5d3d-857d-fedf7a25416d_1797953203660.jpg",
-    "timestamp": 1797953413.0,
     "sent_to_telegram": true
   }
 ]
