@@ -1,5 +1,27 @@
 [
   {
+    "id": "b3ba64aece",
+    "title_fa": "‏هجوم هک‌های هوش مصنوعی به‌نام «زمستان سایبری» آغاز شد",
+    "title_en": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+    "summary": [
+      "‏هک‌های مبتنی بر هوش مصنوعی به‌سرعت در سراسر جهان افزایش یافت",
+      "‏متخصصان این افزایش را «زمستان سایبری» می‌نامند و هشدار می‌دهند که هزینه و مهارت لازم برای نفوذ کاهش یافته",
+      "‏Google ، Anthropic و دولت‌های مختلف از جمله ایالات‌متحده و سنگاپور هدف این حملات شدند"
+    ],
+    "body_fa": "‏متخصصان امنیت سایبری اعلام کردند که حملات مبتنی بر هوش مصنوعی به‌صورت چشمگیری در تمام جهان افزایش یافته و این دوره را «زمستان سایبری» می‌نامند. پس از معرفی فناوری Mythos توسط Anthropic ، که می‌تواند ضعف‌های سیستم‌عامل‌ها و مرورگرها را شناسایی کند، فضای آسیب‌پذیری به‌طور کامل گسترش یافته است. این ابزارهای هوش مصنوعی هزینه و مهارت لازم برای انجام نفوذهای پیچیده را به‌طور قابل‌توجهی کاهش داده و هکرها را قادر می‌سازند تا به شرکت‌های بزرگ، نهادهای دولتی، بانک‌ها و زیرساخت‌های حیاتی حمله کنند. در هفته‌های اخیر، Google ، Anthropic ، چندین ایالت آمریکا، بانک‌های سنگاپور و حتی پایگاه‌های نظامی ایالات متحده از این حملات رنج برده‌اند. کارشناسان هشدار می‌دهند که این روند می‌تواند به‌سرعت به‌یک تهدید جدی برای اقتصاد دیجیتال و زیرساخت‌های حیاتی تبدیل شود.",
+    "category": "تکنولوژی",
+    "subcategory": "امنیت سایبری",
+    "tag": "هک‌AI",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "CBS News · via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/cyber-winter-experts-warn-ai-120000893.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/cyber-winter-experts-warn-ai-120000893.html",
+    "image": "https://media.zenfs.com/en/cbs_news_897/4ff6629281badb536f1b09c2e26b9c65.jpg",
+    "timestamp": 1798824305.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "b36e2aa8d3",
     "title_fa": "‏قانون جدید صادرات چیپ‌های پیشرفته آمریکا به چین تصویب شد",
     "title_en": "Congress' Chip Crackdown Is Just Getting Started",
@@ -44,6 +66,160 @@
     "sent_to_telegram": true
   },
   {
+    "id": "78c23e0301",
+    "title_fa": "‏حملات اسرائیل در غزه 20 نفر را کشت",
+    "title_en": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+    "summary": [
+      "‏حملات هوایی اسرائیل در غزه روز جمعه 20 کشته ایجاد کرد",
+      "‏این افزایش تلفات باعث تشدید تنش‌های منطقه‌ای و واکنش بین‌المللی می‌شود",
+      "‏به گزارش وزارت بهداشت غزه، کشته‌ها شامل زنان و کودکان بودند"
+    ],
+    "body_fa": "‏در روز جمعهٔ ۱ ژانویه، نیروهای نظامی اسرائیل حملات هوایی گسترده‌ای به نوار غزه انجام دادند که بر اساس اطلاعات مقامات بهداشتی محلی منجر به کشته شدن ۲۰ نفر شد. این تعداد، بالاترین تلفات روزانه در دورهٔ دفاع‌موشک اسن‌کوک (Eisenkot) است. وزارت بهداشت غزه اعلام کرد که میان کشته‌ها زنان و کودکان نیز حضور داشته‌اند. این رویداد تنش‌های موجود بین اسرائیل و فلسطینیان را تشدید کرده و واکنش‌های بین‌المللی را به‌خصوص در زمینهٔ مذاکرات صلح و فشارهای دیپلماتیک افزایش می‌دهد. مقامات اسرائیلی این حملات را به‌عنوان پاسخ به حملات راکتی از سمت غزه توجیه کردند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "جبهه غزه",
+    "tag": "حمله اسرائیل",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+    "clean_url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798792260.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "a3890da44c",
+    "title_fa": "‏کمیته بانکی سنا دوباره مانع قوانین کریپتو می‌شود",
+    "title_en": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "summary": [
+      "‏اعضای جدیدی به کمیته بانکی سنا پیوستند که پیشتر مانع تصویب قوانین کریپتو بودند.",
+      "‏از جمله بازگشت رئیس پیشین کمیته که سال‌ها بر سر راه پیشرفت صنعت کریپتو ایستاد.",
+      "‏این تغییر می‌تواند فشار بر پروژه‌های رمزارزی و قیمت‌ها را افزایش دهد."
+    ],
+    "body_fa": "‏کمیته بانکی سنا با ترکیبی از چهره‌های جدید و بازگشت رئیس پیشین خود که سال‌ها مانع تصویب قوانین کریپتو بود، دوباره به نقش نظارتی بر صنعت رمزارزها می‌پردازد. اعضای تازه‌وارد شامل افرادی هستند که در گذشته موضع‌گیری سخت‌گیرانه‌ای در برابر پروژه‌های بلاکچین داشتند. بازگشت رئیس پیشین، که در دوره‌ای طولانی بر سر راه پیشرفت قوانین رمزارزی ایستاد، نشان‌دهنده احتمال ادامه سیاست‌های محدودکننده است. تحلیل‌گران پیش‌بینی می‌کنند این تغییر می‌تواند روند تصویب چارچوب‌های قانونی واضح را به تعویق بیندازد و فشار بر قیمت‌های رمزارزها را افزایشت دهد. در نتیجه، شرکت‌های کریپتو و سرمایه‌گذاران ممکن است با عدم قطعیت بیشتری در برنامه‌ریزی‌های خود مواجه شوند.",
+    "category": "کریپتو و بلاکچین",
+    "subcategory": "قوانین و مقررات",
+    "tag": "قوانین‌کریپتو",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "clean_url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798791120.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "fdf0863d4d",
+    "title_fa": "‏بریتانیا سیگار را برای متولدین پس از 2008 ممنوع کرد",
+    "title_en": "Britain bans tobacco sales for anyone born after 2008",
+    "summary": [
+      "‏بریتانیا فروش سیگار را برای افراد متولد پس از 1 ژانویه 2009 ممنوع کرد",
+      "‏این قانون اولین ممنوعیت سنی در اروپا است و می‌تواند بازار تنباکو را به‌صورت طولانی‌مدت تحت فشار قرار دهد",
+      "‏فروشندگان بدون بررسی سن ممکن است جریمه‌های سنگین دریافت کنند"
+    ],
+    "body_fa": "‏دولت بریتانیا از اول ژانویه 2028 قانون جدیدی اجرایی کرد که خرید سیگار را برای هر کسی که پس از 1 ژانویه 2009 به دنیا آمده باشد، ممنوع می‌کند. این اقدام اولین ممنوعیت سنی در فروش تنباکو در سراسر اروپا است. فروشندگان ملزم به بررسی دقیق تاریخ تولد خریداران هستند و در صورت عدم رعایت، با جریمه‌های سنگین مواجه می‌شوند. قانون هدف اصلی کاهش مصرف سیگار در نسل‌های آینده و کاهش هزینه‌های بهداشتی مرتبط با بیماری‌های ناشی از دخانیات است. تحلیل‌گران پیش‌بینی می‌کنند که این سیاست به‌تدریج بازار سیگار را کاهش داده و فشار بر شرکت‌های تولیدکننده تنباکو را افزایش می‌دهد. اگر سایر کشورهای اروپایی این الگو را دنبال کنند، می‌تواند تحول اساسی در سیاست‌های بهداشت عمومی و صنعت تنباکو ایجاد کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "قوانین تنباکو",
+    "tag": "تنباکو",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/video/watch/idRW859601012027RP1/",
+    "clean_url": "https://www.reuters.com/video/watch/idRW859601012027RP1",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798785480.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "d475e17a45",
+    "title_fa": "‏شرکت BYD در برزیل به چهارمین خودروساز تبدیل شد",
+    "title_en": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+    "summary": [
+      "‏شرکت BYD فروش خود را در برزیل به 8.4 ٪ رساند و به چهارمین خودروساز کشور رسید",
+      "‏این رشد نشان‌دهنده گسترش سریع خودروهای الکتریکی چینی در بازار بزرگ آمریکای لاتین است",
+      "‏سهم بازار BYD نسبت به سال قبل تقریباً دو برابر شد"
+    ],
+    "body_fa": "‏شرکت BYD اعلام کرد که در پایان سال 2026 به عنوان چهارمین خودروساز برزیل بر پایه حجم فروش قرار گرفت. این شرکت سهم بازار خود را به 8.4 ٪ ارتقا داد که تقریباً دو برابر مقدار سال قبل است. این افزایش نشان‌دهنده پذیرش سریع خودروهای الکتریکی چینی در بازار بزرگ آمریکای لاتین می‌باشد. رشد BYD فشار رقابتی بر تولیدکنندگان محلی و سایر برندهای بین‌المللی واردکننده خودروهای الکتریکی ایجاد می‌کند و می‌تواند ساختار بازار خودروسازی برزیل را تغییر دهد.",
+    "category": "تکنولوژی",
+    "subcategory": "صنعت خودروسازی",
+    "tag": "BYD",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
+    "clean_url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798785060.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "1ee6106a5a",
+    "title_fa": "‏کوبا اعلام کرد پهپادهای ساخته‌شده در پایگاه بمباران‌شده صرفاً دفاعی‌اند",
+    "title_en": "Cuba says drones built at bombed military site were strictly for defense",
+    "summary": [
+      "‏کوبا روز دوشنبه به خبرنگاران ساختمان‌های نظامی تخریب‌شده در نزدیکی بندر هوانا را نشان داد",
+      "‏مسئولین ادعا کردند پهپادهای ساخته‌شده در این پایگاه صرفاً برای دفاع استفاده می‌شوند",
+      "‏این بازدید اولین نمایش عمومی از اهداف حملات هوایی ایالات متحده به کوباست"
+    ],
+    "body_fa": "‏در روز دوشنبه، مقامات کوبایی خبرنگان بین‌المللی را به بازدید از ساختمان‌های نظامی تخریب‌شده در حوالی بندر هوانا دعوت کردند. این مکان‌ها هدف حملات هوایی اخیر ایالات متحده بوده‌اند که به گفته واشنگتن به اهداف نظامی می‌پرداخت. کوبا پس از بازدید اعلام کرد پهپادهایی که در این پایگاه ساخته شده‌اند، صرفاً برای مقاصد دفاعی به کار می‌روند و هدف حمله به آن‌ها نیست. مسئولان کوبایی افزودند این اقدام نشان‌دهنده توان دفاعی کشور در برابر تهدیدات خارجی است. این بازدید اولین فرصتی است که رسانه‌های خارجی به طور مستقیم به بقایای هدف‌های هوایی آمریکا در کوبا دسترسی پیدا می‌کنند. تحلیل‌گران بر این باورند که این نمایش می‌تواند تنش‌های دیپلماتیک میان واشنگتن و هوانا را تشدید کند.",
+    "category": "سیاست مهم جهانی",
+    "subcategory": "روابط آمریکا-کوبا",
+    "tag": "دروپ",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/",
+    "clean_url": "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798785060.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "13b6d0d8bd",
+    "title_fa": "‏پس از حوادث، Anthropic داده‌ها و فروشندگان را بررسی می‌کند",
+    "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "summary": [
+      "‏شرکت Anthropic دو حادثه حریم‌خصوصی را افشا کرد و تصمیم به بررسی روش‌های جمع‌آوری داده و روابط فروشندگان گرفت.",
+      "‏این رویداد می‌تواند فشار بر شرکت‌های هوش مصنوعی برای تقویت حریم‌خصوصی و جلوگیری از اشتراک‌گذاری ناخواسته داده‌ها را افزایش دهد.",
+      "‏شرکت اعلام کرد Sift داده‌های مکانی محدود و عناوین چت را دریافت کرده و در حال حذف آن‌هاست."
+    ],
+    "body_fa": "‏شرکت Anthropic ، سازنده هوش مصنوعی Claude ، دو حادثه حریم‌خصوصی را در طول یک هفته گزارش داد. اولین رخداد شامل اشتراک‌گذاری عناوین چت کاربران با Sift ، یک فروشنده پیشگیری از تقلب، بود که گاهی شامل متن کامل درخواست‌ها می‌شد. دومین رخداد در موارد محدود، داده‌های موقعیت مکانی کاربران اپلیکیشن موبایل Claude را که بین سپتامبر 2025 و ژوئیه 2026 جمع‌آوری شده بود، به Sift منتقل کرد. شرکت اعلام کرد تمام مکالمات کامل به فروشنده ارسال نشده و در حال حذف داده‌های اشتراک‌گذاری‌شده است. شرکت قصد دارد پس از این بازبینی، اصول حریم‌خصوصی جدید منتشر کرده و جمع‌آوری داده‌های غیرضروری را حذف کند. همچنین سرمایه‌گذاری در نیروی کار و زیرساخت‌ها برای جلوگیری از تکرار چنین اشتباهاتی افزایش خواهد یافت.",
+    "category": "تکنولوژی",
+    "subcategory": "حریم‌خصوصی داده‌ها",
+    "tag": "Anthropic",
+    "urgency": 5,
+    "iran_relevant": false,
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+    "clean_url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108556476-1795186493317-gettyimages-2305372520-AFP_D8394NF.jpeg?v=1795186549&w=1920&h=1080",
+    "timestamp": 1798784460.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "0ffcd19b11",
+    "title_fa": "‏غنا چینی را برای ساخت بزرگراه 3 میلیارد دلاری برگزید",
+    "title_en": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+    "summary": [
+      "‏غنا تصمیم گرفت یک شرکت چینی را برای ساخت یک بزرگراه 3 میلیارد دلاری انتخاب کند",
+      "‏این پروژه می‌تواند زیرساخت‌های حمل‌ونقل را بهبود داده و روابط اقتصادی غنا با چین را تقویت کند",
+      "‏زمان تکمیل پیش‌بینی شده برای 2029 است"
+    ],
+    "body_fa": "‏دولت غنا اعلام کرد که یک شرکت چینی را برای ساخت یک بزرگراه با هزینه حدود 3 میلیارد دلار برگزید. این پروژه در مسیر کلیدی بین شهرهای اصلی کشور قرار دارد و هدف آن تسهیل حمل‌ونقل و کاهش زمان سفر است. هزینه کل پروژه 3 میلیارد دلار است که از طریق ترکیبی از سرمایه‌گذاری مستقیم چینی و وام‌های بین‌المللی تأمین می‌شود. انتخاب یک شرکت چینی نشان‌دهنده تقویت روابط اقتصادی غنا با چین و تمایل به جذب سرمایه‌گذاری خارجی در زیرساخت‌هاست. انتظار می‌رود که این بزرگراه پس از اتمام در حدود سال 2029 ، به‌عنوان یک شریان مهم تجاری عمل کند و رشد اقتصادی منطقه‌ای را تحریک نماید.",
+    "category": "ژئوپلیتیک و سیاست اقتصادی",
+    "subcategory": "زیرساخت‌های حمل‌ونقل",
+    "tag": "بزرگراه",
+    "urgency": 6,
+    "iran_relevant": false,
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+    "clean_url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798782180.0,
+    "sent_to_telegram": true
+  },
+  {
     "id": "26c01120a5",
     "title_fa": "‏شرکت‌های هندی 33.9 میلیارد دلار از طریق پنجره سواپ RBI جذب کردند",
     "title_en": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
@@ -85,6 +261,28 @@
     "clean_url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01",
     "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798775880.0,
+    "sent_to_telegram": true
+  },
+  {
+    "id": "cc80ebdefc",
+    "title_fa": "‏صادرات کره‌جنوبی در 2026 به بالاترین سطح 53 ساله رسید",
+    "title_en": "South Korea exports post best year in more than half a century on AI boom",
+    "summary": [
+      "‏صادرات کره‌جنوبی در دسامبر 2026 بیش از دو برابر شد.",
+      "‏این رشد به‌دلیل تقاضای هوش مصنوعی برای تراشه‌ها بود و سال را بهترین در 53 سال کرد.",
+      "‏پیش‌بینی‌ها را پشت سر گذاشت و می‌تواند بازارهای جهانی را تحت‌تاثیر قرار دهد."
+    ],
+    "body_fa": "‏صادرات کره‌جنوبی در دسامبر 2026 بیش از دو برابر مقدار سال قبل شد و انتظارها را به‌مرور زمان پشت سر گذاشت. این افزایش عمدتاً به‌دلیل تقاضای شدید برای تراشه‌های هوش مصنوعی بود که سرمایه‌گذاری‌های کلان در این حوزه را به فروش رکوردی رساند. در مجموع، کشور توانست در سال 2026 بهترین عملکرد صادراتی خود را در 53 سال اخیر ثبت کند. این رکورد نشان‌دهنده نقش کلیدی فناوری هوش مصنوعی در تقویت تجارت بین‌المللی است و می‌تواند فشارهای قیمتی و زنجیره تأمین در بازارهای جهانی را تحت تأثیر قرار دهد.",
+    "category": "اقتصاد و بازار",
+    "subcategory": "صادرات",
+    "tag": "هوش مصنوعی",
+    "urgency": 7,
+    "iran_relevant": false,
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+    "clean_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798773000.0,
     "sent_to_telegram": true
   },
   {
@@ -6399,203 +6597,6 @@
     "clean_url": "https://wsau.com/2026/12/22/israeli-occupied-south-lebanon-on-edge-as-un-force-exits-after-decades",
     "image": "https://s.yimg.com/bo/d7d49af5-1184-5c96-a8d3-3a57b85d284b_1797943215424.jpg",
     "timestamp": 1797940977.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "30003ebd7f",
-    "title_fa": "‏دیتاسنترها پس از انتخابات میانی آمریکا به جلب حمایت می‌پردازند",
-    "title_en": "Chastened by the US midterms, data center industry tries to win over wary Americans",
-    "summary": [
-      "‏انتخابات میانی آمریکا منجر به تصویب چندین طرح محلی برای محدود کردن دیتاسنترها شد",
-      "‏این فشار باعث شد شرکت‌های بزرگ مثل Amazon ، Microsoft و Google برنامه‌های جذب عمومی و سرمایه‌گذاری‌های سبز ارائه دهند",
-      "‏هدف آن‌ها جلب حمایت جوامع محلی و جلوگیری از ممنوعیت‌های بیشتر است"
-    ],
-    "body_fa": "‏نتایج انتخابات میانی ایالات متحده نشان داد که رای‌دهندگان به‌طور فزاینده‌ای نسبت به گسترش دیتاسنترها در مناطق مسکونی حساس هستند. در چندین ایالت، از جمله اوهایو و تگزاس، طرح‌های محلی برای محدود کردن مصرف انرژی و ترافیک داده‌ها به تصویب رسید. این تحولات به صنعت زیرساخت‌های دیجیتال هشدار داد که بدون پذیرش عمومی، پروژه‌های بزرگ ممکن است با موانع قانونی مواجه شوند. به همین دلیل، شرکت‌های بزرگ فناوری مانند Amazon Web Services ، Microsoft Azure و Google Cloud برنامه‌های جدیدی برای ارتقای پایداری، ایجاد شغل‌های محلی و مشارکت در پروژه‌های اجتماعی معرفی کردند. آن‌ها امیدوارند با نشان دادن مزایای اقتصادی و زیست‌محیطی، نگرانی ساکنان را کاهش دهند و از اعمال محدودیت‌های سخت‌گیرانه جلوگیری کنند.",
-    "category": "تکنولوژی",
-    "subcategory": "دیتاسنترها و سیاست",
-    "tag": "دیتاسنتر",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Reuters",
-    "url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/",
-    "clean_url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797937260.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "bb4f08198f",
-    "title_fa": "‏حمله به پل Dogecoin 5 میلیون دلار خطرناک شد",
-    "title_en": "Is Your Dogecoin Safe? What the Latest US$5M Bridge Exploit Means for DOGE Holders",
-    "summary": [
-      "‏در 20 دسامبر 2026 ، یک هکر پل مستقل doge.gay را هدف قرار داد و حدود 5 میلیون دلار دارایی را به سرقت برد.",
-      "‏این حمله توکن‌های بسته‌بندی‌شده DOGE روی Ethereum و BNB Chain را بدون پشتوانه ایجاد کرد و کاربران را در خطر عدم بازپرداخت گذاشت.",
-      "‏پل ادعا می‌کند می‌تواند کاربران پیش از حمله را چند برابر جبران کند، اما جزئیات دقیق هنوز منتشر نشده است."
-    ],
-    "body_fa": "‏در 20 دسامبر 2026 ، هکری به پل مستقل doge.gay که توکن‌های بسته‌بندی‌شده DOGE را بر روی شبکه‌های Ethereum و BNB Chain صادر می‌کرد، نفوذ کرد و حدود دو سپتیلیون توکن بدون پشتوانه ایجاد کرد. این توکن‌های جعلی به‌صورت مساوی بر روی دو زنجیره توزیع شد و هکر 100 میلیارد توکن را در Ethereum به‌ازای 1,353.18 ETH و یک تریلیون توکن را در BNB Chain به‌ازای 1,846.66 BNB به فروش رساند، که مجموعاً حدود 2.9 میلیون دلار درآمد داشت. علاوه بر این، دو انتقال از کیف پول‌های پل 20 میلیون DOGE واقعی به یک آدرس ارسال شد که ارزش تقریباً 2 میلیون دلار داشت و کل درآمد تخمینی را به 4.9 میلیون دلار رساند. این حمله تأثیری بر عرضهٔ بومی DOGE یا رویهٔ تأیید تراکنش‌های زنجیرهٔ اصلی نداشت، اما کاربران توکن‌های بسته‌بندی‌شده را با خطر عدم توانایی پل برای بازپرداخت مواجه کرد. دو کیف پول اصلی پل حدود 8.8 میلیون DOGE در اختیار دارند که کافی نیست تا تمام ادعاهای مشروع را پوشش دهد؛ اپراتور اعلام کرده می‌تواند کاربران پیش از حمله را چند برابر جبران کند، اما جزئیات دقیق هنوز منتشر نشده است. بنابراین، دارندگان Wrapped DOGE باید پیش از هر معامله‌ای، شبکهٔ مورد استفاده در کیف پول خود را بررسی کرده و از ریسک‌های انتقال میان زنجیره‌ای آگاه باشند.",
-    "category": "کریپتو و بلاکچین",
-    "subcategory": "حمله به پل",
-    "tag": "Dogecoin",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Analytics Insight",
-    "url": "https://www.analyticsinsight.net/dogecoin/is-your-dogecoin-safe-what-the-latest-us5m-bridge-exploit-means-for-doge-holders",
-    "clean_url": "https://www.analyticsinsight.net/dogecoin/is-your-dogecoin-safe-what-the-latest-us5m-bridge-exploit-means-for-doge-holders",
-    "image": "https://media.assettype.com/analyticsinsight%2F2026-12-22%2Fdlaw2ha2%2FIs-Your-Dogecoin-Safe-What-the-Latest-5-Million-Bridge-Exploit-Means-for-DOGE-Holders.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-    "timestamp": 1797934020.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "3a7467eb03",
-    "title_fa": "‏شاخص اعتماد مصرف‌کننده آمریکا به دلیل نوسانات بازار سقوط کرد",
-    "title_en": "Market Volatility Crashes U.S. Consumer Confidence Recovery",
-    "summary": [
-      "‏شاخص اعتماد مصرف‌کننده موسسه Conference Board در این ماه به 92.2 کاهش یافت.",
-      "‏این افت شدید پس از نوسانات بازار، روند بهبود خوش‌بینی مصرف‌کنندگان را متوقف کرد."
-    ],
-    "body_fa": "‏موسسه Conference Board اعلام کرد که شاخص اعتماد مصرف‌کننده در ایالات متحده طی ماه جاری کاهش چشمگیری داشته و به 92.2 رسیده است. این رقم نسبت به عدد بازنگری‌شده 102.4 در ماه نوامبر افت قابل‌توجهی را نشان می‌دهد. نوسانات شدید در بازارهای مالی اصلی‌ترین عامل تضعیف روحیه مصرف‌کنندگان و ایجاد تردید نسبت به آینده اقتصادی عنوان شده است. افت شاخص اعتماد می‌تواند در ماه‌های پیش رو بر میزان هزینه‌کرد خانوارها اثر منفی بگذارد و رشد اقتصادی آمریکا را کند کند.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "شاخص‌های اقتصادی آمریکا",
-    "tag": "اعتماد مصرف‌کننده",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff",
-    "clean_url": "https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797928140.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "d79a26671e",
-    "title_fa": "‏خرید Shield AI Echodyne ، بازار رادار پهپاد دو برابر می‌شود",
-    "title_en": "Global Counter-UAS Radar Market Forecast, 2030 | $2.9 Billion Opportunity as Compact Panels Surge and Shield AI-Echodyne Deal Reshapes Supply",
-    "summary": [
-      "‏شرکت Shield AI اعلام کرد که Echodyne را خریداری می‌کند؛ این معامله ارزش بیش از چهار برابر فروش سالانه بازار رادار ضد پهپاد است.",
-      "‏تحلیل‌گران پیش‌بینی می‌کنند بازار این فناوری تا 2030 به 2.9 میلیارد دلار برسد و رشد سالانه 17.5 ٪ داشته باشد.",
-      "‏پنل‌های راداری فشرده به‌سرعت رشد می‌کنند و هزینه‌ها را به یک‌دهم قیمت‌های سنتی کاهش می‌دهند."
-    ],
-    "body_fa": "‏در تاریخ 5 نوامبر 2026 ، شرکت Shield AI توافق خرید شرکت Echodyne را اعلام کرد. این معامله که ارزش آن بیش از سه‌نیم برابر کل فروش سال 2025 بازار رادارهای ضد پهپاد است، نشان‌دهندهٔ تسریع سرمایه‌گذاری و تجمیع در این حوزه می‌باشد. برآوردهای تحقیقاتی نشان می‌دهد که بازار جهانی رادارهای ضد پهپاد در سال 2025 حدود 1.3 میلیارد دلار بوده و تا سال 2030 به 2.9 میلیارد دلار می‌رسد، یعنی رشد ترکیبی سالانه 17.5 ٪. پنل‌های راداری فشرده که قیمتشان کمتر از یک‌دهم رادارهای سنتی است، به‌سرعت جایگزین سیستم‌های بزرگ می‌شوند و حجم واحدهای فروخته شده تقریباً دو برابر رشد درآمد کل بازار خواهد شد. این روند علاوه بر گسترش کاربردهای نظامی، فشار بر قیمت‌ها و رقابت با فناوری‌های تشخیص RF را افزایش می‌دهد. شرکت‌های کلیدی دیگر مانند Leonardo DRS ، Saab و HENSOLDT نیز در این بازار فعال‌اند.",
-    "category": "تکنولوژی",
-    "subcategory": "رادار ضد پهپاد",
-    "tag": "Shield AI",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Markets Insider",
-    "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426267/28124/en/global-counter-uas-radar-market-forecast-2030-2-9-billion-opportunity-as-compact-panels-surge-and-shield-ai-echodyne-deal-reshapes-supply-8xya3o",
-    "clean_url": "https://markets.businessinsider.com/news-release/2026/12/22/3426267/28124/en/global-counter-uas-radar-market-forecast-2030-2-9-billion-opportunity-as-compact-panels-surge-and-shield-ai-echodyne-deal-reshapes-supply-8xya3o",
-    "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-    "timestamp": 1797927960.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "6751963f5f",
-    "title_fa": "‏5W خدمات ارتباطی بحران سایبری هوش مصنوعی را راه‌اندازی کرد",
-    "title_en": "5W Launches Dedicated Cyber and AI Incident Communications Practice as AI-Powered and Agentic Cyberattacks Strain Response Teams",
-    "summary": [
-      "‏شرکت 5W یک واحد ویژه برای ارتباطات بحران‌های سایبری و هوش مصنوعی راه‌اندازی کرد",
-      "‏این سرویس به شرکت‌ها کمک می‌کند تا در برابر رانسوم‌ویر، نفوذ داده و حملات AI آماده شوند",
-      "‏به‌ویژه پس از افزایش حملات خودکار مبتنی بر AI که سرعت واکنش را کاهش می‌دهد"
-    ],
-    "body_fa": "‏شرکت 5W که در زمینه روابط عمومی، خلاقیت و دیده‌بانی AI فعالیت می‌کند، امروز واحد اختصاصی ارتباطات بحران‌های سایبری و هوش مصنوعی را معرفی کرد. این واحد شامل برنامه آمادگی بحران‌های سایبری در عصر AI و خدمات پاسخ‌گویی به حوادث است که همراه با مشاوران حقوقی، تیم‌های امنیتی و شرکت‌های واکنش به حوادث کار می‌کند. به گفته مَتیو سیولا، مدیرعامل 5W ، حملات مبتنی بر AI سرعت و باورپذیری بیشتری پیدا کرده‌اند و شرکت‌ها نیاز به برنامه‌ریزی پیش‌از‌حادثه دارند. پژوهشی از 16 شرکت واکنش به حوادث نشان داد که در اکتبر حجم حوادث به‌طور چشمگیری افزایش یافته و برخی شرکت‌ها حتی از پذیرش مشتریان جدید خودداری می‌کنند. در یک اطلاعیه عمومی در دسامبر، FBI هشدار داد که چارچوب‌های هک‌گری AI مانند ARTEX می‌توانند چندین مرحله از نفوذ را به‌صورت خودکار انجام دهند. به‌دلیل این فشارها، مشاوران حقوقی بیرونی گزارش می‌دهند که تماس‌های مرتبط با حوادث AI از هشت تا ده تماس در روز به‌جای ماهیانه افزایش یافته است.",
-    "category": "تکنولوژی",
-    "subcategory": "امنیت سایبری",
-    "tag": "AI‑cyber",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/ai/articles/5w-launches-dedicated-cyber-ai-155000312.html",
-    "clean_url": "https://finance.yahoo.com/technology/ai/articles/5w-launches-dedicated-cyber-ai-155000312.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/08481d3ff9719f7aa7a1e120750764faea04bbd4635e7b4bac7a49b22016d19c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F66d9ab070e3b3ffe331985ead548b25c.jpg",
-    "timestamp": 1797925800.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "5c745f7ff9",
-    "title_fa": "‏انتشار کربن شرکت‌های بزرگ فناوری به‌دلیل هوش مصنوعی افزایش یافت",
-    "title_en": "Big Tech Emissions Soar on Growing AI Demand",
-    "summary": [
-      "‏انتشار گازهای کربن شرکت‌های Amazon ، Google ، Meta و Microsoft در 2025 نسبت به 2024 یک‌پنجم افزایش یافت.",
-      "‏این رشد به دلیل تقاضای بالای هوش مصنوعی و استفاده از نیروگاه‌های گازسوز و تأخیر در خاموش‌سازی نیروگاه‌های زغال‌سنگ است.",
-      "‏Google بیشترین افزایش را با 37 ٪ نشان داد؛ شرکت‌ها با خرید انرژی پاک سعی در جبران دارند."
-    ],
-    "body_fa": "‏انتشار گازهای کربن ناشی از مصرف انرژی در چهار شرکت بزرگ فناوری—Amazon ، Google ، Meta و Microsoft—در سال 2025 نسبت به سال قبل حدود 20 ٪ افزایش یافت. بزرگ‌ترین مقدار انتشار به‌صورت خالص 21.8 میلیون تن معادل CO2 برای Amazon بود. بیشترین رشد سالانه متعلق به Google بود که انتشار خود را 37 ٪ افزایش داد. این افزایش به دلیل تقاضای رو به رشد برای پردازش هوش مصنوعی است که مراکز داده را مجبور به استفاده از نیروگاه‌های گازسوز می‌کند و برنامه‌های بازنشستگی نیروگاه‌های زغال‌سنگ را به تعویق می‌اندازد. شرکت‌های فناوری در حال امضای قراردادهای خرید انرژی پاک (PPA) هستند، اما در بسیاری از مکان‌ها هنوز به انرژی فسیلی وابسته‌اند و برخی از دیتاسنترها از موتورهای دوسوپاپ استفاده می‌کنند که متان زیادی منتشر می‌کند. پژوهشی جدید در Nature Climate Change نشان می‌دهد که هوش مصنوعی می‌تواند تا سال 2040 انتشار جهانی CO2 را 11 ٪ افزایش دهد، مگر اینکه سیاست‌های مناسب اتخاذ شود.",
-    "category": "تکنولوژی",
-    "subcategory": "پایداری هوش مصنوعی",
-    "tag": "هوش‌مصنوعی",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "OilPrice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
-    "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
-    "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_b18j9kgxhe.jpg",
-    "timestamp": 1797924600.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "b6e6a7cb77",
-    "title_fa": "‏جی‌پی مورگان پیش‌بینی می‌کند در ۲۰۲۷ نرخ بهره بالا رود",
-    "title_en": "Global rate hikes back on the table in 2027: What it means for inflation and markets?",
-    "summary": [
-      "‏جی‌پی مورگان پیش‌بینی می‌کند که در ۲۰۲۷ نرخ بهره جهانی افزایش یابد.",
-      "‏این پیش‌بینی به دلیل فشارهای تورمی، شوک‌های انرژی و هزینه‌های سرمایه‌گذاری هوش مصنوعی است که می‌تواند بازارها و هزینه‌های قرض‌گیری را تحت تأثیر قرار دهد.",
-      "‏این انتظار می‌تواند انتظارات سرمایه‌گذاران و سیاست‌گذاران را برای دوره‌های بعدی تنظیم کند."
-    ],
-    "body_fa": "‏جی‌پی مورگان اعلام کرد که احتمال دارد در سال ۲۰۲۷ بانک‌های مرکزی جهان نرخ بهره را مجدداً افزایش دهند. این پیش‌بینی بر پایه فشارهای مداوم تورمی، نوسانات شدید قیمت انرژی و افزایش هزینه‌های سرمایه‌گذاری در حوزه هوش مصنوعی است. بانک‌ها برای مقابله با این فشارها ممکن است سیاست‌های پولی سختگیرانه‌تری اتخاذ کنند. افزایش نرخ بهره می‌تواند هزینه‌های قرض‌گیری برای شرکت‌ها و مصرف‌کنندگان را بالا برده و فشار بر بازارهای سهام و اوراق قرضه را تقویت کند. همچنین، این انتظارات می‌تواند رفتار سرمایه‌گذاران را تغییر داده و نوسان‌های ارزی را تشدید کند. اگرچه پیش‌بینی است و تصمیم نهایی هنوز گرفته نشده، اما می‌تواند چشم‌انداز اقتصادی برای سال‌های آینده را تحت تأثیر قرار دهد.",
-    "category": "اقتصاد و بازار",
-    "subcategory": "نرخ بهره جهانی",
-    "tag": "نرخ‌بهره",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "The Financial Express",
-    "url": "https://www.financialexpress.com/business/news/global-rate-hikes-back-on-the-table-in-2027-what-it-means-for-inflation-and-markets/4417098/",
-    "clean_url": "https://www.financialexpress.com/business/news/global-rate-hikes-back-on-the-table-in-2027-what-it-means-for-inflation-and-markets/4417098",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797923880.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f6853df6fc",
-    "title_fa": "‏کیم سوئیفت استودیوی جدید Larkspur Interactive را تأسیس کرد",
-    "title_en": "Portal Designer Announces New Studio",
-    "summary": [
-      "‏کیم سوئیفت، طراح اصلی Portal ، استودیوی جدیدی به نام Larkspur Interactive راه‌اندازی کرد",
-      "‏استودیو با تیمی کوچک از همکاران سابق در حال کار بر روی اولین بازی خود است که برای سال 2027 برنامه‌ریزی شده",
-      "‏Swift پس از اخراج از Xbox در اواخر 2024 ، این قدم را به عنوان فرصتی برای همکاران بیکار برداشت"
-    ],
-    "body_fa": "‏کیم سوئیفت، طراح اصلی بازی Portal و یکی از چهره‌های شناخته‌شده صنعت بازی، استودیوی جدیدی به نام Larkspur Interactive تأسیس کرد. این استودیو که از مارس 2025 به‌صورت عملیاتی بوده، پس از دریافت دوری سرمایه‌گذاری، در تابستان همان سال بر روی اولین پروژه‌اش کار آغاز کرد. تیم Larkspur شامل دوستان و همکاران پیشین سوئیفت از شرکت‌های Xbox ، EA و Google است که او به عنوان هم‌بنیان‌گذار و مدیر اجرایی مشارکت دارد. سوئیفت در پست لینکدین خود اعلام کرد که پس از اخراج از Xbox در اواخر 2024 ، تصمیم به راه‌اندازی استودیو گرفت و هدفش ارائه بازی پازلی‑پلتفرمی است که در سال 2027 معرفی خواهد شد. این خبر نشان می‌دهد که پس از موج اخراج‌های بزرگ در صنعت بازی، افراد باتجربه به سمت ایجاد استودیوهای مستقل حرکت می‌کنند.",
-    "category": "گیم",
-    "subcategory": "استودیوهای بازی",
-    "tag": "Kim Swift",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Game Rant",
-    "url": "https://gamerant.com/portal-designer-new-studio-larkspur-interactive/",
-    "clean_url": "https://gamerant.com/portal-designer-new-studio-larkspur-interactive",
-    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/portal-designer-new-studio.jpg?w=1600&h=900&fit=crop",
-    "timestamp": 1797923280.0,
-    "sent_to_telegram": true
-  },
-  {
-    "id": "f4b728b730",
-    "title_fa": "‏نیجریه پروژه شناور LNG ۲٫۵ میلیارد دلاری را ادامه می‌دهد",
-    "title_en": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
-    "summary": [
-      "‏نیجریه تصمیم گرفت پروژه شناور LNG به ارزش $2.5 میلیارد را پیش ببرد.",
-      "‏این پروژه می‌تواند ظرفیت صادرات گاز مایع کشور را افزایش داده و بر بازار جهانی LNG تأثیر بگذارد.",
-      "‏پروژه در پاسخ به رشد تقاضای جهانی برای گاز مایع برنامه‌ریزی شده است."
-    ],
-    "body_fa": "‏نیجریه اعلام کرد که پروژه شناور مایع‌گاز (LNG) به ارزش $2.5 میلیارد را ادامه می‌دهد. این سرمایه‌گذاری بخشی از برنامه دولت برای بهره‌برداری از ذخایر گاز طبیعی و افزایش صادرات انرژی است. ساخت این واحد شناور می‌تواند به سرعت تولید LNG را در سواحل نیجریه آغاز کند و به بازارهای بین‌المللی عرضه نماید. انتظار می‌رود که این پروژه نه تنها درآمدهای ارزی کشور را تقویت کند، بلکه فرصت‌های شغلی جدیدی در بخش‌های مهندسی و ساخت ایجاد کند. در نهایت، گسترش ظرفیت LNG نیجریه می‌تواند تعادل عرضه‑تقاضای جهانی را تحت تأثیر قرار داده و قیمت‌های گاز مایع را تحت فشار قرار دهد.",
-    "category": "انرژی و کالا",
-    "subcategory": "پروژه LNG شناور",
-    "tag": "LNG",
-    "urgency": 5,
-    "iran_relevant": false,
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
-    "clean_url": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
-    "image": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797920760.0,
     "sent_to_telegram": true
   }
 ]
